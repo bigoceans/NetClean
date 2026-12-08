@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         全网净化大师 NetClean — 广告过滤 + 划词搜索 + 搜索美化
 // @namespace    https://github.com/bigoceans
-// @version      1.5.1
+// @version      1.5.2
 // @author       bigoceans
 // @description  全站广告/弹窗屏蔽（百度/Google/Bing/360/知乎/微博/B站/优酷/腾讯视频/微信公号/YouTube 等 19 个站点）+ 搜索结果卡片式美化、关键词网址过滤、干净复制、暗黑护眼模式 + 视频倍速、B站画质解锁、YouTube 旋转/翻转/填充、linux.do 社区增强（楼层号 / 新标签 / 分享）+ 划词搜索（多引擎 + 划词翻译，默认开启）。支持配置导入/导出/WebDAV 同步、零数据外传；详细隐私声明与功能说明见主页 README。
 // @icon64       data:image/png;base64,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
@@ -91,7 +91,7 @@
   // 导致「#kw 里输入关键词 → 回车 → 进入 /s?wd=... 搜索结果页后脚本整体失效」的恶性 bug（B-划词-02）。
   const HREF = () => location.href;
   const IS_MOBILE = /(phone|pad|pod|iPhone|iPod|ios|iPad|Android|Mobile|BlackBerry|IEMobile|MQQBrowser|JUC|Fennec|wOSBrowser|BrowserNG|WebOS|Symbian|Windows Phone)/i.test(navigator.userAgent);
-  const VERSION = '1.5.1';
+  const VERSION = '1.5.2';
   // 第三方服务文档入口：脚本自身**不内置任何第三方站点**（解析站 / OCR 接口等），
   //   可用清单与填写方法统一写在 README「第三方服务」章节；面板里只放一个跳文档的按钮。
   const NC_DOC = {
@@ -1403,6 +1403,25 @@
       const p = S2T_FROM.indexOf(out[i]);
       r += p >= 0 ? S2T_TO[p] : out[i];
     }
+    return r;
+  }
+  // 繁→简反向映射：字形表反向建索引（每个繁体字对应唯一简体，反向是确定的）。
+  //   用途：语言切换时「原地换字」把已在繁中的面板改回简体，避免整块重建造成卡顿。
+  const T2S_MAP = (function () {
+    const m = {};
+    for (let i = 0; i < S2T_FROM.length; i++) {
+      const tw = S2T_TO[i];
+      if (tw !== S2T_FROM[i] && !m[tw]) m[tw] = S2T_FROM[i];
+    }
+    return m;
+  })();
+  const T2S_WORDS = S2T_WORDS.map(function (w) { return [w[1], w[0]]; });
+  function t2s(s) {
+    if (!s) return s;
+    let out = String(s);
+    for (let i = 0; i < T2S_WORDS.length; i++) out = out.split(T2S_WORDS[i][0]).join(T2S_WORDS[i][1]);
+    let r = '';
+    for (let i = 0; i < out.length; i++) r += (T2S_MAP[out[i]] || out[i]);
     return r;
   }
   // 动态写入中文时的转繁通道：tTree() 只在面板构架完成时扫一遍，
@@ -4035,7 +4054,7 @@
         '[cmatchid],.ec-pc_mat_c_banner__cc_banner_background_b{display:none!important}',
         '.ec_wise_ad,.ec-result-inner,.c-result[srcid="xcx_multi"],.c-result[srcid="ad"],.ec-ad-result{display:none!important}',
         'div[data-module="b"],div[class*="c-container ec_resitem"],div[class*="c-container ec-container"]{display:none!important}',
-        '.result-op[tpl="sp_hot_sale"],.result-op[tpl="b2b_prod"],.san-card[tpl="feed-ad"]{display:none!important}',
+        '.result-op[tpl="sp_hot_sale"],.result-op[tpl="b2b_prod"],.result-op[tpl="right_game_recommend"],.san-card[tpl="feed-ad"]{display:none!important}',
         '.ec-ad-row,.ec_ad_results,.ec_wise_pp,.ec_wise_im,.ec_adv_{display:none!important}',
         'div[class*="ec-pc_mat"][class*="ad"],div[class*="new-pmd"][class*="ad"]{display:none!important}',
         '.c-gap-top-small[class*="ad"]{display:none!important}'
@@ -7879,12 +7898,21 @@
     return '<svg class="zk-thm-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">'
       + '<defs><mask id="zk-thm-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">'
       + '<rect x="0" y="0" width="24" height="24" fill="#fff"/>'
-      + '<circle class="zk-thm-cut" cx="26" cy="12" r="6.6" fill="#000"/>'
+      + '<circle class="zk-thm-cut" cx="25.5" cy="12" r="5.6" fill="#000"/>'
       + '</mask></defs>'
-      + '<g class="zk-thm-rays" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">'
-      + '<path d="M12 2.2v2.2M12 19.6v2.2M2.2 12h2.2M19.6 12h2.2M5.1 5.1l1.6 1.6M17.3 17.3l1.6 1.6M18.9 5.1l-1.6 1.6M6.7 17.3l-1.6 1.6"/>'
+      + '<g class="zk-thm-rays" fill="currentColor">'
+      + '<circle cx="12" cy="3.1" r="1.35"/><circle cx="17.29" cy="6.71" r="1.35"/><circle cx="20.9" cy="12" r="1.35"/><circle cx="17.29" cy="17.29" r="1.35"/>'
+      + '<circle cx="12" cy="20.9" r="1.35"/><circle cx="6.71" cy="17.29" r="1.35"/><circle cx="3.1" cy="12" r="1.35"/><circle cx="6.71" cy="6.71" r="1.35"/>'
       + '</g>'
       + '<circle class="zk-thm-disc" cx="12" cy="12" r="6.2" fill="currentColor" mask="url(#zk-thm-mask)"/>'
+      + '</svg>';
+  }
+  // 简→繁 笔画拆散重拼动效：hanzi-writer 逐笔路径（简 13 笔 / 繁 17 笔）。
+  // 两组路径同处一个 viewBox；切换时当前字各笔错峰飞散，目标字各笔飞入拼装。
+  function zkGlyphSvg(){
+    return '<svg class="zk-glyph" viewBox="61 -878 896 982" aria-hidden="true" focusable="false">'
+      + '<g class="zk-glyph-jian">'+"<path d=\"M 327 -709 Q 340 -731 354 -749 Q 364 -761 350 -775 Q 313 -806 285 -803 Q 275 -800 276 -786 Q 289 -708 207 -612 Q 195 -600 173 -572 Q 166 -557 180 -562 Q 195 -563 214 -579 Q 277 -625 312 -684 Q 313 -687 315 -689 L 327 -709 Z\" style=\"--dx:448px;--dy:0px;--rot:7deg;--d:0ms\"/><path d=\"M 315 -689 Q 351 -673 413 -687 Q 446 -696 483 -704 Q 502 -708 504 -712 Q 511 -719 507 -726 Q 500 -736 475 -741 Q 456 -744 380 -718 Q 355 -712 327 -709 C 297 -706 287 -700 315 -689 Z\" style=\"--dx:-269px;--dy:247px;--rot:-31deg;--d:11ms\"/><path d=\"M 349 -608 Q 370 -592 392 -572 Q 405 -563 417 -564 Q 426 -565 429 -576 Q 432 -589 423 -612 Q 414 -634 342 -647 Q 329 -648 324 -647 Q 320 -643 322 -633 Q 326 -624 349 -608 Z\" style=\"--dx:38px;--dy:-436px;--rot:1deg;--d:22ms\"/><path d=\"M 621 -725 Q 621 -734 662 -803 Q 671 -816 655 -828 Q 610 -858 588 -850 Q 578 -847 581 -833 Q 600 -757 525 -643 Q 510 -628 488 -592 Q 481 -576 495 -582 Q 511 -586 531 -605 Q 580 -651 609 -702 L 621 -725 Z\" style=\"--dx:217px;--dy:283px;--rot:45deg;--d:33ms\"/><path d=\"M 609 -702 Q 661 -684 705 -696 Q 837 -730 840 -733 Q 849 -740 844 -749 Q 837 -759 808 -765 Q 778 -769 750 -757 Q 722 -747 692 -738 Q 658 -729 621 -725 C 591 -722 580 -711 609 -702 Z\" style=\"--dx:-463px;--dy:-82px;--rot:-11deg;--d:44ms\"/><path d=\"M 657 -627 Q 720 -584 730 -584 Q 739 -585 741 -596 Q 744 -608 734 -630 Q 728 -646 702 -654 Q 645 -667 632 -663 Q 628 -659 630 -649 Q 634 -642 657 -627 Z\" style=\"--dx:340px;--dy:-217px;--rot:34deg;--d:55ms\"/><path d=\"M 312 -521 Q 363 -458 385 -457 Q 398 -456 405 -474 Q 406 -487 397 -508 Q 387 -523 365 -531 Q 331 -546 317 -548 Q 307 -549 306 -538 Q 305 -529 312 -521 Z\" style=\"--dx:-126px;--dy:468px;--rot:-51deg;--d:66ms\"/><path d=\"M 223 -478 Q 251 -415 238 -217 Q 205 -49 212 -31 Q 218 -9 229 3 Q 239 18 250 3 Q 280 -30 282 -152 Q 282 -366 298 -446 Q 299 -464 284 -473 Q 262 -492 235 -501 Q 225 -502 219 -494 Q 216 -490 223 -478 Z\" style=\"--dx:-208px;--dy:-399px;--rot:-32deg;--d:77ms\"/><path d=\"M 495 -509 Q 479 -509 483 -499 Q 490 -487 512 -477 Q 525 -470 547 -474 Q 719 -531 732 -491 Q 736 -478 740 -446 Q 753 -277 744 -83 Q 743 -55 733 -47 Q 718 -38 653 -57 Q 637 -60 638 -51 Q 639 -44 651 -38 Q 709 7 740 42 Q 759 61 772 58 Q 784 55 794 28 Q 810 -15 809 -77 Q 794 -330 795 -424 Q 795 -461 806 -483 Q 818 -504 808 -515 Q 798 -528 753 -552 Q 732 -562 671 -542 Q 541 -515 495 -509 Z\" style=\"--dx:459px;--dy:167px;--rot:-41deg;--d:88ms\"/><path d=\"M 420 -378 Q 402 -391 382 -397 Q 375 -398 370 -391 Q 369 -387 374 -379 Q 405 -310 381 -188 Q 369 -178 379 -149 Q 386 -124 396 -114 Q 405 -104 412 -115 Q 419 -125 423 -143 L 428 -170 Q 428 -179 429 -249 L 429 -275 Q 429 -333 431 -352 C 432 -370 432 -370 420 -378 Z\" style=\"--dx:-428px;--dy:177px;--rot:-2deg;--d:99ms\"/><path d=\"M 541 -158 Q 565 -127 581 -98 Q 588 -83 597 -84 Q 610 -85 623 -111 Q 638 -141 633 -216 Q 624 -342 641 -363 Q 648 -373 641 -381 Q 628 -397 586 -416 Q 573 -423 560 -416 Q 530 -403 420 -378 C 391 -371 402 -346 431 -352 Q 465 -358 549 -377 Q 565 -380 575 -374 Q 596 -353 579 -183 L 579 -181 Q 575 -168 561 -173 C 532 -170 532 -170 541 -158 Z\" style=\"--dx:160px;--dy:-343px;--rot:-54deg;--d:110ms\"/><path d=\"M 429 -249 Q 490 -259 537 -266 Q 556 -270 549 -281 Q 539 -294 517 -297 Q 484 -300 429 -275 C 402 -263 399 -244 429 -249 Z\" style=\"--dx:164px;--dy:522px;--rot:56deg;--d:121ms\"/><path d=\"M 423 -143 Q 489 -153 541 -158 C 570 -161 570 -161 561 -173 Q 551 -188 529 -191 Q 496 -195 428 -170 C 400 -160 393 -139 423 -143 Z\" style=\"--dx:-318px;--dy:-184px;--rot:-7deg;--d:132ms\"/>"+'</g>'
+      + '<g class="zk-glyph-fan">'+"<path d=\"M 267 -703 Q 282 -719 296 -737 L 308 -756 Q 323 -778 337 -797 Q 344 -807 334 -817 Q 301 -842 283 -840 Q 274 -839 276 -827 Q 285 -764 218 -690 Q 203 -677 197 -665 Q 190 -655 202 -657 Q 217 -660 254 -691 L 267 -703 Z\" style=\"--dx:550px;--dy:0px;--rot:-37deg;--d:0ms\"/><path d=\"M 296 -737 Q 330 -725 395 -737 Q 432 -744 475 -754 Q 500 -760 503 -763 Q 510 -769 506 -775 Q 502 -784 479 -789 Q 457 -793 434 -785 Q 406 -775 375 -767 Q 344 -761 308 -756 C 278 -752 267 -746 296 -737 Z\" style=\"--dx:-319px;--dy:292px;--rot:6deg;--d:11ms\"/><path d=\"M 294 -684 Q 285 -694 272 -702 Q 269 -703 267 -703 C 247 -713 247 -713 254 -691 Q 269 -661 249 -586 L 237 -551 Q 225 -517 189 -483 Q 176 -473 177 -462 Q 180 -450 193 -438 Q 205 -426 221 -439 Q 266 -476 391 -465 L 432 -462 Q 442 -462 454 -459 Q 467 -455 476 -461 Q 485 -464 480 -475 Q 467 -499 446 -504 L 406 -504 Q 373 -504 355 -500 L 343 -499 Q 303 -495 249 -485 Q 242 -484 244 -494 Q 257 -525 270 -558 L 282 -591 Q 292 -621 301 -653 C 307 -672 307 -672 294 -684 Z\" style=\"--dx:43px;--dy:-486px;--rot:-26deg;--d:22ms\"/><path d=\"M 476 -619 Q 488 -665 509 -685 Q 522 -692 513 -701 Q 506 -710 478 -718 Q 463 -722 448 -712 Q 376 -685 294 -684 C 264 -683 271 -651 301 -653 Q 311 -653 320 -655 Q 321 -656 328 -657 L 349 -663 Q 401 -678 429 -680 Q 439 -681 441 -677 Q 451 -673 443 -640 Q 439 -627 436 -614 L 428 -579 Q 416 -533 406 -504 L 391 -465 Q 391 -455 396 -439 Q 403 -418 421 -438 Q 425 -447 432 -462 L 446 -504 Q 455 -537 467 -583 L 476 -619 Z\" style=\"--dx:230px;--dy:299px;--rot:58deg;--d:33ms\"/><path d=\"M 384 -622 Q 381 -637 349 -663 C 326 -682 316 -685 328 -657 Q 338 -633 350 -611 Q 353 -605 357 -601 C 377 -579 381 -576 384 -606 Q 385 -613 384 -622 Z\" style=\"--dx:-431px;--dy:-76px;--rot:-32deg;--d:44ms\"/><path d=\"M 467 -583 Q 483 -584 502 -586 Q 515 -587 516 -592 Q 517 -602 504 -611 Q 489 -618 476 -619 L 436 -614 Q 408 -611 384 -606 L 357 -601 Q 314 -597 282 -591 L 249 -586 Q 87 -573 86 -571 Q 85 -570 84 -568 Q 81 -561 93 -550 Q 120 -526 157 -533 Q 200 -545 237 -551 L 270 -558 Q 292 -564 313 -566 L 331 -568 Q 376 -575 428 -579 L 467 -583 Z\" style=\"--dx:388px;--dy:-247px;--rot:-20deg;--d:55ms\"/><path d=\"M 359 -504 Q 363 -510 363 -524 Q 362 -537 331 -568 C 310 -589 307 -592 313 -566 Q 313 -565 314 -562 Q 330 -507 343 -499 C 349 -494 349 -494 355 -500 Q 356 -501 359 -504 Z\" style=\"--dx:-97px;--dy:361px;--rot:33deg;--d:66ms\"/><path d=\"M 630 -688 Q 646 -713 665 -745 Q 678 -770 689 -782 Q 696 -791 692 -801 Q 688 -811 664 -827 Q 642 -840 627 -839 Q 612 -836 620 -820 Q 635 -792 587 -695 Q 565 -650 531 -601 Q 524 -592 523 -587 Q 520 -578 532 -581 Q 541 -582 559 -602 L 575 -618 Q 590 -636 616 -669 L 630 -688 Z\" style=\"--dx:-193px;--dy:-370px;--rot:-18deg;--d:77ms\"/><path d=\"M 735 -667 Q 861 -695 867 -700 Q 874 -707 871 -714 Q 864 -724 839 -730 Q 823 -733 746 -711 Q 632 -690 630 -688 C 601 -680 595 -678 616 -669 Q 652 -651 698 -659 L 735 -667 Z\" style=\"--dx:336px;--dy:122px;--rot:51deg;--d:88ms\"/><path d=\"M 646 -516 Q 616 -482 543 -448 Q 531 -444 540 -438 Q 607 -432 673 -484 L 700 -515 Q 712 -530 743 -592 Q 749 -608 760 -621 Q 770 -633 760 -643 Q 748 -655 735 -667 C 713 -687 696 -689 698 -659 Q 704 -623 667 -547 Q 666 -546 666 -544 L 646 -516 Z\" style=\"--dx:-363px;--dy:150px;--rot:46deg;--d:99ms\"/><path d=\"M 559 -602 Q 586 -589 646 -516 L 673 -484 Q 712 -442 775 -389 Q 796 -376 846 -384 Q 927 -405 931 -406 Q 937 -412 927 -419 Q 915 -425 817 -453 Q 772 -465 700 -515 L 666 -544 Q 636 -569 605 -601 Q 593 -614 575 -618 C 547 -628 534 -618 559 -602 Z\" style=\"--dx:188px;--dy:-402px;--rot:-32deg;--d:110ms\"/><path d=\"M 510 -291 Q 452 -300 406 -306 Q 391 -309 401 -316 Q 461 -359 513 -389 Q 528 -398 528 -404 Q 529 -414 511 -447 Q 504 -462 489 -464 Q 480 -465 481 -452 Q 481 -419 398 -351 Q 380 -335 351 -325 Q 335 -318 333 -309 Q 332 -294 339 -277 Q 343 -267 355 -269 Q 374 -275 487 -275 C 517 -275 540 -286 510 -291 Z\" style=\"--dx:142px;--dy:451px;--rot:-12deg;--d:121ms\"/><path d=\"M 531 -179 Q 594 -194 657 -203 C 687 -207 676 -221 646 -219 Q 549 -212 431 -190 Q 425 -189 429 -193 Q 583 -304 643 -328 Q 656 -332 655 -344 Q 651 -363 626 -391 Q 614 -404 605 -404 Q 595 -404 593 -389 Q 583 -353 510 -291 L 487 -275 Q 370 -194 355 -188 Q 340 -184 340 -170 Q 339 -158 358 -135 Q 365 -122 380 -130 Q 440 -158 498 -172 L 531 -179 Z\" style=\"--dx:-439px;--dy:-254px;--rot:18deg;--d:132ms\"/><path d=\"M 657 -203 Q 690 -160 696 -158 Q 703 -157 710 -165 Q 716 -175 715 -197 Q 712 -227 643 -266 Q 633 -270 628 -270 Q 624 -269 623 -259 L 646 -219 L 657 -203 Z\" style=\"--dx:361px;--dy:-80px;--rot:-33deg;--d:143ms\"/><path d=\"M 498 -172 Q 504 -154 505 -25 Q 504 -22 503 -20 Q 499 -7 478 -12 Q 451 -19 423 -26 Q 413 -26 411 -21 Q 410 -15 419 -7 Q 479 42 498 71 Q 511 84 522 82 Q 532 79 543 49 Q 559 19 558 -36 Q 557 -88 557 -108 Q 564 -145 549 -163 Q 539 -173 531 -179 C 508 -198 492 -201 498 -172 Z\" style=\"--dx:-252px;--dy:360px;--rot:-49deg;--d:154ms\"/><path d=\"M 324 -116 Q 299 -79 266 -49 Q 242 -22 252 10 Q 256 28 277 20 Q 323 -2 337 -60 Q 347 -88 346 -112 Q 343 -119 338 -122 Q 329 -123 324 -116 Z\" style=\"--dx:-46px;--dy:-347px;--rot:-11deg;--d:165ms\"/><path d=\"M 648 -98 Q 687 -62 732 -10 Q 747 9 761 14 Q 770 15 777 6 Q 789 -7 777 -49 Q 770 -86 708 -109 Q 671 -122 649 -128 Q 642 -132 639 -121 Q 638 -108 648 -98 Z\" style=\"--dx:375px;--dy:315px;--rot:18deg;--d:176ms\"/>"+'</g>'
       + '</svg>';
   }
   const ZK_ICON_CSS = `
@@ -7902,19 +7930,19 @@
        切换主题时仅替换令牌，不动任何结构样式 —— 这样夜间模式不可能漏掉某个元素。 */
     :host{
       --nc-ink:#0f2740;--nc-ink2:#3b5170;--nc-ink3:#5c7089;--nc-ink4:#8798ab;
-      --nc-surface:linear-gradient(145deg,rgba(252,254,255,.95),rgba(223,239,255,.86));
-      --nc-side:linear-gradient(168deg,rgba(246,252,255,.97),rgba(214,236,255,.92));
+      --nc-surface:linear-gradient(145deg,rgba(255,255,255,.34),rgba(255,255,255,.22));
+      --nc-side:linear-gradient(168deg,rgba(255,255,255,.18),rgba(255,255,255,.09));
       --nc-side-ink:#2b4a6b;--nc-side-hl:rgba(22,119,255,.10);
-      --nc-main:linear-gradient(180deg,rgba(251,253,255,.94),rgba(226,241,255,.86));
+      --nc-main:transparent;
       --nc-bar:linear-gradient(180deg,rgba(255,255,255,.66),rgba(255,255,255,.34));
-      --nc-card:linear-gradient(150deg,rgba(255,255,255,.94),rgba(240,249,255,.78));
-      --nc-card-bd:rgba(24,86,158,.13);
-      --nc-row:rgba(255,255,255,.72);--nc-row-hv:#fff;
-      --nc-line:#dfecf8;
-      --nc-field:#fff;--nc-field-bd:rgba(24,86,158,.22);--nc-field-ink:#14304d;
-      --nc-btn:rgba(255,255,255,.94);--nc-btn-bd:rgba(24,86,158,.22);--nc-btn-ink:#14508f;
-      --nc-sw-off:#c3d3e3;--nc-sw-in:rgba(15,42,74,.18);
-      --nc-check-bd:#9db3ca;--nc-check-bg:#fff;
+      --nc-card:rgba(255,255,255,.22);
+      --nc-card-bd:rgba(255,255,255,.5);
+      --nc-line:rgba(255,255,255,.28);
+      --nc-row:transparent;--nc-row-hv:rgba(255,255,255,.22);
+      --nc-field:rgba(255,255,255,.34);--nc-field-bd:rgba(255,255,255,.62);--nc-field-ink:#14304d;
+      --nc-btn:rgba(255,255,255,.34);--nc-btn-bd:rgba(255,255,255,.62);--nc-btn-ink:#14508f;
+      --nc-sw-off:rgba(140,160,190,.42);--nc-sw-in:rgba(15,42,74,.10);
+      --nc-check-bd:rgba(120,145,175,.55);--nc-check-bg:rgba(255,255,255,.34);
       --nc-track:rgba(24,86,158,.12);--nc-thumb-ink:#1677ff;
       --nc-accent:#1677ff;--nc-accent2:#4aa3ff;
       --nc-glow:rgba(22,119,255,.16);--nc-shadow:rgba(15,42,74,.22);
@@ -7922,17 +7950,17 @@
     --nc-tile-bd:rgba(24,86,158,.16);
 }
     :host(.zk-nc-dark){
-      --nc-ink:#e7eff9;--nc-ink2:#b0c3d8;--nc-ink3:#8b9fb6;--nc-ink4:#6d8299;
-      --nc-surface:linear-gradient(145deg,rgba(24,33,50,.96),rgba(13,20,33,.93));
-      --nc-side:linear-gradient(168deg,rgba(28,39,58,.97),rgba(15,23,37,.94));
+      --nc-ink:#eaf2ff;--nc-ink2:#c2d4e8;--nc-ink3:#a2b6cc;--nc-ink4:#8298b0;
+      --nc-surface:linear-gradient(145deg,rgba(22,24,34,.78),rgba(16,19,28,.72));
+      --nc-side:linear-gradient(168deg,rgba(255,255,255,.06),rgba(255,255,255,.03));
       --nc-side-ink:#c3d5e9;--nc-side-hl:rgba(96,165,250,.14);
-      --nc-main:linear-gradient(180deg,rgba(21,30,46,.95),rgba(12,19,32,.92));
+      --nc-main:transparent;
       --nc-bar:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.02));
-      --nc-card:linear-gradient(150deg,rgba(42,56,80,.74),rgba(24,34,51,.62));
-      --nc-card-bd:rgba(120,170,225,.17);
+      --nc-card:rgba(255,255,255,.08);
+      --nc-card-bd:rgba(255,255,255,.12);
       --nc-row:rgba(255,255,255,.04);--nc-row-hv:rgba(96,165,250,.10);
       --nc-line:rgba(140,175,215,.16);
-      --nc-field:rgba(9,15,26,.68);--nc-field-bd:rgba(120,170,225,.26);--nc-field-ink:#e0eaf7;
+      --nc-field:rgba(255,255,255,.10);--nc-field-bd:rgba(255,255,255,.18);--nc-field-ink:#e0eaf7;
       --nc-btn:rgba(255,255,255,.07);--nc-btn-bd:rgba(120,170,225,.26);--nc-btn-ink:#8fc2ff;
       --nc-sw-off:#3d4f68;--nc-sw-in:rgba(0,0,0,.40);
       --nc-check-bd:rgba(140,175,215,.50);--nc-check-bg:rgba(9,15,26,.60);
@@ -7948,7 +7976,7 @@
     /* ===== 面板骨架 =====
        text-align / direction 必须重置：Shadow DOM 只隔离选择器，**可继承属性照样从宿主元素漏进来**。
        有些站点 body{text-align:center}，漏进来后「关于」页整段文案会居中错位（踩过）。 */
-    #zk-set-settings-box{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;letter-spacing:.012em;text-align:left;direction:ltr;text-indent:0;text-transform:none;font-style:normal;background:var(--nc-surface)!important;color:var(--nc-ink)!important;backdrop-filter:blur(30px) saturate(1.6);-webkit-backdrop-filter:blur(30px) saturate(1.6);border:1px solid var(--nc-card-bd)!important;box-shadow:0 34px 110px var(--nc-shadow),inset 0 1px 0 rgba(255,255,255,.55),0 0 90px var(--nc-glow)!important}
+    #zk-set-settings-box{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;letter-spacing:.012em;text-align:left;direction:ltr;text-indent:0;text-transform:none;font-style:normal;background:var(--nc-surface)!important;color:var(--nc-ink)!important;backdrop-filter:blur(28px) saturate(1.9);-webkit-backdrop-filter:blur(28px) saturate(1.9);border:1px solid var(--nc-card-bd)!important;box-shadow:0 1px 2px rgba(24,28,50,.06),0 24px 64px var(--nc-shadow),inset 0 1px 0 rgba(255,255,255,.7),inset 0 -1px 0 rgba(255,255,255,.12),0 0 90px var(--nc-glow)!important}
     #zk-set-settings-box.zk-nc-switching{animation:zk-nc-pulse .52s cubic-bezier(.4,0,.2,1)}
     @keyframes zk-nc-pulse{0%{filter:brightness(1)}38%{filter:brightness(.86) saturate(1.15)}100%{filter:brightness(1)}}
     #zk-set-settings-sidebar{background:var(--nc-side)!important;color:var(--nc-side-ink)!important;backdrop-filter:blur(26px) saturate(1.4);-webkit-backdrop-filter:blur(26px) saturate(1.4);border-radius:0 22px 22px 0;box-shadow:20px 0 44px -30px var(--nc-glow),inset -1px 0 0 rgba(255,255,255,.35)}
@@ -7958,26 +7986,31 @@
     #zk-set-settings-sidebar .zk-set-logo .zk-set-ver{font-size:9px;padding:2px 6px;color:var(--nc-accent)!important;background:rgba(22,119,255,.10)!important;border-color:var(--nc-card-bd)!important}
     #zk-set-settings-sidebar .zk-set-cat{color:var(--nc-side-ink)!important;border-radius:10px}
     #zk-set-settings-sidebar .zk-set-cat:hover{background:var(--nc-side-hl)!important;color:var(--nc-accent)!important}
-    #zk-set-settings-sidebar .zk-set-cat.active{background:linear-gradient(90deg,rgba(22,119,255,.20),rgba(22,119,255,.04))!important;color:var(--nc-accent)!important;border-left-color:var(--nc-accent)!important;box-shadow:0 6px 18px var(--nc-glow)}
+    #zk-set-settings-sidebar .zk-set-cat.active{background:rgba(58,91,255,.14)!important;color:var(--nc-accent)!important;border-left-color:var(--nc-accent)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.35)!important}
     #zk-set-settings-sidebar .zk-ic{background:linear-gradient(145deg,rgba(22,119,255,.14),rgba(22,119,255,.04));border-color:rgba(22,119,255,.20)}
     #zk-set-settings-sidebar .zk-ic svg{color:var(--nc-accent)}
     #zk-set-settings-sidebar .zk-set-cat:hover .zk-ic svg,#zk-set-settings-sidebar .zk-set-cat.active .zk-ic svg{color:var(--nc-accent)}
     #zk-set-settings-sidebar .zk-ic-ring{border-color:rgba(22,119,255,.20)}
     #zk-set-settings-main{background:var(--nc-main)!important;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);position:relative}
     #zk-set-settings-main:before{content:'';position:absolute;left:0;top:0;bottom:0;width:30px;background:linear-gradient(90deg,var(--nc-glow),transparent);filter:blur(10px);pointer-events:none;z-index:1}
-    #zk-set-settings-header{background:var(--nc-bar)!important;backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border-bottom:none!important;box-shadow:0 14px 30px -28px var(--nc-shadow);position:relative;z-index:2}
+    /* 头部不再单独做玻璃：它必须和面板同层透明，光斑才能连成一片（图1 就是这样）。
+       原来叠加 --nc-bar + backdrop-filter 会在顶部糊出一条实心白带。 */
+    #zk-set-settings-header{background:transparent!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border-bottom:1px solid rgba(255,255,255,.35)!important;box-shadow:none!important;position:relative;z-index:2}
     #zk-set-settings-header h2{font-size:19px;font-weight:700;letter-spacing:.02em;color:var(--nc-ink)!important}
     #zk-set-settings-body{background:transparent!important}
     #zk-set-settings-footer{background:var(--nc-bar)!important;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-top:none!important;box-shadow:0 -14px 30px -28px var(--nc-shadow);position:relative;z-index:2}
     #zk-set-settings-footer .zk-set-status,#zk-set-stats{color:var(--nc-ink3)!important}
     /* ===== 搜索 / 卡片 / 行 ===== */
-    .zk-set-search{background:var(--nc-field)!important;border:1px solid var(--nc-field-bd)!important;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 4px 14px var(--nc-glow)}
+    .zk-set-search{background:rgba(255,255,255,.42)!important;border:1px solid rgba(255,255,255,.60)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 4px 14px var(--nc-glow)}
+    #zk-set-settings-box.zk-nc-dark .zk-set-search{background:rgba(9,15,26,.42)!important;border-color:rgba(120,170,225,.26)!important}
     .zk-set-search input{color:var(--nc-field-ink)!important;background:transparent!important}
     .zk-set-search input::placeholder{color:var(--nc-ink4)!important}
     #zk-set-search-clear{color:var(--nc-ink3)!important}
     #zk-set-settings-close{color:var(--nc-ink2)!important;background:var(--nc-btn)!important;border:1px solid var(--nc-btn-bd)!important}
     #zk-set-settings-close:hover{color:var(--nc-accent)!important;border-color:var(--nc-accent)!important}
-    .zk-set-group{background:var(--nc-card)!important;border:1px solid var(--nc-card-bd)!important;border-radius:18px!important;backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);box-shadow:0 12px 34px var(--nc-shadow),inset 0 1px 0 rgba(255,255,255,.28)!important;margin-bottom:24px}
+    /* 卡片：数值照抄提案稿 .scene.light .group（22% 白 + .5 白描边 + 双面内高光 + 双层投影） */
+    .zk-set-group{background:var(--nc-card)!important;border:1px solid var(--nc-card-bd)!important;border-radius:18px!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.75),inset 0 -1px 0 rgba(255,255,255,.10),0 1px 2px rgba(24,28,50,.05),0 12px 32px rgba(24,28,50,.08)!important;margin-bottom:24px}
+    #zk-set-settings-box.zk-nc-dark .zk-set-group{box-shadow:inset 0 1px 0 rgba(255,255,255,.10),0 14px 36px rgba(0,0,0,.28)!important}
     .zk-set-group-title-text,.zk-set-group-title{color:var(--nc-ink)!important}
     .zk-set-chevron{color:var(--nc-ink3)!important}
     .zk-set-gicon{stroke:var(--nc-ink2)!important;opacity:.9}
@@ -7991,7 +8024,9 @@
     .zk-set-select:hover,.zk-set-text:hover,.zk-fb-input:hover{border-color:var(--nc-accent)!important}
     .zk-set-select:focus,.zk-set-text:focus,.zk-fb-input:focus,.zk-set-import-ta:focus{border-color:var(--nc-accent)!important;box-shadow:0 0 0 3px var(--nc-glow)!important}
     .zk-set-text::placeholder,.zk-fb-input::placeholder{color:var(--nc-ink4)!important}
-    .zk-set-select option{background:var(--nc-field);color:var(--nc-field-ink)}
+    /* 原生下拉列表的 option 必须不透明：半透明会让选项文字与背后内容叠在一起看不清 */
+    .zk-set-select option{background:#fff;color:#14304d}
+    #zk-set-settings-box.zk-nc-dark .zk-set-select option{background:#16203a;color:#e0eaf7}
     input[type="checkbox"]{appearance:none;-webkit-appearance:none;width:16px;height:16px;flex:0 0 auto;border:1.5px solid var(--nc-check-bd);border-radius:5px;background:var(--nc-check-bg);cursor:pointer;position:relative;transition:background .16s,border-color .16s,box-shadow .16s;vertical-align:-3px}
     input[type="checkbox"]:hover{border-color:var(--nc-accent)}
     input[type="checkbox"]:checked{background:var(--nc-accent);border-color:var(--nc-accent)}
@@ -8063,6 +8098,18 @@
     .zk-dash-panel,.zk-dash-card,.zk-about-dash{background:var(--nc-card)!important;border-color:var(--nc-card-bd)!important}
     /* ===== 左栏底部：语言 / 明暗 双联开关（等宽等高的两块）===== */
     .zk-ui-dock{margin:12px 12px 14px;margin-top:auto;display:flex;gap:8px;position:relative;z-index:1}
+    /* 【v1.5.3 形态对齐提案稿】dock 收成一个胶囊，里面两枚透明圆按钮，不再有卡片外壳与文字标注。
+       原 .zk-ui-tile / .zk-ui-pill 规则保留（守卫与无障碍仍依赖），这里用更靠后的覆盖规则改观感：
+       tile 走 display:contents → 不产生盒子，子按钮直接参与 dock 的 flex 排布。 */
+    .zk-ui-dock{display:inline-flex;align-self:flex-start;gap:4px;padding:4px;border-radius:999px;background:rgba(255,255,255,.30);box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 8px 20px -12px rgba(24,28,50,.4),0 0 0 1px rgba(34,197,94,.10),0 0 14px -4px rgba(34,197,94,.22);transition:box-shadow .45s ease}
+    /* 自动保存的极简表达：胶囊常驻一圈极淡绿光，保存瞬间「呼吸」一次变亮再回落。
+       替代原来底部整条「⚡自动保存 · 本次0 · 累计N · 当前站点0」状态栏。 */
+    .zk-ui-dock.zk-ui-saved{box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 8px 20px -12px rgba(24,28,50,.4),0 0 0 1px rgba(34,197,94,.34),0 0 20px -2px rgba(34,197,94,.55)}
+    .zk-ui-savedot{position:absolute;right:5px;bottom:5px;width:5px;height:5px;border-radius:50%;background:#22c55e;opacity:.55;box-shadow:0 0 5px rgba(34,197,94,.8);pointer-events:none;transition:opacity .45s ease,transform .45s ease}
+    .zk-ui-dock.zk-ui-saved .zk-ui-savedot{opacity:1;transform:scale(1.35)}
+    #zk-set-settings-box.zk-nc-dark .zk-ui-dock{background:rgba(255,255,255,.07);box-shadow:inset 0 1px 0 rgba(255,255,255,.10)}
+    .zk-ui-dock .zk-ui-tile{display:contents}
+    .zk-ui-cap{display:none!important}
     .zk-ui-tile{flex:1 1 0;min-width:0;height:66px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:8px 6px;border-radius:13px;border:1px solid var(--nc-tile-bd);background:var(--nc-tile);box-shadow:0 6px 18px var(--nc-glow),inset 0 1px 0 rgba(255,255,255,.4);transition:border-color .22s,box-shadow .22s}
     .zk-ui-tile:hover{border-color:var(--nc-accent);box-shadow:0 8px 22px var(--nc-glow),inset 0 1px 0 rgba(255,255,255,.5)}
     .zk-ui-cap{font-size:9.5px;letter-spacing:.14em;font-weight:700;color:var(--nc-ink3);line-height:1;text-transform:none}
@@ -8088,6 +8135,52 @@
     #zk-set-settings-box.zk-nc-dark .zk-ui-theme .zk-thm-svg{color:var(--nc-moon-ink)}
     #zk-set-settings-box.zk-nc-dark .zk-thm-cut{transform:translateX(-9.4px)}
     #zk-set-settings-box.zk-nc-dark .zk-thm-rays{opacity:0;transform:scale(.5) rotate(35deg)}
+    /* ===== 简→繁 笔画拆散重拼 / 太阳月亮咬合（v1.5.2）=====
+       语言块：文字按钮保留可点（守卫与无障碍），视觉交给笔画 SVG。
+       切繁时「简」各笔错峰飞散 →「繁」各笔飞入拼装；太阳→月亮用 8 点光芒收拢 + 咬合圆滑入。 */
+    .zk-ui-lang .zk-ui-opt{color:transparent!important;z-index:3;height:100%;line-height:1}
+    .zk-ui-lang .zk-ui-opt.on{color:transparent!important}
+    /* 整枚圆按钮可点：两个内部按钮撑满 40px 圆，点任何位置都能切换 */
+    .zk-ui-pill.zk-ui-lang .zk-ui-opt{height:40px;min-width:20px}
+    .zk-glyph{position:absolute;left:50%;top:50%;width:26px;height:26px;transform:translate(-50%,-50%);overflow:visible;z-index:2;pointer-events:none;color:var(--nc-accent)}
+    .zk-ui-pill.zk-ui-lang{width:40px;height:40px;padding:0;border-radius:999px;justify-content:center;background:transparent;border:0}
+    .zk-ui-pill.zk-ui-lang:hover{background:rgba(58,91,255,.14)}
+    .zk-ui-pill.zk-ui-lang .zk-ui-thumb{display:none}
+    .zk-glyph path{fill:currentColor;transform-box:fill-box;transform-origin:center;transition:transform .5s cubic-bezier(.22,1,.36,1) var(--d,0ms),opacity .32s ease var(--d,0ms)}
+    .zk-glyph-fan path{transform:translate(var(--dx),var(--dy)) rotate(var(--rot));opacity:0}
+    .zk-ui-lang.alt .zk-glyph-jian path{transform:translate(var(--dx),var(--dy)) rotate(var(--rot));opacity:0}
+    .zk-ui-lang.alt .zk-glyph-fan path{transform:translate(0,0) rotate(0);opacity:1}
+    .zk-ui-tile-lang .zk-ui-cap{letter-spacing:.06em}
+    /* 明暗按钮也做成同款圆形状态点：透明底、hover 有浅底，太阳=暖橙、月亮=靛蓝 */
+    .zk-ui-pill.zk-ui-theme{width:40px;height:40px;padding:0;border-radius:999px;justify-content:center;background:transparent;border:0}
+    .zk-ui-pill.zk-ui-theme:hover{background:rgba(58,91,255,.14)}
+    .zk-ui-pill.zk-ui-theme .zk-ui-thumb{position:relative;left:auto;top:auto;width:30px;height:30px;transform:none!important;background:transparent!important;box-shadow:none!important}
+    .zk-ui-pill.zk-ui-theme.alt .zk-ui-thumb{transform:none!important}
+    .zk-ui-pill.zk-ui-theme .zk-ui-tico{display:none}
+    .zk-ui-pill.zk-ui-theme .zk-thm-svg{width:26px;height:26px;color:var(--nc-accent)!important}
+    #zk-set-settings-box.zk-nc-dark .zk-ui-pill.zk-ui-theme .zk-thm-svg{color:#cfe1ff!important}
+    /* ===== 面板内动态光斑（液态玻璃的「有色背景」）=====
+       真实网页多为纯白/浅灰，光靠 backdrop-filter 透不出颜色 → 玻璃看着像实心板。
+       解决：把彩色光斑做成面板内的一层装饰（不依赖网页背景），面板与子层降透明度让光斑透上来。
+       光斑自身 blur 56px 变成柔和色晕，缓慢漂移；prefers-reduced-motion 时静止。 */
+    #zk-set-settings-box{overflow:hidden}
+    #zk-set-settings-box .zk-glass-blobs{position:absolute;inset:0;overflow:hidden;border-radius:inherit;pointer-events:none;z-index:0}
+    .zk-glass-blobs i{position:absolute;border-radius:50%;filter:blur(64px);opacity:.42;will-change:transform}
+    .zk-glass-blobs .g1{width:300px;height:300px;top:-70px;left:-60px;background:#ff5d6e;animation:zk-drift1 19s ease-in-out infinite}
+    .zk-glass-blobs .g2{width:340px;height:340px;top:-40px;right:-90px;background:#3a5bff;animation:zk-drift2 23s ease-in-out infinite}
+    .zk-glass-blobs .g3{width:320px;height:320px;bottom:-90px;left:34%;background:#18c29c;animation:zk-drift1 27s ease-in-out infinite}
+    .zk-glass-blobs .g4{width:230px;height:230px;bottom:-40px;left:-50px;background:#ffb020;animation:zk-drift2 16s ease-in-out infinite}
+    .zk-glass-blobs .g5{width:300px;height:300px;top:36%;left:16%;background:#ff4fb6;opacity:.5;animation:zk-drift2 21s ease-in-out infinite}
+    @keyframes zk-drift1{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(46px,-34px) scale(1.08)}}
+    @keyframes zk-drift2{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-40px,30px) scale(.94)}}
+    #zk-set-settings-box.zk-nc-dark .zk-glass-blobs i{opacity:.34}
+    #zk-set-settings-box.zk-nc-dark .zk-glass-blobs .g1{background:#c9364c}
+    #zk-set-settings-box.zk-nc-dark .zk-glass-blobs .g2{background:#2b4bd6}
+    #zk-set-settings-box.zk-nc-dark .zk-glass-blobs .g3{background:#0e8f74}
+    #zk-set-settings-box.zk-nc-dark .zk-glass-blobs .g4{background:#c07f16}
+    #zk-set-settings-box.zk-nc-dark .zk-glass-blobs .g5{background:#c23a8c}
+    @media (prefers-reduced-motion:reduce){.zk-glass-blobs i{animation:none!important}}
+    #zk-set-settings-sidebar,#zk-set-settings-main{position:relative;z-index:1}
     /* ===== 主题切换询问弹层 ===== */
     .zk-ask{position:fixed;inset:0;z-index:2147483645;background:rgba(9,15,26,.42);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;animation:zk-ask-in .18s ease both;pointer-events:auto}
     .zk-ask[hidden]{display:none!important}
@@ -8396,10 +8489,22 @@
 
     // 自动保存单个开关；immediate=true 时立即落盘（离散操作：开关/下拉/滑块松手），
     // 不再等 400ms 防抖，避免「改完马上刷新」丢改动。
+    // 保存脉冲：胶囊淡绿光「呼吸」一次。视觉上替代原来的底部「自动保存」状态栏。
+    let _savedTimer = 0;
+    function pulseSaved() {
+      try {
+        const dock = sr.querySelector('.zk-ui-dock');
+        if (!dock) return;
+        dock.classList.add('zk-ui-saved');
+        clearTimeout(_savedTimer);
+        _savedTimer = setTimeout(function () { try { dock.classList.remove('zk-ui-saved'); } catch (e) {} }, 900);
+      } catch (e) {}
+    }
     function autoSave(key, val, immediate) {
       baidu[key] = val;
       setConfig(cfg);
       if (immediate) { try { flushConfig(); } catch (e) {} }
+      pulseSaved();
     }
 
     // 代理开关：面板里的开关直接读写「顶层配置的嵌套字段」，与功能实际读取的
@@ -8837,7 +8942,7 @@
       #zk-set-settings-sidebar .zk-set-cat .zk-set-cat-icon{font-size:16px;width:26px;text-align:center;filter:drop-shadow(0 0 6px rgba(56,189,248,.35))}
       /* 左栏底部「语言 / 明暗」双联开关的结构与配色统一写在 PANEL_GLASS_CSS（令牌驱动，明暗两套自动跟随） */
       #zk-set-settings-main{flex:1;display:flex;flex-direction:column;min-width:0;background:linear-gradient(180deg,#f8fafc 0%,#f1f5f9 100%)}
-      #zk-set-settings-header{padding:18px 26px;border-bottom:1px solid #e2e8f0;display:flex;justify-content:space-between;align-items:center;background:#fff;position:relative;z-index:2}
+      #zk-set-settings-header{padding:18px 26px;border-bottom:1px solid rgba(255,255,255,.35);display:flex;justify-content:space-between;align-items:center;background:transparent;position:relative;z-index:2}
       #zk-set-settings-header h2{margin:0;font-size:18px;color:#0f172a;font-weight:700;letter-spacing:-.3px}
       #zk-set-settings-close{width:36px;height:36px;border:none;background:#f1f5f9;font-size:22px;line-height:36px;cursor:pointer;color:#64748b;border-radius:50%;transition:all .2s;display:flex;align-items:center;justify-content:center}
       #zk-set-settings-close:hover{background:#e2e8f0;color:#0f172a;transform:rotate(90deg)}
@@ -8857,7 +8962,7 @@
     #zk-set-settings-box.zk-nc-dark #zk-set-settings-footer .zk-set-status .zk-set-auto{background:rgba(34,197,94,.16);color:#6ee7a0;border-color:rgba(34,197,94,.34)}
     .zk-set-preset-chip{border-color:var(--nc-card-bd)!important;box-shadow:0 0 0 1px var(--nc-card-bd)!important}
     .zk-set-preset-chip.active{box-shadow:0 0 0 2px var(--nc-accent)!important}
-      .zk-set-group{margin-bottom:26px;background:rgba(255,255,255,.95);border:1px solid rgba(226,232,240,.8);border-radius:16px;padding:22px 26px;box-shadow:0 4px 20px rgba(15,23,42,.04),0 1px 3px rgba(15,23,42,.03);transition:box-shadow .25s ease,transform .25s ease}
+      .zk-set-group{margin-bottom:26px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.42);border-radius:16px;padding:22px 26px;box-shadow:0 4px 20px rgba(15,23,42,.04),0 1px 3px rgba(15,23,42,.03);transition:box-shadow .25s ease,transform .25s ease}
       .zk-set-group:hover{box-shadow:0 8px 30px rgba(15,23,42,.07);transform:translateY(-1px)}
       .zk-set-group-title{font-size:14px;font-weight:700;color:#0f172a;margin-bottom:16px;display:flex;align-items:center;gap:10px}
       .zk-set-group-title-text{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -9245,22 +9350,24 @@
     setTimeout(() => { const c = sr.querySelector('#zk-set-settings-close'); if (c) c.focus(); }, 30);
     sr.innerHTML = '<style>' + PANEL_CSS + '</style>' + `
       <div id="zk-set-settings-box"${uiTheme() === 'dark' ? ' class="zk-nc-dark"' : ''}>
+        <div class="zk-glass-blobs" aria-hidden="true"><i class="g1"></i><i class="g2"></i><i class="g3"></i><i class="g4"></i><i class="g5"></i></div>
         <div id="zk-set-settings-sidebar">
           <div class="zk-set-logo">${zkIconSvg('gear')}${t('panel.title').replace(/^[^\u4e00-\u9fa5A-Za-z0-9]+/u, '')}<span class="zk-set-ver">v${VERSION}</span></div>
           ${groups.map(g => `<div class="zk-set-cat" data-cat="${g.key}">${zkIconSvg(g.key)}${tp('cat.' + g.key, g.label)}</div>`).join('')}
           <!-- 【UI v1.4.1】左栏底部双联开关：左边语言（简/繁滑块）、右边明暗（太阳⇄月亮）。
                两块等宽等高（flex:1 + 同 height），避免之前"一个大一个小"的观感。 -->
-          <div class="zk-ui-dock">
-            <div class="zk-ui-tile" title="${t('panel.langTip')}">
-              <span class="zk-ui-cap">${tp('ui.lang', '语言')}</span>
+          <div class="zk-ui-dock" title="${t('panel.autoSaveTip')}">
+            <span class="zk-ui-savedot" aria-hidden="true"></span>
+            <span class="zk-set-stats" id="zk-set-stats" hidden></span>
+            <div class="zk-ui-tile zk-ui-tile-lang" title="${t('panel.langTip')}">
               <div class="zk-ui-pill zk-ui-lang${uiLang() === 'zh-TW' ? ' alt' : ''}" role="group" aria-label="${tp('ui.lang', '语言')}">
                 <i class="zk-ui-thumb"></i>
+                ${zkGlyphSvg()}
                 <button type="button" class="zk-ui-opt${uiLang() === 'zh-CN' ? ' on' : ''}" data-lang="zh-CN" aria-label="简体中文">简</button>
                 <button type="button" class="zk-ui-opt${uiLang() === 'zh-TW' ? ' on' : ''}" data-lang="zh-TW" aria-label="繁體中文">繁</button>
               </div>
             </div>
             <div class="zk-ui-tile" title="${tp('ui.themeTip', '切换控制面板的白天 / 夜间配色')}">
-              <span class="zk-ui-cap">${tp('ui.theme', '明暗')}</span>
               <button type="button" class="zk-ui-pill zk-ui-theme${uiTheme() === 'dark' ? ' alt' : ''}" role="switch" aria-checked="${uiTheme() === 'dark' ? 'true' : 'false'}" aria-label="${tp('ui.theme', '明暗')}" title="${tp('ui.themeTip', '切换控制面板的白天 / 夜间配色')}">
                 <span class="zk-ui-tico l" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2M12 19.4v2M2.6 12h2M19.4 12h2M5.4 5.4l1.4 1.4M17.2 17.2l1.4 1.4M18.6 5.4l-1.4 1.4M6.8 17.2l-1.4 1.4"/></svg></span>
                 <span class="zk-ui-tico r" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg></span>
@@ -9276,12 +9383,6 @@
             <button id="zk-set-settings-close">&times;</button>
           </div>
           <div id="zk-set-settings-body">${sectionsHtml}</div>
-          <div id="zk-set-settings-footer">
-            <div class="zk-set-status">
-              <span class="zk-set-auto" title="${t('panel.autoSaveTip')}">${t('panel.autoSave')}</span>
-              <span class="zk-set-stats" id="zk-set-stats" style="margin-left:12px;color:#888;font-size:11px"></span>
-            </div>
-          </div>
         </div>
       </div>
       <!-- 切换明暗后主动询问：划词搜索条要不要跟着换配色（可勾「不再提示」）。
@@ -9318,16 +9419,81 @@
       const askNever = sr.querySelector('#zk-ask-never');
 
       // —— 语言：简 / 繁 ——
+      //   ⚠ 不重建面板：以前走 openSettings(true) 整块重建（几百节点 + 全部事件重绑），
+      //     既丢滚动位置又明显卡顿，还会把笔画动画掐断。改为「原地换字」：
+      //     切繁时缓存每个文本节点的简中原值再 s2t；切简时优先用缓存还原（零歧义），
+      //     无缓存（面板重开后再切简）才走 t2s 反向映射。
       if (langPill) {
+        const langOrig = new WeakMap();      // 文本节点 → 原始简中
+        const langOrigAttr = new WeakMap();  // 元素 → { 属性名: 原始值 }
+        function retranslate(root, toTW) {
+          if (!root) return;
+          const SKIP = { SCRIPT: 1, STYLE: 1, NOSCRIPT: 1, SVG: 1, INPUT: 1, TEXTAREA: 1 };
+          const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null);
+          const nodes = []; let nd;
+          while ((nd = w.nextNode())) nodes.push(nd);
+          for (const node of nodes) {
+            const p = node.parentElement;
+            if (!p || SKIP[p.tagName]) continue;
+            if (p.closest && p.closest(NC_S2T_SKIP_SEL)) continue;   // 用户数据不转
+            const v = node.nodeValue;
+            if (!v || !v.trim()) continue;
+            if (toTW) {
+              if (!langOrig.has(node)) langOrig.set(node, v);
+              const c = s2t(v);
+              if (c !== v) node.nodeValue = c;
+            } else if (langOrig.has(node)) {
+              node.nodeValue = langOrig.get(node);
+              langOrig.delete(node);
+            } else {
+              const c = t2s(v);
+              if (c !== v) node.nodeValue = c;
+            }
+          }
+          root.querySelectorAll('[placeholder],[title],[aria-label]').forEach(function (el) {
+            if (el.closest && el.closest(NC_S2T_SKIP_SEL)) return;
+            let store = langOrigAttr.get(el);
+            if (!store) { store = {}; langOrigAttr.set(el, store); }
+            ['placeholder', 'title', 'aria-label'].forEach(function (a) {
+              const v = el.getAttribute(a);
+              if (!v || !v.trim()) return;
+              if (toTW) {
+                if (!(a in store)) store[a] = v;
+                const c = s2t(v);
+                if (c !== v) el.setAttribute(a, c);
+              } else if (a in store) {
+                el.setAttribute(a, store[a]);
+              } else {
+                const c = t2s(v);
+                if (c !== v) el.setAttribute(a, c);
+              }
+            });
+          });
+        }
+        // 统一切换入口：视觉上这枚圆按钮只显示一种语言，点任意位置＝切到另一种。
+        //   ⚠ 不能再按「点到哪个 data-lang 就设哪个」：两个透明按钮各占一半、只有 18px 高，
+        //     用户点中「当前语言」那一半时会命中 `v === uiLang() → return`，表现就是「点了没反应」。
+        function toggleLang() {
+          const v = uiLang() === 'zh-TW' ? 'zh-CN' : 'zh-TW';
+          const toTW = v === 'zh-TW';
+          autoSave('uiLang', v, true);
+          retranslate(sr, toTW);
+          langPill.classList.toggle('alt', toTW);
+          langPill.querySelectorAll('.zk-ui-opt[data-lang]').forEach(function (b) {
+            b.classList.toggle('on', b.getAttribute('data-lang') === v);
+          });
+          try { toast(t('toast.langSwitched')); } catch (err) {}
+        }
+        langPill.addEventListener('click', function (e) {
+          e.preventDefault(); e.stopPropagation();
+          toggleLang();
+        });
+        // 内部两个 data-lang 按钮：保留给无障碍与守卫（键盘/ARIA），
+        // 点击时阻止冒泡避免与整块 pill 叠加触发两次（会「切了又切回来」＝看着没反应）。
         langPill.querySelectorAll('.zk-ui-opt[data-lang]').forEach(function (btn) {
           btn.addEventListener('click', function (e) {
             e.preventDefault(); e.stopPropagation();
-            const v = btn.getAttribute('data-lang');
-            if (v === uiLang()) return;
-            autoSave('uiLang', v, true);
-            try { toast(t('toast.langSwitched')); } catch (err) {}
-            // 面板文案全部来自 i18n，必须整个重建才能让新语言生效
-            setTimeout(function () { try { openSettings(true); } catch (err) {} }, 300);
+            toggleLang();
           });
         });
       }
@@ -11571,12 +11737,18 @@
     try { _syncPauseUI = function () { try { updatePauseUI(); } catch (e) {} }; } catch (e) {}
     function updateStats() {
       const el = sr.querySelector('#zk-set-stats');
-      if (el) {
-        if (getScriptCfg().adStats === false) { el.textContent = twText('统计已关闭'); return; }
-        const site = siteBlocked[HOST] || 0;
-        // 这行是 tTree 之后每 2 秒刷新的 → 必须自己转繁
-        el.textContent = twText('本次 ' + STATS.skippedAds + ' · 累计 ' + totalBlocked + ' · 当前站点 ' + site);
+      const dock = sr.querySelector('.zk-ui-dock');
+      if (getScriptCfg().adStats === false) {
+        if (el) el.textContent = twText('统计已关闭');
+        if (dock) dock.title = twText('统计已关闭');
+        return;
       }
+      const site = siteBlocked[HOST] || 0;
+      // 这行是 tTree 之后每 2 秒刷新的 → 必须自己转繁
+      const txt = twText('本次 ' + STATS.skippedAds + ' · 累计 ' + totalBlocked + ' · 当前站点 ' + site);
+      if (el) el.textContent = txt;
+      // 状态栏已并入左下角胶囊：数字走 hover 提示，绿光表达「自动保存」
+      if (dock) dock.title = t('panel.autoSaveTip') + '\n' + txt;
     }
     updatePauseUI();
     updateStats();

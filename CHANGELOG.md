@@ -1,50 +1,60 @@
 # 更新日志 · CHANGELOG
 
-> 全网净化大师 NetClean 的**完整版本史**。
->
-> 📖 **读者分层**：这里是**给维护者与源码读者看的完整记录** —— 每条变更都带根因、实现要点与踩坑，
-> 包含 CSS 破损定位、flex `basis:0` 陷阱、IIFE 顶层 TDZ、变异测试等实现细节。
-> 只想快速了解「这版改了什么」，看 [README.md](README.md) 的「📝 更新日志」摘要即可。
->
-> 版本号严格单调递增；每个版本都会同步更新 README 徽章、本文件与 GreasyFork 发布说明。
+> NetClean 完整版本史，面向维护者与源码读者，含根因与实现细节。
+> 只看「这版改了什么」请读 [README.md](README.md) 的更新日志摘要。
+
+版本号单调递增，每版同步 README 徽章、本文件与 GreasyFork 发布说明。
 
 ---
 
-### v1.5.1（当前版本 · 2026-10-30）
+### v1.5.2（当前版本 · 2026-12-08）
 
-**第三方站点全面外置** —— 脚本里不再出现任何「可选第三方服务」的域名，清单与填写方法只写在文档里。
+界面细化：面板玻璃质感增强，左下角改为两枚圆形状态按钮，简繁 / 明暗切换加入形变动画。文档全量精简。
 
 **🔧 变更**
-- **视频下载**：删除预置的 4 个解析站（Cobalt / YT5s / SaveFrom / Getfvid）、删除 `cobalt.tools` 兜底、删除按域名硬编码的自动填充选择器表（改通用选择器）。未配置站点时**只提示不跳转**；「恢复默认」改为「清空全部」。
-- **验证码**：算术验证码的接口地址（原硬编码 `api/YmServer/customApi`）改为新配置项 `captchaMathApi`，留空即跳过且**不发起任何请求**；`@connect` 移除 jfbym / like996 预授权，改由管理器在首次调用时询问。
-- **修复「一起跟随」失效（根因）**：`applySelBarTheme()` 把主题写进 `getScriptCfg().selSearchTheme`（= `config.baidu.`），而运行期 `ssTheme()` 读的是 `getConfig().selSearchTheme`（配置**根层**）→ 面板确认后配置写进去了、运行时读不到，划词工具条与翻译面板毫无变化。现统一写根层（保留 opacity/glass），并在写入后调用 `ncSelThemeApply()` 让已存在的浮层立即换色。
-- **询问改为按实际状态**：新增 `selBarCur()`（按运行期同一套 `resolveTheme` 规则解析 `mode`，含 auto/time），文案变成「当前是浅色 / 深色，要一起变成 X 吗」；两者已经一致时**不再弹**询问。
-- **面板控件与预览同步**：`applySelBarTheme()` 末尾刷新 `#zkss-mode` 下拉与预览（`_refreshSelLookUI` 钩子）。该钩子必须声明在 `openSettings` 外层 —— 声明在 `wireUiDock` IIFE 内会变成另一个变量，外面永远读到 `null`（踩过一次）。
-- **翻译面板独立外观**：新增 `selSearchTransLook: { mode:'follow'|'dark'|'light', opacity, glass }`；`applyTheme()` / `applyThemeLive()` 写 `--tr-*`，`follow` 时清空让 `#sh-trans` 回落到 `--sh-*`（`var(--tr-bg-rgb,var(--sh-bg-rgb))`）。
-- **外观实时预览**：`#zkss-pv` 迷你舞台（渐变 + 色块模拟网页），工具条与翻译卡各自按参数算 rgba/模糊并写内联样式，不依赖全局变量、不影响真实浮层；跟随模式下独立项自动置灰。
-- **面板引导**：视频下载页新增「手头没有合适的站点？查看可用清单 →」（`NC_DOC_BTN` + `sr` 上事件委托 + 令牌样式，日夜都可见）；验证码三处「接口说明」升级为「如何获取」，统一指向 README `#third-party`；toast 文案区分「打开文档 / 打开官网」。
-- **文档**：README 新增「🔗 第三方服务（可选，需自行获取）」章节（显式锚点 `#third-party`，含解析站模板表、三种 OCR 字段说明与 JSON 协议、WebDAV 服务商），GreasyFork 说明同步摘要并链回锚点。
-- **文案**：`item.d.*` / HELP / 面板行描述里所有服务商名与网址移除，改为「服务自选」「不内置任何服务商」。
-- **透明度语义重写**：滑块 0~100、**越高越透明**；配置改存透明度（0 = 不透明，1 = 全透明），`CONFIG_SCHEMA_VERSION` 1→2 迁移翻转旧 alpha（`1-old`）；渲染按 `alpha = 1 − 透明度` 写 `--sh-opacity`。⚠ `applyThemeLive` 里的替换行不能带行内注释——会把后续 `--sh-blur` / `--sh-border` 吞进注释（踩过）。
-- **翻译面板跟随锁定**：`syncTrFollow()` 取代 `ensureManualLook()`——`follow` 时把 theme 的 opacity/glass 同步进 look 并锁定（`disabled` + `pointer-events:none` + 0.45 视觉弱化），提示「跟随中 / 已独立」。
-- **面板即时回读**：`ncSyncPanelFromCfg()` + `ncSchedulePanelSync()`（`setConfig` 末尾 120ms 合并）：只改 DOM、不派发 input/change、跳过 `activeElement`——云同步 / 跟随确认后面板立刻显示新值，且不会与云同步形成回环。
-- **分组与帮助全量体检**：护眼 7 项归拢（cleanCopy / darkMode 移出中间）；`autoUnfold / linkBypass / videoSpeed / videoSpeedFloat / baidueyerest / customSelectors` 6 个漏面板的功能补齐；HELP 新增 / 更新 7 条（`baidueyeSchedule*`、`captchaMathApi`、`customSelectors`、`siteScopeMode` 等）；外观区加「划词工具条 / 翻译面板外观」小标题分栏。
-- **配置契约**：`ncBuildExportPayload()`（`_nc` 信封 + key 排序）与 `ncParseImported()`（文件导入 / 云端恢复 / 历史回滚统一入口），未知字段保留、迁移链兜底；README 新增「🧩 配置格式与兼容性」章节（锚点 `config-contract`）。
-- **实时预览上移**：预览块移到外观区顶部（「划词工具条」小标题之上）；`.zkss-mode` / `.zkss-opacity` 接入 `pvRender()`（此前只有毛玻璃开关会刷新预览）。
-- **帮助弹层液态玻璃重构**：宿主带 transform → fixed 遮罩以宿主为包含块、恰好盖住面板矩形，补 `border-radius:20px + overflow:hidden` 修掉四角直角暗块（移动端全屏同步取消圆角）；弹窗改半透玻璃（`blur(28px) saturate(1.7)`）并显式 `text-align:left;direction:ltr`——弹层是面板盒子的兄弟节点，Shadow DOM 只隔离选择器、可继承属性照样从站点漏进来（站点 `body{text-align:center}` 会把帮助文字顶成居中）；四段说明改圆角子卡片；新增 `escHelp()`：`**x**` 渲染为加粗、`\n` 渲染为换行（此前星号原样漏出）；`selOpacity` 帮助更新为透明度语义（旧文案还写着「存 alpha、未做迁移」）；夜间态整套 `:host(.zk-nc-dark)` 玻璃覆盖。
+- **液态玻璃配方（照抄提案稿数值）**：面板内嵌 `.zk-glass-blobs` 光斑层（5 彩圆 + `blur(64px)` + 两套漂移关键帧，`prefers-reduced-motion` 时静止）；面层 .34/.22、侧栏 .18/.09、主区**完全透明**、卡片 22% 白 + .5 白描边 + 双面内高光。**关键认识**：真实网页多为纯白，只靠 `backdrop-filter` 永远透不出颜色，必须自带有色背景；且卡片自身不能 `backdrop-filter`（会把光斑糊成死白）。
+- **消灭所有实心白条**：头部改 `background:transparent`（原来 `--nc-bar` + backdrop-filter 在顶部糊出一条白带）；搜索框、输入框、自绘下拉面、按钮、开关轨道、复选框全部改半透明令牌（`--nc-field` / `--nc-btn` / `--nc-sw-off` / `--nc-check-bg`）；原生 `<option>` 保持不透明（否则选项文字与背后内容叠在一起看不清）。
+- **底部状态栏并入左下角胶囊**：删掉整条「⚡自动保存 · 本次 N · 累计 N · 当前站点 N」；胶囊常驻一圈淡绿光 + 右下 5px 绿点，`autoSave()` 触发 `pulseSaved()` 呼吸一次表示已保存；统计数字移到胶囊 hover 提示。
+- **左侧选中项改半透明蓝**（原来是实心渐变块）。
+- **左下角状态按钮**：语言与明暗收进一个胶囊，两枚 40px 圆按钮、透明底 + hover 浅底，无「语言 / 主题」文字标注；只显示当前状态（简 / 浅）。DOM 骨架（两个 `.zk-ui-tile`、语言两档 `data-lang`、明暗 `.zk-ui-theme`）保留，`.zk-ui-tile` 走 `display:contents` 不产生盒子，守卫骨架不动。
+- **简→繁 笔画拆散重拼**：新增 `zkGlyphSvg()`，内嵌 hanzi-writer 逐笔路径（简 13 笔 / 繁 17 笔，坐标 y 已翻转适配 SVG）。每笔带 `--dx/--dy/--rot/--d` 散开参数；切繁时简字各笔错峰飞散、繁字各笔飞入拼装，transition .5s + 弹簧曲线 `cubic-bezier(.22,1,.36,1)`。
+- **切换不卡顿（关键）**：语言切换从 `openSettings(true)` 整块重建改为**原地换字** `retranslate()`——切繁时缓存每个文本节点的简中原值再 s2t；切简优先用缓存还原（零歧义），无缓存时才走新增的 `t2s()` 反向映射（2711 组反向表，1.03% 歧义且均为异体字）。面板不重建 → 动画完整、滚动位置不丢、无闪白。
+- **点击热区修复**：原来两个 `data-lang` 按钮各占一半、只有 18px 高，点中「当前语言」那半会命中 `v === uiLang() → return`，表现为「点了没反应」。改为 `toggleLang()` 统一入口 + 整枚圆按钮可点，两个内部按钮撑满 40px 且阻止冒泡（避免叠加触发切两次）。
+- **太阳⇄月亮**：光芒从 8 条线段改为 8 个圆点，切换时旋转缩放淡出收拢；咬合圆半径 6.6→5.6、圆心 26→25.5，月牙更饱满；按钮改透明底 + 蓝色线条图标（原橙色徽章）。
+- **文档去 AI 味**：README / CHANGELOG / UPDATE_NOTES / GREASYFORK_INFO 全量精简，删去内部实现交代与重复表述，保留功能说明、口径数字与必要免责声明。
+- **新增守卫** `verify_liquid_dock.js`（26 项）、`verify_lang_inplace.js`（13 项）、`verify_lang_t2s.js`（5 项）：锁光斑层与漂移动画、面层透光度、玻璃配方、笔画组与散开参数、8 点光芒、圆形按钮、胶囊形态、无文字标注、原地换字不重建、t2s 兜底无残留；变异测试全部 RED。
 
 **✅ 验证**
-- 新增 `verify_no_vendor.js`：锁死「源码零第三方域名 + 默认站点为空 + 端点由用户填写 + 引导按钮存在 + 文档确有清单」。
-- `verify_captcha_urls.js` 契约升级：按钮必须指向文档锚点，并**反向断言**源码不含 like996 / jfbym 域名。
-- A6 冻结基线 11 → 12：`captchaMathApi` 是把硬编码端点换成用户自填的必要字段，不属功能扩张。
-- 新增 `verify_config_contract.js`（27 项：信封 / 老格式 / 未知字段保留 / round-trip / 非配置文件报错）、`verify_config_compat.js`（32 项：v1.5.0 形态配置喂入，站点 / 凭证 / 名单 / 偏好全保留）、`verify_cfg_panel_sync.js`（16 项：面板分组与配置键对账）、`verify_help_coverage.js`（26 项：帮助全覆盖）。
-- `verify_ui_controls.js` 扩到 44 项：蒙版 20px 圆角 + 裁切、弹窗玻璃与 text-align 重置、夜间态覆盖、`escHelp` 契约、四段禁走裸 `escHtml`。
-- `verify_b4_config_migrations.js` R1 升到 `configVersion=2`（透明度迁移）。
-- 全量回归 **51 个 verify 脚本 / 1403 项断言 / 失败 0 / EXIT=0**。
+- 全量回归 **54 个 verify 脚本 / 1456 项断言 / 失败 0 / EXIT=0**。
+
+### v1.5.1（2026-10-30）
+
+第三方站点全面外置：脚本里不再出现任何可选第三方服务的域名，清单与填写方法只写在文档里。
+
+**🔧 变更**
+- **视频下载**：删除预置的 4 个解析站与 `cobalt.tools` 兜底、按域名硬编码的填充选择器（改通用选择器）。未配置站点只提示不跳转；「恢复默认」改为「清空全部」。
+- **验证码**：算术接口地址（原硬编码 `api/YmServer/customApi`）改为 `captchaMathApi`，留空即跳过且不发请求；移除 jfbym / like996 的 `@connect` 预授权，改由管理器首次调用时询问。
+- **修复「一起跟随」失效**：`applySelBarTheme()` 原写 `getScriptCfg().selSearchTheme`（baidu 层），运行期 `ssTheme()` 却读根层 → 配置了不生效。统一写根层，并调用 `ncSelThemeApply()` 让已有浮层立即换色。
+- **询问按实际状态**：`selBarCur()` 按运行期同一套 `resolveTheme` 规则解析，两边一致时不弹询问。
+- **翻译面板独立外观**：新增 `selSearchTransLook`（mode / opacity / glass），`--tr-*` 变量在 `follow` 时回落到 `--sh-*`。
+- **外观实时预览**：`#zkss-pv` 迷你舞台按参数算 rgba / 模糊写内联样式，不影响真实浮层；跟随模式下独立项置灰。
+- **面板引导**：视频下载页与验证码凭证栏新增「查看可用清单 →」，指向 README `#third-party`；「接口说明」改为「如何获取」。
+- **文档 / 文案**：README 新增「第三方服务」章节；面板、HELP、描述里的服务商名与网址全部清除。
+- **透明度语义**：滑块 0~100、越高越透明；配置改存透明度，`CONFIG_SCHEMA_VERSION` 1→2 迁移翻转旧 alpha。
+- **面板即时回读**：`ncSyncPanelFromCfg()` + `ncSchedulePanelSync()`（120ms 合并），只改 DOM、不派发事件、跳过 `activeElement`。
+- **分组与帮助**：护眼项归拢，补齐 6 个漏面板的功能；HELP 新增 / 更新 7 条。
+- **配置契约**：`ncBuildExportPayload()`（`_nc` 信封）与 `ncParseImported()`（统一入口），未知字段保留。
+- **帮助弹层重构**：fixed 遮罩随面板圆角裁切；弹窗改半透玻璃并重置 text-align / direction；`escHelp()` 支持 `**加粗**` 与换行。
+
+**✅ 验证**
+- 新增 `verify_no_vendor.js`（源码零域名 / 默认空 / 端点自填 / 引导按钮 / 文档清单）；`verify_captcha_urls.js` 升级为指向文档锚点 + 反向断言无域名。
+- 新增 `verify_config_contract.js`、`verify_config_compat.js`、`verify_cfg_panel_sync.js`、`verify_help_coverage.js`；`verify_ui_controls.js` 扩到 44 项。
+- A6 冻结基线 11 → 12（`captchaMathApi` 为外置必要字段）；`verify_b4_config_migrations.js` R1 升到 `configVersion=2`。
+- 全量回归 **51 个 verify 脚本 / 1404 项断言 / 失败 0 / EXIT=0**。
 
 **⚠️ 升级提示**
-- 视频下载列表会变空（不再预置解析站），需自行添加一次；可用清单见 README「第三方服务」。
-- 用到「算术验证码」的话，需新填一次「算术接口地址」。
+- 视频下载列表会变空，需自行添加一次（模板保留 `{url}`）。
+- 用到算术验证码需补填一次「算术接口地址」。
 
 ### v1.5.0（2026-10-28）
 
