@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         全网净化大师 NetClean — 广告过滤 + 划词搜索 + 搜索美化
 // @namespace    https://github.com/bigoceans
-// @version      1.5.2
+// @version      2.0.0
 // @author       bigoceans
 // @description  全站广告/弹窗屏蔽（百度/Google/Bing/360/知乎/微博/B站/优酷/腾讯视频/微信公号/YouTube 等 19 个站点）+ 搜索结果卡片式美化、关键词网址过滤、干净复制、暗黑护眼模式 + 视频倍速、B站画质解锁、YouTube 旋转/翻转/填充、linux.do 社区增强（楼层号 / 新标签 / 分享）+ 划词搜索（多引擎 + 划词翻译，默认开启）。支持配置导入/导出/WebDAV 同步、零数据外传；详细隐私声明与功能说明见主页 README。
 // @icon64       data:image/png;base64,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
@@ -42,7 +42,6 @@
 // @connect      bilibili.com
 // @connect      dict.iciba.com
 // @connect      translate.googleapis.com
-// @connect      content-dictionaryextension-pa.googleapis.com
 // @connect      www.googleapis.com
 // @connect      api.dictionaryapi.dev
 // @connect      api-free.deepl.com
@@ -64,26 +63,9 @@
 (function() {
   'use strict';
 
-  /* ================================================================
-   *  0. 核心常量 & 工具函数
-   * ================================================================
-   *
-   *  ┌─ 模块架构总览（v10 重构后）──────────────────────────────────────┐
-   *  │ 0  核心常量 & 工具函数      HOST/HREF/VERSION、dbg()、$$/$ 等     │
-   *  │ 1  存储层                  getConfig/setConfig/writeConfig/flush（GM_* 原生调用） │
-   *  │ 2  网络层                  GM_xmlhttpRequest 封装、WebDAV 同步     │
-   *  │ 3  DOM 引擎                ncObserve(统一 MutationObserver 管理)   │
-   *  │ 3c 定时器引擎              ncInterval(统一 setInterval 收口)        │
-   *  │ 4  通用广告过滤            scheduleProcess / passiveAdBlock         │
-   *  │ 5  处理器注册              registerHandler(按域名分派, 幂等去重)     │
-   *  │ 6  逐站处理器              process*(百度/谷歌/B站…) + 视频旋转      │
-   *  │ 7  设置面板 & 云同步        openSettings / cloudSync*               │
-   *  │ 8  验证码识别 / 划词搜索    initCaptcha / initSelectionSearch       │
-   *  │ 9  启动                     bootCore → registerHandler → 早退闸     │
-   *  └────────────────────────────────────────────────────────────────┘
-   *  约定：所有 MutationObserver 经 ncObserve；所有 setInterval 经 ncInterval；
-   *        处理器注册经 registerHandler（重复注册幂等）。单一职责、行为保持。
-   */
+  /* 源码在 src/（13 模块，build.js 拼合，清单见 src/README.md）。
+   *  约定：MutationObserver 经 ncObserve；setInterval 经 ncInterval；
+   *  处理器注册经 registerHandler（重复注册幂等）。 */
   const HOST = location.hostname;
   // 注意：HREF 必须是函数而不是 const —— 百度/360/部分搜索站会用 SPA 拦截搜索表单 submit，
   // URL 通过 history.pushState 变化但页面不刷新（脚本不重新注入）。
@@ -91,7 +73,7 @@
   // 导致「#kw 里输入关键词 → 回车 → 进入 /s?wd=... 搜索结果页后脚本整体失效」的恶性 bug（B-划词-02）。
   const HREF = () => location.href;
   const IS_MOBILE = /(phone|pad|pod|iPhone|iPod|ios|iPad|Android|Mobile|BlackBerry|IEMobile|MQQBrowser|JUC|Fennec|wOSBrowser|BrowserNG|WebOS|Symbian|Windows Phone)/i.test(navigator.userAgent);
-  const VERSION = '1.5.2';
+  const VERSION = '2.0.0';
   // 第三方服务文档入口：脚本自身**不内置任何第三方站点**（解析站 / OCR 接口等），
   //   可用清单与填写方法统一写在 README「第三方服务」章节；面板里只放一个跳文档的按钮。
   const NC_DOC = {
@@ -109,12 +91,59 @@
   // 调试日志开关：默认关闭，避免污染控制台。开启方式：URL 加 ?ncdebug，或在油猴里 GM_setValue('nc_debug', 1)
   window.__NC_DEBUG = /[?&]ncdebug/.test(location.search) || (typeof GM_getValue === 'function' && GM_getValue('nc_debug') === 1);
   function dbg() { if (!window.__NC_DEBUG) return; try { console.log.apply(console, arguments); } catch (e) {} }
+  // 隐私请求可视化（第 6 阶段）：本次会话外部请求日志，仅内存、不落盘、不含请求内容。
+  //   每个中心调用点在发 GM_xmlhttpRequest 前记一行 ncNetLog(url, tag)；面板「关于 → 本页体检」
+  //   里按去向域名 + 用途分组展示次数与最后时间。不新增任何请求；日志上限 40 条，超了丢最旧的。
+  const _ncNetLog = []; // { host, tag, n, last }
+  function ncNetLog(url, tag) {
+    try {
+      let host = '';
+      try { host = new URL(url).hostname; } catch (e) { host = String(url || '').split('/')[0]; }
+      if (!host) return;
+      const t = Date.now();
+      for (let i = 0; i < _ncNetLog.length; i++) {
+        const e = _ncNetLog[i];
+        if (e.host === host && e.tag === tag) { e.n++; e.last = t; return; }
+      }
+      _ncNetLog.push({ host: host, tag: tag, n: 1, last: t });
+      if (_ncNetLog.length > 40) _ncNetLog.shift();
+    } catch (e) {}
+  }
   // A2：内容屏蔽总开关判定助手。开关关闭 → 全部不拦；开启 → 全部站点生效。
   //   v1.1.0 合并：原「生效站点」多选控件已整体删除 —— 站点级范围统一由
   //   「名单管理 → ① 站点级 · 生效范围」接管（一个模式 + 一份名单）；若只想让个别站点例外，
   //   用本行右侧的「仅本站」按钮逐站跳过即可，不必再维护第二套站点集合。
   function ncContentBlock(cfg) {
     return !!(cfg && cfg.contentBlock);
+  }
+  // 3A：数字配置宽容读取 —— 面板文本框落盘的是字符串，非法/空值回退默认值，永不抛错
+  function ncToNum(v, dflt) {
+    var n = parseFloat(v);
+    return (isFinite(n) ? n : dflt);
+  }
+  // 3A：关键词/正则清单解析 —— 换行 / 分号 / 逗号分隔；形如 /…/ 或 /…/i 的条目视为正则，
+  //   无效正则退化为纯文本匹配（永不抛错、不让一条坏规则拖垮整组过滤）
+  function ncParseKwList(raw) {
+    var out = [];
+    String(raw || '').split(/[\n;,，；]+/).forEach(function (seg) {
+      var t = String(seg || '').trim();
+      if (!t) return;
+      var m = /^\/(.+)\/([i]*)$/.exec(t);
+      if (m) {
+        try { out.push({ re: new RegExp(m[1], m[2] || '') }); return; } catch (e) { /* 退化为纯文本 */ }
+      }
+      out.push({ kw: t });
+    });
+    return out;
+  }
+  function ncKwListHit(text, list) {
+    var s = String(text || '');
+    if (!s || !Array.isArray(list) || !list.length) return false;
+    for (var i = 0; i < list.length; i++) {
+      var e = list[i];
+      try { if (e.re ? e.re.test(s) : (e.kw && s.indexOf(e.kw) >= 0)) return true; } catch (err) {}
+    }
+    return false;
   }
 
   /* ================================================================
@@ -156,6 +185,12 @@
   function ncClearInterval(h) {
     try { _nativeClearInterval(h); } catch (e) {}
     for (const k of _ncTimers.keys()) { if (_ncTimers.get(k) === h) { _ncTimers.delete(k); break; } }
+  }
+  // 按 id 取消周期定时器（P0：护眼时间表关闭时用此取消常驻轮询）。
+  function ncClearIntervalById(id) {
+    if (id == null) return;
+    const h = _ncTimers.get(id);
+    if (h != null) { try { _nativeClearInterval(h); } catch (e) {} _ncTimers.delete(id); }
   }
   function ncTimeout(fn, ms, id) {
     if (id != null) {
@@ -512,6 +547,7 @@
       if (!url || !/^https?:\/\//i.test(url)) { resolve({ ok: false, reason: '不是图片网址' }); return; }
       let done = false;
       const finish = r => { if (!done) { done = true; resolve(r); } };
+      try { ncNetLog(url, 'icon'); } catch (e) {}
       GM_xmlhttpRequest({
         method: 'GET', url, responseType: 'blob', timeout: 12000,
         onload: r => {
@@ -578,14 +614,23 @@
       ytpRotate: false,
       haokanPauseAd: false,
       kgzhihued: false,
+      // 3A（2.0.0）：知乎低质量回答过滤 —— 短回答 + 低赞（与）/ 已折叠（且低赞）才隐藏，
+      //   白名单作者/关键词永不隐藏；默认关
+      zhihuLowQuality: false, zhihuLQMinLen: 30, zhihuLQMinUpvotes: 5, zhihuLQHideFolded: false, zhihuLQWhitelist: '',
       kgbilied: false, kgbiliLogin: false, kgbiliQuality: false,
+      // 3A（2.0.0）：B站弹幕过滤 —— 关键词/正则（换行或分号分隔），默认关
+      biliDanmaku: false, biliDanmakuKeywords: '',
       kgweiboed: false, kgweibomv: false,
+      // 3A（2.0.0）：微博时间线清理 —— 推广/广告 + 重复推荐，默认关
+      weiboTimeline: false, weiboTimelineHidePromo: false, weiboTimelineHideDup: false,
       kgpingbis: 'known', kgpingbiiframe: false, contentBlock: true,
       darkMode: false, cleanCopy: false, autoUnfold: false, linkBypass: false,
       ldNewTab: false, ldFloor: false, ldQuickShare: false, videoSpeed: '1',
       // v1.1.0：视频倍速悬浮球 —— 开启后自动识别当前页是否在播放视频，有 <video> 才在角落显示可拖动小球，
       //   点击展开「倍速 / 静默播放 / 恢复 1x」。位置用独立 GM key（nc_videofloat_pos）记忆，不污染 allconfig。
       videoSpeedFloat: false,
+      // 3A（2.0.0）：视频增强 —— 画中画 / 循环播放 / 截图 / 音量记忆（跨页），默认全关
+      videoPip: false, videoLoop: false, videoShot: false, videoVolMemory: false,
       // 暗黑模式按站点让行：darkSkipHosts 里的域名「交给网站自己的深色模式」；
       // darkForceHosts 里的域名「无视站点自带深色，强制用脚本统一暗色」
       // 站点级覆盖（B2 v1.1.0）：把暗黑「按站点让行/强制接管」泛化为通用 siteOverrides 表，覆盖所有功能键
@@ -605,6 +650,9 @@
       baidueyestrength: 'standard',
       // 20-20-20 休息提醒（行为护眼，比单纯色温柔和更有效）：护眼模式开启后每 20 分钟 toast 提醒远眺
       baidueyerest: true, baidueyeScheduleEnabled: false, baidueyeScheduleOn: '07:00', baidueyeScheduleOff: '22:00',
+      // 3A（2.0.0）：护眼日出日落自动开关 —— 按经纬度算日出日落（夜间自动开），
+      //   经纬度留空时按本机时区估算；渐变过渡 —— 开关时色温/透明度平滑过渡 0.6s；默认全关
+      baidueyeSunAuto: false, baidueyeLat: '', baidueyeLon: '', baidueyeFade: false,
       csdnAd: false, csdnLink: false, csdnExpand: false, csdnClean: false, xhsclean: false, juejinclean: false, sfclean: false,
       // —— 性能优化 ——
       adStats: true,
@@ -675,6 +723,73 @@
   //   它唯一的使用点（启动时写入旧 allconfigtime 键）已随迁移链排空一并删除。
   const FAVICON_API = 'https://favicon.yandex.net/favicon/v2/';
 
+  // favicon 两级缓存（P0 性能）：同一域名只请求一次。
+  //   内存 Map（本页）+ GM 存储（跨页）。正缓存 TTL 7 天，失败域名负缓存 1 小时；
+  //   同域并发请求只发一次，其余 img 进 _ncFaviconInflight 等 dataURL 回填。
+  //   ⚠ 配置命名空间陷阱：getScriptCfg() === getConfig().baidu，数组列表
+  //     siteScopeList / pingbiurl / pingbikw / captchaWhitelist / captchaBlacklist 在 root 层；
+  //     缓存必须走独立 GM key（nc_favicon_cache_v1），绝不写进 allconfig / baidu 层，
+  //     否则会污染用户配置、触发云同步 diff 与配置守卫。
+  //   GM 层最多 200 条，按 ts 淘汰最旧；32px 图标的 dataURL 单条仅数 KB。
+  const NC_FAVICON_CACHE_KEY = 'nc_favicon_cache_v1';
+  const NC_FAVICON_TTL = 7 * 24 * 3600 * 1000;
+  const NC_FAVICON_NEG_TTL = 3600 * 1000;
+  const NC_FAVICON_CACHE_MAX = 200;
+  const _ncFaviconMem = new Map(); // domain -> { url: dataURL, ts } | { neg: true, ts }
+  const _ncFaviconInflight = new Map(); // domain -> [ { img, wrap } ]（同域并发等候）
+  function _ncFaviconCacheLoad() {
+    try {
+      const raw = (typeof GM_getValue === 'function') ? GM_getValue(NC_FAVICON_CACHE_KEY, null) : null;
+      if (!raw) return {};
+      const o = (typeof raw === 'string') ? JSON.parse(raw) : raw;
+      return (o && typeof o === 'object') ? o : {};
+    } catch (e) { return {}; }
+  }
+  function _ncFaviconCacheSave(store) {
+    try {
+      const keys = Object.keys(store);
+      if (keys.length > NC_FAVICON_CACHE_MAX) {
+        keys.sort(function (a, b) { return (store[a].ts || 0) - (store[b].ts || 0); });
+        for (let i = 0; i < keys.length - NC_FAVICON_CACHE_MAX; i++) delete store[keys[i]];
+      }
+      if (typeof GM_setValue === 'function') GM_setValue(NC_FAVICON_CACHE_KEY, JSON.stringify(store));
+    } catch (e) {}
+  }
+  function _ncFaviconCacheGet(domain) {
+    const now = Date.now();
+    const m = _ncFaviconMem.get(domain);
+    if (m) {
+      if (m.neg ? (now - m.ts < NC_FAVICON_NEG_TTL) : (now - m.ts < NC_FAVICON_TTL)) return m;
+      _ncFaviconMem.delete(domain);
+    }
+    const store = _ncFaviconCacheLoad();
+    const e = store[domain];
+    if (e) {
+      if (e.neg ? (now - e.ts < NC_FAVICON_NEG_TTL) : (now - e.ts < NC_FAVICON_TTL)) {
+        _ncFaviconMem.set(domain, e);
+        return e;
+      }
+      delete store[domain];
+      _ncFaviconCacheSave(store);
+    }
+    return null;
+  }
+  function _ncFaviconCachePut(domain, entry) {
+    _ncFaviconMem.set(domain, entry);
+    try {
+      const store = _ncFaviconCacheLoad();
+      store[domain] = entry;
+      _ncFaviconCacheSave(store);
+    } catch (e) {}
+  }
+  function _ncFaviconFillWaiters(domain, dataUrl) {
+    const list = _ncFaviconInflight.get(domain) || [];
+    _ncFaviconInflight.delete(domain);
+    list.forEach(function (w) {
+      try { if (dataUrl) w.img.src = dataUrl; else w.wrap.style.display = 'none'; } catch (e) {}
+    });
+  }
+
   // 安全的 favicon 插入：inline-flex 容器，按当前字体大小缩放，与标题中线对齐
   function insertFavicon(parentNode, domain) {
     if (!parentNode || parentNode.querySelector('.adc-favicon-el')) return;
@@ -699,25 +814,57 @@
     // 走 GM_xmlhttpRequest 拉取二进制：<img src> 属页面级请求，不受 @connect 保护，
     // 且会被站点 CSP（img-src）拦截（GitHub 等严格站点必失败）。GM 请求在沙箱层，
     // 不受页面 CSP 限制。yandex.net 已在 @connect 白名单内。
-    try {
-      GM_xmlhttpRequest({
-        method: 'GET',
-        url: FAVICON_API + domain + '?size=32',
-        responseType: 'blob',
-        timeout: 8000,
-        onload: function (r) {
-          try {
-            if (r.status >= 200 && r.status < 300 && r.response) {
-              const objUrl = URL.createObjectURL(r.response);
-              img.onload = function () { try { URL.revokeObjectURL(objUrl); } catch (e) {} };
-              img.src = objUrl;
-            } else { wrap.style.display = 'none'; }
-          } catch (e) { wrap.style.display = 'none'; }
-        },
-        onerror: function () { try { wrap.style.display = 'none'; } catch (e) {} },
-        ontimeout: function () { try { wrap.style.display = 'none'; } catch (e) {} }
-      });
-    } catch (e) { try { wrap.style.display = 'none'; } catch (e2) {} }
+    // P0 两级缓存（见上 _ncFaviconCacheGet）：命中直接用 dataURL，零请求；
+    // 同域并发只发一次，其余 img 进 _ncFaviconInflight 等 dataURL 回填。
+    const cached = _ncFaviconCacheGet(domain);
+    if (cached) {
+      if (cached.neg) { wrap.style.display = 'none'; }
+      else { img.src = cached.url; }
+    } else if (_ncFaviconInflight.has(domain)) {
+      _ncFaviconInflight.get(domain).push({ img: img, wrap: wrap });
+    } else {
+      _ncFaviconInflight.set(domain, []);
+      try {
+        try { ncNetLog(FAVICON_API + domain + '?size=32', 'favicon'); } catch (e) {}
+        GM_xmlhttpRequest({
+          method: 'GET',
+          url: FAVICON_API + domain + '?size=32',
+          responseType: 'blob',
+          timeout: 8000,
+          onload: function (r) {
+            try {
+              if (r.status >= 200 && r.status < 300 && r.response) {
+                const objUrl = URL.createObjectURL(r.response);
+                img.onload = function () { try { URL.revokeObjectURL(objUrl); } catch (e) {} };
+                img.src = objUrl;
+                // blob 转 dataURL 存缓存（FileReader 异步，不阻塞本次渲染）；
+                // 同域等候的 img 一并回填 dataURL。
+                try {
+                  if (typeof Blob !== 'undefined' && r.response instanceof Blob) {
+                    const fr = new FileReader();
+                    fr.onload = function () {
+                      try {
+                        const du = fr.result ? String(fr.result) : '';
+                        if (du) { _ncFaviconCachePut(domain, { url: du, ts: Date.now() }); _ncFaviconFillWaiters(domain, du); }
+                        else _ncFaviconFillWaiters(domain, null);
+                      } catch (e) { _ncFaviconFillWaiters(domain, null); }
+                    };
+                    fr.onerror = function () { _ncFaviconFillWaiters(domain, null); };
+                    fr.readAsDataURL(r.response);
+                  } else { _ncFaviconFillWaiters(domain, null); }
+                } catch (e) { _ncFaviconFillWaiters(domain, null); }
+              } else {
+                _ncFaviconCachePut(domain, { neg: true, ts: Date.now() });
+                _ncFaviconFillWaiters(domain, null);
+                wrap.style.display = 'none';
+              }
+            } catch (e) { _ncFaviconFillWaiters(domain, null); wrap.style.display = 'none'; }
+          },
+          onerror: function () { try { _ncFaviconCachePut(domain, { neg: true, ts: Date.now() }); } catch (e) {} _ncFaviconFillWaiters(domain, null); try { wrap.style.display = 'none'; } catch (e) {} },
+          ontimeout: function () { try { _ncFaviconCachePut(domain, { neg: true, ts: Date.now() }); } catch (e) {} _ncFaviconFillWaiters(domain, null); try { wrap.style.display = 'none'; } catch (e) {} }
+        });
+      } catch (e) { _ncFaviconInflight.delete(domain); try { wrap.style.display = 'none'; } catch (e2) {} }
+    }
     wrap.appendChild(img);
     parentNode.appendChild(wrap);
     return wrap;
@@ -806,15 +953,45 @@
     return cfg;
   }
 
+  // 配置损坏自愈（第 7 阶段）：allconfig 是 GM 存值，磁盘/同步异常可能把它写成
+  //   截断 JSON 字符串、非对象、或 baidu 不是对象 —— 旧代码直接把这类值交给 deepMerge，
+  //   deepMerge 对非对象原样返回，于是 getConfig() 返回字符串/残缺对象，后续
+  //   cfg.baidu.xxx 全线 TypeError，脚本启动即炸，且用户在面板里改什么都救不回来。
+  //   现：① raw 是字符串时先 JSON.parse 一次（兼容老版本存字符串的格式）；
+  //   ② 仍无效时按新到旧试 configHistory 的 8 份快照（独立 key，一般未被污染）；
+  //   ③ 全失败才回默认值；恢复成功或首次空仓时把好配置写回 allconfig，
+  //   避免下次启动再走恢复路径。损坏的原值不另存——快照里已有最近 8 版。
+  function _ncCfgValid(c) {
+    return !!(c && typeof c === 'object' && !Array.isArray(c)
+      && c.baidu && typeof c.baidu === 'object' && !Array.isArray(c.baidu));
+  }
   function getConfig() {
     if (_configCache !== undefined) return _configCache;
-    const raw = GM_getValue('allconfig');
-    let cfg;
-    if (!raw) { cfg = JSON.parse(JSON.stringify(DEFAULT_CONFIG)); GM_setValue('allconfig', cfg); }
-    else { cfg = deepMerge(DEFAULT_CONFIG, raw); }
+    let raw = null;
+    let recovered = false;
+    let rawWasString = false;
+    try { raw = GM_getValue('allconfig'); } catch (e) { raw = null; }
+    if (typeof raw === 'string') { rawWasString = true; try { raw = JSON.parse(raw); } catch (e) { raw = null; } }
+    let cfg = null;
+    try { if (_ncCfgValid(raw)) cfg = deepMerge(DEFAULT_CONFIG, raw); } catch (e) { cfg = null; }
+    if (!cfg) {
+      try {
+        const list = GM_getValue('configHistory', []);
+        if (Array.isArray(list)) {
+          for (let i = 0; i < list.length; i++) {
+            try {
+              const snap = list[i] && list[i].data ? JSON.parse(list[i].data) : null;
+              if (_ncCfgValid(snap)) { cfg = deepMerge(DEFAULT_CONFIG, snap); recovered = true; dbg('[NetClean] 配置损坏，已从历史快照恢复'); break; }
+            } catch (e) {}
+          }
+        }
+      } catch (e) {}
+    }
+    if (!cfg) cfg = JSON.parse(JSON.stringify(DEFAULT_CONFIG));
     _configCache = cfg;
     // 记录「已知落盘版本」基线：首次改动落盘时，用它作为历史快照的第一版
     try { _configPersistedSnapshot = JSON.stringify(cfg); } catch (e) { _configPersistedSnapshot = ''; }
+    if (!raw || recovered || rawWasString) { try { GM_setValue('allconfig', cfg); } catch (e) {} }
     return cfg;
   }
   // 配置落盘：内存缓存立即更新（所有读都走 _configCache，即时正确），
@@ -1011,7 +1188,13 @@
    *  用法：t('panel.title')；插值 t('toast.updated', { ver: '1.0.0' })
    *  注：界面语言只保留简 / 繁；新增文案只写 zh-CN，繁中运行时自动转。
    *  ================================================================ */
-  const I18N = {
+  // P0 懒加载：I18N 字典（~30KB 对象字面量）只在首次取文案时构建。
+  //   ⚠ 阶段 0 菜单注册会调 t()，常规页面仍在启动期触发一次；但早退/未同意条款
+  //   等不走到 t() 的路径不再白白建表。字面量行保持原样，getI18N() 即取即建。
+  let _I18N = null;
+  function getI18N() {
+    if (_I18N) return _I18N;
+  _I18N = {
     // ── 油猴菜单文案 ──
     //  ① 图标必须带变体选择符 U+FE0F：`⚙`(U+2699) / `⏸`(U+23F8) / `▶`(U+25B6) 默认是**文本呈现**，
     //     不加 VS16 会被当西文符号渲染（⚙→○、⏸→II、▶→▷），在菜单里极难辨认。
@@ -1037,16 +1220,23 @@
     'panel.searchPh':      { 'zh-CN': '搜索设置项…' },
     'panel.clear':         { 'zh-CN': '清除' },
     'panel.clearAria':     { 'zh-CN': '清除搜索' },
-    'panel.autoSave':      { 'zh-CN': '⚡ 自动保存' },
     'panel.autoSaveTip':   { 'zh-CN': '所有开关和输入修改后自动保存，无需手动点击' },
     'panel.allOn':         { 'zh-CN': '全部开启' },
     'panel.helpTip':       { 'zh-CN': '功能说明' },
-    'panel.lang':          { 'zh-CN': '界面语言' },
     'panel.langTip':       { 'zh-CN': '切换面板与提示文字的语言（油猴菜单项需刷新页面后生效）' },
     /* 左栏底部「语言 / 明暗」双联开关 + 划词条跟随询问（只写 zh-CN，繁体自动 s2t） */
     'ui.lang':             { 'zh-CN': '语言' },
     'ui.theme':            { 'zh-CN': '主题' },
-    'ui.themeTip':         { 'zh-CN': '切换控制面板的白天 / 夜间配色' },
+    'ui.themeTip':         { 'zh-CN': '切换控制面板配色：白天 → 夜间 → 跟随系统（循环切换）' },
+    'ui.themeNow':         { 'zh-CN': '（当前：{v}）' },
+    'ui.themeLight':       { 'zh-CN': '白天' },
+    'ui.themeDark':        { 'zh-CN': '夜间' },
+    'ui.themeAuto':        { 'zh-CN': '跟随系统' },
+    /* 3B（2.0.0）：面板键盘提示 + 使用条款确认 */
+    'panel.closeTip':      { 'zh-CN': '关闭面板（Esc）' },
+    'panel.kbdHint':       { 'zh-CN': 'Tab 在面板内移动焦点 · Esc 关闭面板 · Ctrl+Shift+A 打开面板' },
+    'legal.ack':           { 'zh-CN': '我已阅读并知晓上述使用条款与免责声明' },
+    'legal.readTitle':     { 'zh-CN': '⚠ 使用条款与免责声明（请阅读后勾选确认）' },
     'ui.followTitle':      { 'zh-CN': '划词搜索条要跟着变吗？' },
     'ui.followDesc':       { 'zh-CN': '控制面板已切换配色。划词工具条和翻译面板目前保持原样，可以让它跟着一起变。' },
     'ui.followDescDark':   { 'zh-CN': '控制面板已切换到「夜间」。划词工具条和翻译面板目前仍是浅色，要不要一起变深？' },
@@ -1059,7 +1249,29 @@
     'toast.openFailed':    { 'zh-CN': '打开失败：' },
     'toast.notAccepted':   { 'zh-CN': '脚本本次未启用；刷新页面可重新查看并同意使用条款' },
     'toast.updated':       { 'zh-CN': '✨ 全网净化大师已更新至 v{ver}（控制面板 → 关于 查看新功能）' },
-    'toast.langSwitched':  { 'zh-CN': '界面语言已切换，油猴菜单项需刷新页面后生效' }
+    'toast.langSwitched':  { 'zh-CN': '界面语言已切换，油猴菜单项需刷新页面后生效' },
+    'diag.selTitle':        { 'zh-CN': '选择器体检' },
+    'diag.selEmpty':        { 'zh-CN': '本站暂无注册选择器（当前站不在体检覆盖内）' },
+    'diag.selNote':         { 'zh-CN': '0 命中不一定是失效，也可能本页没有这类元素，仅供排查参考。' },
+    'diag.selHits':         { 'zh-CN': '命中 {n} 个' },
+    'diag.selMiss':         { 'zh-CN': '0 个（可能失效）' },
+    'diag.selCopy':         { 'zh-CN': '复制诊断信息' },
+    'diag.selCopied':       { 'zh-CN': '诊断信息已复制' },
+    // 隐私请求可视化（第 6 阶段）：面板「关于 → 本页体检」里的外部请求卡片
+    'netlog.title':         { 'zh-CN': '外部请求（本次会话）' },
+    'netlog.empty':         { 'zh-CN': '本次会话尚未对外发过请求' },
+    'netlog.note':          { 'zh-CN': '仅记录本次会话、不落盘；只记去向域名与次数，不含请求内容。' },
+    'netlog.on':            { 'zh-CN': '开启' },
+    'netlog.off':           { 'zh-CN': '关闭' },
+    'netlog.configured':    { 'zh-CN': '已配置' },
+    'netlog.unconfigured':  { 'zh-CN': '未配置' },
+    'netlog.manual':        { 'zh-CN': '手动触发' },
+    'netlog.tag.favicon':   { 'zh-CN': '网站图标' },
+    'netlog.tag.baiduLink': { 'zh-CN': '百度跳转解析' },
+    'netlog.tag.translate': { 'zh-CN': '翻译/词典' },
+    'netlog.tag.captcha':   { 'zh-CN': '验证码识别' },
+    'netlog.tag.cloud':     { 'zh-CN': '云同步/备份' },
+    'netlog.tag.icon':      { 'zh-CN': '图标本地化' }
 ,
     'panel.add': { 'zh-CN': '添加' },
     'panel.apiGuide': { 'zh-CN': '如何获取' },
@@ -1104,6 +1316,25 @@
     'item.t.baidueyeScheduleEnabled': { 'zh-CN': '护眼时间表' },
     'item.t.baidueyeScheduleOn': { 'zh-CN': '开始时间' },
     'item.t.baidueyeScheduleOff': { 'zh-CN': '结束时间' },
+    // 3A（2.0.0）新功能标题
+    'item.t.baidueyeSunAuto': { 'zh-CN': '日出日落自动开关' },
+    'item.t.baidueyeLat': { 'zh-CN': '纬度（日出日落）' },
+    'item.t.baidueyeLon': { 'zh-CN': '经度（日出日落）' },
+    'item.t.baidueyeFade': { 'zh-CN': '渐变过渡' },
+    'item.t.biliDanmaku': { 'zh-CN': 'B站弹幕过滤' },
+    'item.t.biliDanmakuKeywords': { 'zh-CN': '弹幕过滤词' },
+    'item.t.zhihuLowQuality': { 'zh-CN': '知乎低质量回答过滤' },
+    'item.t.zhihuLQMinLen': { 'zh-CN': '最短字数' },
+    'item.t.zhihuLQMinUpvotes': { 'zh-CN': '最少赞同' },
+    'item.t.zhihuLQHideFolded': { 'zh-CN': '隐藏已折叠回答' },
+    'item.t.zhihuLQWhitelist': { 'zh-CN': '保留名单（作者/关键词）' },
+    'item.t.weiboTimeline': { 'zh-CN': '微博时间线清理' },
+    'item.t.weiboTimelineHidePromo': { 'zh-CN': '过滤推广/广告' },
+    'item.t.weiboTimelineHideDup': { 'zh-CN': '过滤重复推荐' },
+    'item.t.videoPip': { 'zh-CN': '视频画中画' },
+    'item.t.videoLoop': { 'zh-CN': '视频循环播放' },
+    'item.t.videoShot': { 'zh-CN': '视频截图' },
+    'item.t.videoVolMemory': { 'zh-CN': '音量记忆' },
     'item.t.baidumenu': { 'zh-CN': '页面快捷入口' },
     'item.t.kgyoued': { 'zh-CN': 'YouTube / 优酷 / 腾讯 广告过滤' },
     'item.t.kgbilied': { 'zh-CN': 'B站广告过滤' },
@@ -1175,6 +1406,32 @@
     'item.d.baidueyeScheduleEnabled': { 'zh-CN': '按起止时间自动开关护眼模式（如 07:00–22:00 日间开、夜间关），开启后时间表接管手动开关' },
     'item.d.baidueyeScheduleOn': { 'zh-CN': '护眼模式自动开启时间（HH:MM，24 小时制）' },
     'item.d.baidueyeScheduleOff': { 'zh-CN': '护眼模式自动关闭时间（HH:MM，24 小时制）' },
+    // 3A（2.0.0）新功能描述
+    'item.d.baidueyeSunAuto': { 'zh-CN': '按日出日落自动开关护眼模式：日落后自动开、日出后自动关；经纬度留空时按本机时区估算' },
+    'item.d.baidueyeLat': { 'zh-CN': '纬度（-90 ~ 90，如 31.23）；留空则按本机时区估算日出日落' },
+    'item.d.baidueyeLon': { 'zh-CN': '经度（-180 ~ 180，如 121.47）；留空则按本机时区估算日出日落' },
+    'item.d.baidueyeFade': { 'zh-CN': '护眼开关时色温/透明度 0.6 秒平滑过渡，不刺眼' },
+    'item.d.biliDanmaku': { 'zh-CN': '按关键词/正则过滤 B站弹幕（仅 DOM 渲染的弹幕行；Canvas 弹幕请配合 B站自带屏蔽词）' },
+    'item.d.biliDanmakuKeywords': { 'zh-CN': '弹幕过滤词：换行/分号/逗号分隔；/正则/ 或 /正则/i 为正则匹配' },
+    'item.d.zhihuLowQuality': { 'zh-CN': '隐藏低质量回答：短回答且低赞，或已折叠且低赞；顶部有恢复条，可一键恢复' },
+    'item.d.zhihuLQMinLen': { 'zh-CN': '正文少于该字数才算短回答（默认 30 字）' },
+    'item.d.zhihuLQMinUpvotes': { 'zh-CN': '赞同少于该数才算低赞（默认 5；支持 1.2万 / 1.2k 换算）' },
+    'item.d.zhihuLQHideFolded': { 'zh-CN': '已被知乎折叠且低赞的回答也隐藏（默认关）' },
+    'item.d.zhihuLQWhitelist': { 'zh-CN': '保留名单：作者名或正文命中即永不隐藏；换行/分号/逗号分隔，支持 /正则/' },
+    'item.d.weiboTimeline': { 'zh-CN': '清理微博时间线：过滤推广/广告与重复推荐内容' },
+    'item.d.weiboTimelineHidePromo': { 'zh-CN': '隐藏带「推广 / 广告 / 热推」徽章或广告容器的微博' },
+    'item.d.weiboTimelineHideDup': { 'zh-CN': '隐藏与前面已出现微博正文相同的重复推荐（首条保留）' },
+    'item.d.videoPip': { 'zh-CN': '页面有视频时在角落显示「画中画」按钮，点按切入/退出画中画' },
+    'item.d.videoLoop': { 'zh-CN': '全站视频循环播放（新加载的视频也自动循环）' },
+    'item.d.videoShot': { 'zh-CN': '页面有视频时在角落显示「截图」按钮，点按把当前帧存为 PNG' },
+    'item.d.videoVolMemory': { 'zh-CN': '跨页记住上次音量：打开新页面视频时自动恢复上次音量' },
+    // 3A：视频增强浮动条文案
+    'videoEnh.pip': { 'zh-CN': '画中画' },
+    'videoEnh.shot': { 'zh-CN': '截图' },
+    'videoEnh.shotOk': { 'zh-CN': '截图已下载' },
+    'videoEnh.shotFail': { 'zh-CN': '截图失败：该视频不允许跨域读取画面' },
+    'videoEnh.pipFail': { 'zh-CN': '画中画失败：该视频不支持画中画' },
+    'videoEnh.noVideo': { 'zh-CN': '当前页面没有可截图的视频' },
     'item.d.baidumenu': { 'zh-CN': '在百度页面显示控制面板入口' },
     'item.d.kgyoued': { 'zh-CN': '自动跳过三家平台的贴片广告（同一开关，同时覆盖三家）' },
     'item.d.kgbilied': { 'zh-CN': '过滤 B站推广卡片、直播广告、小火箭广告' },
@@ -1382,9 +1639,18 @@
     'sec.打开失败': { 'zh-CN': '打开失败' },
 
   };
+    return _I18N;
+  }
   // 简→繁字形映射（两串等长，逐位对应）。字表由 OpenCC（cn→tw）离线生成，覆盖 2741 个
   //   有繁体形的字；未收字（繁简同形，如「明暗」「不再提示」）保持原样。
   //   ⚠ 单字无法消歧的（干/乾/幹、复/復/複、签/簽/籤…）靠下面的 S2T_WORDS 词级先替换。
+  // P0 懒加载：三行字面量原为顶层 const，解析即驻留；现收进 getS2TData()，
+  //   首次简繁转换（s2t/t2s）时才取用；T2S 反向索引亦懒建（见 getT2SMap）。
+  //   ⚠ 三行字面量保持原样不动：verify_i18n / verify_i18n_tw_coverage 直接按
+  //   字面量提取字表做等长/覆盖率断言，改格式会断守卫。
+  let _s2tData = null;
+  function getS2TData() {
+    if (_s2tData) return _s2tData;
   const S2T_FROM = '㐷㐹㐽㑇㑈㑔㑩㓥㓰㔉㖊㖞㘎㚯㛀㛣㛤㟆㟥㡎㤘㤽㥪㧏㧐㧑㧟㧰㨫㭎㭏㭤㭴㱩㱮㲿㳔㳕㳠㳡㳽㴋㶉㶶㶽㺍㻅䀥䁖䂵䃅䅉䅟䇲䉤䌶䌷䌸䌹䌺䌻䌼䌽䌾䌿䍀䍁䍠䎬䏝䓓䓕䓖䓨䗖䙌䙓䜣䜤䜧䜩䝙䞍䞐䟢䥺䥽䥾䦂䦃䦅䦆䦶䦷䩄䯄䯅䲝䲟䲠䲡䲢䲣䴓䴔䴕䴖䴗䴘䴙䶮万与丑专业丛东丝丢两严丧个丰临为丽举么义乌乐乔习乡书买乱争于亏云亘亚产亩亲亵亸亿仅仆从仑仓仪们价众优伙会伛伞伟传伡伣伤伥伦伧伪伫体余佣佥侠侣侥侦侧侨侩侪侬侭俣俦俨俩俪俫俭债倾偬偻偾偿傤傥傧储傩僞儿兑兖党兰关兴兹养兽冁内冈册写军农冯冲决况冻净凄准凉减凑凛几凤凫凭凯凶击凿刍划刘则刚创删别刬刭刹刽刾刿剀剂剐剑剥剧劝办务劢动励劲劳势勋勚匀匦匮区医华协单卖占卢卤卧卫却卺厂厅历厉压厌厍厐厕厘厢厣厦厨厩厮县叁参叆叇双发变叙叠台叶号叹叽吁后吓吕吗吨听启吴呐呒呓呕呖呗员呙呛呜咏咙咛咝咤咨咸响哑哒哓哔哕哗哙哜哝哟唛唝唠唡唢唤啓啧啬啭啮啯啰啴啸喫喷喽喾嗫嗳嘘嘤嘱噜嚣团园囱围囵国图圆圣圹场坏块坚坛坜坝坞坟坠垄垅垆垒垦垩垫垭垯垱垲垴埘埙埚堑堕塆墙壮声壳壶壸处备复够头夸夹夺奁奂奋奖奥妆妇妈妩妪妫姗姹娄娅娆娇娈娱娲娴婳婴婵婶媪媭嫒嫔嫱嫺嬀嬷孙学孪宁宝实宠审宪宫宽宾寝对寻导寿将尔尘尝尧尴尸尽层屃屉届属屡屦屿岁岂岖岗岘岚岛岩岭岳岽岿峃峄峡峣峤峥峦峯崂崃崄崭嵘嵚嵝巅巩巯币帅师帏帐帘帜带帧帮帱帻帼幂干并幺广庄庆庐庑库应庙庞废庼廪开异弃弑张弥弪弯弹强归当录彟彦彨彻征径徕忆忏忧忾怀态怂怃怄怅怆怜总怼怿恋恒恳恶恸恹恺恻恼恽悦悫悬悭悮悯惊惧惨惩惫惬惭惮惯愠愤愦愿慑慭懑懒懔戆戋戏戗战戬戯户扑执扩扪扫扬扰抚抛抟抠抡抢护报担拟拢拣拥拦拧拨择挂挚挛挜挝挞挟挠挡挢挣挤挥挦捝捞损捡换捣据掳掴掷掸掺掼揽揾揿搀搁搂搄搅携摄摅摆摇摈摊撄撑撵撷撸撺擜擞攒敌敚敛敩数斋斓斗斩断无旧时旷旸昙昵昼昽显晋晒晓晔晕晖暂暧术朴机杀杂权杠条来杨杩杰极构枞枢枣枥枧枨枪枫枭柜柠柽栀栅标栈栉栊栋栌栎栏树栖样栾桠桡桢档桤桥桦桧桨桩桪梦梼梾梿检棁棂棱椁椝椟椠椢椤椫椭椮楼榄榅榇榈榉榝槚槛槟槠樑横樯樱橥橱橹橼檐檩欢欤欧歼殁殇残殒殓殚殡殴毁毂毕毙毡毵氇气氢氩氲汇汉污汤汹沄沟没沣沤沥沦沧沨沩沪泄泞泪泶泷泸泺泻泼泽泾洁洒洼浃浅浆浇浈浉浊测浍济浏浐浑浒浓浔浕涂涌涚涛涝涞涟涠涡涢涣涤润涧涨涩淀渊渌渍渎渐渑渔渖渗温游湾湿溁溃溅溆溇滗滚滞滟滠满滢滤滥滦滨滩滪潆潇潋潍潙潜潨潴澛澜濑濒灏灭灯灵灾灿炀炉炖炜炝点炼炽烁烂烃烛烟烦烧烨烩烫烬热焕焖焘煴熏爱爲爷牀牍牦牵牺犊状犷犸犹狈狝狞独狭狮狯狰狱狲猃猎猕猡猪猫猬献獭玑玙玚玛玮环现玱玺珐珑珰珲琎琏琐琼瑶瑷瑸璎瓒瓮瓯电画畅畴疖疗疟疠疡疬疭疮疯疱疴痈痉痒痖痨痪痫痹瘅瘆瘗瘘瘪瘫瘾瘿癞癡癣癫皁皑皱皲盏盐监盖盗盘眍眦眬着睁睐睑睾瞆瞒瞩矫矶矾矿砀码砖砗砚砜砺砻砾础硁硕硖硗硙硚确硵碍碛碜碱礼祃祎祕祢祯祷祸禀禄禅离秃秆种积称秽秾稆税稣稳穑穞穷窃窍窎窑窜窝窥窦窭竈竖竞笃笋笔笕笺笼笾筑筚筛筜筝筹筼签筿简箓箦箧箨箩箪箫篑篓篮篯篱簖籁籴类籼粜粝粤粪粮糁糇糉糍紧絷緼縆繮纔纟纠纡红纣纤纥约级纨纩纪纫纬纭纮纯纰纱纲纳纴纵纶纷纸纹纺纻纼纽纾线绀绁绂练组绅细织终绉绊绋绌绍绎经绐绑绒结绔绕绖绗绘给绚绛络绝绞统绠绡绢绣绤绥绦继绨绩绪绫绬续绮绯绰绱绲绳维绵绶绷绸绹绺绻综绽绾绿缀缁缂缃缄缅缆缇缈缉缊缋缌缍缎缏缐缑缒缓缔缕编缗缘缙缚缛缜缝缞缟缠缡缢缣缤缥缦缧缨缩缪缫缬缭缮缯缰缱缲缳缴缵罂网罗罚罢罴羁羟羡羣翘翙翚耢耧耸耻聂聋职聍联聩聪肃肠肤肮肴肾肿胀胁胆胜胧胨胪胫胶脉脍脏脐脑脓脔脚脣脱脶脸腊腌腘腭腻腼腽腾膑膻臜舆舣舰舱舻艰艳艺节芈芗芜芦苁苇苈苋苌苍苎苏苧苹范茎茏茑茔茕茧荆荐荙荚荛荜荝荞荟荠荡荣荤荥荦荧荨荩荪荫荬荭荮药莅莱莲莳莴莶获莸莹莺莼萚萝萤营萦萧萨葱蒀蒇蒉蒋蒌蒏蓝蓟蓠蓣蓥蓦蔂蔘蔷蔹蔺蔼蔿蕰蕲蕴薮藓藴蘖虏虑虚虫虬虮虱虽虾虿蚀蚁蚂蚃蚕蚝蚬蛊蛎蛏蛮蛰蛱蛲蛳蛴蜕蜗蜡蝇蝈蝉蝎蝼蝾螀螨蟏衅衆衔补衬衮袄袅袆袜袭袯装裆裈裏裢裣裤裥褛褴襕覈见观觃规觅视觇览觉觊觋觌觍觎觏觐觑觞触觯訚詟誉誊讠计订讣认讥讦讧讨让讪讫讬训议讯记讱讲讳讴讵讶讷许讹论讻讼讽设访诀证诂诃评诅识诇诈诉诊诋诌词诎诏诐译诒诓诔试诖诗诘诙诚诛诜话诞诟诠诡询诣诤该详诧诨诩诪诫诬语诮误诰诱诲诳说诵诶请诸诹诺读诼诽课诿谀谁谂调谄谅谆谇谈谉谊谋谌谍谎谏谐谑谒谓谔谕谖谗谘谙谚谛谜谝谞谟谠谡谢谣谤谥谦谧谨谩谪谫谬谭谮谯谰谱谲谳谴谵谶豮贝贞负贠贡财责贤败账货质贩贪贫贬购贮贯贰贱贲贳贴贵贶贷贸费贺贻贼贽贾贿赀赁赂赃资赅赆赇赈赉赊赋赌赍赎赏赐赑赒赓赔赕赖赗赘赙赚赛赜赝赞赟赠赡赢赣赪赵赶趋趱趸跃跄跖跞践跶跷跸跹跻踊踌踪踬踯蹑蹒蹰蹿躏躜躯輼车轧轨轩轪轫转轭轮软轰轱轲轳轴轵轶轷轸轹轺轻轼载轾轿辀辁辂较辄辅辆辇辈辉辊辋辌辍辎辏辐辑辒输辔辕辖辗辘辙辚辞辟辩辫边辽达迁过迈运还这进远违连迟迩迳迹适选逊递逦逻遗遥邓邝邬邮邹邺邻郁郏郐郑郓郦郧郸酂酝酦酱酽酾酿醖采释里鉢鉴銮錾鍼钅钆钇针钉钊钋钌钍钎钏钐钑钒钓钔钕钖钗钘钙钚钛钜钝钞钟钠钡钢钣钤钥钦钧钨钩钪钫钬钭钮钯钰钱钲钳钴钵钶钷钸钹钺钻钼钽钾钿铀铁铂铃铄铅铆铇铈铉铊铋铌铍铎铏铐铑铒铓铔铕铖铗铘铙铚铛铜铝铞铟铠铡铢铣铤铥铦铧铨铩铪铫铬铭铮铯铰铱铲铳铴铵银铷铸铹铺铻铼铽链铿销锁锂锃锄锅锆锇锈锉锊锋锌锍锎锏锐锑锒锓锔锕锖锗锘错锚锛锜锝锞锟锠锡锢锣锤锥锦锧锨锩锪锫锬锭键锯锰锱锲锳锴锵锶锷锸锹锺锻锼锽锾锿镀镁镂镃镄镅镆镇镈镉镊镋镌镍镎镏镐镑镒镓镔镕镖镗镘镙镚镛镜镝镞镟镠镡镢镣镤镥镦镧镨镩镪镫镬镭镮镯镰镱镲镳镴镵镶长门闩闪闫闬闭问闯闰闱闲闳间闵闶闷闸闹闺闻闼闽闾闿阀阁阂阃阄阅阆阇阈阉阊阋阌阍阎阏阐阑阒阓阔阕阖阗阘阙阚阛队阳阴阵阶际陆陇陈陉陕陦陧陨险随隐隶隽难雇雏雠雳雾霁霉霡霭靓靔静靥鞑鞒鞯鞲韦韧韨韩韪韫韬韵页顶顷顸项顺须顼顽顾顿颀颁颂颃预颅领颇颈颉颊颋颌颍颎颏颐频颒颓颔颕颖颗题颙颚颛颜额颞颟颠颡颢颣颤颥颦颧风飏飐飑飒飓飔飕飖飗飘飙飚飞飨餍饣饤饥饦饧饨饩饪饫饬饭饮饯饰饱饲饳饴饵饶饷饸饹饺饻饼饽饾饿馀馁馂馃馄馅馆馇馈馉馊馋馌馍馎馏馐馑馒馓馔馕马驭驮驯驰驱驲驳驴驵驶驷驸驹驺驻驼驽驾驿骀骁骂骃骄骅骆骇骈骉骊骋验骍骎骏骐骑骒骓骔骕骖骗骘骙骚骛骜骝骞骟骠骡骢骣骤骥骦骧髅髋髌鬓鬶魇魉鮎鱼鱽鱾鱿鲀鲁鲂鲃鲄鲅鲆鲇鲈鲉鲊鲋鲌鲍鲎鲏鲐鲑鲒鲓鲔鲕鲖鲗鲘鲙鲚鲛鲜鲝鲞鲟鲠鲡鲢鲣鲤鲥鲦鲧鲨鲩鲪鲫鲬鲭鲮鲯鲰鲱鲲鲳鲴鲵鲶鲷鲸鲹鲺鲻鲼鲽鲾鲿鳀鳁鳂鳃鳄鳅鳆鳇鳈鳉鳊鳋鳌鳍鳎鳏鳐鳑鳒鳓鳔鳕鳖鳗鳘鳙鳚鳛鳜鳝鳞鳟鳠鳡鳢鳣鳤鸟鸠鸡鸢鸣鸤鸥鸦鸧鸨鸩鸪鸫鸬鸭鸮鸯鸰鸱鸲鸳鸴鸵鸶鸷鸸鸹鸺鸻鸼鸽鸾鸿鹀鹁鹂鹃鹄鹅鹆鹇鹈鹉鹊鹋鹌鹍鹎鹏鹐鹑鹒鹓鹔鹕鹖鹗鹘鹙鹚鹛鹜鹝鹞鹟鹠鹡鹢鹣鹤鹥鹦鹧鹨鹩鹪鹫鹬鹭鹮鹯鹰鹱鹲鹳鹴鹾麦麪麸麹麺麽黄黉黡黩黪黾鼋鼌鼍鼹齐齑齶齿龀龁龂龃龄龅龆龇龈龉龊龋龌龙龚龛龟鿎鿏鿒鿔';
   const S2T_TO   = '傌㑶偑㑳倲㑯儸劏劃劚噚喎㘚㜄媰㜏孋㠏嵾幓㥮懤慺掆㩳撝擓擽㩜棡椲樢樫殰殨瀇濧灡澾濄瀰潚鸂燶煱獱璯䁻瞜碽磾稏穇筴籔䊷紬縳絅䋙䋚綐綵䋻䋹繿繸䍦䎱膞薵薳藭罃螮䙡襬訢鿁䜀讌貙䝼賰躎釾鏺䥱䥇鐯鐥钁䦛䦟靦騧䯀䱽鮣鰆鰌鰧䱷鳾鵁鴷鶄鶪鷉鸊龑萬與醜專業叢東絲丟兩嚴喪個豐臨為麗舉麼義烏樂喬習鄉書買亂爭於虧雲亙亞產畝親褻嚲億僅僕從侖倉儀們價眾優夥會傴傘偉傳俥俔傷倀倫傖偽佇體餘傭僉俠侶僥偵側僑儈儕儂儘俁儔儼倆儷倈儉債傾傯僂僨償儎儻儐儲儺偽兒兌兗黨蘭關興茲養獸囅內岡冊寫軍農馮衝決況凍淨悽準涼減湊凜幾鳳鳧憑凱兇擊鑿芻劃劉則剛創刪別剗剄剎劊㓨劌剴劑剮劍剝劇勸辦務勱動勵勁勞勢勳勩勻匭匱區醫華協單賣佔盧滷臥衛卻巹廠廳歷厲壓厭厙龎廁釐廂厴廈廚廄廝縣叄參靉靆雙發變敘疊臺葉號嘆嘰籲後嚇呂嗎噸聽啟吳吶嘸囈嘔嚦唄員咼嗆嗚詠嚨嚀噝吒諮鹹響啞噠嘵嗶噦譁噲嚌噥喲嘜嗊嘮啢嗩喚啟嘖嗇囀齧嘓囉嘽嘯吃噴嘍嚳囁噯噓嚶囑嚕囂團園囪圍圇國圖圓聖壙場壞塊堅壇壢壩塢墳墜壟壠壚壘墾堊墊埡墶壋塏堖塒壎堝塹墮壪牆壯聲殼壺壼處備復夠頭誇夾奪奩奐奮獎奧妝婦媽嫵嫗媯姍奼婁婭嬈嬌孌娛媧嫻嫿嬰嬋嬸媼嬃嬡嬪嬙嫻媯嬤孫學孿寧寶實寵審憲宮寬賓寢對尋導壽將爾塵嘗堯尷屍盡層屓屜屆屬屢屨嶼歲豈嶇崗峴嵐島巖嶺嶽崬巋嶨嶧峽嶢嶠崢巒峰嶗崍嶮嶄嶸嶔嶁巔鞏巰幣帥師幃帳簾幟帶幀幫幬幘幗冪幹並么廣莊慶廬廡庫應廟龐廢廎廩開異棄弒張彌弳彎彈強歸當錄彠彥彲徹徵徑徠憶懺憂愾懷態慫憮慪悵愴憐總懟懌戀恆懇惡慟懨愷惻惱惲悅愨懸慳悞憫驚懼慘懲憊愜慚憚慣慍憤憒願懾憖懣懶懍戇戔戲戧戰戩戱戶撲執擴捫掃揚擾撫拋摶摳掄搶護報擔擬攏揀擁攔擰撥擇掛摯攣掗撾撻挾撓擋撟掙擠揮撏挩撈損撿換搗據擄摑擲撣摻摜攬搵撳攙擱摟揯攪攜攝攄擺搖擯攤攖撐攆擷擼攛㩵擻攢敵敓斂斆數齋斕鬥斬斷無舊時曠暘曇暱晝曨顯晉曬曉曄暈暉暫曖術樸機殺雜權槓條來楊榪傑極構樅樞棗櫪梘棖槍楓梟櫃檸檉梔柵標棧櫛櫳棟櫨櫟欄樹棲樣欒椏橈楨檔榿橋樺檜槳樁樳夢檮棶槤檢梲欞稜槨槼櫝槧槶欏樿橢槮樓欖榲櫬櫚櫸樧檟檻檳櫧梁橫檣櫻櫫櫥櫓櫞簷檁歡歟歐殲歿殤殘殞殮殫殯毆毀轂畢斃氈毿氌氣氫氬氳匯漢汙湯洶澐溝沒灃漚瀝淪滄渢溈滬洩濘淚澩瀧瀘濼瀉潑澤涇潔灑窪浹淺漿澆湞溮濁測澮濟瀏滻渾滸濃潯濜塗湧涗濤澇淶漣潿渦溳渙滌潤澗漲澀澱淵淥漬瀆漸澠漁瀋滲溫遊灣溼濚潰濺漵漊潷滾滯灩灄滿瀅濾濫灤濱灘澦瀠瀟瀲濰溈潛潀瀦瀂瀾瀨瀕灝滅燈靈災燦煬爐燉煒熗點煉熾爍爛烴燭煙煩燒燁燴燙燼熱煥燜燾熅燻愛為爺床牘犛牽犧犢狀獷獁猶狽獮獰獨狹獅獪猙獄猻獫獵獼玀豬貓蝟獻獺璣璵瑒瑪瑋環現瑲璽琺瓏璫琿璡璉瑣瓊瑤璦璸瓔瓚甕甌電畫暢疇癤療瘧癘瘍癧瘲瘡瘋皰痾癰痙癢瘂癆瘓癇痺癉瘮瘞瘻癟癱癮癭癩痴癬癲皂皚皺皸盞鹽監蓋盜盤瞘眥矓著睜睞瞼睪瞶瞞矚矯磯礬礦碭碼磚硨硯碸礪礱礫礎硜碩硤磽磑礄確磠礙磧磣鹼禮禡禕秘禰禎禱禍稟祿禪離禿稈種積稱穢穠穭稅穌穩穡穭窮竊竅窵窯竄窩窺竇窶灶豎競篤筍筆筧箋籠籩築篳篩簹箏籌篔籤篠簡籙簀篋籜籮簞簫簣簍籃籛籬籪籟糴類秈糶糲粵糞糧糝餱粽餈緊縶縕緪韁才糹糾紆紅紂纖紇約級紈纊紀紉緯紜紘純紕紗綱納紝縱綸紛紙紋紡紵紖紐紓線紺紲紱練組紳細織終縐絆紼絀紹繹經紿綁絨結絝繞絰絎繪給絢絳絡絕絞統綆綃絹繡綌綏絛繼綈績緒綾緓續綺緋綽鞝緄繩維綿綬繃綢綯綹綣綜綻綰綠綴緇緙緗緘緬纜緹緲緝縕繢緦綞緞緶線緱縋緩締縷編緡緣縉縛縟縝縫縗縞纏縭縊縑繽縹縵縲纓縮繆繅纈繚繕繒韁繾繰繯繳纘罌網羅罰罷羆羈羥羨群翹翽翬耮耬聳恥聶聾職聹聯聵聰肅腸膚骯餚腎腫脹脅膽勝朧腖臚脛膠脈膾髒臍腦膿臠腳唇脫腡臉臘醃膕顎膩靦膃騰臏羶臢輿艤艦艙艫艱豔藝節羋薌蕪蘆蓯葦藶莧萇蒼苧蘇薴蘋範莖蘢蔦塋煢繭荊薦薘莢蕘蓽萴蕎薈薺蕩榮葷滎犖熒蕁藎蓀蔭蕒葒葤藥蒞萊蓮蒔萵薟獲蕕瑩鶯蓴蘀蘿螢營縈蕭薩蔥蒕蕆蕢蔣蔞醟藍薊蘺蕷鎣驀虆參薔蘞藺藹蒍薀蘄蘊藪蘚蘊櫱虜慮虛蟲虯蟣蝨雖蝦蠆蝕蟻螞蠁蠶蠔蜆蠱蠣蟶蠻蟄蛺蟯螄蠐蛻蝸蠟蠅蟈蟬蠍螻蠑螿蟎蠨釁眾銜補襯袞襖嫋褘襪襲襏裝襠褌裡褳襝褲襉褸襤襴核見觀覎規覓視覘覽覺覬覡覿覥覦覯覲覷觴觸觶誾讋譽謄訁計訂訃認譏訐訌討讓訕訖託訓議訊記訒講諱謳詎訝訥許訛論訩訟諷設訪訣證詁訶評詛識詗詐訴診詆謅詞詘詔詖譯詒誆誄試詿詩詰詼誠誅詵話誕詬詮詭詢詣諍該詳詫諢詡譸誡誣語誚誤誥誘誨誑說誦誒請諸諏諾讀諑誹課諉諛誰諗調諂諒諄誶談讅誼謀諶諜謊諫諧謔謁謂諤諭諼讒諮諳諺諦謎諞諝謨讜謖謝謠謗諡謙謐謹謾謫譾謬譚譖譙讕譜譎讞譴譫讖豶貝貞負貟貢財責賢敗賬貨質販貪貧貶購貯貫貳賤賁貰貼貴貺貸貿費賀貽賊贄賈賄貲賃賂贓資賅贐賕賑賚賒賦賭齎贖賞賜贔賙賡賠賧賴賵贅賻賺賽賾贗贊贇贈贍贏贛赬趙趕趨趲躉躍蹌蹠躒踐躂蹺蹕躚躋踴躊蹤躓躑躡蹣躕躥躪躦軀轀車軋軌軒軑軔轉軛輪軟轟軲軻轤軸軹軼軤軫轢軺輕軾載輊轎輈輇輅較輒輔輛輦輩輝輥輞輬輟輜輳輻輯轀輸轡轅轄輾轆轍轔辭闢辯辮邊遼達遷過邁運還這進遠違連遲邇逕跡適選遜遞邐邏遺遙鄧鄺鄔郵鄒鄴鄰鬱郟鄶鄭鄆酈鄖鄲酇醞醱醬釅釃釀醞採釋裡缽鑑鑾鏨針釒釓釔針釘釗釙釕釷釺釧釤鈒釩釣鍆釹鍚釵鈃鈣鈈鈦鉅鈍鈔鍾鈉鋇鋼鈑鈐鑰欽鈞鎢鉤鈧鈁鈥鈄鈕鈀鈺錢鉦鉗鈷缽鈳鉕鈽鈸鉞鑽鉬鉭鉀鈿鈾鐵鉑鈴鑠鉛鉚鉋鈰鉉鉈鉍鈮鈹鐸鉶銬銠鉺鋩錏銪鋮鋏鋣鐃銍鐺銅鋁銱銦鎧鍘銖銑鋌銩銛鏵銓鎩鉿銚鉻銘錚銫鉸銥鏟銃鐋銨銀銣鑄鐒鋪鋙錸鋱鏈鏗銷鎖鋰鋥鋤鍋鋯鋨鏽銼鋝鋒鋅鋶鐦鐧銳銻鋃鋟鋦錒錆鍺鍩錯錨錛錡鍀錁錕錩錫錮鑼錘錐錦鑕鍁錈鍃錇錟錠鍵鋸錳錙鍥鍈鍇鏘鍶鍔鍤鍬鍾鍛鎪鍠鍰鎄鍍鎂鏤鎡鐨鎇鏌鎮鎛鎘鑷钂鐫鎳鎿鎦鎬鎊鎰鎵鑌鎔鏢鏜鏝鏍鏰鏞鏡鏑鏃鏇鏐鐔钁鐐鏷鑥鐓鑭鐠鑹鏹鐙鑊鐳鐶鐲鐮鐿鑔鑣鑞鑱鑲長門閂閃閆閈閉問闖閏闈閒閎間閔閌悶閘鬧閨聞闥閩閭闓閥閣閡閫鬮閱閬闍閾閹閶鬩閿閽閻閼闡闌闃闠闊闋闔闐闒闕闞闤隊陽陰陣階際陸隴陳陘陝隯隉隕險隨隱隸雋難僱雛讎靂霧霽黴霢靄靚靝靜靨韃鞽韉韝韋韌韍韓韙韞韜韻頁頂頃頇項順須頊頑顧頓頎頒頌頏預顱領頗頸頡頰頲頜潁熲頦頤頻頮頹頷頴穎顆題顒顎顓顏額顳顢顛顙顥纇顫顬顰顴風颺颭颮颯颶颸颼颻飀飄飆飈飛饗饜飠飣飢飥餳飩餼飪飫飭飯飲餞飾飽飼飿飴餌饒餉餄餎餃餏餅餑餖餓餘餒餕餜餛餡館餷饋餶餿饞饁饃餺餾饈饉饅饊饌饢馬馭馱馴馳驅馹駁驢駔駛駟駙駒騶駐駝駑駕驛駘驍罵駰驕驊駱駭駢驫驪騁驗騂駸駿騏騎騍騅騌驌驂騙騭騤騷騖驁騮騫騸驃騾驄驏驟驥驦驤髏髖髕鬢鬹魘魎鯰魚魛魢魷魨魯魴䰾魺鮁鮃鯰鱸鮋鮓鮒鮊鮑鱟鮍鮐鮭鮚鮳鮪鮞鮦鰂鮜鱠鱭鮫鮮鮺鯗鱘鯁鱺鰱鰹鯉鰣鰷鯀鯊鯇鮶鯽鯒鯖鯪鯕鯫鯡鯤鯧鯝鯢鯰鯛鯨鰺鯴鯔鱝鰈鰏鱨鯷鰮鰃鰓鱷鰍鰒鰉鰁鱂鯿鰠鰲鰭鰨鰥鰩鰟鰜鰳鰾鱈鱉鰻鰵鱅䲁鰼鱖鱔鱗鱒鱯鱤鱧鱣䲘鳥鳩雞鳶鳴鳲鷗鴉鶬鴇鴆鴣鶇鸕鴨鴞鴦鴒鴟鴝鴛鷽鴕鷥鷙鴯鴰鵂鴴鵃鴿鸞鴻鵐鵓鸝鵑鵠鵝鵒鷳鵜鵡鵲鶓鵪鵾鵯鵬鵮鶉鶊鵷鷫鶘鶡鶚鶻鶖鷀鶥鶩鷊鷂鶲鶹鶺鷁鶼鶴鷖鸚鷓鷚鷯鷦鷲鷸鷺䴉鸇鷹鸌鸏鸛鸘鹺麥麵麩麴麵麼黃黌黶黷黲黽黿鼂鼉鼴齊齏顎齒齔齕齗齟齡齙齠齜齦齬齪齲齷龍龔龕龜䃮䥑鿓鎶';
   // 词级特例（简繁用词不同，非单纯字形）：先于字映射处理
@@ -1394,34 +1660,45 @@
   //   签：标签→標籤 由单字给对，签名→簽名 必须整词
   //   其余是台港用词差异（软/硬件、鼠标、内存）
   const S2T_WORDS = [['复制', '複製'], ['重复', '重複'], ['复选', '複選'], ['回复', '回覆'], ['复杂', '複雜'], ['干净', '乾淨'], ['签名', '簽名'], ['软件', '軟體'], ['硬件', '硬體'], ['鼠标', '滑鼠'], ['内存', '記憶體'], ['视频', '視頻']];
+    _s2tData = { FROM: S2T_FROM, TO: S2T_TO, WORDS: S2T_WORDS };
+    return _s2tData;
+  }
   function s2t(s) {
     if (!s) return s;
+    const d = getS2TData();
     let out = String(s);
-    for (let i = 0; i < S2T_WORDS.length; i++) out = out.split(S2T_WORDS[i][0]).join(S2T_WORDS[i][1]);
+    for (let i = 0; i < d.WORDS.length; i++) out = out.split(d.WORDS[i][0]).join(d.WORDS[i][1]);
     let r = '';
     for (let i = 0; i < out.length; i++) {
-      const p = S2T_FROM.indexOf(out[i]);
-      r += p >= 0 ? S2T_TO[p] : out[i];
+      const p = d.FROM.indexOf(out[i]);
+      r += p >= 0 ? d.TO[p] : out[i];
     }
     return r;
   }
   // 繁→简反向映射：字形表反向建索引（每个繁体字对应唯一简体，反向是确定的）。
   //   用途：语言切换时「原地换字」把已在繁中的面板改回简体，避免整块重建造成卡顿。
-  const T2S_MAP = (function () {
+  // P0 懒加载：原顶层 IIFE 每页加载都跑 2741 次循环建表；现首次 t2s() 时建一次并缓存。
+  //   词级反向（旧 T2S_WORDS 的职责）直接由 S2T_WORDS 现场倒置，12 条，开销可忽略。
+  let _t2sMap = null;
+  function getT2SMap() {
+    if (_t2sMap) return _t2sMap;
+    const d = getS2TData();
     const m = {};
-    for (let i = 0; i < S2T_FROM.length; i++) {
-      const tw = S2T_TO[i];
-      if (tw !== S2T_FROM[i] && !m[tw]) m[tw] = S2T_FROM[i];
+    for (let i = 0; i < d.FROM.length; i++) {
+      const tw = d.TO[i];
+      if (tw !== d.FROM[i] && !m[tw]) m[tw] = d.FROM[i];
     }
+    _t2sMap = m;
     return m;
-  })();
-  const T2S_WORDS = S2T_WORDS.map(function (w) { return [w[1], w[0]]; });
+  }
   function t2s(s) {
     if (!s) return s;
+    const d = getS2TData();
+    const map = getT2SMap();
     let out = String(s);
-    for (let i = 0; i < T2S_WORDS.length; i++) out = out.split(T2S_WORDS[i][0]).join(T2S_WORDS[i][1]);
+    for (let i = 0; i < d.WORDS.length; i++) out = out.split(d.WORDS[i][1]).join(d.WORDS[i][0]);
     let r = '';
-    for (let i = 0; i < out.length; i++) r += (T2S_MAP[out[i]] || out[i]);
+    for (let i = 0; i < out.length; i++) r += (map[out[i]] || out[i]);
     return r;
   }
   // 动态写入中文时的转繁通道：tTree() 只在面板构架完成时扫一遍，
@@ -1437,16 +1714,25 @@
       return v === 'zh-TW' ? v : 'zh-CN';
     } catch (e) { return 'zh-CN'; }
   }
-  // 控制面板明暗主题（非法值一律回退 light）
+  // 控制面板明暗主题：light（默认，手动）/ dark（手动）/ auto（跟随系统，手动切一次后以手动为准）
+  //   默认仍为手动 light，不改旧行为；auto 时按 prefers-color-scheme 实时解析（非法值一律回退 light）
   function uiTheme() {
-    try { return getScriptCfg().uiTheme === 'dark' ? 'dark' : 'light'; } catch (e) { return 'light'; }
+    try {
+      const v = getScriptCfg().uiTheme;
+      if (v === 'auto') { try { return matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; } catch (e) { return 'light'; } }
+      return v === 'dark' ? 'dark' : 'light';
+    } catch (e) { return 'light'; }
+  }
+  // 面板主题的原始档位（light / dark / auto），供三态循环按钮与跟随监听判断
+  function uiThemeMode() {
+    try { const v = getScriptCfg().uiTheme; return (v === 'dark' || v === 'auto') ? v : 'light'; } catch (e) { return 'light'; }
   }
   // 取文案：优先当前语言 → 简中；zh-TW 缺失键时由简中自动 s2t 转繁；{var} 插值
   //   设计要点：字典条目通常只写 zh-CN（避免「改一句文案要改三处」的必然漏改）。
   //   - zh-TW：条目没显式 'zh-TW' 键 → 把 zh-CN 通过 s2t 转繁（运行时字形映射）
   //   这样新增 UI 文案只写 zh-CN 一份，繁体自动跟随。
   function t(key, vars) {
-    const e = I18N[key];
+    const e = getI18N()[key];
     if (!e) { dbg('[NetClean] i18n 未收录的 key：' + key); return key; }
     const cur = uiLang();
     let s = e[cur] != null ? e[cur] : e['zh-CN'];
@@ -1463,7 +1749,7 @@
   //   （致命 bug：fallback `||` 永远走不到，因为 key 字符串 truthy）。
   //   所以统一用 tp(key, fallback)：收录则取翻译值（为空也兜底），未收录直接返回 fallback。
   function tp(key, fb) {
-    const e = I18N[key];
+    const e = getI18N()[key];
     if (!e) return fb;
     const s = t(key);
     return (s == null || s === '') ? fb : s;
@@ -1499,19 +1785,10 @@
   /* ================================================================
    *  0.1a WebDAV 云端同步（坚果云 / Nextcloud / OwnCloud 等）
    *  - 使用 GM_xmlhttpRequest 绕过 CORS，支持 http basic auth
-   *  - 配置可选 XOR 加密后上传，密钥即用户填写的 WebDAV 密码
+   *  - 配置可选 AES-GCM 真加密后上传（PBKDF2 派生，WebCrypto 原生，不引库），密钥即用户填写的 WebDAV 密码；
+   *    老 XOR（enc:）只读兼容，解出后下次上传静默升级为 enc2:
    *  ================================================================ */
-  function xorCrypt(text, key) {
-    if (!key) return text;
-    // 先把文本与密钥都转成 UTF-8 字节串（每个 charCode 落在 0-255），XOR 结果才能安全 btoa（否则中文密码会抛 InvalidCharacterError）
-    const src = unescape(encodeURIComponent(String(text)));
-    const k = unescape(encodeURIComponent(String(key)));
-    let out = '';
-    for (let i = 0; i < src.length; i++) {
-      out += String.fromCharCode(src.charCodeAt(i) ^ k.charCodeAt(i % k.length));
-    }
-    return 'enc:' + btoa(out);
-  }
+  // 老 XOR 只留解密（xorDecrypt）：旧 enc: 备份能解出；写侧已删，不再产生新 XOR 密文。
   function xorDecrypt(cipher, key) {
     if (!cipher || !key) return cipher;
     if (!String(cipher).startsWith('enc:')) return cipher;
@@ -1523,6 +1800,43 @@
       out += String.fromCharCode(text.charCodeAt(i) ^ k.charCodeAt(i % k.length));
     }
     try { return decodeURIComponent(escape(out)); } catch(e) { return out; }
+  }
+  // 真加密：AES-GCM + PBKDF2（浏览器原生 WebCrypto，不引库）。
+  //   格式 enc2:<base64(salt16 || iv12 || 密文+tag)>；密钥 = PBKDF2(同步密码, salt, 10 万次, SHA-256) → AES-256-GCM。
+  //   老 enc:（XOR）只读不写：能解出，下次上传静默升级为 enc2:；新加密不可用时拒绝上传，绝不明文/回落 XOR。
+  function ncB64FromBytes(bytes) { let s = ''; for (let i = 0; i < bytes.length; i++) s += String.fromCharCode(bytes[i]); return btoa(s); }
+  function ncB64ToBytes(str) { const s = atob(str); const out = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) out[i] = s.charCodeAt(i); return out; }
+  function ncCryptoSubtle() { try { const c = (typeof crypto !== 'undefined') ? crypto : null; return (c && c.subtle) || null; } catch (e) { return null; } }
+  async function ncEncryptConfig(text, key) {
+    const subtle = ncCryptoSubtle();
+    if (!subtle) throw new Error('当前页面不支持 WebCrypto（需 HTTPS 安全上下文），已取消上传以免明文同步');
+    const enc = new TextEncoder();
+    const salt = new Uint8Array(16), iv = new Uint8Array(12);
+    crypto.getRandomValues(salt); crypto.getRandomValues(iv);
+    const baseKey = await subtle.importKey('raw', enc.encode(String(key)), 'PBKDF2', false, ['deriveKey']);
+    const aesKey = await subtle.deriveKey({ name: 'PBKDF2', salt: salt, iterations: 100000, hash: 'SHA-256' }, baseKey, { name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']);
+    const ct = await subtle.encrypt({ name: 'AES-GCM', iv: iv }, aesKey, enc.encode(String(text)));
+    const packed = new Uint8Array(16 + 12 + ct.byteLength);
+    packed.set(salt, 0); packed.set(iv, 16); packed.set(new Uint8Array(ct), 28);
+    return 'enc2:' + ncB64FromBytes(packed);
+  }
+  async function ncDecryptConfig(cipher, key) {
+    const s = String(cipher || '');
+    if (s.slice(0, 5) === 'enc2:') {
+      const subtle = ncCryptoSubtle();
+      if (!subtle) throw new Error('当前页面不支持 WebCrypto（需 HTTPS 安全上下文），无法解密');
+      const packed = ncB64ToBytes(s.slice(5));
+      if (packed.length < 29) throw new Error('加密数据损坏（长度不足）');
+      const salt = packed.slice(0, 16), iv = packed.slice(16, 28), ct = packed.slice(28);
+      const enc = new TextEncoder();
+      const baseKey = await subtle.importKey('raw', enc.encode(String(key)), 'PBKDF2', false, ['deriveKey']);
+      const aesKey = await subtle.deriveKey({ name: 'PBKDF2', salt: salt, iterations: 100000, hash: 'SHA-256' }, baseKey, { name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']);
+      let pt;
+      try { pt = await subtle.decrypt({ name: 'AES-GCM', iv: iv }, aesKey, ct); }
+      catch (e) { throw new Error('解密失败：密码不对或数据被改动'); }
+      return new TextDecoder().decode(pt);
+    }
+    return xorDecrypt(s, key); // 老 enc:（XOR）只读兼容
   }
   function webdavAuthHeader(user, pass) {
     try { return 'Basic ' + btoa(unescape(encodeURIComponent(user + ':' + pass))); } catch(e) { return 'Basic ' + btoa(user + ':' + pass); }
@@ -1550,10 +1864,34 @@
     if (t.length > 160) t = t.slice(0, 160) + '…';
     return t;
   }
+  // 3C：WebDAV 乐观并发（RFC 7232 ETag + If-Match；机制参考 @fiduswriter/dav 与
+  //   Super-Productivity webdav-api.ts 的做法：读时记 ETag，写时 If-Match 回传，服务器以 412
+  //   拒绝已被别人改过的版本——只借鉴标准机制，未复制其代码）。
+  //   只认强 ETag（"..."）；弱标签 W/"..." 与带 -gzip/-br/-deflate 后缀的标签不可驱动条件写
+  //   （服务器按裸标签比对，带后缀回传必 412），一律退化为无条件 PUT（旧行为）。
+  //   ETag 按「路径」记：不同文件各记各的，绝不把 A 文件的标签发到 B 文件的 PUT 上。
+  let _ncWebdavEtag = { path: '', tag: '' };
+  function ncWebdavStrongEtag(h) {
+    if (!h) return '';
+    var v = String(h).trim();
+    if (v.indexOf('W/') === 0) return '';
+    if (!/^"[^"]+"$/.test(v)) return '';
+    if (/-(gzip|br|deflate)"$/.test(v)) return '';
+    return v;
+  }
+  function ncRespHeader(r, name) {
+    try {
+      var hs = (r && r.responseHeaders) || '';
+      if (!hs) return '';
+      var m = hs.match(new RegExp('^' + name + ':\\s*(.+)$', 'im'));
+      return m ? m[1].trim() : '';
+    } catch (e) { return ''; }
+  }
   function webdavRequest(opts) {
     return new Promise((resolve, reject) => {
       const cs = getConfig().cloudSync || {};
       if (!cs.server || !cs.username) { reject(new Error('请先填写 WebDAV 服务器与用户名')); return; }
+      try { ncNetLog(webdavBaseUrl(cs.server, opts.path || cs.path), 'cloud'); } catch (e) {}
       GM_xmlhttpRequest({
         method: opts.method || 'GET',
         url: webdavBaseUrl(cs.server, opts.path || cs.path),
@@ -1673,7 +2011,7 @@
       const exportCfg = JSON.parse(JSON.stringify(cfg));
       if (exportCfg.cloudSync) exportCfg.cloudSync.password = '';
       let body = JSON.stringify(exportCfg, null, 2);
-      if (cs.type === 'webdav' && cs.protect && cs.password) body = xorCrypt(body, cs.password);
+      if (cs.type === 'webdav' && cs.protect && cs.password) body = await ncEncryptConfig(body, cs.password);
       const mainName = (cs.path || '/netclean/netclean-config-v6.json').split('/').pop() || 'netclean-config-v6.json';
       const r = await p.create(cfg, body, mainName);
       if (r.ok) {
@@ -1715,6 +2053,11 @@
         if (r.status === 401) return _cloudSyncDownFail(force, 'HTTP 401：账号或密码错误（坚果云需用「应用密码」而非登录密码）');
         if (r.status < 200 || r.status >= 300) return _cloudSyncDownFail(force, '下载失败 HTTP ' + r.status);
         content = ncReadResp(r);
+        // 3C：记下本次下载的 ETag（连同路径），供下次上传作 If-Match 条件；服务器不给 ETag 时留空，上传退化为无条件 PUT。
+        try {
+          const _downTag = ncWebdavStrongEtag(ncRespHeader(r, 'ETag'));
+          if (_downTag) _ncWebdavEtag = { path: (cs.path || '/netclean/netclean-config-v6.json'), tag: _downTag };
+        } catch (e) {}
       } else {
         const listRes = await p.list(cfg);
         if (!listRes.ok) return _cloudSyncDownFail(force, listRes.msg);
@@ -1724,9 +2067,10 @@
         if (!r.ok) return _cloudSyncDownFail(force, r.msg);
         content = r.content;
       }
-      if (content.slice(0, 4) === 'enc:') {
+      if (content.slice(0, 5) === 'enc2:' || content.slice(0, 4) === 'enc:') {
         if (!cs.password) return _cloudSyncDownFail(force, '云端配置是加密格式，但本机未填写同步密码。请先在上方「密码 / 应用密码」填入与上传时相同的密码，再点「从云端下载」');
-        content = xorDecrypt(content, cs.password);
+        try { content = await ncDecryptConfig(content, cs.password); }
+        catch (de) { return _cloudSyncDownFail(force, '解密失败：' + ((de && de.message) || de)); }
       }
       let cloudCfg;
       try { cloudCfg = JSON.parse(content); }
@@ -1807,6 +2151,7 @@
     return new Promise((resolve, reject) => {
       const cs = getConfig().cloudSync || {};
       if (!cs.username) { reject(new Error('请先填写用户名')); return; }
+      try { ncNetLog(webdavResolveUrl(url, cs.server), 'cloud'); } catch (e) {}
       GM_xmlhttpRequest({
         method: opts.method || 'GET',
         url: webdavResolveUrl(url, cs.server),
@@ -1876,21 +2221,32 @@
     wrap.id = 'zk-bk-mgr';
     // 关键：定位/遮罩/居中样式直接内联，不依赖注入的 <style>，
     // 防止页面 CSP / 脚本清除 style 后 modal 变成普通 div 掉进文档流不可见。
-    wrap.style.cssText = 'position:fixed;top:0;left:0;right:0;bottom:0;z-index:2147483647;background:rgba(15,23,42,.55);display:flex;align-items:center;justify-content:center;';
+    wrap.style.cssText = 'position:fixed;top:0;left:0;right:0;bottom:0;z-index:2147483647;background:rgba(15,23,42,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;';
     const provName = (provider.label || '云备份').split('（')[0];
     const box = document.createElement('div');
     box.className = 'zk-bk-mgr-box';
     box.setAttribute('role', 'dialog');
+    box.setAttribute('aria-modal', 'true');
     box.setAttribute('aria-label', '管理云备份');
-    box.style.cssText = 'background:#fff;border-radius:14px;width:680px;max-width:94vw;max-height:86vh;display:flex;flex-direction:column;box-shadow:0 20px 60px rgba(0,0,0,.3);overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;color:#1f2937;';
+    // 3B · 液态玻璃：面层走 --nc-pop 同值（rgba .66）+ blur 28；body 级拿不到令牌用字面量，夜间由 NC_UI_DARK_CSS 覆盖。
+    box.style.cssText = 'background:rgba(255,255,255,.66);backdrop-filter:blur(28px) saturate(1.7);-webkit-backdrop-filter:blur(28px) saturate(1.7);border:1px solid rgba(255,255,255,.55);border-radius:16px;width:680px;max-width:94vw;max-height:86vh;display:flex;flex-direction:column;box-shadow:0 20px 60px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.55);overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;color:#1f2937;';
     box.innerHTML = '<div class="zk-bk-mgr-head"><h3>📋 管理 ' + escHtml(provName) + ' 备份</h3><button class="zk-bk-mgr-close" title="关闭">×</button></div>'
       + '<div class="zk-bk-mgr-body"><div class="zk-bk-mgr-status">正在加载云端文件列表…</div></div>'
       + '<div class="zk-bk-mgr-foot">备份文件命名规则为 netclean-backup-YYYYMMDD-HHMMSS.json；「导入」会覆盖当前本地配置。</div>';
     wrap.appendChild(box);
     document.body.appendChild(wrap);
     dbg('[openCloudBackupManager] mounted #zk-bk-mgr:', !!document.getElementById('zk-bk-mgr'), '| parent:', wrap.parentElement && wrap.parentElement.tagName);
-    wrap.querySelector('.zk-bk-mgr-close').onclick = () => wrap.remove();
-    wrap.addEventListener('click', (e) => { if (e.target === wrap) wrap.remove(); });
+    // 3B · 先同步 html.nc-ui-dark（云备份也可能在从未打开过面板时弹出），再挂 Esc。
+    //   Esc：确认框弹在上面时先让它处理（zk-dlg 存在时放行），避免两层一起关。
+    try { ncSyncUiDarkClass(); } catch (e) {}
+    const closeMgr = () => { document.removeEventListener('keydown', onBkEsc, true); wrap.remove(); };
+    // 3B · Esc 关闭（确认框弹在上面时先让它处理：zk-dlg 存在时放行）。
+    //   关掉后立即截断事件 —— 否则同一按键还会走到 bootCore 全局 Esc（6b），
+    //   6b 发现云备份已关、没弹窗了，就会把底下的设置面板也关掉。
+    const onBkEsc = (e) => { if (e && e.key === 'Escape' && !document.getElementById('zk-dlg')) { e.stopImmediatePropagation(); closeMgr(); } };
+    document.addEventListener('keydown', onBkEsc, true);
+    wrap.querySelector('.zk-bk-mgr-close').onclick = closeMgr;
+    wrap.addEventListener('click', (e) => { if (e.target === wrap) closeMgr(); });
     const body = wrap.querySelector('.zk-bk-mgr-body');
     function setStatus(msg, type) {
       body.innerHTML = '<div class="zk-bk-mgr-status" style="color:' + (type === 'err' ? '#ef4444' : '#64748b') + '">' + escHtml(msg) + '</div>';
@@ -1932,7 +2288,7 @@
             +   '<button class="zk-bk-mgr-btn danger zk-bk-del">删除</button>'
             + '</div></div>';
         }).join('')
-        + '<div class="zk-bk-mgr-foot-row" style="display:flex;gap:8px;justify-content:center;padding:10px;border:1px dashed #cbd5e1;border-radius:10px;background:transparent">'
+        + '<div class="zk-bk-mgr-foot-row" style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:10px;border:1px dashed rgba(148,163,184,.45);border-radius:10px;background:transparent">'
         +   '<button class="zk-bk-mgr-btn zk-bk-mgr-refresh">🔄 刷新列表</button>'
         +   '<button class="zk-bk-mgr-btn zk-bk-create">➕ 立即备份当前配置</button>'
         + '</div></div>';
@@ -2014,24 +2370,27 @@
   const BK_MGR_CSS = ''
     + '.zk-bk-mgr{position:fixed;inset:0;background:rgba(15,23,42,.55);z-index:2147483647;display:flex;align-items:center;justify-content:center;animation:zkBkFade .2s ease}'
     + '@keyframes zkBkFade{from{opacity:0}to{opacity:1}}'
-    + '.zk-bk-mgr-box{background:#fff;border-radius:14px;width:680px;max-width:94vw;max-height:86vh;display:flex;flex-direction:column;box-shadow:0 20px 60px rgba(0,0,0,.3);overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;color:#1f2937}'
-    + '.zk-bk-mgr-head{padding:16px 20px;border-bottom:1px solid #e2e8f0;display:flex;align-items:center;gap:10px}'
+    // 3B · 玻璃化：盒子底色/blur 走内联（--nc-pop 同值），这里只留结构；内层全部走半透明，不再用实心白底。
+    + '.zk-bk-mgr-box{border-radius:16px;width:680px;max-width:94vw;max-height:86vh;display:flex;flex-direction:column;overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;color:#1f2937}'
+    + '.zk-bk-mgr-head{padding:16px 20px;border-bottom:1px solid rgba(15,23,42,.08);display:flex;align-items:center;gap:10px}'
     + '.zk-bk-mgr-head h3{margin:0;font-size:16px;flex:1}'
-    + '.zk-bk-mgr-close{width:30px;height:30px;border:none;background:#f1f5f9;border-radius:50%;cursor:pointer;font-size:18px;color:#64748b;line-height:30px}'
-    + '.zk-bk-mgr-close:hover{background:#e2e8f0}'
+    + '.zk-bk-mgr-close{width:30px;height:30px;border:1px solid rgba(255,255,255,.62);background:rgba(255,255,255,.34);border-radius:50%;cursor:pointer;font-size:18px;color:#64748b;line-height:30px}'
+    + '.zk-bk-mgr-close:hover{background:rgba(255,255,255,.55)}'
     + '.zk-bk-mgr-body{flex:1;overflow-y:auto;padding:12px 20px}'
     + '.zk-bk-mgr-list{display:flex;flex-direction:column;gap:8px}'
-    + '.zk-bk-mgr-item{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid #e2e8f0;border-radius:10px;background:#f8fafc;font-size:13px}'
-    + '.zk-bk-mgr-item:hover{border-color:#1677ff;background:#fff}'
+    + '.zk-bk-mgr-item{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid rgba(255,255,255,.5);border-radius:10px;background:rgba(255,255,255,.22);font-size:13px;flex-wrap:wrap}'
+    + '.zk-bk-mgr-item:hover{border-color:#1677ff;background:rgba(255,255,255,.55)}'
     + '.zk-bk-mgr-name{flex:1;min-width:0;font-weight:600;color:#0f172a;word-break:break-all}'
     + '.zk-bk-mgr-meta{font-size:11px;color:#94a3b8;margin-top:2px;font-weight:400}'
     + '.zk-bk-mgr-tag{display:inline-block;font-size:10px;padding:1px 6px;border-radius:8px;background:rgba(22,119,255,.12);color:#1677ff;margin-left:6px;vertical-align:middle;font-weight:500}'
-    + '.zk-bk-mgr-ops{display:flex;gap:6px;flex-shrink:0}'
-    + '.zk-bk-mgr-btn{border:1px solid #cbd5e1;background:#fff;color:#475569;padding:5px 10px;border-radius:7px;cursor:pointer;font-size:12px}'
+    + '.zk-bk-mgr-ops{display:flex;gap:6px;flex-shrink:0;flex-wrap:wrap}'
+    + '.zk-bk-mgr-btn{border:1px solid rgba(255,255,255,.62);background:rgba(255,255,255,.34);color:#475569;padding:5px 10px;border-radius:7px;cursor:pointer;font-size:12px}'
     + '.zk-bk-mgr-btn:hover{border-color:#1677ff;color:#1677ff}'
     + '.zk-bk-mgr-btn.danger:hover{background:#ef4444;border-color:#ef4444;color:#fff}'
     + '.zk-bk-mgr-status{padding:20px;text-align:center;color:#64748b;font-size:13px}'
-    + '.zk-bk-mgr-foot{padding:10px 20px;border-top:1px solid #e2e8f0;background:#f8fafc;font-size:11px;color:#94a3b8;line-height:1.6}';
+    + '.zk-bk-mgr-foot{padding:10px 20px;border-top:1px solid rgba(15,23,42,.08);background:rgba(255,255,255,.14);font-size:11px;color:#94a3b8;line-height:1.6}'
+    // 3B · 窄屏：条目与操作按钮可换行，不再被 680px 固定宽度顶出视口。
+    + '@media (max-width:560px){.zk-bk-mgr-head{padding:14px 16px}.zk-bk-mgr-body{padding:10px 14px}.zk-bk-mgr-foot{padding:10px 14px}.zk-bk-mgr-item{padding:10px}.zk-bk-mgr-ops{width:100%}}';
 
   // ================================================================
   //  云备份 Provider 架构（v1.0.0）
@@ -2040,6 +2399,31 @@
   //  因此 WebDAV/Gist 可完全自助；Dropbox/OneDrive/GoogleDrive/Yandex 需
   //  用户自行获取 Access Token 后粘贴使用。
   // ================================================================
+  // 云盘 provider 共用请求/下载（瘦身：5 份 _request 与 6 份 blob 下载原样重复，
+  //   仅 Authorization 头不同；语义与旧实现逐字一致：onerror 无状态与有状态分流、超时 20s）。
+  function ncCloudRequest(token, opts, auth) {
+    return new Promise((resolve, reject) => {
+      const headers = Object.assign({}, auth || {}, opts.headers || {});
+      if (opts.json) headers['Content-Type'] = 'application/json';
+      try { ncNetLog(opts.url, 'cloud'); } catch (e) {}
+      GM_xmlhttpRequest({
+        method: opts.method || 'GET', url: opts.url, headers: headers,
+        data: opts.data, responseType: opts.responseType || 'text', timeout: opts.timeout || 20000,
+        onload: r => resolve(r),
+        onerror: r => reject(Object.assign(new Error('网络请求失败'
+          + (r && r.status ? ' HTTP ' + r.status : '（服务器无响应：常见于油猴跨域授权被拒——若为自定义域名请在油猴弹窗/设置中允许；或网络不通、地址有误）')),
+          { resp: r })),
+        ontimeout: () => reject(new Error('请求超时'))
+      });
+    });
+  }
+  function ncCloudDownloadBlob(content, filename, type) {
+    const blob = new Blob([content], { type: type || 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a'); a.href = url; a.download = filename || 'netclean-backup.json';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1500);
+  }
   const CLOUD_PROVIDERS = {
     webdav: {
       label: 'WebDAV（坚果云 / Nextcloud / OwnCloud）',
@@ -2048,7 +2432,7 @@
         { key: 'username', label: '用户名', type: 'text', placeholder: '坚果云邮箱 / 用户名', help: '' },
         { key: 'password', label: '密码 / 应用密码', type: 'password', placeholder: '坚果云「应用密码」', help: '不是网页登录密码，需在坚果云安全设置里生成' },
         { key: 'path', label: '远程路径', type: 'text', placeholder: '/netclean/netclean-config-v6.json', help: '主配置文件路径；备份文件会放在其所在目录' },
-        { key: 'protect', label: '密码保护（XOR 加密）', type: 'switch', help: '用上方密码对上传内容做简单 XOR 加密' }
+        { key: 'protect', label: '密码保护（AES-GCM 真加密）', type: 'switch', help: '用上方密码对上传内容做 AES-GCM 加密（PBKDF2 派生密钥，浏览器原生 WebCrypto，不引库）' }
       ],
       async test(cfg) {
         const cs = cfg.cloudSync || {};
@@ -2082,8 +2466,21 @@
           const dir = webdavDirOfPath(cs.path);
           const fullPath = (dir === '/' ? '/' : dir) + filename;
           await webdavEnsureDirs(fullPath);
-          const r = await webdavRequest({ method: 'PUT', path: fullPath, data: body, contentType: 'text/plain; charset=utf-8' });
-          if (r.status >= 200 && r.status < 300) return { ok: true, msg: '已备份到云端：' + filename, id: fullPath };
+          // 3C：同路径下载时记过 ETag → 本次 PUT 带 If-Match；服务器回 412 说明云端已被另一台
+          //   设备改过，拒绝静默覆盖，提示用户先下载合并。无 ETag（首次上传 / 服务器不给）时
+          //   不带条件头，走旧的无条件 PUT；Gist 等其他 provider 不走 WebDAV，不受影响。
+          const hdrs = {};
+          if (_ncWebdavEtag.path === fullPath && _ncWebdavEtag.tag) hdrs['If-Match'] = _ncWebdavEtag.tag;
+          const r = await webdavRequest({ method: 'PUT', path: fullPath, data: body, contentType: 'text/plain; charset=utf-8', headers: hdrs });
+          if (r.status === 412) {
+            _ncWebdavEtag = { path: '', tag: '' };
+            return { ok: false, msg: '云端配置已被另一台设备改过（412），请先点「从云端下载」合并后再上传，避免覆盖对方的改动' };
+          }
+          if (r.status >= 200 && r.status < 300) {
+            const _et = ncWebdavStrongEtag(ncRespHeader(r, 'ETag'));
+            if (_et) _ncWebdavEtag = { path: fullPath, tag: _et };
+            return { ok: true, msg: '已备份到云端：' + filename, id: fullPath };
+          }
           return { ok: false, msg: '备份失败 HTTP ' + r.status };
         } catch(e) { return { ok: false, msg: e.message }; }
       },
@@ -2106,11 +2503,7 @@
         try {
           const r = await webdavRequestUrl(item.raw.href, { method: 'GET', responseType: 'arraybuffer' });
           if (r.status < 200 || r.status >= 300) return { ok: false, msg: '下载失败 HTTP ' + r.status };
-          const blob = new Blob([r.response], { type: 'application/octet-stream' });
-          const url = URL.createObjectURL(blob);
-          const a = document.createElement('a'); a.href = url; a.download = filename || 'netclean-backup.json';
-          document.body.appendChild(a); a.click(); a.remove();
-          setTimeout(() => URL.revokeObjectURL(url), 1500);
+          ncCloudDownloadBlob(r.response, filename, 'application/octet-stream');
           return { ok: true, msg: '已下载到磁盘' };
         } catch(e) { return { ok: false, msg: e.message }; }
       }
@@ -2121,25 +2514,7 @@
         { key: 'gistToken', label: 'GitHub 访问令牌', type: 'password', placeholder: 'ghp_xxxxxxxxxxxxxxxxxxxx', help: '在 GitHub Settings → Developer settings → Personal access tokens 生成，只需 gists 权限' },
         { key: 'gistDescription', label: 'Gist 描述', type: 'text', placeholder: 'NetClean config backup', help: '新建 Gist 时使用的描述，方便在 GitHub 上识别' }
       ],
-      async _request(token, opts) {
-        return new Promise((resolve, reject) => {
-          GM_xmlhttpRequest({
-            method: opts.method || 'GET',
-            url: opts.url,
-            headers: Object.assign({ 'Authorization': 'token ' + token, 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json' }, opts.headers || {}),
-            data: opts.data,
-            responseType: opts.responseType || 'text',
-            timeout: opts.timeout || 15000,
-            onload: r => resolve(r),
-            /* 【v1.0.5】onerror 无 HTTP 状态 = 请求没到服务器（TM 跨域拦截 / 断网 / 域名错），
-           与「服务器回了错误码」（有 status）区分开，提示不同的排查方向 */
-        onerror: r => reject(Object.assign(new Error('网络请求失败'
-          + (r && r.status ? ' HTTP ' + r.status : '（服务器无响应：常见于油猴跨域授权被拒——若为自定义域名请在油猴弹窗/设置中允许；或网络不通、地址有误）')),
-          { resp: r })),
-            ontimeout: () => reject(new Error('请求超时'))
-          });
-        });
-      },
+            async _request(token, opts) { return ncCloudRequest(token, opts, { 'Authorization': 'token ' + token, 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json' }); },
       async test(cfg) {
         const cs = cfg.cloudSync || {};
         if (!cs.gistToken) return { ok: false, msg: '请填写 GitHub 访问令牌' };
@@ -2203,11 +2578,7 @@
       async downloadItem(cfg, item, filename) {
         const r = await this.importItem(cfg, item);
         if (!r.ok) return r;
-        const blob = new Blob([r.content], { type: 'application/json' });
-        const url = URL.createObjectURL(blob);
-        const a = document.createElement('a'); a.href = url; a.download = filename || 'netclean-backup.json';
-        document.body.appendChild(a); a.click(); a.remove();
-        setTimeout(() => URL.revokeObjectURL(url), 1500);
+        ncCloudDownloadBlob(r.content, filename, 'application/json');
         return { ok: true, msg: '已下载到磁盘' };
       }
     },
@@ -2217,27 +2588,7 @@
         { key: 'oauthToken', label: 'Dropbox 访问令牌', type: 'password', placeholder: 'sl.xxxxxxxxxxxxxxxxxxxxxxxx', help: '在 https://www.dropbox.com/developers/apps 创建 App 并生成访问令牌，或从授权回调网址中复制 access_token=' },
         { key: 'oauthFolder', label: '远程文件夹', type: 'text', placeholder: '/netclean-backups', help: '备份文件存放路径，不存在会自动创建' }
       ],
-      async _request(token, opts) {
-        return new Promise((resolve, reject) => {
-          const headers = { 'Authorization': 'Bearer ' + token };
-          if (opts.json) { headers['Content-Type'] = 'application/json'; }
-          GM_xmlhttpRequest({
-            method: opts.method || 'GET',
-            url: opts.url,
-            headers: Object.assign(headers, opts.headers || {}),
-            data: opts.data,
-            responseType: opts.responseType || 'text',
-            timeout: opts.timeout || 20000,
-            onload: r => resolve(r),
-            /* 【v1.0.5】onerror 无 HTTP 状态 = 请求没到服务器（TM 跨域拦截 / 断网 / 域名错），
-           与「服务器回了错误码」（有 status）区分开，提示不同的排查方向 */
-        onerror: r => reject(Object.assign(new Error('网络请求失败'
-          + (r && r.status ? ' HTTP ' + r.status : '（服务器无响应：常见于油猴跨域授权被拒——若为自定义域名请在油猴弹窗/设置中允许；或网络不通、地址有误）')),
-          { resp: r })),
-            ontimeout: () => reject(new Error('请求超时'))
-          });
-        });
-      },
+            async _request(token, opts) { return ncCloudRequest(token, opts, { 'Authorization': 'Bearer ' + token }); },
       _folder(cfg) { return (cfg.cloudSync || {}).oauthFolder || '/netclean-backups'; },
       _path(cfg, filename) { return this._folder(cfg) + '/' + filename; },
       async test(cfg) {
@@ -2319,11 +2670,7 @@
             responseType: 'arraybuffer'
           });
           if (r.status < 200 || r.status >= 300) return { ok: false, msg: '下载失败 HTTP ' + r.status };
-          const blob = new Blob([r.response], { type: 'application/json' });
-          const url = URL.createObjectURL(blob);
-          const a = document.createElement('a'); a.href = url; a.download = filename || 'netclean-backup.json';
-          document.body.appendChild(a); a.click(); a.remove();
-          setTimeout(() => URL.revokeObjectURL(url), 1500);
+          ncCloudDownloadBlob(r.response, filename, 'application/json');
           return { ok: true, msg: '已下载到磁盘' };
         } catch(e) { return { ok: false, msg: e.message }; }
       }
@@ -2340,25 +2687,7 @@
         const path = folder + '/' + filename;
         return this._base + encodeURIComponent(path).replace(/%2F/g, '/');
       },
-      async _request(token, opts) {
-        return new Promise((resolve, reject) => {
-          GM_xmlhttpRequest({
-            method: opts.method || 'GET',
-            url: opts.url,
-            headers: Object.assign({ 'Authorization': 'Bearer ' + token }, opts.headers || {}),
-            data: opts.data,
-            responseType: opts.responseType || 'text',
-            timeout: opts.timeout || 20000,
-            onload: r => resolve(r),
-            /* 【v1.0.5】onerror 无 HTTP 状态 = 请求没到服务器（TM 跨域拦截 / 断网 / 域名错），
-           与「服务器回了错误码」（有 status）区分开，提示不同的排查方向 */
-        onerror: r => reject(Object.assign(new Error('网络请求失败'
-          + (r && r.status ? ' HTTP ' + r.status : '（服务器无响应：常见于油猴跨域授权被拒——若为自定义域名请在油猴弹窗/设置中允许；或网络不通、地址有误）')),
-          { resp: r })),
-            ontimeout: () => reject(new Error('请求超时'))
-          });
-        });
-      },
+            async _request(token, opts) { return ncCloudRequest(token, opts, { 'Authorization': 'Bearer ' + token }); },
       async test(cfg) {
         const cs = cfg.cloudSync || {};
         if (!cs.oauthToken) return { ok: false, msg: '请填写 OneDrive 访问令牌' };
@@ -2413,11 +2742,7 @@
         try {
           const r = await this._request(cs.oauthToken, { url: 'https://graph.microsoft.com/v1.0/me/drive/items/' + item.id + '/content', method: 'GET', responseType: 'arraybuffer' });
           if (r.status < 200 || r.status >= 300) return { ok: false, msg: '下载失败 HTTP ' + r.status };
-          const blob = new Blob([r.response], { type: 'application/json' });
-          const url = URL.createObjectURL(blob);
-          const a = document.createElement('a'); a.href = url; a.download = filename || 'netclean-backup.json';
-          document.body.appendChild(a); a.click(); a.remove();
-          setTimeout(() => URL.revokeObjectURL(url), 1500);
+          ncCloudDownloadBlob(r.response, filename, 'application/json');
           return { ok: true, msg: '已下载到磁盘' };
         } catch(e) { return { ok: false, msg: e.message }; }
       }
@@ -2428,25 +2753,7 @@
         { key: 'oauthToken', label: 'Google Drive 访问令牌', type: 'password', placeholder: 'ya29.xxxxxxxxxxxxxxxxxxxxxxxx', help: '通过 Google 授权获取，或从授权回调网址复制 access_token=' },
         { key: 'oauthFolder', label: '远程文件夹', type: 'text', placeholder: '/netclean-backups', help: '位于 Google Drive 根目录下的文件夹名称' }
       ],
-      async _request(token, opts) {
-        return new Promise((resolve, reject) => {
-          GM_xmlhttpRequest({
-            method: opts.method || 'GET',
-            url: opts.url,
-            headers: Object.assign({ 'Authorization': 'Bearer ' + token }, opts.headers || {}),
-            data: opts.data,
-            responseType: opts.responseType || 'text',
-            timeout: opts.timeout || 20000,
-            onload: r => resolve(r),
-            /* 【v1.0.5】onerror 无 HTTP 状态 = 请求没到服务器（TM 跨域拦截 / 断网 / 域名错），
-           与「服务器回了错误码」（有 status）区分开，提示不同的排查方向 */
-        onerror: r => reject(Object.assign(new Error('网络请求失败'
-          + (r && r.status ? ' HTTP ' + r.status : '（服务器无响应：常见于油猴跨域授权被拒——若为自定义域名请在油猴弹窗/设置中允许；或网络不通、地址有误）')),
-          { resp: r })),
-            ontimeout: () => reject(new Error('请求超时'))
-          });
-        });
-      },
+            async _request(token, opts) { return ncCloudRequest(token, opts, { 'Authorization': 'Bearer ' + token }); },
       async _ensureFolder(cfg) {
         const cs = cfg.cloudSync || {};
         const name = (cs.oauthFolder || '/netclean-backups').replace(/^\//, '');
@@ -2522,11 +2829,7 @@
         try {
           const r = await this._request(cs.oauthToken, { url: 'https://www.googleapis.com/drive/v3/files/' + item.id + '?alt=media', method: 'GET', responseType: 'arraybuffer' });
           if (r.status < 200 || r.status >= 300) return { ok: false, msg: '下载失败 HTTP ' + r.status };
-          const blob = new Blob([r.response], { type: 'application/json' });
-          const url = URL.createObjectURL(blob);
-          const a = document.createElement('a'); a.href = url; a.download = filename || 'netclean-backup.json';
-          document.body.appendChild(a); a.click(); a.remove();
-          setTimeout(() => URL.revokeObjectURL(url), 1500);
+          ncCloudDownloadBlob(r.response, filename, 'application/json');
           return { ok: true, msg: '已下载到磁盘' };
         } catch(e) { return { ok: false, msg: e.message }; }
       }
@@ -2542,25 +2845,7 @@
         const folder = (cfg.cloudSync || {}).oauthFolder || '/netclean-backups';
         return folder + '/' + filename;
       },
-      async _request(token, opts) {
-        return new Promise((resolve, reject) => {
-          GM_xmlhttpRequest({
-            method: opts.method || 'GET',
-            url: opts.url,
-            headers: Object.assign({ 'Authorization': 'OAuth ' + token, 'Accept': 'application/json' }, opts.headers || {}),
-            data: opts.data,
-            responseType: opts.responseType || 'text',
-            timeout: opts.timeout || 20000,
-            onload: r => resolve(r),
-            /* 【v1.0.5】onerror 无 HTTP 状态 = 请求没到服务器（TM 跨域拦截 / 断网 / 域名错），
-           与「服务器回了错误码」（有 status）区分开，提示不同的排查方向 */
-        onerror: r => reject(Object.assign(new Error('网络请求失败'
-          + (r && r.status ? ' HTTP ' + r.status : '（服务器无响应：常见于油猴跨域授权被拒——若为自定义域名请在油猴弹窗/设置中允许；或网络不通、地址有误）')),
-          { resp: r })),
-            ontimeout: () => reject(new Error('请求超时'))
-          });
-        });
-      },
+            async _request(token, opts) { return ncCloudRequest(token, opts, { 'Authorization': 'OAuth ' + token, 'Accept': 'application/json' }); },
       async test(cfg) {
         const cs = cfg.cloudSync || {};
         if (!cs.oauthToken) return { ok: false, msg: '请填写 Yandex 访问令牌' };
@@ -2623,11 +2908,7 @@
           if (!d.href) return { ok: false, msg: '未获取到下载地址：' + (d.error || downloadReq.status) };
           const r = await this._request(cs.oauthToken, { url: d.href, method: 'GET', responseType: 'arraybuffer' });
           if (r.status < 200 || r.status >= 300) return { ok: false, msg: '下载失败 HTTP ' + r.status };
-          const blob = new Blob([r.response], { type: 'application/json' });
-          const url = URL.createObjectURL(blob);
-          const a = document.createElement('a'); a.href = url; a.download = filename || 'netclean-backup.json';
-          document.body.appendChild(a); a.click(); a.remove();
-          setTimeout(() => URL.revokeObjectURL(url), 1500);
+          ncCloudDownloadBlob(r.response, filename, 'application/json');
           return { ok: true, msg: '已下载到磁盘' };
         } catch(e) { return { ok: false, msg: e.message }; }
       }
@@ -2648,7 +2929,10 @@
     const exportCfg = JSON.parse(JSON.stringify(cfg));
     if (exportCfg.cloudSync) exportCfg.cloudSync.password = '';
     let body = JSON.stringify(exportCfg, null, 2);
-    if ((cs.type === 'webdav') && cs.protect && cs.password) body = xorCrypt(body, cs.password);
+    if ((cs.type === 'webdav') && cs.protect && cs.password) {
+      try { body = await ncEncryptConfig(body, cs.password); }
+      catch (e) { return { ok: false, msg: '加密失败：' + ((e && e.message) || e) }; }
+    }
     const d = new Date();
     const pad = n => String(n).padStart(2, '0');
     const stamp = d.getFullYear() + pad(d.getMonth()+1) + pad(d.getDate()) + '-' + pad(d.getHours()) + pad(d.getMinutes()) + pad(d.getSeconds());
@@ -2663,9 +2947,10 @@
       const r = await p.importItem(cfg, item);
       if (!r.ok) return r;
       let body = r.content;
-      if (body.slice(0, 4) === 'enc:') {
+      if (body.slice(0, 5) === 'enc2:' || body.slice(0, 4) === 'enc:') {
         if (!cs.password) return { ok: false, msg: '该备份是加密格式，但本机未填写同步密码' };
-        body = xorDecrypt(body, cs.password);
+        try { body = await ncDecryptConfig(body, cs.password); }
+        catch (de) { return { ok: false, msg: '解密失败：' + ((de && de.message) || de) }; }
       }
       let cloudCfg;
       try { cloudCfg = JSON.parse(body); }
@@ -3200,10 +3485,33 @@
    *   5. 导入与云同步走同一个解析入口 ncParseImported()，避免两套口径。
    * ================================================================ */
   const NC_EXPORT_APP = 'NetClean';
+  // 3C：导出完整性校验（FNV-1a 32 位，Fowler–Noll–Vo 公有领域算法，无依赖、无第三方代码）。
+  //   导出时对配置体算校验和写进 _nc.check；导入时重算比对，不一致即警告（文件在传输/保存中
+  //   损坏或被手改过），但不拦截导入——校验和只是「发现损坏」，不是签名，防不住有意篡改。
+  //   ncStableStringify：与 JSON.stringify 同语义，但对象键递归排序，使校验和与文件键序无关。
+  function ncStableStringify(v) {
+    if (v === null || typeof v !== 'object') return JSON.stringify(v);
+    if (Array.isArray(v)) return '[' + v.map(function (x) { var s = ncStableStringify(x); return s === undefined ? 'null' : s; }).join(',') + ']';
+    var keys = Object.keys(v).sort();
+    var parts = [];
+    for (var i = 0; i < keys.length; i++) {
+      var s = ncStableStringify(v[keys[i]]);
+      if (s !== undefined) parts.push(JSON.stringify(keys[i]) + ':' + s);
+    }
+    return '{' + parts.join(',') + '}';
+  }
+  function ncPayloadChecksum(str) {
+    var h = 0x811c9dc5;
+    str = String(str == null ? '' : str);
+    for (var i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; }
+    return ('0000000' + h.toString(16)).slice(-8);
+  }
   // 稳定序列化：顶层 key 排序，导出文件 diff 时不会因键序变化整篇飘红
   function ncBuildExportPayload(cfg) {
-    const out = { _nc: { app: NC_EXPORT_APP, schema: CONFIG_SCHEMA_VERSION, version: VERSION, exportedAt: Date.now() } };
-    Object.keys(cfg || {}).sort().forEach(function (k) { out[k] = cfg[k]; });
+    const body = {};
+    Object.keys(cfg || {}).sort().forEach(function (k) { body[k] = cfg[k]; });
+    const out = { _nc: { app: NC_EXPORT_APP, schema: CONFIG_SCHEMA_VERSION, version: VERSION, exportedAt: Date.now(), check: ncPayloadChecksum(ncStableStringify(body)) } };
+    Object.keys(body).forEach(function (k) { out[k] = body[k]; });
     return out;
   }
   /**
@@ -3226,6 +3534,12 @@
     const fromSchema = (meta && typeof meta.schema === 'number') ? meta.schema : 1;   // 老文件没有信封 → 视为 schema 1
     if (meta && meta.app && meta.app !== NC_EXPORT_APP) {
       warnings.push('文件来自「' + String(meta.app).slice(0, 24) + '」，仍按 NetClean 格式尝试导入');
+    }
+    // 3C：有校验和的新文件先验完整性；无 check 的老文件直接跳过（向后兼容，不警告）。
+    if (meta && typeof meta.check === 'string') {
+      if (ncPayloadChecksum(ncStableStringify(body)) !== meta.check) {
+        warnings.push('文件完整性校验失败（校验和不一致）：文件可能在传输/保存中损坏或被改动过，导入后请核对关键开关');
+      }
     }
     if (fromSchema > CONFIG_SCHEMA_VERSION) {
       warnings.push('配置来自更新版本（schema ' + fromSchema + '，当前支持 ' + CONFIG_SCHEMA_VERSION + '）：新增字段会完整保留，但本版本暂时读不到、不会生效');
@@ -3556,6 +3870,11 @@
   //   但用户仍可能在此类站点点油猴菜单打开设置面板 —— 若声明在闸后，let 处于永久 TDZ，
   //   面板内 `_syncPauseUI = ...` 赋值会抛 ReferenceError，导致面板「关闭」按钮绑定被中断、关不掉面板。
   let _syncPauseUI = null;
+  // 面板主题跟随钩子：面板打开时被赋值为 dock 内的 syncThemeUi，关闭后置空；
+  //   prefers-color-scheme 的 change 监听（只绑一次）经它把系统切换推给已打开的面板。
+  //   声明位置与 _syncPauseUI 同理：必须在早退闸之前，避免 TDZ。
+  let _ncPanelThemeSync = null;
+  let _ncThemeMediaBound = false;
   // 划词外观面板的刷新钩子：buildSelSearchUI 里赋值，控制面板「一起跟随」写入后调用。
   //   ⚠ 必须声明在 openSettings 之外：wireUiDock 是个 IIFE，声明在它内部会变成另一个变量，
   //     buildSelSearchUI 赋值后外面永远读到 null（踩过一次）。
@@ -3928,7 +4247,6 @@
    *   - 样式全部内联（吸取教训：不依赖注入 <style>，防止被 CSP/页面脚本清除）
    *   - 挂在 document.body，z-index 用 NC_Z_TOP 最高层
    * ---------------------------------------------------------------- */
-  function zkEscH(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
   function zkDialog(opts) {
     return new Promise(function (resolve) {
       opts = opts || {};
@@ -3942,27 +4260,31 @@
       // 调用方可显式 opts.dismissable=true/false 覆盖默认。
       const dismissable = opts.dismissable === undefined ? !danger : !!opts.dismissable;
       const accent = danger ? '#ef4444' : '#1677ff';
+      // 3B · 液态玻璃：遮罩带轻微 blur，卡片走 --nc-pop 同值（rgba .66）+ blur 28；
+      //   body 级拿不到 --nc-* 令牌，故用字面量；夜间由 NC_UI_DARK_CSS 的 html.nc-ui-dark 规则覆盖。
+      //   先同步 html.nc-ui-dark（确认框也可能在从未打开过面板时弹出，此时类名尚未挂过）。
+      try { ncSyncUiDarkClass(); } catch (e) {}
       const old = document.getElementById('zk-dlg'); if (old) old.remove();
       const dlg = document.createElement('div');
       dlg.id = 'zk-dlg';
-      dlg.style.cssText = 'position:fixed;top:0;left:0;right:0;bottom:0;z-index:' + NC_Z_TOP + ';background:rgba(15,23,42,.55);display:flex;align-items:center;justify-content:center;';
+      dlg.style.cssText = 'position:fixed;top:0;left:0;right:0;bottom:0;z-index:' + NC_Z_TOP + ';background:rgba(15,23,42,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;';
       const box = document.createElement('div');
       box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true');
-      box.style.cssText = 'background:#fff;border-radius:14px;width:400px;max-width:92vw;box-shadow:0 20px 60px rgba(0,0,0,.3);overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;color:#1f2937;';
+      box.style.cssText = 'background:rgba(255,255,255,.66);backdrop-filter:blur(28px) saturate(1.7);-webkit-backdrop-filter:blur(28px) saturate(1.7);border:1px solid rgba(255,255,255,.55);border-radius:16px;width:400px;max-width:92vw;box-shadow:0 20px 60px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.55);overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;color:#1f2937;';
       const okBtn = 'padding:9px 20px;border:none;border-radius:8px;background:' + accent + ';color:#fff;font-size:13px;font-weight:600;cursor:pointer;box-shadow:0 4px 14px ' + accent + '40;transition:filter .15s;';
-      const cancelBtn = 'padding:9px 20px;border:1px solid #d0d7e2;background:#fff;color:#475569;font-size:13px;font-weight:600;border-radius:8px;cursor:pointer;';
+      const cancelBtn = 'padding:9px 20px;border:1px solid rgba(255,255,255,.62);background:rgba(255,255,255,.34);color:#475569;font-size:13px;font-weight:600;border-radius:8px;cursor:pointer;';
       const dismissHint = dismissable
         ? '<div style="font-size:11.5px;color:#94a3b8;margin-top:8px;line-height:1.5">提示：可按 Esc 或点击此区域外部关闭</div>'
         : '<div style="font-size:11.5px;color:#94a3b8;margin-top:8px;line-height:1.5">请使用下方按钮完成操作</div>';
       box.innerHTML = ''
         + '<div style="padding:18px 20px 0;display:flex;align-items:center;gap:10px">'
         +   '<span style="width:28px;height:28px;border-radius:50%;background:' + accent + '1f;color:' + accent + ';font-size:16px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto">' + (danger ? '!' : 'i') + '</span>'
-        +   '<div style="font-size:15px;font-weight:700;color:#0f172a">' + zkEscH(title) + '</div>'
+        +   '<div style="font-size:15px;font-weight:700;color:#0f172a">' + escHtml(title) + '</div>'
         + '</div>'
-        + '<div style="padding:12px 20px 20px;font-size:13.5px;line-height:1.7;color:#475569;white-space:pre-line;word-break:break-word">' + zkEscH(msg) + dismissHint + '</div>'
-        + '<div style="display:flex;justify-content:flex-end;gap:10px;padding:14px 20px 18px;border-top:1px solid #eef2f7">'
-        +   (showCancel ? '<button data-act="cancel" style="' + cancelBtn + '">' + zkEscH(cancelText) + '</button>' : '')
-        +   '<button data-act="ok" style="' + okBtn + '">' + zkEscH(okText) + '</button>'
+        + '<div style="padding:12px 20px 20px;font-size:13.5px;line-height:1.7;color:#475569;white-space:pre-line;word-break:break-word">' + escHtml(msg) + dismissHint + '</div>'
+        + '<div style="display:flex;justify-content:flex-end;gap:10px;padding:14px 20px 18px;border-top:1px solid rgba(15,23,42,.08)">'
+        +   (showCancel ? '<button data-act="cancel" style="' + cancelBtn + '">' + escHtml(cancelText) + '</button>' : '')
+        +   '<button data-act="ok" style="' + okBtn + '">' + escHtml(okText) + '</button>'
         + '</div>';
       dlg.appendChild(box);
       (document.body || document.documentElement).appendChild(dlg);
@@ -4267,6 +4589,30 @@
       rules.push('div.ad-container{display:none!important}');
     }
 
+    // === 3C：原生 :has() 关系规则（W3C Selectors Level 4；Chrome 105+ / Safari 15.4+ / Firefox 121+）===
+    //   旧做法只能藏广告节点本身，残留的外层卡片留一个空白洞；:has() 让浏览器在样式层直接按
+    //   「子节点特征」隐藏父容器，零 JS 遍历、无 MutationObserver 回调。
+    //   做法来源：uBlock Origin 程序化过滤的 :has() 思路（github.com/gorhill/uBlock，GPLv3，
+    //   仅借鉴思路、未复制代码）；但 uBO 的 :has-text() 是非标准过程式算子、需自带 JS 引擎，
+    //   本脚本不移植那部分——此处只用原生 :has() + 属性选择器（标准 CSS，样式引擎直接求值）。
+    //   守卫：CSS.supports('selector(...)')，不支持的浏览器整段跳过，老规则照常生效。
+    //   规则只认「联盟广告容器特征」（pos.baidu.com / adsbygoogle / googleads），命中面窄，
+    //   不会误伤正常内容容器。
+    try {
+      const _hasOK = typeof CSS !== 'undefined' && CSS.supports && CSS.supports('selector(div:has(> a))');
+      if (_hasOK) {
+        rules.push(
+          'div:has(> iframe[src*="pos.baidu.com"]){display:none!important}',
+          'div:has(> a[href*="pos.baidu.com"]){display:none!important}',
+          'div:has(> ins.adsbygoogle){display:none!important}',
+          'div:has(> iframe[src*="googleads"]){display:none!important}'
+        );
+        if (cfg.kgbaidued && on.baidu) {
+          rules.push('div:has(> .ec_wise_ad){display:none!important}');
+        }
+      }
+    } catch (e) {}
+
     // === 搜索结果 CSS 美化（各引擎独立开关，按需注入） ===
     injectSearchBeautifyCSS();
 
@@ -4560,6 +4906,12 @@
   function injectDarkModeCSS() {
     if (!prefersDark.matches && !getScriptCfg().darkMode) return;
 
+    // 3C：color-scheme: dark（CSS Color Adjustment Module L1，W3C 标准属性；Chrome 81+ / Safari 15.4+ / Firefox 89+）。
+    //   旧做法只改页面作者样式，原生控件（下拉框 / 日期选择器 / 滚动条）仍亮白刺眼；声明 color-scheme
+    //   后浏览器把这些 UA 控件也画成深色。只作用于已挂 adc-dark-mode 的页面，不改任何开关默认行为；
+    //   不支持的浏览器直接忽略该声明。
+    GM_addStyle('html.adc-dark-mode{color-scheme:dark!important}');
+
     /* ---- ① 精修站点：原有选择器级方案 + 文字对比度修复 ---- */
     if (ncIsFineDarkSite()) {
       GM_addStyle(`
@@ -4684,7 +5036,15 @@
       return;
     }
 
-    /* ---- ② 通用兜底：整页 filter 反色，全站生效 ---- */
+    /* ---- ② 通用兜底：整页 filter 反色，全站生效 ----
+       定位：最后兜底。百度/Google/Bing 等已精修的站点走 ① 的选择器重配色，
+       只有未精修的站点才落到这里；精修优先，反色不覆盖精修。
+       降级说明（prefers-reduced-motion / 低端设备）：
+       - 反色是静态滤镜、本身不含动画，故 prefers-reduced-motion 不会改变它；
+         但全页 filter 会强制合成层重绘，大页面/低端设备滚动时可能掉帧。
+       - 降级路径：卡顿先关「暗黑模式」的通用反色（只留精修站点暗色），
+         或改用护眼蒙版（multiply 暖色层，成本低于整页 invert）。
+       - 不改精修站点配色：本块只负责兜底，精修规则见上。 */
     GM_addStyle(`
       html.adc-dark-mode{filter:invert(1) hue-rotate(180deg)!important;background:#fff!important}
       /* 媒体内容二次反转，避免照片/视频变负片 */
@@ -4825,6 +5185,25 @@
     }
   }
 
+  // P0：只处理新增节点，且跳过 script/style/svg 子树。
+  //   动态注入的 <script>、样式块、SVG sprite 里不可能含广告节点，
+  //   不值得为此重跑整套 handlers；文本节点新增也不触发（无元素可处理）。
+  const _NC_OBS_SKIP_TAGS = { SCRIPT: 1, STYLE: 1, SVG: 1 };
+  function _ncMutHasUsefulAdded(muts) {
+    for (let i = 0; i < muts.length; i++) {
+      const added = muts[i].addedNodes;
+      if (!added) continue;
+      for (let j = 0; j < added.length; j++) {
+        const n = added[j];
+        if (!n || n.nodeType !== 1) continue;
+        if (_NC_OBS_SKIP_TAGS[n.tagName]) continue;
+        if (n.closest && n.closest('svg')) continue;
+        return true;
+      }
+    }
+    return false;
+  }
+
   function startObserver() {
     if (ncSkip('obs')) return;
     let debounceTimer;
@@ -4832,7 +5211,7 @@
       if (document.body) {
         // 主 DOM 监听：复用统一管理器（与 processYouku / processTencentVideo / 验证码识别共享同一 body observer）
         ncObserve(document.body, function (mutations) {
-          if (!mutations.some(m => m.addedNodes.length)) return;
+          if (!_ncMutHasUsefulAdded(mutations)) return;
           clearTimeout(debounceTimer);
           debounceTimer = setTimeout(scheduleProcess, 120);
         }, { childList: true, subtree: true });
@@ -4914,7 +5293,7 @@
   function ncVideoPrerollAdSkip(skipSel, vipSel) {
     let _prerollT;
     ncObserve(document.body, function (muts) {
-      if (!muts.some(m => m.addedNodes.length)) return;   // 仅新增节点时处理，避免每个 mutation 全文档空扫
+      if (!_ncMutHasUsefulAdded(muts)) return;   // 仅新增节点时处理，避免每个 mutation 全文档空扫
       clearTimeout(_prerollT);
       _prerollT = setTimeout(() => {
         $$(skipSel).forEach(btn => { btn.click(); ncBumpStats(1, 'video'); });
@@ -4930,6 +5309,92 @@
   /* ================================================================
    *  4. 通用广告过滤
    * ================================================================ */
+  // P0：被动扫描每帧预算 —— 三个全页循环（iframe / 大图 / 固定层）在无限滚动页
+  //   上一次可攒出上千节点，同步全扫会掉帧；每帧最多处理 NC_PASSIVE_BUDGET（200）
+  //   个节点，超了留到下一帧（rAF）。小页面一帧内跑完，行为与原来一致。
+  //   新一次扫描到达时旧队列未跑完的部分直接丢弃（新列表已包含最新 DOM）。
+  //   逐节点判定逻辑原样搬自 passiveAdBlock（含 CSDN 内容守卫），只换执行方式。
+  const NC_PASSIVE_BUDGET = 200;
+  let _passiveQueue = null; // { iframes, imgs, fixed, i1, i2, i3, ctx }
+  function _ncPassiveHideIframe(iframe) {
+    const src = iframe.src;
+    if (!src) return;
+    const safeIframes = ['recaptcha.google', 'captcha.qq.com', 'alicdn.com', 'aliyun.com',
+      'taobao.com', 'qq.com', 'youku.com', 'bilibili.com', 'youtube.com', 'zhihu.com', 'baidu.com'];
+    if (safeIframes.some(s => src.includes(s))) return;
+    if (src.startsWith('http') && !src.includes(HOST)) {
+      NC_PASSIVE_DIAG.iframes++;
+      ncHideEl(iframe);
+    }
+  }
+  function _ncPassiveCheckImg(img, ctx) {
+    // 大图/通栏广告：跳过视频播放器 / 正文容器内的图片，避免误删视频封面或文章配图。
+    // ⚠ 一律 ncHideEl 隐藏，不 remove：删掉站点框架（Vue/React）仍引用的节点会导致
+    //   虚拟 DOM 失配，下一次 patch 可能把整块内容渲染掉（CSDN 长文白屏的同类机制）。
+    if (!img.offsetParent || img.getAttribute(PROCESSED)) return;
+    if (img.closest && img.closest('video,[role="video"],.html5-video-player,.bpx-player-video-wrap,article,#content_views,.article_content,.blog-content-box,main')) return;
+    const rect = img.getBoundingClientRect();
+    if (rect.top >= 50 && img.offsetWidth >= ctx.winW && img.offsetHeight <= ctx.maxH && img.offsetHeight > 10) {
+      NC_PASSIVE_DIAG.imgs++;
+      ncHideEl(img);
+    }
+  }
+  function _ncPassiveCheckFixed(el) {
+    // 浮动固定层广告：跳过含 <video> 的播放器容器；未布局完成（面积 0）时不误删，避免 X 视频全屏被误杀。
+    // ⚠ 内容守卫（2026-10-27 用户反馈：CSDN 长文先显示后瞬间空白）：
+    //   固定层里可能包着整篇文章（如 CSDN 的 has-simple-ad-background-skin 背景皮）。
+    //   只要它有实质文本 / 含正文容器 / 面积超过视口 30%，就一律跳过——
+    //   宁可漏掉一个广告，也不能把正文容器隐藏/删除。
+    if (el.getAttribute(PROCESSED)) return;
+    el.setAttribute(PROCESSED, '1');
+    const cs = getComputedStyle(el);
+    if (cs.position !== 'fixed') return;
+    if (el.querySelector && el.querySelector('video')) return;
+    if (el.closest && el.closest('video,[role="video"],.html5-video-player,.bpx-player-video-wrap,article')) return;
+    if (el.className && /\bnav\b/i.test(String(el.className))) return;
+    const imgs = $$('img', el);
+    if (!imgs.length) return;
+    const img = imgs[0];
+    const elArea = el.offsetWidth * el.offsetHeight;
+    if (elArea === 0) return; // 尚未布局，跳过，避免误杀合法固定层
+    if (elArea > window.innerWidth * window.innerHeight * 0.3) { NC_PASSIVE_DIAG.skipped++; return; } // 整页背景皮 / 大容器，不碰
+    if (el.innerText && el.innerText.trim().length > 80) { NC_PASSIVE_DIAG.skipped++; return; }       // 有实质文本，可能是正文容器
+    if (el.querySelector && el.querySelector('#content_views,.article_content,.blog-content-box,main,article')) { NC_PASSIVE_DIAG.skipped++; return; }
+    const imgArea = img.offsetWidth * img.offsetHeight;
+    if (imgArea >= elArea * 0.8 || !el.textContent.trim()) {
+      NC_PASSIVE_DIAG.fixed++;
+      ncHideEl(el);
+    }
+  }
+  function _ncPassiveDrain() {
+    const q = _passiveQueue;
+    if (!q) return;
+    let budget = NC_PASSIVE_BUDGET;
+    while (budget > 0) {
+      let el = null, kind = 0;
+      if (q.i1 < q.iframes.length) { el = q.iframes[q.i1++]; kind = 1; }
+      else if (q.i2 < q.imgs.length) { el = q.imgs[q.i2++]; kind = 2; }
+      else if (q.i3 < q.fixed.length) { el = q.fixed[q.i3++]; kind = 3; }
+      else break;
+      budget--;
+      try {
+        if (kind === 1) _ncPassiveHideIframe(el);
+        else if (kind === 2) _ncPassiveCheckImg(el, q.ctx);
+        else _ncPassiveCheckFixed(el);
+      } catch (e) {}
+    }
+    if (q.i1 < q.iframes.length || q.i2 < q.imgs.length || q.i3 < q.fixed.length) {
+      (window.requestAnimationFrame || function (fn) { setTimeout(fn, 16); })(function () {
+        if (_passiveQueue === q) _ncPassiveDrain();
+      });
+    } else if (_passiveQueue === q) {
+      _passiveQueue = null;
+    }
+  }
+  function _ncPassiveEnqueue(iframes, imgs, fixed, ctx) {
+    _passiveQueue = { iframes: iframes, imgs: imgs, fixed: fixed, i1: 0, i2: 0, i3: 0, ctx: ctx };
+    _ncPassiveDrain();
+  }
   let _passiveLoginChecked = false, _passiveLoginAllow = true;
   let _passiveAt = 0;
   function passiveAdBlock() {
@@ -4961,64 +5426,20 @@
     }
     if (!_passiveLoginAllow) return;
 
-    if (cfg.kgpingbiiframe && allow) {
-      $$('iframe').forEach(iframe => {
-        const src = iframe.src;
-        if (!src) return;
-        const safeIframes = ['recaptcha.google', 'captcha.qq.com', 'alicdn.com', 'aliyun.com',
-          'taobao.com', 'qq.com', 'youku.com', 'bilibili.com', 'youtube.com', 'zhihu.com', 'baidu.com'];
-        if (safeIframes.some(s => src.includes(s))) return;
-        if (src.startsWith('http') && !src.includes(HOST)) {
-          NC_PASSIVE_DIAG.iframes++;
-          ncHideEl(iframe);
-        }
-      });
-    }
-
+    // P0：三处扫描先取列表、再按每帧预算分片处理（见 _ncPassiveEnqueue）。
+    let _iframes = [], _imgs = [], _fixed = [];
+    let _ctx = null;
+    if (cfg.kgpingbiiframe && allow) _iframes = $$('iframe');
     if (cfg.kgpingbis !== 'off' && allow) {
       NC_PASSIVE_DIAG.runs++; NC_PASSIVE_DIAG.lastAt = Date.now();
-      const winW = window.innerWidth * (IS_MOBILE ? 0.9 : 0.8);
-      const maxH = IS_MOBILE ? 150 : 200;
-      // 大图/通栏广告：跳过视频播放器 / 正文容器内的图片，避免误删视频封面或文章配图。
-      // ⚠ 一律 ncHideEl 隐藏，不 remove：删掉站点框架（Vue/React）仍引用的节点会导致
-      //   虚拟 DOM 失配，下一次 patch 可能把整块内容渲染掉（CSDN 长文白屏的同类机制）。
-      $$('img').forEach(img => {
-        if (!img.offsetParent || img.getAttribute(PROCESSED)) return;
-        if (img.closest && img.closest('video,[role="video"],.html5-video-player,.bpx-player-video-wrap,article,#content_views,.article_content,.blog-content-box,main')) return;
-        const rect = img.getBoundingClientRect();
-        if (rect.top >= 50 && img.offsetWidth >= winW && img.offsetHeight <= maxH && img.offsetHeight > 10) {
-          NC_PASSIVE_DIAG.imgs++;
-          ncHideEl(img);
-        }
-      });
-      // 浮动固定层广告：跳过含 <video> 的播放器容器；未布局完成（面积 0）时不误删，避免 X 视频全屏被误杀。
-      // ⚠ 内容守卫（2026-10-27 用户反馈：CSDN 长文先显示后瞬间空白）：
-      //   固定层里可能包着整篇文章（如 CSDN 的 has-simple-ad-background-skin 背景皮）。
-      //   只要它有实质文本 / 含正文容器 / 面积超过视口 30%，就一律跳过——
-      //   宁可漏掉一个广告，也不能把正文容器隐藏/删除。
-      $$('[style*="position:fixed"], [style*="position: fixed"]').forEach(el => {
-        if (el.getAttribute(PROCESSED)) return;
-        el.setAttribute(PROCESSED, '1');
-        const cs = getComputedStyle(el);
-        if (cs.position !== 'fixed') return;
-        if (el.querySelector && el.querySelector('video')) return;
-        if (el.closest && el.closest('video,[role="video"],.html5-video-player,.bpx-player-video-wrap,article')) return;
-        if (el.className && /\bnav\b/i.test(String(el.className))) return;
-        const imgs = $$('img', el);
-        if (!imgs.length) return;
-        const img = imgs[0];
-        const elArea = el.offsetWidth * el.offsetHeight;
-        if (elArea === 0) return; // 尚未布局，跳过，避免误杀合法固定层
-        if (elArea > window.innerWidth * window.innerHeight * 0.3) { NC_PASSIVE_DIAG.skipped++; return; } // 整页背景皮 / 大容器，不碰
-        if (el.innerText && el.innerText.trim().length > 80) { NC_PASSIVE_DIAG.skipped++; return; }       // 有实质文本，可能是正文容器
-        if (el.querySelector && el.querySelector('#content_views,.article_content,.blog-content-box,main,article')) { NC_PASSIVE_DIAG.skipped++; return; }
-        const imgArea = img.offsetWidth * img.offsetHeight;
-        if (imgArea >= elArea * 0.8 || !el.textContent.trim()) {
-          NC_PASSIVE_DIAG.fixed++;
-          ncHideEl(el);
-        }
-      });
+      _ctx = {
+        winW: window.innerWidth * (IS_MOBILE ? 0.9 : 0.8),
+        maxH: IS_MOBILE ? 150 : 200
+      };
+      _imgs = $$('img');
+      _fixed = $$('[style*="position:fixed"], [style*="position: fixed"]');
     }
+    if (_iframes.length || _imgs.length || _fixed.length) _ncPassiveEnqueue(_iframes, _imgs, _fixed, _ctx);
   }
 
   /* ================================================================
@@ -5182,6 +5603,7 @@
       // 解析百度跳转链接 + favicon + 网址过滤
       if (url && url.includes('baidu.com/link?')) {
         if (!url.includes('eqid')) url += '&wd=&eqid=';
+        try { ncNetLog(url, 'baiduLink'); } catch (e) {}
         GM_xmlhttpRequest({
           method: 'GET', timeout: 2000, url: url,
           onload: function(resp) {
@@ -5469,6 +5891,196 @@
     $$('.sf-hl-ad,.article__ad,.ad-box,[class*="sf-ads"],[class*="sfAds"],.aside__ad').forEach(el => el.remove());
   }
 
+  // ── 3A（2.0.0）B站弹幕过滤 ──────────────────────────────────────────
+  //   仅处理 DOM 渲染的弹幕行（.bpx-player-dm / .danmaku-item）；B站播放器
+  //   大部分弹幕画在 canvas 上，逐条 DOM 过滤够不着 —— HELP 里已诚实说明，
+  //   Canvas 弹幕请配合 B站自带「弹幕屏蔽词」。开关默认关。
+  function ncBiliDanmakuShouldHide(text, cfg) {
+    if (!cfg || !cfg.biliDanmaku) return false;
+    return ncKwListHit(text, ncParseKwList(cfg.biliDanmakuKeywords));
+  }
+  function ncApplyBiliDanmakuFilter(root) {
+    var cfg = getScriptCfg();
+    if (!cfg.biliDanmaku) return 0;
+    var n = 0;
+    try {
+      (root || document).querySelectorAll('.bpx-player-dm, .danmaku-item, .bpx-player-row-dm-wrap > div').forEach(function (el) {
+        if (el.getAttribute('data-nc-dm-hidden')) return;
+        if (ncBiliDanmakuShouldHide(el.textContent || '', cfg)) {
+          el.setAttribute('data-nc-dm-hidden', '1');
+          el.style.display = 'none';
+          n++;
+        }
+      });
+    } catch (e) {}
+    return n;
+  }
+  function ncRestoreBiliDanmaku(root) {
+    var n = 0;
+    try {
+      (root || document).querySelectorAll('[data-nc-dm-hidden]').forEach(function (el) {
+        el.removeAttribute('data-nc-dm-hidden');
+        el.style.display = '';
+        n++;
+      });
+    } catch (e) {}
+    return n;
+  }
+
+  // ── 3A（2.0.0）知乎低质量回答过滤 ───────────────────────────────────
+  //   保守规则（不误删正常回答）：同时满足「短（正文 < 最短字数）且低赞（赞同 < 最少赞同）」
+  //   才隐藏；或「已被知乎折叠且低赞」且折叠子开关开启时隐藏。白名单（作者名 / 关键词）
+  //   命中的回答永不隐藏。隐藏是 display:none（非 remove），顶部恢复条可一键恢复。
+  function ncZhihuUpvotes(item) {
+    try {
+      var btn = item.querySelector('.VoteButton--up') || item.querySelector('[aria-label*="赞同"]');
+      var t = (btn ? (btn.textContent || '') : '').replace(/\s+/g, '');
+      var m = /([\d.]+)\s*(万|w|k|千)?/i.exec(t);
+      if (!m) return 0;
+      var n = parseFloat(m[1]) || 0;
+      var u = (m[2] || '').toLowerCase();
+      if (u === '万' || u === 'w') n *= 10000;
+      else if (u === 'k' || u === '千') n *= 1000;
+      return n;
+    } catch (e) { return 0; }
+  }
+  function ncZhihuIsFolded(item) {
+    try {
+      if (item.querySelector('.RichContent--collapsed')) return true;
+      if (item.querySelector('.ContentItem-expandButton')) return true;
+      return /该回答已折叠|已折叠/.test(item.textContent || '');
+    } catch (e) { return false; }
+  }
+  function ncZhihuLowQualityShouldHide(item, cfg) {
+    if (!cfg || !cfg.zhihuLowQuality || !item) return false;
+    try {
+      var author = (item.querySelector('.AuthorInfo-name') || {}).textContent || '';
+      var inner = item.querySelector('.RichContent-inner');
+      var text = (inner ? inner.textContent : (item.textContent || '')) || '';
+      // 白名单：作者名或正文命中任一条即保留（白名单条目按 ncParseKwList 解析，支持正则）
+      if (ncKwListHit(author + '\n' + text, ncParseKwList(cfg.zhihuLQWhitelist))) return false;
+      var len = text.replace(/\s+/g, '').length;
+      var up = ncZhihuUpvotes(item);
+      var minLen = ncToNum(cfg.zhihuLQMinLen, 30);
+      var minUp = ncToNum(cfg.zhihuLQMinUpvotes, 5);
+      if (len > 0 && len < minLen && up < minUp) return true;
+      if (cfg.zhihuLQHideFolded && ncZhihuIsFolded(item) && up < minUp) return true;
+      return false;
+    } catch (e) { return false; }
+  }
+  function ncZhihuLQBar(root, count) {
+    try {
+      var doc = (root && root.ownerDocument) || document;
+      var old = doc.getElementById('nc-zhihu-lq-bar');
+      if (old) old.remove();
+      if (!count) return;
+      var bar = doc.createElement('div');
+      bar.id = 'nc-zhihu-lq-bar';
+      bar.setAttribute('data-nc-ignore', '1');
+      bar.style.cssText = 'margin:8px 0;padding:8px 12px;border:1px solid #e2e8f0;border-radius:8px;background:#f8fafc;color:#475569;font-size:13px;display:flex;justify-content:space-between;align-items:center;gap:12px';
+      var span = doc.createElement('span');
+      span.textContent = 'NetClean 已隐藏 ' + count + ' 条低质量回答（短回答且低赞，或已折叠且低赞）';
+      var btn = doc.createElement('button');
+      btn.type = 'button';
+      btn.textContent = '恢复显示';
+      btn.style.cssText = 'flex:none;padding:4px 12px;border:1px solid #1677ff;background:#fff;color:#1677ff;border-radius:6px;cursor:pointer;font-size:12px';
+      btn.addEventListener('click', function () { ncRestoreZhihuLowQuality(root); });
+      bar.appendChild(span); bar.appendChild(btn);
+      var anchor = (root || doc).querySelector('.QuestionAnswers-answers') || (root || doc).querySelector('.List') || doc.body;
+      if (anchor && anchor.prepend) anchor.prepend(bar);
+      else if (anchor) anchor.insertBefore(bar, anchor.firstChild);
+    } catch (e) {}
+  }
+  function ncApplyZhihuLowQuality(root) {
+    var cfg = getScriptCfg();
+    if (!cfg.zhihuLowQuality) return 0;
+    var n = 0;
+    try {
+      (root || document).querySelectorAll('.List-item').forEach(function (item) {
+        if (item.getAttribute('data-nc-lq-hidden')) return;
+        if (ncZhihuLowQualityShouldHide(item, cfg)) {
+          item.setAttribute('data-nc-lq-hidden', '1');
+          item.style.display = 'none';
+          n++;
+        }
+      });
+    } catch (e) {}
+    ncZhihuLQBar(root, (root || document).querySelectorAll('[data-nc-lq-hidden]').length);
+    return n;
+  }
+  function ncRestoreZhihuLowQuality(root) {
+    var n = 0;
+    try {
+      (root || document).querySelectorAll('[data-nc-lq-hidden]').forEach(function (el) {
+        el.removeAttribute('data-nc-lq-hidden');
+        el.style.display = '';
+        n++;
+      });
+      var bar = ((root && root.ownerDocument) || document).getElementById('nc-zhihu-lq-bar');
+      if (bar) bar.remove();
+    } catch (e) {}
+    return n;
+  }
+
+  // ── 3A（2.0.0）微博时间线清理 ───────────────────────────────────────
+  //   推广判定只认「推广/广告/热推」徽章叶节点或广告容器，不按正文关键词误杀；
+  //   去重按正文归一化（去空白后前 120 字）判同文，首条保留、后续隐藏。隐藏均为
+  //   display:none（非 remove），关闭开关即恢复。开关默认关。
+  var NC_WEIBO_SEEN = new Set();
+  function ncWeiboNormText(t) {
+    return String(t || '').replace(/\s+/g, '').slice(0, 120);
+  }
+  function ncWeiboIsPromo(item) {
+    try {
+      if (item.querySelector('.wbpro-feed-ad, [class*="feed-ad"], [data-mark*="ad"]')) return true;
+      var nodes = item.querySelectorAll('span, a, i, em');
+      for (var i = 0; i < nodes.length; i++) {
+        var el = nodes[i];
+        var t = (el.textContent || '').trim();
+        if ((t === '推广' || t === '广告' || t === '热推') && !(el.children && el.children.length)) return true;
+      }
+      return false;
+    } catch (e) { return false; }
+  }
+  function ncApplyWeiboTimeline(root) {
+    var cfg = getScriptCfg();
+    if (!cfg.weiboTimeline) return 0;
+    var n = 0;
+    try {
+      (root || document).querySelectorAll('.vue-recycle-scroller__item-view').forEach(function (item) {
+        if (item.getAttribute('data-nc-wb-hidden')) return;
+        var hide = false;
+        if (cfg.weiboTimelineHidePromo && ncWeiboIsPromo(item)) hide = true;
+        if (!hide && cfg.weiboTimelineHideDup) {
+          var content = item.querySelector('.wbpro-feed-content');
+          var key = ncWeiboNormText(content ? content.textContent : item.textContent);
+          if (key) {
+            if (NC_WEIBO_SEEN.has(key)) hide = true;
+            else NC_WEIBO_SEEN.add(key);
+          }
+        }
+        if (hide) {
+          item.setAttribute('data-nc-wb-hidden', '1');
+          item.style.display = 'none';
+          n++;
+        }
+      });
+    } catch (e) {}
+    return n;
+  }
+  function ncRestoreWeiboTimeline(root) {
+    var n = 0;
+    try {
+      (root || document).querySelectorAll('[data-nc-wb-hidden]').forEach(function (el) {
+        el.removeAttribute('data-nc-wb-hidden');
+        el.style.display = '';
+        n++;
+      });
+      NC_WEIBO_SEEN.clear();
+    } catch (e) {}
+    return n;
+  }
+
   // --- 知乎（2026 增强） ---
   function processZhihu() {
     if (!inHost('zhihu.com')) return;
@@ -5478,6 +6090,9 @@
       const linkP = $('p.link');
       if (linkP) { location.replace(linkP.textContent.trim()); return; }
     }
+
+    // 3A：低质量回答过滤（独立于 kgzhihued，不必先开广告过滤）
+    if (cfg.zhihuLowQuality) ncApplyZhihuLowQuality();
 
     if (!cfg.kgzhihued) return;
 
@@ -5559,6 +6174,11 @@
       if (loginMask) loginMask.remove();
       // 移除"请登录后观看"提示
       $$('.bpx-player-login-tip,.bpx-player-ending-login').forEach(el => el.remove());
+    }
+
+    // 3A：弹幕过滤（独立于 kgbilied；仅视频/番剧播放页，observer 重跑即覆盖新弹幕行）
+    if (cfg.biliDanmaku && (inHref('bilibili.com/video/') || inHref('bilibili.com/bangumi/'))) {
+      ncApplyBiliDanmakuFilter(document);
     }
 
     if (!cfg.kgbilied) return;
@@ -5703,6 +6323,8 @@
   function processWeibo() {
     if (!inHost('weibo.com')) return;
     const cfg = getScriptCfg();
+    // 3A：时间线清理（独立于内容屏蔽总开关与微博视频下载开关）
+    if (cfg.weiboTimeline) ncApplyWeiboTimeline();
     if (!ncContentBlock(cfg) && !cfg.kgweibomv) return;
 
     $$('.vue-recycle-scroller__item-view').forEach(item => {
@@ -6279,25 +6901,22 @@
     if (location.pathname === '/home.php' && /mod=task/.test(location.search)) return;
 
     const SIGN_TASK_ID = 2;            // Discuz 每日打卡任务 ID（站点改版时在此调整）
-    const POLL_INTERVAL = 400;         // 轮询间隔
     const POLL_TIMEOUT = 6000;         // 最长等待入口出现时间
     const selector = `#um a[href^="home.php?mod=task&do=apply&id=${SIGN_TASK_ID}"]`;
 
+    // 出现等待走 MutationObserver（本模块已有 ncObserve 收口）：入口是「出现即处理」，
+    //   不需要 400ms 轮询；IntersectionObserver 观测不到「元素出现」，此处用 MO 才是对的工具。
     let done = false;
-    const deadline = Date.now() + POLL_TIMEOUT;
-    const timer = setInterval(() => {
+    function trySignIn() {
       try {
-        if (isPaused() || !getScriptCfg().pojieSignIn) return;
+        if (done || isPaused() || !getScriptCfg().pojieSignIn) return;
         const link = document.querySelector(selector);
-        if (link && !done) {
-          done = true;
-          clearInterval(timer);
-          doSignIn(link);
-        } else if (Date.now() > deadline) {
-          clearInterval(timer);
-        }
+        if (link) { done = true; try { unob(); } catch (e) {} doSignIn(link); }
       } catch(e) {}
-    }, POLL_INTERVAL);
+    }
+    const unob = ncObserve(document.documentElement, function () { trySignIn(); }, { childList: true, subtree: true });
+    trySignIn(); // 入口可能已在 DOM，先查一次
+    ncTimeout(function () { try { unob(); } catch (e) {} }, POLL_TIMEOUT);
 
     function doSignIn(link) {
       try {
@@ -6916,8 +7535,38 @@
 
     const _healReels = new Set();
     let _healerTimer = null;
-    function _registerHeal($reel) { if (_healReels.has($reel)) return; _healReels.add($reel); }
+    let _healIO = null;
+    // Shorts 自愈走 IntersectionObserver：reel 进入视口（含 200px 预取）时才修按钮，
+    //   不再每 2s 全量扫一遍。reel 被移出 DOM 时顺手清理 ResizeObserver 与登记。
+    //   5s 兜底扫描（下方 backup-scan）仍在：覆盖「按钮在视口内被重渲染
+    //   丢掉」这种 IO 看不到的场景。无 IO 的极老环境才保留 2s 轮询兜底。
+    function _healIOEnsure() {
+      if (_healIO) return _healIO;
+      if (!window.IntersectionObserver) return null;
+      _healIO = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          const reel = en.target;
+          try {
+            if (!document.contains(reel)) {
+              if (reel._ytpRO) { try { reel._ytpRO.disconnect(); } catch (e) {} reel._ytpRO = null; }
+              _healReels.delete(reel);
+              try { _healIO.unobserve(reel); } catch (e) {}
+              return;
+            }
+            if (en.isIntersecting) _ensureShortsButtons(reel);
+          } catch (e) { dbg("[ytp-rotate] heal 异常", e); }
+        });
+      }, { rootMargin: '200px' });
+      return _healIO;
+    }
+    function _registerHeal($reel) {
+      if (_healReels.has($reel)) return; _healReels.add($reel);
+      const io = _healIOEnsure();
+      if (io) { try { io.observe($reel); } catch (e) {} }
+    }
     function _startGlobalHealer() {
+      // IO 存在但创建失败时回落到 2s 轮询，不静默失效。
+      if (window.IntersectionObserver) { try { if (_healIOEnsure()) return; } catch (e) {} }
       _healerTimer = setInterval(() => {
         if (document.hidden) return;
         for (const reel of _healReels) {
@@ -7097,10 +7746,13 @@
     // 与上方 MutationObserver 职责不同：MO 是响应式（DOM 一变动就跑），本项是 5s 兜底，
     // 覆盖 MO 漏掉的场景（如 SPA 内的样式/状态变化但无节点增删）。用 ncInterval 收口，
     // 由 pagehide 统一清理，并给稳定 id 便于重复调用时去重。
-    ncInterval(() => {
-      if (document.hidden) return;
-      try { scanAndSetup(); } catch (e) {}
-    }, 5000, 'ytp-rotate-backup-scan');
+    // P0 门控：仅旋转功能开启时注册；只开视频下载的用户不需要每 5s 扫播放器。
+    if (ytpRotateEnabled) {
+      ncInterval(() => {
+        if (document.hidden) return;
+        try { scanAndSetup(); } catch (e) {}
+      }, 5000, 'ytp-rotate-backup-scan');
+    }
 
     /* ============================================================
      * Shorts 滑动切换监听
@@ -7134,7 +7786,8 @@
      * 启动
      * ============================================================ */
     ensureCSS();
-    _startGlobalHealer();
+    // P0 门控：Shorts 自愈（IO / 极老环境 2s 轮询兜底）只在旋转功能开启时注册；只开视频下载时不常驻。
+    if (ytpRotateEnabled) _startGlobalHealer();
     setTimeout(() => { scanAndSetup(); setupShortsScrollWatch(); }, 500);
     window.addEventListener("pagehide", () => {
       // 仅注销本模块持有的 MutationObserver；setInterval 计时器(_backupTimer/_healerTimer)由 ncInterval 在 pagehide 全局统一清空，无需重复清理
@@ -7273,6 +7926,82 @@
       out.push(t.indexOf('{') >= 0 ? t : (t + '{display:none!important}'));
     }); } catch (e) {}
     return out;
+  }
+  // SELECTOR_REGISTRY v1（P0 Lane B）：关键选择器登记表 —— 站点改版自愈的地基。
+  //   只登记、不接管：现有选择器行为一律不动，不一次性全迁；本表目前只供
+  //   「关于 → 本页体检 → 选择器体检」读取（命中数展示）与诊断信息复制。
+  //   选型原则：只登记脚本「不删除」的结构型选择器（结果卡片 / 信息流 / 正文容器），
+  //   命中 0 即可能改版（红），命中 >0 为正常（绿）。广告类选择器不进表 ——
+  //   命中 0 可能是「本站无广告」，无法区分失效与干净，会误报。
+  //   verified：最后一次人工核对该选择器仍在代码中使用 / 站点结构未变的日期。
+  const SELECTOR_REGISTRY = [
+    { site: 'baidu.com',    sel: '#content_left',               use: '搜索结果列容器',     verified: '2026-12-08' },
+    { site: 'baidu.com',    sel: '#content_left .c-container', use: 'PC 搜索结果卡片',    verified: '2026-12-08' },
+    { site: 'baidu.com',    sel: '.c-result-content',           use: '搜索结果正文区',     verified: '2026-12-08' },
+    { site: 'google.com',   sel: '#rso',                       use: '搜索结果容器',       verified: '2026-12-08' },
+    { site: 'google.com',   sel: '#rso div.g',                 use: '搜索结果卡片',       verified: '2026-12-08' },
+    { site: 'google.com',   sel: '#hdtb-tls',                  use: '搜索工具栏',         verified: '2026-12-08' },
+    { site: 'bing.com',     sel: '#b_results',                 use: '搜索结果容器',       verified: '2026-12-08' },
+    { site: 'bing.com',     sel: '#b_results > li.b_algo',     use: '搜索结果条目',       verified: '2026-12-08' },
+    { site: 'bing.com',     sel: '.b_algo',                     use: '搜索结果条目',       verified: '2026-12-08' },
+    { site: 'zhihu.com',    sel: '.List-item',                 use: '信息流条目',         verified: '2026-12-08' },
+    { site: 'zhihu.com',    sel: '.RichContent-inner',         use: '回答正文',           verified: '2026-12-08' },
+    { site: 'zhihu.com',    sel: '.AuthorInfo-name',           use: '作者名',             verified: '2026-12-08' },
+    { site: 'bilibili.com', sel: '.bili-video-card',           use: '视频卡片',           verified: '2026-12-08' },
+    { site: 'bilibili.com', sel: '.video-list-item > .bili-video-card', use: '播放页推荐视频', verified: '2026-12-08' },
+    { site: 'bilibili.com', sel: '.reply-item',                use: '评论条目',           verified: '2026-12-08' },
+    { site: 'weibo.com',    sel: '.vue-recycle-scroller__item-view', use: '信息流条目',   verified: '2026-12-08' },
+    { site: 'weibo.com',    sel: '.wbpro-feed-content',        use: '微博正文',           verified: '2026-12-08' },
+    { site: 'youtube.com',  sel: 'ytd-rich-item-renderer',    use: '首页 / 频道视频卡片', verified: '2026-12-08' },
+    { site: 'youtube.com',  sel: 'ytd-video-renderer',        use: '搜索结果视频',       verified: '2026-12-08' },
+    { site: 'youtube.com',  sel: 'ytd-comment-thread-renderer', use: '评论',             verified: '2026-12-08' },
+    { site: 'csdn.net',     sel: '#content_views',            use: '文章正文',           verified: '2026-12-08' },
+    { site: 'csdn.net',     sel: '.blog-content-box',         use: '博客内容框',         verified: '2026-12-08' },
+    { site: 'csdn.net',     sel: 'div.ad-container',          use: '广告容器',           verified: '2026-12-08' },
+    { site: 'xiaohongshu.com', sel: 'section.note-item',      use: '信息流笔记卡片',     verified: '2026-12-08' },
+    { site: 'xiaohongshu.com', sel: '.login-popup-container', use: '登录弹窗容器',       verified: '2026-12-08' },
+    { site: 'juejin.cn',    sel: '.article-item',             use: '文章条目',           verified: '2026-12-08' },
+    { site: 'juejin.cn',    sel: '.entry-item',               use: '信息流条目',         verified: '2026-12-08' },
+    { site: 'douban.com',   sel: '.result-list .result',      use: '搜索结果条目',       verified: '2026-12-08' },
+    { site: 'douban.com',   sel: 'table.olt tr',             use: '小组列表行',         verified: '2026-12-08' },
+    { site: 'mp.weixin.qq.com', sel: '.rich_media_content',   use: '文章正文',           verified: '2026-12-08' },
+    { site: 'mp.weixin.qq.com', sel: '.rich_media_area_extra', use: '正文尾部信息区',   verified: '2026-12-08' },
+    { site: 'twitter.com',  sel: 'article',                  use: '推文条目',           verified: '2026-12-08' },
+    { site: 'twitter.com',  sel: 'div[role="group"][id^="id"]', use: '推文操作区',       verified: '2026-12-08' }
+  ];
+  // 同站别名：google.com.hk 与 google.com 共用同一套选择器。
+  const NC_SEL_SITE_ALIAS = { 'google.com.hk': 'google.com', 'x.com': 'twitter.com' };
+  // 跑当前站已注册选择器：返回 [{ site, sel, use, verified, hits }]；
+  //   hits 为命中数，-1 表示选择器语法异常（querySelectorAll 抛错）。
+  function ncSelectorHealthForHost(host) {
+    var h = String(host || '').toLowerCase();
+    var site = NC_SEL_SITE_ALIAS[h] || h;
+    return SELECTOR_REGISTRY.filter(function (e) {
+      return site === e.site || site.slice(-(e.site.length + 1)) === '.' + e.site;
+    }).map(function (e) {
+      var n = -1;
+      try { n = document.querySelectorAll(e.sel).length; } catch (err) { n = -1; }
+      return { site: e.site, sel: e.sel, use: e.use, verified: e.verified, hits: n };
+    });
+  }
+  // 诊断信息文本（供「复制诊断信息」按钮）：只含站点、去 query 的 URL、脚本版本、
+  //   失效选择器（0 命中）、命中数；不含用户配置、页面正文，不发网络请求。
+  function ncBuildSelectorDiagText(rows, host) {
+    var L = [];
+    L.push('NetClean 诊断信息');
+    L.push('站点: ' + String(host || ''));
+    try { L.push('页面: ' + location.origin + location.pathname); } catch (e) { L.push('页面: -'); }
+    L.push('版本: v' + VERSION);
+    rows = Array.isArray(rows) ? rows : [];
+    var failed = rows.filter(function (r) { return !(r.hits > 0); });
+    L.push('选择器体检（' + rows.length + ' 项，失效 ' + failed.length + ' 项）:');
+    rows.forEach(function (r) {
+      L.push('- ' + r.sel + '（' + r.use + '）: ' + (r.hits >= 0 ? ('命中 ' + r.hits + ' 个') : '选择器异常'));
+    });
+    if (failed.length) {
+      L.push('失效选择器: ' + failed.map(function (r) { return r.sel; }).join(', '));
+    }
+    return L.join('\n');
   }
   function ncHostMatch(list, host) {
     if (!Array.isArray(list) || !host) return false;
@@ -7416,6 +8145,104 @@
     if (h > 23 || mm > 59) return -1;
     return h * 60 + mm;
   }
+  // 3A（2.0.0）：日出日落自动开关 —— NOAA 简化太阳位置算法。
+  //   返回当日日出/日落（**UT 分钟数**，0~1440；已按算法要求归一到 [0,24)，
+  //   事件可能跨日 —— 调用方用 ncEyeSunAutoActive 的前后三天 bracketing 判定，
+  //   不要直接拿 sunrise/sunset 当「同一天内的先后」比较）；极昼返回
+  //   { polar: 'day' }，极夜 { polar: 'night' }，入参非法返回 null。
+  //   纯函数，便于回归测试（不读配置、不碰 DOM）。昼长 = (sunset - sunrise + 1440) % 1440。
+  function ncSunTimes(lat, lon, date) {
+    try {
+      lat = Number(lat); lon = Number(lon);
+      if (!isFinite(lat) || !isFinite(lon) || lat < -90 || lat > 90 || lon < -180 || lon > 180) return null;
+      var d = (date instanceof Date) ? date : new Date(date);
+      if (isNaN(d.getTime())) return null;
+      var rad = Math.PI / 180, deg = 180 / Math.PI;
+      // N 取传入日期的 UT 日序（算法的 t 以 UT 日为基准）
+      var start = Date.UTC(d.getUTCFullYear(), 0, 0);
+      var N = Math.floor((Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate()) - start) / 86400000);
+      var lngHour = lon / 15;
+      var calc = function (t, isRise) {
+        var M = (0.9856 * t) - 3.289;
+        var L = M + (1.916 * Math.sin(M * rad)) + (0.020 * Math.sin(2 * M * rad)) + 282.634;
+        L = ((L % 360) + 360) % 360;
+        var RA = Math.atan(0.91764 * Math.tan(L * rad)) * deg;
+        RA = ((RA % 360) + 360) % 360;
+        var Lq = (Math.floor(L / 90) * 90), RAq = (Math.floor(RA / 90) * 90);
+        RA = RA + (Lq - RAq);
+        RA = RA / 15;
+        var sinDec = 0.39782 * Math.sin(L * rad);
+        var cosDec = Math.cos(Math.asin(sinDec));
+        var cosH = (Math.cos(90.833 * rad) - (sinDec * Math.sin(lat * rad))) / (cosDec * Math.cos(lat * rad));
+        if (cosH > 1) return { polar: 'night' };
+        if (cosH < -1) return { polar: 'day' };
+        var H = (isRise ? 360 - Math.acos(cosH) * deg : Math.acos(cosH) * deg) / 15;
+        var T = H + RA - (0.06571 * t) - 6.622;
+        var UT = T - lngHour;
+        UT = ((UT % 24) + 24) % 24;
+        return { minutes: Math.round(UT * 60) };
+      };
+      var tRise = N + ((6 - lngHour) / 24);
+      var tSet = N + ((18 - lngHour) / 24);
+      var rise = calc(tRise, true), set = calc(tSet, false);
+      if (rise.polar || set.polar) return { polar: rise.polar || set.polar, sunrise: null, sunset: null };
+      return { sunrise: rise.minutes, sunset: set.minutes, polar: null };
+    } catch (e) { return null; }
+  }
+  // 3A：经纬度缺省时按本机时区估算（常见时区映射表）；查不到则返回 null（调用方退化为固定 18:30–06:30 夜间窗口）
+  var NC_TZ_LATLON = {
+    'Asia/Singapore': [1.35, 103.82], 'Asia/Shanghai': [31.23, 121.47], 'Asia/Chongqing': [29.56, 106.55],
+    'Asia/Taipei': [25.03, 121.56], 'Asia/Hong_Kong': [22.32, 114.17], 'Asia/Tokyo': [35.68, 139.69],
+    'Asia/Seoul': [37.57, 126.98], 'Asia/Bangkok': [13.76, 100.5], 'Asia/Kuala_Lumpur': [3.14, 101.69],
+    'Asia/Jakarta': [-6.21, 106.85], 'Europe/London': [51.5, -0.12], 'Europe/Paris': [48.86, 2.35],
+    'Europe/Berlin': [52.52, 13.4], 'America/New_York': [40.71, -74.0], 'America/Chicago': [41.88, -87.63],
+    'America/Los_Angeles': [34.05, -118.24], 'Australia/Sydney': [-33.87, 151.21]
+  };
+  function ncEyeSunLatLon(cfg) {
+    try {
+      var la = parseFloat(cfg && cfg.baidueyeLat), lo = parseFloat(cfg && cfg.baidueyeLon);
+      if (isFinite(la) && isFinite(lo) && la >= -90 && la <= 90 && lo >= -180 && lo <= 180) return [la, lo];
+      var tz = '';
+      try { tz = (Intl.DateTimeFormat().resolvedOptions() || {}).timeZone || ''; } catch (e) {}
+      if (tz && NC_TZ_LATLON[tz]) return NC_TZ_LATLON[tz];
+      return null;
+    } catch (e) { return null; }
+  }
+  // 3A：当前是否处于「夜间」（日落之后 / 日出之前）—— 日出日落自动开关的判定。
+  //   日出/日落时刻是 UT 分钟数且可能跨日（如新加坡日出在 UT 23:00、日落在 UT 11:00），
+  //   不能直接比较当日分钟数；取前后三天的日出/日落事件排成时间线，
+  //   看「离现在最近的已发生事件」是日落（夜间）还是日出（白天）。
+  //   极昼/极夜按整段处理（过渡期的 1 天误差可接受）。
+  function ncEyeSunAutoActive(cfg, now) {
+    try {
+      if (!cfg || !cfg.baidueyeSunAuto) return false;
+      var d = (now instanceof Date) ? now : new Date();
+      var curLocal = d.getHours() * 60 + d.getMinutes();
+      var ll = ncEyeSunLatLon(cfg);
+      if (!ll) return curLocal >= 18 * 60 + 30 || curLocal < 6 * 60 + 30;
+      var ms = d.getTime();
+      var utcMid = Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate());
+      var jan1 = Date.UTC(d.getUTCFullYear(), 0, 1);
+      var dn = Math.floor((utcMid - jan1) / 86400000) + 1;
+      var events = [];
+      for (var k = -1; k <= 1; k++) {
+        var dayDate = new Date(utcMid + k * 86400000);
+        var st = ncSunTimes(ll[0], ll[1], dayDate);
+        if (!st) return curLocal >= 18 * 60 + 30 || curLocal < 6 * 60 + 30;
+        if (st.polar === 'night') return true;
+        if (st.polar === 'day') return false;
+        if (st.sunrise == null || st.sunset == null) return false;
+        var base = jan1 + (dn + k - 1) * 86400000;
+        events.push({ t: base + st.sunrise * 60000, type: 'rise' });
+        events.push({ t: base + st.sunset * 60000, type: 'set' });
+      }
+      events.sort(function (a, b) { return a.t - b.t; });
+      var last = null;
+      for (var i = 0; i < events.length; i++) { if (events[i].t <= ms) last = events[i]; else break; }
+      if (!last) return false;
+      return last.type === 'set';
+    } catch (e) { return false; }
+  }
   function ncEyeWindowActive(cfg) {
     if (!cfg || !cfg.baidueyeScheduleEnabled) return false;
     var a = ncParseHM(cfg.baidueyeScheduleOn || '07:00'), b = ncParseHM(cfg.baidueyeScheduleOff || '22:00');
@@ -7426,9 +8253,31 @@
   }
   function applyEyeCare() {
     const cfg = getScriptCfg();
+    ncEyeScheduleSync(); // P0：时间表开关变化即同步 60s 轮询的注册/取消，面板里改开关无需刷新
+    // 3C：prefers-reduced-motion（Media Queries L5，W3C 标准）：系统要求减弱动态效果时，
+    //   护眼蒙版取消 0.6s 淡入淡出、立即出现/消失；护眼效果本身不变，只去掉动画。
+    //   （放 ncEyeScheduleSync() 之后：verify_timer_gating 要求该调用紧跟函数头、无 } 隔断。）
+    var _ncReducedMotion = false;
+    try { _ncReducedMotion = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches); } catch (e) {}
+    var _eyeFade = cfg.baidueyeFade && !_ncReducedMotion;
     const existingOverlay = document.getElementById('nc-eye-overlay');
     ncEyeRestStop();   // 任何状态变更都先停止旧定时器（幂等）
-    if (!(cfg.baidueye || (cfg.baidueyeScheduleEnabled && ncEyeWindowActive(cfg)))) { if (existingOverlay) existingOverlay.remove(); return; }
+    // 3A：日出日落自动开关 —— 夜间（日落之后 / 日出之前）视为开启，与手动开关、时间表并联
+    const _sunNight = cfg.baidueyeSunAuto && ncEyeSunAutoActive(cfg);
+    if (!(cfg.baidueye || (cfg.baidueyeScheduleEnabled && ncEyeWindowActive(cfg)) || _sunNight)) {
+      if (existingOverlay) {
+        // 3A：渐变过渡 —— 开启时 0.6s 淡出再移除；关闭渐变则立即移除
+        if (_eyeFade && !existingOverlay.getAttribute('data-nc-fading')) {
+          existingOverlay.setAttribute('data-nc-fading', '1');
+          existingOverlay.style.transition = 'background .6s ease, opacity .6s ease';
+          existingOverlay.style.opacity = '0';
+          setTimeout(function () { try { existingOverlay.remove(); } catch (e) {} }, 650);
+        } else {
+          existingOverlay.remove();
+        }
+      }
+      return;
+    }
     const color = cfg.baidueyecolor || 'rgba(204,232,207,1)';
     const strength = cfg.baidueyestrength || 'standard';
     const alphaMap = { soft: 0.16, standard: 0.26, strong: 0.38 };
@@ -7439,18 +8288,44 @@
       ? ncColorToRgba(ncLightenForDark(color), Math.min(alpha, 0.14))
       : ncColorToRgba(color, alpha);
     let overlayEl = existingOverlay;
+    var _isNewOverlay = !overlayEl;
     if (!overlayEl) {
       overlayEl = document.createElement('div');
       overlayEl.id = 'nc-eye-overlay';
       // 挂 documentElement 而非 body：保证跨页面结构（含全屏 video、站点内 shadow-root）仍能盖住
       (document.documentElement || document.body).appendChild(overlayEl);
     }
-    overlayEl.style.cssText = 'position:fixed;inset:0;z-index:2147483640;pointer-events:none;mix-blend-mode:multiply;background:' + overlayBg + ';';
+    // cssText 会整体覆盖行内样式（含 transition/opacity），所以先写 cssText 再补过渡状态
+    overlayEl.style.cssText = 'position:fixed;inset:0;z-index:2147483640;pointer-events:none;mix-blend-mode:multiply;background:' + overlayBg + ';' + (_eyeFade ? 'transition:background .6s ease, opacity .6s ease;' : '');
+    if (_eyeFade) {
+      overlayEl.removeAttribute('data-nc-fading');
+      if (_isNewOverlay) {
+        // 3A：渐变过渡 —— 新建蒙版时从透明淡入
+        overlayEl.style.opacity = '0';
+        setTimeout(function () { try { overlayEl.style.opacity = '1'; } catch (e) {} }, 30);
+      } else {
+        overlayEl.style.opacity = '1';
+      }
+    }
     // 启动 20-20-20 休息提醒（行为护眼，真正能起作用的部分）
     if (cfg.baidueyerest) ncEyeRestStart();
   }
   // B5：护眼时间表 —— 启用后每分钟检查一次，按起止时间自动开关护眼蒙版（接管手动开关）
-  ncInterval(function () { try { var _sc = getScriptCfg(); if (_sc && _sc.baidueyeScheduleEnabled) applyEyeCare(); } catch (e) {} }, 60000, 'eyecare-schedule');
+  //   P0 门控：60s 轮询只在 baidueyeScheduleEnabled 开时才注册，关时取消，
+  //   不再常驻空转（原先顶层无条件注册，每分钟醒一次只为查开关）。
+  //   3A：日出日落自动开关（baidueyeSunAuto）共用同一路 60s 轮询（同一 id，幂等）。
+  //   ncInterval 同 id 先清旧再建新，故注册即幂等；取消走 ncClearIntervalById。
+  function ncEyeScheduleSync() {
+    try {
+      const cfg = getScriptCfg();
+      if (cfg && (cfg.baidueyeScheduleEnabled || cfg.baidueyeSunAuto)) {
+        ncInterval(function () { try { var _sc = getScriptCfg(); if (_sc && (_sc.baidueyeScheduleEnabled || _sc.baidueyeSunAuto)) applyEyeCare(); } catch (e) {} }, 60000, 'eyecare-schedule');
+      } else {
+        ncClearIntervalById('eyecare-schedule');
+      }
+    } catch (e) {}
+  }
+  ncEyeScheduleSync();
 
   // 20-20-20 法则休息提醒：每 20 分钟 toast 一次。
   //   * 闭包内 module-level 单例 timer（_ncRestTimer），多次 applyEyeCare 调用幂等
@@ -7733,6 +8608,183 @@
     };
   }
 
+  /* ── 视频增强 · 3A（2.0.0）──────────────────────────────────────────
+     画中画 / 循环播放 / 截图 / 音量记忆（跨页）：四项默认全关。
+     循环与音量记忆是「配置驱动」—— 开启后对当前及后续动态插入的 <video> 生效；
+     画中画与截图是「动作按钮」，挂在 #nc-video-enhance 浮动条上（仅当二者
+     至少一项开启且页面有视频时显示，无视频时半透明待机，与倍速悬浮球同款）。
+     截图用 canvas drawImage：跨域视频会污损画布（toBlob 抛错），此时 toast
+     告知失败，不静默吞掉。音量用独立 GM key 记忆，不写进 allconfig。 */
+  var NC_VIDEO_VOL_KEY = 'nc_video_volume_v1';
+  function ncVideoVolLoad() {
+    try {
+      if (typeof GM_getValue !== 'function') return null;
+      var v = parseFloat(GM_getValue(NC_VIDEO_VOL_KEY, null));
+      return (isFinite(v) && v >= 0 && v <= 1) ? v : null;
+    } catch (e) { return null; }
+  }
+  function ncVideoVolSave(v) {
+    try { if (typeof GM_setValue === 'function') GM_setValue(NC_VIDEO_VOL_KEY, String(v)); } catch (e) {}
+  }
+  function ncVideoVolBind(video) {
+    if (!video || video._ncVolBound) return;
+    video._ncVolBound = true;
+    try {
+      video.addEventListener('volumechange', function () {
+        try { if (getScriptCfg().videoVolMemory) ncVideoVolSave(video.volume); } catch (e) {}
+      });
+    } catch (e) {}
+  }
+  function ncVideoVolApply(video) {
+    if (!video || !getScriptCfg().videoVolMemory) return;
+    var v = ncVideoVolLoad();
+    if (v == null) return;
+    try { video.volume = v; } catch (e) {}
+  }
+  function ncApplyVideoLoop() {
+    try {
+      var on = !!getScriptCfg().videoLoop;
+      ncAllVideos().forEach(function (v) { try { v.loop = on; } catch (e) {} });
+    } catch (e) {}
+  }
+  // 循环 + 音量记忆对动态插入视频的生效：监听新增 <video> 节点即应用（与倍速 observer 分开，
+  //   倍速 observer 只在 speed!==1 时注册，本 observer 只在两项至少一项开启时注册）。
+  var _ncVideoEnhObsOff = null;
+  function ncInitVideoEnhanceRuntime() {
+    try { if (_ncVideoEnhObsOff) { _ncVideoEnhObsOff(); _ncVideoEnhObsOff = null; } } catch (e) {}
+    var cfg = getScriptCfg();
+    if (!cfg.videoLoop && !cfg.videoVolMemory) return;
+    ncApplyVideoLoop();
+    ncAllVideos().forEach(function (v) { ncVideoVolBind(v); ncVideoVolApply(v); });
+    try {
+      _ncVideoEnhObsOff = ncObserve(document.documentElement, function (muts) {
+        for (var i = 0; i < muts.length; i++) {
+          var added = muts[i].addedNodes || [];
+          for (var j = 0; j < added.length; j++) {
+            var node = added[j];
+            if (!node || node.nodeType !== 1) continue;
+            if (node.tagName === 'VIDEO') {
+              try { if (getScriptCfg().videoLoop) node.loop = true; } catch (e) {}
+              ncVideoVolBind(node); ncVideoVolApply(node);
+            } else if (node.querySelectorAll) {
+              node.querySelectorAll('video').forEach(function (v) {
+                try { if (getScriptCfg().videoLoop) v.loop = true; } catch (e) {}
+                ncVideoVolBind(v); ncVideoVolApply(v);
+              });
+            }
+          }
+        }
+      }, { childList: true, subtree: true });
+    } catch (e) {}
+  }
+  var NC_VIDEO_ENH_TD = null;
+  function ncSetVideoEnhance(on) {
+    try { if (NC_VIDEO_ENH_TD) { NC_VIDEO_ENH_TD(); NC_VIDEO_ENH_TD = null; } } catch (e) {}
+    if (on) { try { NC_VIDEO_ENH_TD = ncInitVideoEnhance(); } catch (e) {} }
+  }
+  // 3C：帧同步抓取（HTMLVideoElement.requestVideoFrameCallback，Chrome 83+ / Safari 15.4+ / Firefox 132+；
+  //   见 MDN 与 web.dev《Perform efficient per-video-frame operations》，平台标准 API、无第三方代码）。
+  //   回调在「新帧送达合成器」时触发，drawImage 抓到的是刚呈现的那一帧；旧做法直接 drawImage
+  //   可能抓到上一帧。限制：暂停的视频不产生新帧，rVFC 永远不回调——必须用 250ms 超时兜底回
+  //   直接抓帧，否则暂停视频点截图会没反应；不支持 rVFC 的浏览器直接走旧路径。
+  function ncVideoEnhShotCapture(v, done) {
+    var doneOnce = false;
+    var finish = function () { if (doneOnce) return; doneOnce = true; try { done(); } catch (e) {} };
+    try {
+      if (v && typeof v.requestVideoFrameCallback === 'function') {
+        var timer = setTimeout(finish, 250);
+        v.requestVideoFrameCallback(function () { try { clearTimeout(timer); } catch (e) {} finish(); });
+        return;
+      }
+    } catch (e) {}
+    finish();
+  }
+  function ncVideoEnhShot() {
+    var vs = ncAllVideos();
+    var v = null;
+    for (var i = 0; i < vs.length; i++) {
+      if (vs[i].readyState >= 2 && vs[i].videoWidth > 0) { v = vs[i]; break; }
+    }
+    if (!v) { try { notify(t('videoEnh.noVideo') || '当前页面没有可截图的视频'); } catch (e) {} return; }
+    ncVideoEnhShotCapture(v, function () {
+    try {
+      var cv = document.createElement('canvas');
+      cv.width = v.videoWidth; cv.height = v.videoHeight;
+      var ctx = cv.getContext('2d');
+      ctx.drawImage(v, 0, 0, cv.width, cv.height);
+      cv.toBlob(function (blob) {
+        if (!blob) { try { notify(t('videoEnh.shotFail') || '截图失败：该视频不允许跨域读取画面'); } catch (e) {} return; }
+        try {
+          var url = URL.createObjectURL(blob);
+          var a = document.createElement('a');
+          a.href = url; a.download = 'netclean-screenshot-' + Date.now() + '.png';
+          (document.body || document.documentElement).appendChild(a);
+          a.click(); a.remove();
+          setTimeout(function () { try { URL.revokeObjectURL(url); } catch (e) {} }, 5000);
+          try { notify(t('videoEnh.shotOk') || '截图已下载'); } catch (e) {}
+        } catch (e) { try { notify(t('videoEnh.shotFail') || '截图失败：该视频不允许跨域读取画面'); } catch (e2) {} }
+      }, 'image/png');
+    } catch (e) { try { notify(t('videoEnh.shotFail') || '截图失败：该视频不允许跨域读取画面'); } catch (e2) {} }
+    });
+  }
+  function ncInitVideoEnhance() {
+    var BAR_ID = 'nc-video-enhance';
+    var oldEl = document.getElementById(BAR_ID);
+    if (oldEl) { try { oldEl.remove(); } catch (e) {} }
+    var cfg = getScriptCfg();
+    var css = '#' + BAR_ID + '{position:fixed;right:16px;bottom:150px;z-index:2147483000;display:flex;gap:8px;font:12px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif}'
+      + '#' + BAR_ID + ' button{padding:6px 12px;border-radius:16px;border:1px solid rgba(0,0,0,.08);background:rgba(255,255,255,.92);color:#1e293b;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.18);font-size:12px;font-family:inherit}'
+      + '#' + BAR_ID + ' button:hover{background:#eef2ff;border-color:#a5b4fc;color:#4338ca}'
+      + '#' + BAR_ID + '.idle{opacity:.32;transition:opacity .25s}'
+      + '#' + BAR_ID + '.idle:hover{opacity:1}';
+    var wrap = document.createElement('div');
+    wrap.id = BAR_ID;
+    wrap.setAttribute('data-nc-ignore', '1');
+    var st = document.createElement('style'); st.textContent = css; wrap.appendChild(st);
+    if (cfg.videoPip) {
+      var pipBtn = document.createElement('button'); pipBtn.type = 'button';
+      pipBtn.textContent = t('videoEnh.pip') || '画中画';
+      pipBtn.title = t('videoEnh.pip') || '画中画';
+      pipBtn.addEventListener('click', function () {
+        try {
+          if (document.pictureInPictureElement) { document.exitPictureInPicture(); return; }
+          var vs = ncAllVideos();
+          var v = null;
+          for (var i = 0; i < vs.length; i++) { if (!vs[i].paused) { v = vs[i]; break; } }
+          if (!v) v = vs[0];
+          if (!v || typeof v.requestPictureInPicture !== 'function') { notify(t('videoEnh.pipFail') || '画中画失败：该视频不支持画中画'); return; }
+          v.requestPictureInPicture().catch(function () { try { notify(t('videoEnh.pipFail') || '画中画失败：该视频不支持画中画'); } catch (e) {} });
+        } catch (e) { try { notify(t('videoEnh.pipFail') || '画中画失败：该视频不支持画中画'); } catch (e2) {} }
+      });
+      wrap.appendChild(pipBtn);
+    }
+    if (cfg.videoShot) {
+      var shotBtn = document.createElement('button'); shotBtn.type = 'button';
+      shotBtn.textContent = t('videoEnh.shot') || '截图';
+      shotBtn.title = t('videoEnh.shot') || '截图';
+      shotBtn.addEventListener('click', function () { ncVideoEnhShot(); });
+      wrap.appendChild(shotBtn);
+    }
+    (document.body || document.documentElement).appendChild(wrap);
+    var syncVisible = function () {
+      try { wrap.classList.toggle('idle', !ncHasVideo()); } catch (e) {}
+    };
+    var _visTimer = null;
+    var scheduleSync = function () {
+      if (_visTimer) return;
+      _visTimer = setTimeout(function () { _visTimer = null; syncVisible(); }, 400);
+    };
+    syncVisible();
+    var _ob = null;
+    try { _ob = ncObserve(document.documentElement, scheduleSync, { childList: true, subtree: true }); } catch (e) {}
+    return function teardown() {
+      try { _ob && _ob(); } catch (e) {}
+      try { if (_visTimer) clearTimeout(_visTimer); } catch (e) {}
+      try { wrap.remove(); } catch (e) {}
+    };
+  }
+
+
   // 全局视频速度控制（按需：页面出现 <video> 才设置，移除全站每秒轮询）
   // v1.1.0：改为「配置驱动」—— 面板改滑块即刷新当前页所有 <video>（不必先刷新页面）；
   //   videoSpeedFloat 开启时另挂可拖动悬浮球（倍速 / 静默播放 / 恢复 1x）。
@@ -7760,9 +8812,15 @@
     // 悬浮球：仅当面板开启「视频倍速悬浮球」时生成
     ncSetVideoFloat(!!cfg.videoSpeedFloat);
 
+    // 3A 视频增强：画中画/截图浮动条 + 循环/音量记忆运行时（默认全关时三者皆为空操作）
+    ncSetVideoEnhance(!!(cfg.videoPip || cfg.videoShot));
+    ncInitVideoEnhanceRuntime();
+
     const stop = () => {
       try { _unobSpeed && _unobSpeed(); } catch (e) {}
       ncSetVideoFloat(false);
+      ncSetVideoEnhance(false);
+      try { if (_ncVideoEnhObsOff) { _ncVideoEnhObsOff(); _ncVideoEnhObsOff = null; } } catch (e) {}
     };
     window.addEventListener('pagehide', stop, { once: true });
     document.addEventListener('adckill:teardown', stop);
@@ -7773,22 +8831,36 @@
    * ================================================================ */
 
   // 设置项帮助说明：作用 / 实现原理 / 失效维护 / 开关风险
-  const HELP = {
-    kgbaidued: { title: '百度广告过滤', effect: '屏蔽百度搜索、知道、百科、文库、贴吧、视频等全站的联盟广告与推广内容。', impl: '文档启动前 GM_addStyle 注入隐藏规则（如 .ec_wise_ad、.ec-ad-result），再由 MutationObserver 在 DOM 变化时二次清理残留广告。', maintain: '失效时检查 injectCSS() 中「百度搜索」分支的选择器；对照百度前端源码中广告容器的 class 命名（多为 ec_/new-pmd 前缀）逐一补齐。', risk: '关闭后百度全站广告恢复；该规则命中较保守，一般不会误伤正常搜索结果。' },
+  // P0 懒加载：HELP 字典（~58KB 对象字面量）只在面板渲染/帮助弹窗时构建，
+  //   启动期不再建表。字面量行保持原样（verify_help_coverage 按 `_HELP = {` 切片），
+  //   调用点统一走 getHELP()。
+  let _HELP = null;
+  function getHELP() {
+    if (_HELP) return _HELP;
+  _HELP = {
+    kgbaidued: { title: '百度广告过滤', effect: '屏蔽百度搜索、知道、百科、文库、贴吧、视频等全站的联盟广告与推广内容。', impl: '文档启动前 GM_addStyle 注入隐藏规则（如 .ec_wise_ad、.ec-ad-result），再由 MutationObserver 在 DOM 变化时二次清理残留广告。3C 新增原生 :has() 关系规则（W3C Selectors Level 4；Chrome 105+/Safari 15.4+/Firefox 121+）：旧做法只能藏广告节点本身、残留外层卡片留空白洞，:has() 让浏览器在样式层按子节点特征直接隐藏父容器（如 div:has(> .ec_wise_ad)），零 JS 遍历；不支持 :has() 的浏览器自动跳过该段、老规则照常生效。', maintain: '失效时检查 injectCSS() 中「百度搜索」分支的选择器；对照百度前端源码中广告容器的 class 命名（多为 ec_/new-pmd 前缀）逐一补齐。', risk: '关闭后百度全站广告恢复；该规则命中较保守，一般不会误伤正常搜索结果。' },
     contentBlock: { title: '关键词/网址内容屏蔽', effect: '按你设定的关键词/网址统一屏蔽搜索结果与社区内容（具体覆盖清单见更新日志）。总开关定位：关闭后下方「屏蔽这些网址 / 屏蔽这些关键词」两份名单都不生效。', impl: '各 process* 经 ncContentBlock(cfg) 统一判定；名单在「名单管理 → ③ 内容级」维护 pingbikw / pingbiurl，与本开关同卡。站点级例外走 siteOverrides（本行右侧「仅本站」按钮）。', maintain: '失效多为关键词库过时，在「名单管理 → ③ 内容级」页维护即可。', risk: '关键词过短或过于通用会误删正常结果，建议至少 2 字且具区分度。若只想在部分站点屏蔽，可用本行右侧「仅本站」按钮逐站控制。' },
     baidulianjie: { title: '链接优化', effect: '跳过百度结果跳转链接（baidu.com/link?），直达真实网址，避免中间页跟踪。', impl: 'processBaiduResults 对 baidu.com/link? 链接发 GM_xmlhttpRequest 解析真实 URL，重写 a.href。', maintain: '若跳转解析失败，检查 GM_xmlhttpRequest 是否被 CSP 拦截，或真实地址提取正则 /URL=\'([^\']*)\'/。', risk: '个别站点真实 URL 含登录态参数，直链可能导致无法直接打开，关闭即可回退。' },
     baidulogo: { title: '网站图标', effect: '在每个搜索结果标题前显示来源站点的 favicon 小图标，便于识别站点。', impl: 'insertFavicon() 用 inline-flex 容器插入 yandex favicon 接口返回的 16px 图标，不破坏标题布局。', maintain: '图标来自 favicon.yandex.net，若该接口失效可替换为 Google favicon 服务；逻辑见 insertFavicon()。', risk: '仅视觉增强，关闭不影响屏蔽；依赖第三方 favicon 服务，偶发个别站点图标缺失属正常。' },
     baiducss: { title: '卡片式美化', effect: '把百度搜索结果改为白底圆角卡片，hover 上浮高亮，阅读更清爽。', impl: 'injectSearchBeautifyCSS() 仅向结果容器注入背景/边框/圆角/阴影，零 padding 侵入，绝不改动内部标题摘要布局。', maintain: '若新版百度改了结果容器 class，在 injectSearchBeautifyCSS() 百度分支的选择器处追加新容器名。', risk: '纯视觉层，关闭即恢复原生样式；不影响任何屏蔽功能。' },
     baiduhot: { title: '隐藏热搜/AI栏', effect: '隐藏百度首页与结果页右侧热搜榜、AI 辅助侧边栏等干扰内容。', impl: 'updateBaiduHotClass() 在 html 上切换 adc-hide-baiduhot 类，CSS 隐藏 .hot-news-wrapper 等右侧栏元素；可实时开关无需刷新。', maintain: '失效时检查 injectCSS() 中 adc-hide-baiduhot 规则对应的选择器是否随百度改版变动。', risk: '关闭后右侧热搜榜恢复显示；若你更想看热搜，关闭此项即可。' },
     baidueye: { title: '护眼模式', effect: '全站护眼蒙版 + 20-20-20 休息提醒：multiply 暖色层覆盖整页让画面柔和（缓解纯白刺眼与高对比度疲劳），并每 20 分钟提醒你远眺一次。诚实说明：multiply 是「颜色相乘」视觉变换，不改变屏幕蓝光发射量——真正减少蓝光需 OS 级护眼模式（Windows Night Light / macOS Night Shift / 屏幕硬件护眼）；本脚本的真实作用是「视觉柔和 + 定时休息」——后者是科学共识最有效的护眼手段。', impl: 'bootCore 阶段3 调 applyEyeCare() 注入 <div id=nc-eye-overlay>（position:fixed;inset:0;z-index:2147483640;mix-blend-mode:multiply;），颜色=baidueyecolor、深浅=baidueyestrength；并启动 setInterval 每 20 分钟 zkToast 提示远眺（20-20-20 法则）。', maintain: '颜色「护眼色」、深浅「护眼强度」均在①组调整，即时生效、刷新无需重开；推荐同时开启 OS 级护眼模式（互补）。', risk: 'multiply 不反色（白×暖=暖、黑×任意=黑），视频仅变暖；休息提醒为非阻塞 toast，不打扰操作；本功能绝不声称「降蓝光」。' },
-    baidueyeScheduleEnabled: { title: '护眼时间表', effect: '按固定时间段自动开关护眼模式：到「开始时间」自动开、到「结束时间」自动关（例：07:00 开、22:00 关，白天柔和些、睡前关掉不影响观感）。开启后由时间表接管，手动开关仍可临时覆盖，下一次跨过时间点会按表执行。', impl: 'applyEyeCare() 每次评估时先看 baidueyeScheduleEnabled：为真则取当前时:分与 baidueyeScheduleOn/Off 比较（支持跨零点，如 22:00 → 07:00），落在区间内即视为开启，并写回 baidueye 的实际状态供蒙版渲染。', maintain: '时间按本机 24 小时制 HH:MM 解析，填错格式会退化为「不自动」。跨零点场景（如 20:00–06:00）直接按起止填即可，无需分两段。', risk: '纯自动化开关，不改变护眼效果本身；若发现夜里仍开着，检查起止时间是否写成反序（应 开始 < 结束，跨零点除外）。' },
+    baidueyeScheduleEnabled: { title: '护眼时间表', effect: '按固定时间段自动开关护眼模式：到「开始时间」自动开、到「结束时间」自动关（例：07:00 开、22:00 关，白天柔和些、睡前关掉不影响观感）。开启后由时间表接管，手动开关仍可临时覆盖，下一次跨过时间点会按表执行。', impl: 'applyEyeCare() 每次评估时先看 baidueyeScheduleEnabled：为真则取当前时:分与 baidueyeScheduleOn/Off 比较（支持跨零点，如 22:00 → 07:00），落在区间内即视为开启；时间表窗口与手动开关并联判定，不改写 baidueye 本身。', maintain: '时间按本机 24 小时制 HH:MM 解析，填错格式会退化为「不自动」。跨零点场景（如 20:00–06:00）直接按起止填即可，无需分两段。', risk: '纯自动化开关，不改变护眼效果本身；若发现夜里仍开着，检查起止时间是否写成反序（应 开始 < 结束，跨零点除外）。' },
     baidueyeScheduleOn: { title: '护眼开始时间', effect: '护眼模式每天自动开启的时间点（24 小时制 HH:MM）。', impl: '被 applyEyeCare() 的时间表判定读取，与结束时间组成区间。', maintain: '只填 HH:MM，例如 07:00；不填或格式错误则该次判定跳过。', risk: '仅影响自动开启时刻，手动点开关仍立即生效。' },
     baidueyeScheduleOff: { title: '护眼结束时间', effect: '护眼模式每天自动关闭的时间点（24 小时制 HH:MM）。小于开始时间表示跨零点（如 20:00 开、06:00 关）。', impl: '同上，与开始时间组成区间。', maintain: '跨零点写法：开始 20:00、结束 06:00，不需要拆成两段。', risk: '写反且非跨零点时会导致区间不成立（即不自动开），按 HH:MM 检查即可。' },
+    baidueyeSunAuto: { title: '日出日落自动开关', effect: '按日出日落自动开关护眼模式：日落后自动开、日出后自动关，跟着天色走，不用每天调时间表。', impl: 'ncSunTimes() 用 NOAA 简化太阳位置算法按经纬度算当日日出/日落（本机分钟数），ncEyeSunAutoActive() 判定当前是否夜间；applyEyeCare() 把夜间判定与手动开关、时间表并联；每分钟轮询一次（与时间表共用 eyecare-schedule 轮询）。', maintain: '经纬度填十进制（纬度 -90~90、经度 -180~180）；留空时按本机时区查表估算（覆盖新加坡/上海/台北/香港/东京等 16 个时区），查不到则退化为 18:30–06:30 夜间窗口。极昼/极夜地区按极昼（常关）/极夜（常开）处理。', risk: '纯自动化开关，不改变护眼效果本身；时区估算只是近似值，与真实日出日落可能差十几分钟，介意请填精确经纬度。' },
+    baidueyeLat: { title: '纬度（日出日落）', effect: '日出日落计算用的纬度，十进制。', impl: 'ncEyeSunLatLon() 读取本值（与经度成对），非法或留空则按本机时区估算。', maintain: '只填数字，如 31.23；范围 -90~90，越界按留空处理。', risk: '仅影响自动开关时刻，填错不会导致护眼常开/常关（会退化为时区估算）。' },
+    baidueyeLon: { title: '经度（日出日落）', effect: '日出日落计算用的经度，十进制。', impl: '同纬度，与纬度成对被 ncEyeSunLatLon() 读取。', maintain: '只填数字，如 121.47；范围 -180~180，越界按留空处理。', risk: '仅影响自动开关时刻，填错不会导致护眼常开/常关（会退化为时区估算）。' },
+    baidueyeFade: { title: '渐变过渡', effect: '护眼开关时色温/透明度 0.6 秒平滑过渡，不刺眼。', impl: 'applyEyeCare() 在蒙版上挂 transition: background .6s ease, opacity .6s ease；新建蒙版从透明淡入，关闭时先淡出 0.65 秒再移除节点。3C：系统开了「减弱动态效果」（prefers-reduced-motion: reduce，Media Queries L5）时自动跳过这段过渡、蒙版立即出现/消失，护眼效果本身不变。', maintain: '只影响过渡动画，不影响护眼效果本身；嫌慢就关掉。', risk: '关闭瞬间仍有 0.65 秒淡出，属正常过渡；系统「减弱动态效果」下过渡自动取消（不再按 0.6 秒执行）。' },
     baidueyerest: { title: '护眼休息提醒', effect: '开启后每 20 分钟弹一次轻提示，提醒你把视线移到 6 米外约 20 秒（20-20-20 法则）。这是护眼功能里唯一有科学共识的部分：缓解睫状肌紧张，比调色更有效。', impl: 'applyEyeCare() 内起 setInterval（20 分钟）调 zkToast 弹提示；关闭该开关即清掉定时器，不再打扰。', maintain: '若嫌提醒频繁，关掉本项即可；它与「护眼模式」是两条独立线——不开护眼蒙版也能单独用提醒。', risk: '纯提醒，不改变页面渲染；提示为非阻塞 toast，不影响操作。' },
     baidumenu: { title: '快捷入口', effect: '在百度页面右上角显示「⚙️ 控制面板」入口，一键打开设置。', impl: '启动时在 span[name="tj_settingicon"] 旁插入入口链接，点击调用 openSettings()。', maintain: '失效多为百度顶栏 DOM 结构改动，调整 processStartup 中的插入锚点选择器。', risk: '仅入口按钮，关闭不影响任何功能，只是少一个快捷打开面板的方式。' },
     videoSpeed: { title: '视频倍速', effect: '给全站 <video> 设定统一播放倍速，范围 0.1x~16x，1x 位于滑块正中间：左滑调慢（适合慢放学习）、右滑调快（适合刷课赶进度）。右侧「1x」按钮一键回到正常倍速。', impl: '滑块是 0~100 的分段指数刻度：左半 0.1x→1x、右半 1x→16x，两端各自等比，因此 1x 精确落在 50（线性刻度下 0.1x~1x 会被挤成一小段、极难拖准，这也是必须配一个「1x」复位按钮的原因）。拖动时通过 ncVideoSpeedToSpeed() 换算后直接写 video.playbackRate（含穿透 shadow DOM 的播放器），松手才落盘。', maintain: '站点自行改 playbackRate（如播放器记忆倍速）会覆盖脚本值，刷新或再拖动一次即可夺回；若某站点视频完全不响应，检查是否被「暂停名单」跳过。', risk: '极端倍速（>8x）部分站点可能音画不同步或直接拒绝播放；听不清内容时点右侧「1x」按钮即可恢复。' },
     videoSpeedFloat: { title: '视频倍速悬浮球', effect: '自动识别当前页面是否在播放视频：一旦检测到 <video>，就在页面角落显示一个可拖动的小球，点开即可调倍速、切静默播放、一键恢复 1x；没有视频的页面自动隐藏，不打扰浏览。', impl: 'ncInitVideoFloat() 在页面内建 #nc-video-float（独立于设置面板的常驻浮层），位置拖到哪记到哪（独立 GM key nc_videofloat_pos，不写进 allconfig）；页面无 <video> 时整球 display:none，用 MutationObserver 感知懒加载/切换视频源。', maintain: '小球被某些站点全屏播放器盖住时，可把小球拖到画面外区域；若完全找不到，检查本开关是否被关掉（关掉即移除节点）。', risk: '拖到页面边缘会贴边停住（已做边界钳制），不会跑出可视区；纯 UI 浮层，不影响任何净化功能。' },
-    kggoogleed: { title: 'Google 广告过滤', effect: '屏蔽 Google 搜索中的广告结果（含顶部/侧边购物广告）。', impl: 'injectCSS() Google 分支隐藏广告容器样式，MutationObserver 二次清理。', maintain: 'Google 广告容器 class 多变，失效时在 injectCSS() Google 分支补充新选择器。', risk: '关闭后恢复 Google 广告；命中保守，基本无误伤。' },
+    videoPip: { title: '视频画中画', effect: '页面有视频时在角落显示「画中画」按钮，点按把正在播放的视频切入画中画小窗，再点退出。', impl: 'ncInitVideoEnhance() 在页面内建 #nc-video-enhance 浮动条（独立于倍速悬浮球），按钮调 video.requestPictureInPicture()；已在画中画时再点则 exitPictureInPicture()。', maintain: '按钮不显示时检查本开关与页面是否有 <video>；部分站点（如 DRM 视频）浏览器会拒绝画中画，属平台限制。', risk: '纯 UI 动作，不改视频内容；画中画小窗由浏览器控制，关闭小窗即恢复。' },
+    videoLoop: { title: '视频循环播放', effect: '全站视频播完自动重播，适合循环听歌/看教学片段。', impl: 'ncApplyVideoLoop() 把当前所有 <video> 的 loop 置 true；ncInitVideoEnhanceRuntime() 用 MutationObserver 给后续动态插入的视频也补上。', maintain: '站点自己的循环按钮可能覆盖脚本值，刷新或重开本开关即可夺回；关闭后 loop 置 false。', risk: '循环会一直播下去，流量与电量注意；关闭即恢复。' },
+    videoShot: { title: '视频截图', effect: '页面有视频时在角落显示「截图」按钮，点按把当前帧存为 PNG 下载。', impl: 'ncVideoEnhShot() 取首个有画面的视频，用 canvas drawImage 抓当前帧再 toBlob 下载（文件名 netclean-screenshot-<时间戳>.png）。3C 改为帧同步抓取：先调 video.requestVideoFrameCallback()（Chrome 83+/Safari 15.4+/Firefox 132+，MDN / web.dev 标准 API），等「新帧送达合成器」的回调再 drawImage，抓到的是刚呈现的那一帧，比旧做法「随手 drawImage 可能抓到上一帧」更准；暂停的视频不产生新帧、回调永远不来，所以 250ms 超时后自动兜底回直接抓帧，不支持该 API 的浏览器也直接走旧路径。', maintain: '截图按钮不出现时检查本开关与视频是否已加载出画面（readyState>=2）；截图空白多为视频尚未解出帧，等一秒再点。', risk: '跨域视频会污损画布导致 toBlob 失败，此时 toast 告知失败、不静默吞掉；截图只保存在本地，不上传。rVFC 回调最多比显示晚一个垂直同步间隔，不是严格逐帧同步保证。' },
+    videoVolMemory: { title: '音量记忆', effect: '跨页记住上次音量：打开新页面/新视频时自动恢复上次调过的音量，不用每次重调。', impl: 'ncVideoVolBind() 监听各视频的 volumechange 事件，变化即写独立 GM key nc_video_volume_v1（不进 allconfig、不走云同步）；新视频出现时 ncVideoVolApply() 读回并设置 volume。', maintain: '音量存在独立 GM key 里，清油猴数据会丢；只记 volume，不记静音状态。', risk: '纯本地记忆，不上传任何数据；站点自己调音量会覆盖记忆值（下次 volumechange 即重新记忆）。' },
+    kggoogleed: { title: 'Google 广告过滤', effect: '屏蔽 Google 搜索中的广告结果（含顶部/侧边购物广告）。', impl: 'injectCSS() Google 分支隐藏广告容器样式，MutationObserver 二次清理。3C 新增原生 :has() 关系规则（W3C Selectors Level 4）：含 adsbygoogle / googleads 广告单元的父容器由浏览器在样式层直接隐藏（如 div:has(> ins.adsbygoogle)），不用等 JS 遍历；思路借鉴 uBlock Origin 的 :has() 程序化过滤（GPLv3，仅借鉴思路、未复制代码），uBO 的 :has-text() 是非标准算子、需自带 JS 引擎，本脚本不移植那部分。', maintain: 'Google 广告容器 class 多变，失效时在 injectCSS() Google 分支补充新选择器。', risk: '关闭后恢复 Google 广告；命中保守，基本无误伤。' },
     googleAI: { title: '隐藏 AI 概述', effect: '隐藏 Google 搜索结果顶部的 AI Overview（AI 生成摘要）区块。', impl: 'injectCSS() 中 Google 分支隐藏 AI 概述容器（如 .YzCcne 等容器）。', maintain: 'Google 频繁改版 AI 概述样式，失效时更新 injectCSS() 中 googleAI 相关选择器。', risk: '关闭后恢复 AI 概述；不影响屏蔽，只是信息呈现差异。' },
     googlecss: { title: 'Google 美化', effect: '把 Google 搜索结果改为卡片式布局，hover 上浮高亮。', impl: 'injectSearchBeautifyCSS() 向 #rso div.g 注入卡片样式，零布局侵入。', maintain: '若 Google 改结果容器结构，在 injectSearchBeautifyCSS() Google 分支调整选择器。', risk: '纯视觉，关闭恢复原生；不影响屏蔽。' },
     kg360ed: { title: '360 广告过滤', effect: '屏蔽 360 搜索及子站的联盟广告。', impl: 'injectCSS() 360 分支隐藏广告容器，MutationObserver 二次清理。', maintain: '失效时在 injectCSS() 360 分支补充 360 广告容器选择器。', risk: '关闭恢复 360 广告；保守命中。' },
@@ -7801,13 +8873,23 @@
     bingAI: { title: '隐藏 Bing Copilot', effect: '隐藏 Bing 搜索页的 AI / Copilot 对话侧边栏与「深度搜索」区块，让结果页回归纯搜索列表。', impl: 'injectCSS() Bing 分支注入 #b_sydConvCont,#b_sydResults,.b_sydConv,.cib-serp-main,.b_deep 的隐藏规则；processBing 再对同组选择器做 remove() 二次清理。', maintain: '微软频繁改版 Copilot 容器名，失效时同步更新 injectCSS() 与 processBing 两处的同一组选择器。', risk: '关闭后 Copilot 侧栏恢复；若你依赖 Bing AI 问答，保持关闭即可。' },
     bingcss: { title: 'Bing 美化', effect: '把 Bing 搜索结果改为卡片式布局，hover 上浮高亮。', impl: 'injectSearchBeautifyCSS() 向 #b_results li.b_algo 注入卡片样式。', maintain: '若 Bing 改结果结构，在 injectSearchBeautifyCSS() Bing 分支调整选择器。', risk: '纯视觉，关闭恢复原生；不影响屏蔽。' },
     kgzhihued: { title: '知乎广告 + 登录弹窗', effect: '过滤知乎信息流/回答中的广告，并关闭强制登录弹窗。', impl: 'processZhihu 隐藏广告卡片并移除登录弹窗 DOM，必要时重定向到登录页避开拦截。', maintain: '失效时在 processZhihu 中更新广告/弹窗选择器，或调整重定向逻辑。', risk: '关闭后知乎广告与登录弹窗恢复；拦截弹窗可能偶有遗漏仍弹出。' },
+    zhihuLowQuality: { title: '知乎低质量回答过滤', effect: '隐藏低质量回答，让问题页只剩值得读的回答：短回答且低赞，或已被知乎折叠且低赞。顶部有恢复条，可一键恢复全部。', impl: 'ncApplyZhihuLowQuality() 遍历 .List-item，用 ncZhihuLowQualityShouldHide() 判定（正文长度 + 赞同数解析 + 折叠信号 + 保留名单），命中即 display:none 并打 data-nc-lq-hidden 标记；顶部插 #nc-zhihu-lq-bar 恢复条。', maintain: '阈值（最短字数/最少赞同）在同组调整；失效时先查知乎是否改了 .RichContent-inner / .VoteButton--up / .RichContent--collapsed 选择器。', risk: '保守规则：必须「短且低赞」或「已折叠且低赞」才隐藏，正常回答不会被误删；保留名单作者/关键词永不隐藏。隐藏是 display:none 不是删除，恢复条可随时找回。' },
+    zhihuLQMinLen: { title: '最短字数', effect: '正文少于该字数才算「短回答」（默认 30 字），是低质量判定的长度门槛。', impl: 'ncZhihuLowQualityShouldHide() 取 .RichContent-inner 正文去空白后的长度与本值比较。', maintain: '只填数字；填得越大隐藏越严。', risk: '只影响长度门槛，单独改它不会直接隐藏任何回答（还需同时低赞）。' },
+    zhihuLQMinUpvotes: { title: '最少赞同', effect: '赞同少于该数才算「低赞」（默认 5），是低质量判定的热度门槛。', impl: 'ncZhihuUpvotes() 从 .VoteButton--up 文本解析赞同数，支持「1.2万」「1.2k」换算。', maintain: '只填数字；填得越大隐藏越严。', risk: '只影响热度门槛，单独改它不会直接隐藏任何回答（还需同时短或已折叠）。' },
+    zhihuLQHideFolded: { title: '隐藏已折叠回答', effect: '已被知乎折叠且低赞的回答也隐藏（默认关：折叠回答本身已被收起，隐藏只是让列表更干净）。', impl: 'ncZhihuIsFolded() 认 .RichContent--collapsed / 展开按钮 / 「已折叠」文本三类信号，再与低赞条件取交集。', maintain: '折叠信号认三类，知乎改版时在 ncZhihuIsFolded() 里补信号。', risk: '只对「已折叠且低赞」生效，高赞折叠回答不受影响；恢复条可一键找回。' },
+    zhihuLQWhitelist: { title: '保留名单（作者/关键词）', effect: '作者名或正文命中保留名单的回答永不隐藏——用来保住你关注的作者与特定话题。', impl: 'ncZhihuLowQualityShouldHide() 先用 ncParseKwList() 解析本清单（支持 /正则/），命中即直接保留。', maintain: '换行/分号/逗号分隔；正则写 /…/ 或 /…/i，无效正则退化为纯文本匹配。', risk: '保留名单是「保留」不是「隐藏」，填错最多是少隐藏几条，不会误删。' },
     kgbilied: { title: 'B站广告过滤', effect: '过滤 B 站首页推广卡片、直播广告、小火箭广告等。', impl: 'injectCSS() B站分支 + processBilibili 双管齐下隐藏广告容器。', maintain: 'B站广告容器常改版，失效时在 injectCSS() B站分支与 processBilibili 补齐选择器。', risk: '关闭恢复 B站广告；保守命中，少有误伤。' },
+    biliDanmaku: { title: 'B站弹幕过滤', effect: '按关键词/正则过滤 B站视频弹幕，屏蔽刷屏、剧透、引战弹幕。', impl: 'ncApplyBiliDanmakuFilter() 扫描 .bpx-player-dm / .danmaku-item 等 DOM 弹幕行，命中关键词清单即 display:none；processBilibili 在视频/番剧页每次重跑时覆盖新出现的弹幕行。', maintain: '关键词在下方「弹幕过滤词」里改；B站改弹幕容器 class 时更新 ncApplyBiliDanmakuFilter() 的选择器。', risk: '诚实说明：B站大部分弹幕画在 canvas 上，DOM 过滤够不着，Canvas 弹幕请配合 B站自带「弹幕屏蔽词」；DOM 弹幕行隐藏是 display:none，关开关即恢复。' },
+    biliDanmakuKeywords: { title: '弹幕过滤词', effect: '弹幕过滤的关键词/正则清单：弹幕文本命中任一条即隐藏。', impl: 'ncParseKwList() 按换行/分号/逗号切分，形如 /…/ 或 /…/i 的条目当正则，无效正则退化为纯文本匹配。', maintain: '每行一个词；正则需包在斜杠里，如 /剧透.*/i。', risk: '只过滤弹幕文本，不碰视频与评论；关键词过宽（如单字「啊」）会误伤大量弹幕，建议用具体词或正则。' },
     kgbiliLogin: { title: '绕过登录限制', effect: '关闭 B站「请登录后观看」提示与登录弹窗，直接观看。', impl: 'processBilibili 隐藏登录遮罩并放行受限播放器。', maintain: 'B站调整登录策略时，在 processBilibili 登录绕过段更新处理。', risk: '部分番剧/会员内容仍受服务端限制无法绕过；属于灰色功能，平台严打时可能失效。' },
     kgbiliQuality: { title: '画质解锁', effect: '未登录状态解锁 B站 1080P 等高画质选项。', impl: 'unlockBilibiliQuality() 拦截播放器 API 响应，注入伪造的 VIP 画质字段。', maintain: 'B站改播放器接口字段时，在 unlockBilibiliQuality() 调整 accept_quality/quality/vip_type 等字段映射。', risk: '依赖拦截 player API，B站升级加密可能失效；属于灰色功能，不影响其他屏蔽。' },
     kgdoubaned: { title: '豆瓣广告 + 登录墙', effect: '过滤豆瓣广告并关闭强制登录弹窗，正常浏览小组/电影。', impl: 'processDouban 隐藏广告与登录遮罩 DOM。', maintain: '失效时在 processDouban 更新广告/弹窗选择器。', risk: '关闭后广告与登录墙恢复；部分深度内容仍需登录属平台限制。' },
     kgweiboed: { title: '微博广告过滤', effect: '过滤微博信息流中的推广/广告微博。', impl: 'processWeibo 识别并隐藏含「推荐/广告」标记的微博卡片。', maintain: '失效时在 processWeibo 更新广告识别规则或容器选择器。', risk: '关闭恢复微博广告；算法推荐广告偶有漏网。' },
+    weiboTimeline: { title: '微博时间线清理', effect: '清理微博时间线：过滤推广/广告与重复推荐内容，让信息流只剩正常微博。', impl: 'ncApplyWeiboTimeline() 遍历 .vue-recycle-scroller__item-view：推广由 ncWeiboIsPromo() 认徽章/广告容器，去重按正文归一化（去空白后前 120 字）判同文、首条保留；命中即 display:none 并打 data-nc-wb-hidden 标记。', maintain: '两个子开关可单独开关推广/去重；微博改信息流容器 class 时更新 ncApplyWeiboTimeline() 的选择器。', risk: '去重按正文判同文，同一文案的转发会被视为重复而隐藏后续条；隐藏是 display:none，关开关即恢复全部。' },
+    weiboTimelineHidePromo: { title: '过滤推广/广告', effect: '隐藏带「推广 / 广告 / 热推」徽章或广告容器的微博。', impl: 'ncWeiboIsPromo() 只认徽章叶节点（文本恰为 推广/广告/热推）或广告容器选择器，不按正文关键词判定。', maintain: '微博改徽章文案/容器时在 ncWeiboIsPromo() 里补信号。', risk: '只认徽章与容器，正文里出现「推广」二字不会误杀；漏网的推广可再叠加关键词屏蔽。' },
+    weiboTimelineHideDup: { title: '过滤重复推荐', effect: '隐藏与前面已出现微博正文相同的重复推荐（首条保留）。', impl: 'ncWeiboNormText() 把正文去空白后取前 120 字当键，NC_WEIBO_SEEN 集合记已见键，后续同键即隐藏。', maintain: '集合只活在当前页，刷新即清空重记；微博改正文容器时更新 ncApplyWeiboTimeline() 的取文选择器。', risk: '同一文案的多次转发会被当重复隐藏；关掉本项即只留推广过滤。' },
     kgweibomv: { title: '微博视频下载', effect: '在微博视频旁添加下载按钮，跳转到解析站下载。', impl: 'processWeibo 注入下载入口，点击后打开第三方解析站并回填视频地址。', maintain: '解析站地址变化时，在 processWeibo 视频下载段更新站点列表。', risk: '依赖第三方解析站可用性；下载需自备网络环境，属辅助功能。' },
-    ytpRotate: { title: 'YouTube 视频旋转/翻转', effect: '在 YouTube 播放器控制栏（含 Shorts）嵌入旋转、翻转、填充工具栏，可把竖屏/横屏视频任意旋转 90°、水平/垂直翻转、填充全屏；并支持右键菜单与快捷键（Alt+Shift+R/F/H/V）。', impl: 'initYoutubeRotate() 把视频元素的 transform 写入 CSS 变量（--ytp-r-tf）并加过渡动画；普通视频克隆设置按钮嵌入 ytp-right-controls，Shorts 嵌入原生 #right-controls；全局 MutationObserver + yt-navigate-finish + 5s 兜底轮询 + 2s 自愈轮询保证按钮在 SPA 导航/滚动切视频时不丢失；旋转偏好存 localStorage（ytp-rotate-state）。', maintain: '失效时优先检查 SELECTORS 常量里的 YT DOM 选择器（如 .html5-video-player、#right-controls、ytd-reel-video-renderer 是否改名）；按钮不显示通常是对应的容器没找到，在 _findShortsRightControls / _addNormalButton 处断点排查。', risk: '属于视觉增强，关闭后仅移除工具栏、不影响广告屏蔽等其他功能；transform 覆盖视频原生变换，极少数页面特效视频可能显示异常，关闭即可恢复；依赖 YouTube 前端结构，改版时需同步更新选择器。' },
+    ytpRotate: { title: 'YouTube 视频旋转/翻转', effect: '在 YouTube 播放器控制栏（含 Shorts）嵌入旋转、翻转、填充工具栏，可把竖屏/横屏视频任意旋转 90°、水平/垂直翻转、填充全屏；并支持右键菜单与快捷键（Alt+Shift+R/F/H/V）。', impl: 'initYoutubeRotate() 把视频元素的 transform 写入 CSS 变量（--ytp-r-tf）并加过渡动画；普通视频克隆设置按钮嵌入 ytp-right-controls，Shorts 嵌入原生 #right-controls；全局 MutationObserver + yt-navigate-finish + 5s 兜底轮询 + Shorts 自愈走 IntersectionObserver（reel 可见才修按钮，极老浏览器才用 2s 轮询兜底）保证按钮在 SPA 导航/滚动切视频时不丢失；旋转偏好存 localStorage（ytp-rotate-state）。', maintain: '失效时优先检查 SELECTORS 常量里的 YT DOM 选择器（如 .html5-video-player、#right-controls、ytd-reel-video-renderer 是否改名）；按钮不显示通常是对应的容器没找到，在 _findShortsRightControls / _addNormalButton 处断点排查。', risk: '属于视觉增强，关闭后仅移除工具栏、不影响广告屏蔽等其他功能；transform 覆盖视频原生变换，极少数页面特效视频可能显示异常，关闭即可恢复；依赖 YouTube 前端结构，改版时需同步更新选择器。' },
     kgyoued: { title: '视频平台广告过滤（YouTube / 优酷 / 腾讯）', effect: '自动跳过 / 加速 YouTube、优酷、腾讯视频三家平台的贴片广告，并移除广告元素（同一开关同时覆盖三家）。', impl: 'processYoutube / processYouku / processTencentVideo 各自智能轮询检测广告按钮并点击跳过；检测到广告时加速 playbackRate；同时移除广告 DOM。', maintain: '三家平台频繁改广告结构，失效时需分别在 processYoutube / processYouku / processTencentVideo 更新按钮与 skip 选择器及轮询逻辑。', risk: '关闭后三家广告一起恢复；加速播放可能短暂影响观看体验；依赖页面脚本，偶有漏跳。' },
     kgyoumv: { title: 'YouTube 视频下载', effect: '在 YouTube 播放页（普通视频与 Shorts）播放器工具栏添加下载按钮，点击直接跳转到设置页所选下载站并预填视频链接。', impl: 'initYoutubeRotate 工具栏注入下载按钮，handler 调用 openVideoDownloader(location.href)，按配置站点模板把 {url} 替换为编码后的视频链接后 window.open。', maintain: '下载站地址/模板在设置页「视频下载」分组维护；跳转后自动填入由 processVideoDownloader 处理。', risk: '依赖第三方解析站；下载需自备网络环境。' },
     kgtwied: { title: 'Twitter 广告过滤', effect: '隐藏 Twitter/X 中的推广推文。', impl: 'processTwitter 识别含「推荐/推广/Promoted/Ad」标记的推文并隐藏。', maintain: '失效时在 processTwitter 更新推广识别规则。', risk: '关闭恢复推广推文；算法推广偶有漏网。' },
@@ -7821,8 +8903,8 @@
     sfclean: { title: '思否广告清理', effect: '清理思否（SegmentFault）首页与问答页的推广广告位，并关闭登录弹窗。', impl: 'injectCSS() 思否分支隐藏广告容器样式，processSegmentfault 移除登录弹窗与广告卡片。', maintain: '失效时在 injectCSS() 思否分支与 processSegmentfault 更新选择器。', risk: '关闭后广告与登录弹窗恢复；命中保守。' },
 
     kgweixined: { title: '微信公号广告过滤', effect: '过滤微信公众文章里插入的广告与底部推广区域。', impl: 'processWeixin 隐藏文章内广告卡片与底部推广容器。', maintain: '失效时在 processWeixin 更新广告容器选择器。', risk: '关闭恢复公号广告；个别原生推广位可能漏过。' },
-    pojieSignIn: { title: '吾爱破解自动签到', effect: '进入吾爱破解论坛后自动完成每日打卡签到，无需手动点击。', impl: 'process52pojie 轮询签到入口链接（Discuz 任务 id=2），找到后用隐藏 iframe 打开签到页完成打卡，并弹出完成提示。', maintain: '站点改版时主要调整两处：SIGN_TASK_ID（任务 ID）与 selector（入口链接规则）；逻辑集中在 process52pojie()。', risk: '依赖论坛“每日打卡”任务入口存在；若论坛改版移除该任务或改 URL 规则会失效；仅当开启时生效，关闭则不签到。' },
-    darkMode: { title: '暗黑模式', effect: '全站通用暗色主题，夜间护眼；可与「护眼模式」蒙版叠加（暗色+暖色）。百度/Google/Bing 走精修配色，其余站点整页反色适配。', impl: 'applyDarkMode() 在 html 上加 adc-dark-mode 类；injectDarkModeCSS() 两级注入——精修站点用选择器重配色（含卡内文字对比度修复），其余站点用 filter:invert+hue-rotate 整页反色，媒体与脚本自身 UI 二次反转还原；已检测到深色站点自动跳过。', maintain: '精修站点失效时检查 injectDarkModeCSS() 选择器；通用反色对个别 position:fixed 吸顶元素可能随页滚动。', risk: '整页反色为渲染级近似方案，个别半透明元素/含文字图片观感欠佳；关闭即恢复亮色。' },
+    pojieSignIn: { title: '吾爱破解自动签到', effect: '进入吾爱破解论坛后自动完成每日打卡签到，无需手动点击。', impl: 'process52pojie 用 MutationObserver 等签到入口链接（Discuz 任务 id=2）出现，找到后用隐藏 iframe 打开签到页完成打卡，并弹出完成提示。', maintain: '站点改版时主要调整两处：SIGN_TASK_ID（任务 ID）与 selector（入口链接规则）；逻辑集中在 process52pojie()。', risk: '依赖论坛“每日打卡”任务入口存在；若论坛改版移除该任务或改 URL 规则会失效；仅当开启时生效，关闭则不签到。' },
+    darkMode: { title: '暗黑模式', effect: '全站通用暗色主题，夜间护眼；可与「护眼模式」蒙版叠加（暗色+暖色）。百度/Google/Bing 走精修配色，其余站点整页反色适配。', impl: 'applyDarkMode() 在 html 上加 adc-dark-mode 类；injectDarkModeCSS() 两级注入——精修站点用选择器重配色（含卡内文字对比度修复），其余站点用 filter:invert+hue-rotate 整页反色，媒体与脚本自身 UI 二次反转还原；已检测到深色站点自动跳过。3C 补上 color-scheme: dark（CSS Color Adjustment Module L1，W3C 标准属性）：旧做法只改作者样式，原生控件（下拉框 / 日期选择器 / 滚动条）仍亮白，声明后浏览器把这些 UA 控件也画成深色；不支持的浏览器直接忽略该声明。', maintain: '精修站点失效时检查 injectDarkModeCSS() 选择器；通用反色对个别 position:fixed 吸顶元素可能随页滚动。', risk: '整页反色为渲染级近似方案，个别半透明元素/含文字图片观感欠佳；关闭即恢复亮色。低端设备注意：整页 filter 反色会强制全页重绘、滚动可能掉帧，卡顿可只留精修站点暗色；反色本身无动画，系统「减弱动态效果」不直接改变它。' },
     cleanCopy: { title: '干净复制', effect: '复制文本 / 链接时自动去掉末尾的网站声明（本文链接 / 来源 / 作者 / 版权声明等）与 utm、spm 等追踪参数。', impl: 'initCleanCopy() 在 copy 捕获阶段调用 ncCleanCopiedText()，只改写 text/plain，HTML 保持原样。', maintain: '新增站点声明时在 ncCleanCopiedText 的 NC_COPY_SUFFIX 追加；新增追踪参数在 NC_COPY_TRACK 追加。', risk: '只删末尾整行声明，正文中间的声明不动；个别站点把声明写在末尾正文行内时可能漏过。关闭即回退。' },
     autoUnfold: { title: '通用自动展开', effect: '自动展开简书、知乎、B站专栏等站点的折叠内容（CSDN 仍由「CSDN 自动展开」负责）。', impl: 'processAutoUnfold() 按 AUTO_UNFOLD_SITES 站点表对折叠容器做 height / overflow / classList 处理，每个元素只处理一次；只展开，不删除正文容器。', maintain: '站点改版时在 AUTO_UNFOLD_SITES 对应条目更新选择器；表格集中维护，新增站点只需加一行。', risk: '默认关闭；个别站点的「收起」按钮可能被误触，或展开后排版变化。关闭即回退。' },
     linkBypass: { title: '外链直达', effect: '跳过 link.zhihu.com / link.juejin.cn / link.weibo.com 等外链中间页，直接打开目标网址。', impl: 'processLinkBypass() 读取 target / url / to 参数并 location.replace；仅在 link.* 域名生效，不会影响普通页面。', maintain: '新增中转站时在 processLinkBypass 的 host 判断与参数名里追加。', risk: '极少数必须经中转页鉴权的链接可能失败；关闭即回退。' },
@@ -7831,17 +8913,20 @@
     ldFloor: { title: 'linux.do 帖子内楼层号', effect: '在帖子页每个回复头部显示「N 楼」，楼主显示「楼主」，方便按楼层引用与定位。', impl: 'processLinuxDo() 遍历 article[id^="post_"] / .topic-post，读 data-post-number（或从 id=post_N 解析），在 .post-infos / .topic-meta-data 追加 .nc-ld-floor 徽章。', maintain: 'Discourse 改版时更新 article[id^="post_"] / .post-infos / .topic-meta-data 选择器；徽章带 .nc-ld-floor 类便于定位。', risk: '默认关闭；只读 DOM，不额外发请求；楼层号来自页面自带 data-post-number，不会算错。' },
     kgpingbis: { title: '被动去广告', effect: '通用算法分析并过滤绝大部分网页的悬浮/弹窗牛皮癣广告；作用范围可选：仅已知站点（默认，轻）/ 全站（更重，慎开）/ 关闭。', impl: 'passiveAdBlock() 扫描页面大面积图片/固定定位元素，按尺寸与占比判定广告并隐藏（display:none，保留节点，避免破坏站点框架的虚拟 DOM）。', maintain: '误隐藏或漏过时在 passiveAdBlock() 调整尺寸阈值与判定规则。', risk: '算法判定，偶尔可能误隐藏正常大图或浮层（如登录二维码）；如对某站误隐藏，可关闭或用白名单。' },
     kgpingbiiframe: { title: '禁用第三方 iframe', effect: '屏蔽来自其他域名的嵌入式框架，阻断大量联盟广告与跟踪。', impl: 'passiveAdBlock() 隐藏 src 指向非本站且不在白名单的 iframe（display:none，不删除节点）。', maintain: '误隐藏正常功能时在 passiveAdBlock() 的 safeIframes 白名单追加域名。', risk: '可能误隐藏正常嵌入内容（如支付、验证码、地图）；如某功能异常，优先关闭此项并加白名单。' },
-    baidueyecolor: { title: '护眼色', effect: '护眼蒙版暖色底（multiply 叠加让画面更柔和）。诚实说明：multiply 是「颜色相乘」视觉变换，不改变屏幕蓝光发射量；预设的昏黄/暖色调参考 Kindle/Night Shift/f.lux 经典「夜览/纸张色」配色，营造舒适阅读氛围，绝非「滤蓝光」。', impl: 'applyEyeCare() 用 ncColorToRgba() 取该色 rgb + 护眼强度 alpha；mix-blend-mode:multiply 混合到全屏。', maintain: '①组提供 5 个预设暖色调色板（羊皮纸黄/暖黄/米黄/淡橄榄绿/暖橙，参考 Kindle/Night Shift/f.lux 经典夜览配色）点一下即用，也可用取色器自定义。', risk: '仅颜色/强度偏好，无功能风险。' },
+    baidueyecolor: { title: '护眼色', effect: '护眼蒙版暖色底（multiply 叠加让画面更柔和）。诚实说明：multiply 是「颜色相乘」视觉变换，不改变屏幕蓝光发射量；预设的昏黄/暖色调参考 Kindle/Night Shift/f.lux 经典「夜览/纸张色」配色，营造舒适阅读氛围，绝非「滤蓝光」。', impl: 'applyEyeCare() 用 ncColorToRgba() 取该色 rgb + 护眼强度 alpha；mix-blend-mode:multiply 混合到全屏。', maintain: '①组提供 7 个预设暖色调色板（羊皮纸黄/暖黄/米黄/淡橄榄绿/暖橙/月光蓝/秋日米棕，参考 Kindle/Night Shift/f.lux 经典夜览配色）点一下即用，也可用取色器自定义。', risk: '仅颜色/强度偏好，无功能风险。' },
     baidueyestrength: { title: '护眼强度', effect: '护眼蒙版深浅：柔和(.16)/标准(.26)/增强(.38)。alpha 越大蒙版越不透明、画面越柔和（视觉柔和更强），但不改变屏幕蓝光发射量。', impl: 'applyEyeCare() 读 baidueyestrength 查 alphaMap 得 alpha；alpha 越大蒙版越不透明。', maintain: '①组下拉即时切换，无需刷新。', risk: '增强档在纯白页更明显，过暗可退回柔和。' },
     pingbiurl: { title: '③ 内容级 · 内容屏蔽（网址 / 关键词）', effect: '③ 内容级：只在搜索结果里生效。本卡顶部是总开关，下面挂两份名单（网址片段 / 关键词），任一命中即移除该结果条目；不影响整站运行。', impl: 'cfgPingbiurl() 供各站点处理器读取；_urlHit() 统一做 String(url).includes(条目) 判断。', maintain: '在「名单管理 → ③ 内容级」页直接添加/删除条目；逻辑入口为 cfgPingbiurl()，被 processBaidu / Google / Bing 等调用。', risk: '条目过短（<4 字）易误伤；建议填有区分度的域名片段。' },
     pingbikw: { title: '屏蔽这些关键词（搜索结果）', effect: '③ 内容级：只在搜索结果里生效。维护一份关键词名单，标题/摘要命中即被移除；不影响整站运行。', impl: 'cfgPingbikw() 供各站点处理器读取；_kwHit() 统一做 String(text).includes(条目) 判断。', maintain: '在「名单管理 → ③ 内容级」页直接添加/删除条目；逻辑入口为 cfgPingbikw()。', risk: '关键词过短（<2 字）或过于通用会大面积误删正常内容，请谨慎添加。' },
     shortcutPanel: { title: '打开控制面板快捷键', effect: 'Ctrl+Shift+A 一键打开脚本设置面板（控制面板）。', impl: '主脚本启动时在 document 上注册全局 keydown 监听，命中 Ctrl+Shift+A 即调用 openSettings() 打开面板。', maintain: '若快捷键被站点自身占用或失效，可直接点击页面右上角「⚙️ 控制面板」入口，或在油猴菜单点「⚙️ 控制面板」。', risk: '关闭后仅失去键盘打开方式，不影响任何屏蔽功能；极少数站点会抢占该组合键。' },
     shortcutPause: { title: '暂停/恢复快捷键', effect: 'Ctrl+Shift+P 全局暂停或恢复广告净化（页面顶栏会提示状态）。', impl: '同一全局 keydown 监听中命中 Ctrl+Shift+P，切换 BLOCKING_PAUSED 标志并弹出状态提示。', maintain: '暂停等效于白名单当前页；若快捷键无效，可用设置面板底部的「⏸️ 暂停全部」按钮。', risk: '暂停期间所有站点广告与美化全部停用，恢复后即生效；属临时开关，无持久副作用。' },
     shortcutYtp: { title: 'YouTube 旋转快捷键', effect: 'Alt+Shift+R/F/H/V 分别对视频执行旋转90°、填充全屏、水平翻转、垂直翻转（仅 YouTube）。', impl: 'initYoutubeRotate() 内注册 keydown 监听，命中组合键后对当前可见播放器调用对应变换函数。', maintain: '快捷键仅在 YouTube 且「视频旋转/翻转」总开关开启时生效；失效请检查 initYoutubeRotate 的 keydown 分支与 findActiveVideoCtx()。', risk: '仅作用于 YouTube 视频变换，关闭后工具栏按钮仍可用（鼠标点击），不影响广告屏蔽等其他功能。' },
+    shortcutEsc: { title: '关闭面板快捷键', effect: '在控制面板内按 Esc 关闭面板；焦点回到打开面板前的位置。帮助弹层开着时，先按一次 Esc 关帮助，再按一次关面板。', impl: 'openSettings() 在 shadow root 与 document 上注册 keydown 监听，命中 Escape 即调 close()；close() 会清计时器、解绑监听并把焦点还给 _prevFocus。', maintain: 'Esc 不关闭时先看焦点是否在面板内（点过页面空白处会让焦点离开面板）；云备份/确认框等顶层弹窗开着时，Esc 先关它们。', risk: '仅关闭面板，不改任何设置；面板未保存的内容已随改随存，不会丢失。' },
+    shortcutTab: { title: '面板内 Tab 焦点循环', effect: 'Tab / Shift+Tab 在面板内循环移动焦点，不会把焦点丢到面板背后的页面上去；打开面板时焦点默认落在关闭按钮上。', impl: 'shadow root 上的 keydown 监听拦截 Tab：焦点在首个可聚焦元素时 Shift+Tab 跳到末尾，在末尾时 Tab 跳回开头；打开后 30ms 把焦点放到 #zk-set-settings-close。', maintain: '焦点循环失效时检查 sr keydown 监听是否被其它脚本拦截；焦点还回逻辑在 close() 里读 _prevFocus。', risk: '纯键盘导航行为，不改设置；仅影响面板打开期间的焦点走向。' },
     haokanPauseAd: { title: '好看视频暂停广告屏蔽', effect: '自动关闭好看视频（haokan.baidu.com）播放时点击暂停弹出的联盟暂停广告（.lianmeng-pause），每次暂停都会即时关掉，避免反复弹出影响观看。', impl: 'initHaokanPauseAd() 在 haokan 域初始化：①注入 CSS 把 .lianmeng-pause 永久 display:none 兜底防闪烁；②MutationObserver 监听该广告容器出现或加上 -show 显示态时，即时点击官方关闭按钮 .mediago-pause-close，并强制移除显示态/隐藏兜底；③监听 <video> 的 pause 事件与 1.2s 自愈轮询双保险，确保每次暂停都关得掉。', maintain: '失效时检查三处选择器：广告容器 .lianmeng-pause、显示态类 -show、关闭按钮 .mediago-pause-close 是否被好看前端改名；逻辑集中在 initHaokanPauseAd()。', risk: '属于针对性屏蔽，关闭后好看视频暂停广告恢复弹出；仅作用于好看视频域名，不影响其他站点与脚本其余功能；CSS 隐藏层仅针对 .lianmeng-pause 广告容器，不会误伤正常播放控件。' },
     siteScopeList: { title: '① 站点级 · 生效范围', effect: '决定脚本在哪些站点运行，结构是「一个模式 + 一份名单」。全部站点 = 不限制；仅名单内生效 = 只处理名单内的站点，其余站点注入后秒退（近零开销）；名单内不生效 = 名单内站点整站暂停，不注入任何净化/美化/划词/验证码。', impl: '启动早期由 ncSiteScopeGate() 判定：模式为「名单内不生效」且命中名单 → ncMarkEarlyExit() 置早退标记；模式为「仅名单内生效」且不在名单、也不是内置已知站点 → 同样置早退标记，不做任何 DOM/CSS/Observer 工作。油猴 @match 是静态元数据、运行时不可改，故以「注入后早退」实现「域名内」而非真删 @match。', maintain: '名单按「当前域名包含该条目」匹配，填主域名即可覆盖子域（如 baidu.com）。三种添加方式：① 列表手动增删改；② 油猴菜单「🚫 只暂停当前网站」一键切本站（会自动把模式置为「名单内不生效」）；③「导入预设敏感站点」补齐银行/支付/政务清单。均需刷新页面后生效。', risk: '选「仅名单内生效」后，不在名单的站点所有功能停用；选「名单内不生效」后，名单内站点广告会恢复。误配时改回「全部站点」即恢复。匹配为子串包含，短域名（如 gov.cn）会覆盖其所有子域。即使被暂停，油猴菜单仍保留「🔍 本页为什么没净化？」入口，页面右下角也会出现「本站已暂停」胶囊，可就地一键解封。' },
     captchaEnabled: { title: '启用验证码识别', effect: '开启后按「触发方式」自动识别并填充网页验证码（数英/算术/滑动）。默认关闭，按需开启。', impl: 'initCaptcha() 据此闸门初始化；关闭时整模块不加载、零开销。', maintain: '接口失效见各引擎说明；整页不识别先查本开关与油猴是否已启用脚本。', risk: '仅影响验证码自动填写；关闭后需手动输入。属绕过安全校验功能，请仅在合规场景使用。' },
     captchaTrigger: { title: '验证码触发方式', effect: '控制识别模块的常驻程度：手动（点按钮才扫，最省）/ 白名单站点（仅白名单自动）/ 全局常驻（全站扫描，最耗）。', impl: 'initCaptcha() 按此值决定：manual 仅挂浮动按钮、不观察者；whitelist 仅当 HOST 在 captchaWhitelist 时挂观察者+轮询；global 全站常驻观察者+1.5s 轮询。', maintain: '性能敏感者选 manual/whitelist；global 会全页 MutationObserver + 周期轮询，开销最大。', risk: 'global 模式对浏览器性能压力明显，默认 manual；白名单模式需先填「验证码自动启用站点」。' },
+    netlog: { title: '外部请求（本次会话）', effect: '在「关于 → 本页体检」里列出本次会话脚本对外发过的所有请求去向：网站图标、百度跳转解析、翻译/词典、验证码识别、云同步/备份、图标本地化，每行给出去向域名、用途、次数、最后时间与对应开关状态。', impl: '各中心调用点发 GM_xmlhttpRequest 前记一行 ncNetLog(url, tag)（01-core 的 _ncNetLog，仅内存、不落盘，上限 40 条）；翻译/词典统一走 gmFetch 一个 choke 点，云同步统一走 ncCloudRequest + 两个 WebDAV 请求函数；renderDiag() 按域名+用途分组渲染。', maintain: '新增外部请求调用点时，须在发请求前补一行 ncNetLog，否则体检页看不到它；verify_netlog.js 会静态核对调用点数。', risk: '只读展示，不新增任何请求；日志只记域名与次数，不含请求内容与账号信息，刷新页面即清空。' },
     captchaEngine: { title: '识别引擎', effect: '数英/算术验证码的识别后端：自动（极速优先回退精准）/ 极速（免Token）/ 精准（需识别码）。', impl: 'recognizeText() 按引擎策略调用 recFast / recPrecise / recMath；自动模式极速失败再试精准。', maintain: '两个引擎都需在下方「极速/精准接口地址」自行填写服务地址；本脚本不内置任何第三方打码平台。任一方长期 5xx/超时即视为失效，换地址即可。', risk: '自动模式多一次网络往返；极速误识率高可切精准；未填接口地址时对应引擎直接跳过，不发起任何外部请求。' },
     captchaApiFast: { title: '极速接口地址', effect: '「极速」引擎调用的服务地址。留空则极速引擎直接跳过，不会向任何外部服务器上传验证码图片。', impl: 'recFast() 读取本项作为 base，拼 /identify_GeneralCAPTCHA 后 POST 图片 base64；未填写时立即返回，不发起请求。', maintain: '需自行搭建或选用可信的识别服务后填写，形如 https://your-server/ 。本脚本不内置、不推荐任何第三方打码平台。', risk: '填写即表示你信任该服务器：验证码图片会上传给它。请确认对方可信与合规后再启用；留空最安全。' },
     captchaApiPrecise: { title: '精准接口地址', effect: '「精准」引擎（含滑块）调用的服务地址。留空则精准引擎直接跳过，不会向任何外部服务器上传数据。', impl: 'recPrecise() 读取本项作为 base，拼 /hello 后 POST 图片与识别码；请求还会带上你的 idCard 与当前页面网址。', maintain: '需自行搭建或选用可信服务后填写，形如 https://your-server/ ；配合下方识别码使用。本脚本不内置任何第三方打码平台。', risk: '填写即表示你信任该服务器：验证码图片、你的识别码与当前网址都会发送。请确认可信与合规；留空最安全。' },
@@ -7857,7 +8942,7 @@
     captchaBlacklist: { title: '验证码 · 跳过识别站点', effect: '② 验证码级：URL 含其中字符串的网页将被跳过验证码识别，避免在无关页面反复出错打扰。仅作用于验证码模块。', impl: 'inBlacklist() 在识别前比对当前 URL，命中则直接跳过。', maintain: '在「名单管理 → ② 验证码级」页添加/删除条目即可。', risk: '仅影响验证码识别；误加会导致该站不识别，删除即恢复。' },
     adStats: { title: '广告拦截统计', effect: '统计并显示本次访问、今日、累计、以及当前站点已拦截的广告数量，并在「关于」页顶部生成数据看板：拦截来源占比扇形图 + 近 7 / 30 / 90 天趋势折线图 + 节省时间估算。', impl: '所有拦截点统一调用 ncBumpStats(n, kind) 单一入口，由它同时分发到三处：① STATS（会话计数，供角标与面板底部实时显示）② totalBlocked / siteBlocked[HOST]（跨会话累计）③ ncStatsDaily（按「YYYY-MM-DD」聚合的每日序列，含按来源维度的 k 拆分，仅保留最近 90 天）。看板图形全部用内联 SVG 自绘（扇形用 path 弧、折线用 polyline），不依赖任何外部图表库。', maintain: '关闭后不再扫描 DOM 统计（可略微降低开销），面板底部显示「统计已关闭」、「关于」页看板显示关闭提示；历史累计与按天序列仍完整保留，重新开启即继续累加。若发现看板数字与预期不符，先确认「adStats」与「adBadge」是否同时开启。', risk: '仅展示数据，不影响任何屏蔽功能。数据只写在本机油猴存储（独立 key adc_stats_daily_v1），不随配置同步上传，也不发往任何服务器。' },
     adBadge: { title: '右下角拦截计数角标', effect: '在页面右下角常驻一枚蓝色小盾牌，实时显示本次访问已拦截的广告数量；点击展开明细（本次访问 / 今日 / 累计 / 当前站点 / 已节省时间估算），并可一键打开设置面板。', impl: 'ncUpdateAdBadge() 读写 STATS.skippedAds / totalBlocked / siteBlocked[HOST]；各累加点通过 ncScheduleAdBadge() 以 requestAnimationFrame 合并刷新，避免连续拦截时频繁写 DOM。明细浮层 ncShowAdBadgeDetail() 额外从按天序列取「今日」并做节省时间换算。', maintain: '默认关闭（避免遮挡页面内容），在「性能与高级 → 统计与显示」开启或关闭，改动即时生效无需刷新。数据源为「广告拦截统计」同源数据；当该项关闭时数字不再增长。', risk: '仅在右下角叠加一个小胶囊，可随时关闭；与「本站已暂停」胶囊（#nc-paused-badge）互斥显示，不会重叠。暂停净化时不显示。' },
-    selectionSearch: { title: '划词搜索总开关', effect: '选中网页任意文字即弹出工具条，可一键搜索 / 复制 / 翻译。默认开启。', impl: 'initSelectionSearch() 据此闸门初始化；关闭时整模块不加载、零开销。', maintain: '整页不出现工具条先查本开关与油猴是否已启用脚本；修改后需刷新页面生效。', risk: '仅影响划词工具条；关闭后需手动复制搜索，不影响任何广告屏蔽。' },
+    selectionSearch: { title: '划词搜索总开关', effect: '选中网页任意文字即弹出工具条，可一键搜索 / 复制 / 翻译。默认开启。', impl: 'initSelectionSearch() 据此闸门初始化；关闭时整模块不加载、零开销。3C 新增 Intl.Segmenter 扩词（ECMA-402 国际化 API，Chrome 87+/Safari 14.1+/Firefox 125+，平台标准、无第三方代码）：中文没有空格，双击常只选中单个字，ncWordSegmentFor() 用 Segmenter 按语言习惯切出词边界，把 ≤12 字的短选区扩到整词再弹工具条；已是整词、跨词段或浏览器不支持时保持原选区不动。限制：Segmenter 的中文切词是按 Unicode 词边界规则的启发式结果、不是词典分词，专名/新词边界可能与语感不符，但扩出的仍是合法词段，不会扩到标点或空格里。', maintain: '整页不出现工具条先查本开关与油猴是否已启用脚本；修改后需刷新页面生效。', risk: '仅影响划词工具条；关闭后需手动复制搜索，不影响任何广告屏蔽。扩词会改动你当前的选区本身（与编辑器双击选词一致）。' },
     selSearchShowTranslate: { title: '显示翻译按钮', effect: '在划词工具条末尾显示「译」按钮，点按可对选中文字划词翻译。', impl: 'initSelectionSearch 依据 getScriptCfg().selSearchShowTranslate 决定是否插入翻译按钮。', maintain: '需先打开上方「启用划词搜索」总开关；刷新页面后生效。', risk: '仅控制按钮显隐；不影响搜索功能。' },
     selSearchTransAuto: { title: '自动翻译', effect: '划词后立即自动翻译，无需点「译」按钮（默认关闭以免打扰）。', impl: '本开关与「划词搜索 → 翻译设置」里的「自动翻译」是同一项（同读写 selSearchTrans.auto），两处任改一处即同步生效；划词完成后由 initSelectionSearch 判断该字段并调用 doTranslateAndShow()。', maintain: '若觉得自动弹出打扰，关闭本项改用手动点「译」。', risk: '仅影响翻译触发方式；开启会增加每次划词的翻译请求。' },
     selSearchAlwaysShowOpenLink: { title: '打开链接按钮常驻', effect: '无论选中内容是否像 URL，都在工具条最左侧显示「打开网站」按钮。', impl: 'showBar 中过滤引擎时，对 onlyURL 的 open 引擎跳过 looksLikeURL 判断并强制插入首位。', maintain: '若日常选中文本多为普通词汇而非网址，关闭本项可避免误点。', risk: '常驻时普通文字点该按钮会被浏览器当作搜索/失败地址处理。' },
@@ -7870,8 +8955,11 @@
     selTransTarget: { title: '目标语言', effect: '关闭「自动目标语言」时，固定把选中文字翻译到此语言（中/英/日/韩/法）。', impl: 'doTranslateAndShow 的 target 参数取值；forceAutoTarget 关闭时生效。', maintain: '一般保持「自动目标语言」开启即可自动判断中↔英；需要固定目标时再改本项。', risk: '纯偏好，无功能风险。' },
     selForceAutoTarget: { title: '自动目标语言', effect: '开启后按源文自动判断：中文→英、英文→中，其余保持自动检测。', impl: 'doTranslateAndShow 里依据源语言切换 target。', maintain: '想固定目标语言就关闭本项并在上方选「目标语言」。', risk: '纯偏好，无功能风险。' },
     selProxy: { title: 'CORS 代理前缀（兜底）', effect: '为翻译请求套一层 CORS 代理，用于国内访问 Google / 自定义 API 被墙的场景。留空即可。', impl: 'gmFetch 检测到 proxyUrl 后，把目标 URL 按 {u} 占位符或 ?url= 拼接到代理前。', maintain: '仅当翻译报错「网络错误 / 代理错误」时填写；填错代理反而会导致所有翻译失败。', risk: '留空不影响；填了错误代理会让翻译全部走不通，请确认代理可用。' },
-    cloudSync: { title: '云端配置同步', effect: '把你的脚本配置（开关状态、过滤名单、白名单等）备份到你自己的云盘，换设备时一键恢复。支持 WebDAV（坚果云 / Nextcloud 等）与 GitHub Gist 两种方式，均为可选。', impl: 'cloudSyncUp / cloudSyncDown 通过 WebDAV 或 Gist 接口读写一份 JSON 配置；开启「自动同步」后，本机改配置会在 3 秒后自动上传；启动时仅在「云端 modifiedAt 明显更新」时自动下载，本地缺少时间戳或本地不早于云端一律跳过（保护本地改动）。', maintain: '数据只上传到你自己填写的服务器，脚本作者不接触任何数据。坚果云须用「应用密码」而非登录密码；可选「密码保护」用 XOR 加密。若自动同步失败，设置面板会显示「上次同步：失败（原因）」，本机改动不会丢失。', risk: '自动下载有覆盖保护：本地无时间戳 / 本地不早于云端时不覆盖；需要强制恢复时手动点「从云端下载」。Token / 密码请妥善保管。' }
+    cloudSync: { title: '云端配置同步', effect: '把你的脚本配置（开关状态、过滤名单、白名单等）备份到你自己的云盘，换设备时一键恢复。支持 WebDAV（坚果云 / Nextcloud 等）与 GitHub Gist 两种方式，均为可选。', impl: 'cloudSyncUp / cloudSyncDown 通过 WebDAV 或 Gist 接口读写一份 JSON 配置；开启「自动同步」后，本机改配置会在 3 秒后自动上传；启动时仅在「云端 modifiedAt 明显更新」时自动下载，本地缺少时间戳或本地不早于云端一律跳过（保护本地改动）。3C 新增 WebDAV 乐观并发（RFC 7232 ETag + If-Match；机制参考 @fiduswriter/dav 与 Super-Productivity webdav-api.ts，未复制代码）：下载时记下服务器给的强 ETag，上传时 If-Match 回传，云端已被另一台设备改过就回 412、本次上传拒绝静默覆盖并提示先下载合并；服务器不给 ETag 或标签是弱标签/带压缩后缀时，退化为无条件上传（旧行为）。Gist 走 GitHub API 的 SHA 机制，不在此列。', maintain: '数据只上传到你自己填写的服务器，脚本作者不接触任何数据。坚果云须用「应用密码」而非登录密码；可选「密码保护」用 AES-GCM 真加密（PBKDF2 10 万次派生密钥，浏览器原生 WebCrypto，不引库）：密文格式 enc2:，每次加密换随机 salt/iv，同一份配置两次上传密文也不同。老 XOR（enc:）备份仍能解出，下次上传静默升级为 enc2:。限制：加密需 HTTPS 安全上下文（HTTP 页面会拒绝上传以免明文同步）；密钥就是 WebDAV 密码，改密码后旧备份解不开，须先下载再改密码、重新上传。若自动同步失败，设置面板会显示「上次同步：失败（原因）」，本机改动不会丢失。', risk: '自动下载有覆盖保护：本地无时间戳 / 本地不早于云端时不覆盖；需要强制恢复时手动点「从云端下载」。Token / 密码请妥善保管。412 冲突时请先下载、确认无误再上传，否则对方的改动会被你的上传覆盖。' },
+    configExport: { title: '本地配置导入 / 导出', effect: '把当前配置导出为 JSON 文件备份，或从 JSON 文件导入恢复（导入会覆盖当前配置，有二次确认）。', impl: '导出走 ncBuildExportPayload()：配置体按 key 排序后装进带 _nc 信封（app / schema / version / exportedAt）的 JSON；导入走 ncParseImported()：验信封、按迁移链升级旧 schema、未知键原样保留。3C 新增完整性校验（FNV-1a 32 位，Fowler–Noll–Vo 公有领域算法、无第三方代码）：导出时对规范序列化（键递归排序）的配置体算校验和写进 _nc.check，导入时重算比对，不一致即警告「文件可能损坏或被改动过」并请你核对关键开关；没有 check 的老文件直接跳过校验、不警告。校验和只是「发现损坏」，不是签名，防不住有意篡改。', maintain: '导出文件请妥善保存；导入前确认文件来自你自己的备份。校验失败时不要直接覆盖，先打开文件看一眼是否被改坏。', risk: '导入会覆盖当前配置（有二次确认）；想反悔可用「配置历史」回滚。校验失败仍可继续导入，但请先核对关键开关。' }
   };
+    return _HELP;
+  }
 
   // ===== 控制面板图标（内联 SVG，零外链；Lucide / Tabler 风格路径） =====
   const ZK_ICON_PATHS = {
@@ -7930,9 +9018,12 @@
        切换主题时仅替换令牌，不动任何结构样式 —— 这样夜间模式不可能漏掉某个元素。 */
     :host{
       --nc-ink:#0f2740;--nc-ink2:#3b5170;--nc-ink3:#5c7089;--nc-ink4:#8798ab;
-      --nc-surface:linear-gradient(145deg,rgba(255,255,255,.34),rgba(255,255,255,.22));
-      --nc-side:linear-gradient(168deg,rgba(255,255,255,.18),rgba(255,255,255,.09));
+      --nc-surface:rgba(255,255,255,.30);
+      --nc-side:rgba(255,255,255,.14);
       --nc-side-ink:#2b4a6b;--nc-side-hl:rgba(22,119,255,.10);
+      /* 3B：弹窗面层 —— 比面板本体更不透明一档（.66），保证小弹窗内文字在任意网页背景上都可读；
+         帮助弹层 / 主题询问卡共用；body 级弹窗（zk-dlg / 云备份 / 配置历史 / 引导页）用同值字面量。 */
+      --nc-pop:rgba(255,255,255,.66);
       --nc-main:transparent;
       --nc-bar:linear-gradient(180deg,rgba(255,255,255,.66),rgba(255,255,255,.34));
       --nc-card:rgba(255,255,255,.22);
@@ -7951,9 +9042,10 @@
 }
     :host(.zk-nc-dark){
       --nc-ink:#eaf2ff;--nc-ink2:#c2d4e8;--nc-ink3:#a2b6cc;--nc-ink4:#8298b0;
-      --nc-surface:linear-gradient(145deg,rgba(22,24,34,.78),rgba(16,19,28,.72));
-      --nc-side:linear-gradient(168deg,rgba(255,255,255,.06),rgba(255,255,255,.03));
+      --nc-surface:rgba(22,24,34,.72);
+      --nc-side:rgba(255,255,255,.04);
       --nc-side-ink:#c3d5e9;--nc-side-hl:rgba(96,165,250,.14);
+      --nc-pop:rgba(22,24,34,.78);
       --nc-main:transparent;
       --nc-bar:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.02));
       --nc-card:rgba(255,255,255,.08);
@@ -7976,10 +9068,10 @@
     /* ===== 面板骨架 =====
        text-align / direction 必须重置：Shadow DOM 只隔离选择器，**可继承属性照样从宿主元素漏进来**。
        有些站点 body{text-align:center}，漏进来后「关于」页整段文案会居中错位（踩过）。 */
-    #zk-set-settings-box{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;letter-spacing:.012em;text-align:left;direction:ltr;text-indent:0;text-transform:none;font-style:normal;background:var(--nc-surface)!important;color:var(--nc-ink)!important;backdrop-filter:blur(28px) saturate(1.9);-webkit-backdrop-filter:blur(28px) saturate(1.9);border:1px solid var(--nc-card-bd)!important;box-shadow:0 1px 2px rgba(24,28,50,.06),0 24px 64px var(--nc-shadow),inset 0 1px 0 rgba(255,255,255,.7),inset 0 -1px 0 rgba(255,255,255,.12),0 0 90px var(--nc-glow)!important}
+    #zk-set-settings-box{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;letter-spacing:.012em;text-align:left;direction:ltr;text-indent:0;text-transform:none;font-style:normal;background:var(--nc-surface)!important;color:var(--nc-ink)!important;backdrop-filter:blur(28px) saturate(1.9);-webkit-backdrop-filter:blur(28px) saturate(1.9);border:1px solid var(--nc-card-bd)!important;box-shadow:0 1px 2px rgba(24,28,50,.06),0 24px 64px var(--nc-shadow),inset 0 1px 0 rgba(255,255,255,.7),inset 0 -1px 0 rgba(255,255,255,.12)!important}
     #zk-set-settings-box.zk-nc-switching{animation:zk-nc-pulse .52s cubic-bezier(.4,0,.2,1)}
     @keyframes zk-nc-pulse{0%{filter:brightness(1)}38%{filter:brightness(.86) saturate(1.15)}100%{filter:brightness(1)}}
-    #zk-set-settings-sidebar{background:var(--nc-side)!important;color:var(--nc-side-ink)!important;backdrop-filter:blur(26px) saturate(1.4);-webkit-backdrop-filter:blur(26px) saturate(1.4);border-radius:0 22px 22px 0;box-shadow:20px 0 44px -30px var(--nc-glow),inset -1px 0 0 rgba(255,255,255,.35)}
+    #zk-set-settings-sidebar{background:var(--nc-side)!important;color:var(--nc-side-ink)!important;backdrop-filter:blur(26px) saturate(1.4);-webkit-backdrop-filter:blur(26px) saturate(1.4);border-radius:0 22px 22px 0;box-shadow:inset -1px 0 0 rgba(255,255,255,.35)}
     #zk-set-settings-sidebar:before{background:linear-gradient(180deg,transparent,var(--nc-side-hl),transparent)!important}
     #zk-set-settings-sidebar .zk-set-logo{color:var(--nc-ink)!important;border-bottom:1px solid var(--nc-card-bd)!important;white-space:nowrap;gap:8px;padding:22px 14px 16px;font-size:15px}
     #zk-set-settings-sidebar .zk-set-logo .zk-ic{width:24px;height:24px}
@@ -7992,7 +9084,6 @@
     #zk-set-settings-sidebar .zk-set-cat:hover .zk-ic svg,#zk-set-settings-sidebar .zk-set-cat.active .zk-ic svg{color:var(--nc-accent)}
     #zk-set-settings-sidebar .zk-ic-ring{border-color:rgba(22,119,255,.20)}
     #zk-set-settings-main{background:var(--nc-main)!important;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);position:relative}
-    #zk-set-settings-main:before{content:'';position:absolute;left:0;top:0;bottom:0;width:30px;background:linear-gradient(90deg,var(--nc-glow),transparent);filter:blur(10px);pointer-events:none;z-index:1}
     /* 头部不再单独做玻璃：它必须和面板同层透明，光斑才能连成一片（图1 就是这样）。
        原来叠加 --nc-bar + backdrop-filter 会在顶部糊出一条实心白带。 */
     #zk-set-settings-header{background:transparent!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border-bottom:1px solid rgba(255,255,255,.35)!important;box-shadow:none!important;position:relative;z-index:2}
@@ -8001,15 +9092,21 @@
     #zk-set-settings-footer{background:var(--nc-bar)!important;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-top:none!important;box-shadow:0 -14px 30px -28px var(--nc-shadow);position:relative;z-index:2}
     #zk-set-settings-footer .zk-set-status,#zk-set-stats{color:var(--nc-ink3)!important}
     /* ===== 搜索 / 卡片 / 行 ===== */
-    .zk-set-search{background:rgba(255,255,255,.42)!important;border:1px solid rgba(255,255,255,.60)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 4px 14px var(--nc-glow)}
-    #zk-set-settings-box.zk-nc-dark .zk-set-search{background:rgba(9,15,26,.42)!important;border-color:rgba(120,170,225,.26)!important}
+    .zk-set-search{background:var(--nc-field)!important;border:1px solid var(--nc-field-bd)!important;border-radius:999px!important;height:36px!important;padding:0 12px!important;gap:8px!important;backdrop-filter:blur(14px) saturate(1.6);-webkit-backdrop-filter:blur(14px) saturate(1.6);box-shadow:inset 0 1px 0 rgba(255,255,255,.55);transition:border-color .18s,box-shadow .18s}
+    .zk-set-search:focus-within{border-color:var(--nc-accent)!important;box-shadow:0 0 0 3px rgba(22,119,255,.18),inset 0 1px 0 rgba(255,255,255,.55)}
+    .zk-set-search input:focus-visible{outline:none!important}
+    .zk-set-search-ico{width:14px;height:14px;flex:none;color:var(--nc-ink4)}
     .zk-set-search input{color:var(--nc-field-ink)!important;background:transparent!important}
     .zk-set-search input::placeholder{color:var(--nc-ink4)!important}
-    #zk-set-search-clear{color:var(--nc-ink3)!important}
+    #zk-set-search-clear{color:var(--nc-ink3)!important;width:20px;height:20px;border-radius:50%}
+    #zk-set-search-clear:hover{background:var(--nc-row-hv)!important}
     #zk-set-settings-close{color:var(--nc-ink2)!important;background:var(--nc-btn)!important;border:1px solid var(--nc-btn-bd)!important}
     #zk-set-settings-close:hover{color:var(--nc-accent)!important;border-color:var(--nc-accent)!important}
     /* 卡片：数值照抄提案稿 .scene.light .group（22% 白 + .5 白描边 + 双面内高光 + 双层投影） */
     .zk-set-group{background:var(--nc-card)!important;border:1px solid var(--nc-card-bd)!important;border-radius:18px!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.75),inset 0 -1px 0 rgba(255,255,255,.10),0 1px 2px rgba(24,28,50,.05),0 12px 32px rgba(24,28,50,.08)!important;margin-bottom:24px}
+    /* 3B · 分组内纯说明行（无开关）：键盘提示等静态文字走这里，配色与分组卡片同口径 */
+    .zk-set-note{font-size:12px;line-height:1.9;color:var(--nc-ink2);background:var(--nc-card);border:1px solid var(--nc-card-bd);border-radius:12px;padding:10px 14px;margin:2px 0 4px}
+    .zk-set-note .zk-set-help{margin-left:6px}
     #zk-set-settings-box.zk-nc-dark .zk-set-group{box-shadow:inset 0 1px 0 rgba(255,255,255,.10),0 14px 36px rgba(0,0,0,.28)!important}
     .zk-set-group-title-text,.zk-set-group-title{color:var(--nc-ink)!important}
     .zk-set-chevron{color:var(--nc-ink3)!important}
@@ -8160,32 +9257,34 @@
     .zk-ui-pill.zk-ui-theme .zk-thm-svg{width:26px;height:26px;color:var(--nc-accent)!important}
     #zk-set-settings-box.zk-nc-dark .zk-ui-pill.zk-ui-theme .zk-thm-svg{color:#cfe1ff!important}
     /* ===== 面板内动态光斑（液态玻璃的「有色背景」）=====
-       真实网页多为纯白/浅灰，光靠 backdrop-filter 透不出颜色 → 玻璃看着像实心板。
-       解决：把彩色光斑做成面板内的一层装饰（不依赖网页背景），面板与子层降透明度让光斑透上来。
-       光斑自身 blur 56px 变成柔和色晕，缓慢漂移；prefers-reduced-motion 时静止。 */
+       1:1 照抄 ui_proposal_preview.html 的 .scene 做法：光斑不是实心圆盘，
+       而是径向渐变圆盘（中心 alpha ≤.30，60% 处透明），尺寸/位置/漂移都照抄
+       提案稿的 .blob（90–180px、drift1/drift2、9–13s）；面板底色 --nc-surface
+       是提案稿 panel 的 .30 白 / .72 深，main 不再盖遮罩。颜色只用提案稿
+       .scene 的 4 个洗色（蓝/青/紫），不再靠元素 opacity 控色。
+       prefers-reduced-motion 时静止。 */
     #zk-set-settings-box{overflow:hidden}
     #zk-set-settings-box .zk-glass-blobs{position:absolute;inset:0;overflow:hidden;border-radius:inherit;pointer-events:none;z-index:0}
-    .zk-glass-blobs i{position:absolute;border-radius:50%;filter:blur(64px);opacity:.42;will-change:transform}
-    .zk-glass-blobs .g1{width:300px;height:300px;top:-70px;left:-60px;background:#ff5d6e;animation:zk-drift1 19s ease-in-out infinite}
-    .zk-glass-blobs .g2{width:340px;height:340px;top:-40px;right:-90px;background:#3a5bff;animation:zk-drift2 23s ease-in-out infinite}
-    .zk-glass-blobs .g3{width:320px;height:320px;bottom:-90px;left:34%;background:#18c29c;animation:zk-drift1 27s ease-in-out infinite}
-    .zk-glass-blobs .g4{width:230px;height:230px;bottom:-40px;left:-50px;background:#ffb020;animation:zk-drift2 16s ease-in-out infinite}
-    .zk-glass-blobs .g5{width:300px;height:300px;top:36%;left:16%;background:#ff4fb6;opacity:.5;animation:zk-drift2 21s ease-in-out infinite}
-    @keyframes zk-drift1{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(46px,-34px) scale(1.08)}}
-    @keyframes zk-drift2{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-40px,30px) scale(.94)}}
-    #zk-set-settings-box.zk-nc-dark .zk-glass-blobs i{opacity:.34}
-    #zk-set-settings-box.zk-nc-dark .zk-glass-blobs .g1{background:#c9364c}
-    #zk-set-settings-box.zk-nc-dark .zk-glass-blobs .g2{background:#2b4bd6}
-    #zk-set-settings-box.zk-nc-dark .zk-glass-blobs .g3{background:#0e8f74}
-    #zk-set-settings-box.zk-nc-dark .zk-glass-blobs .g4{background:#c07f16}
-    #zk-set-settings-box.zk-nc-dark .zk-glass-blobs .g5{background:#c23a8c}
+    .zk-glass-blobs i{position:absolute;border-radius:50%;filter:blur(24px);opacity:1;will-change:transform}
+    .zk-glass-blobs .g1{width:150px;height:150px;top:60px;left:20px;background:radial-gradient(circle at center,rgba(58,91,255,.30),transparent 60%);animation:zk-drift1 9s ease-in-out infinite}
+    .zk-glass-blobs .g2{width:180px;height:180px;top:120px;right:-20px;background:radial-gradient(circle at center,rgba(90,120,255,.28),transparent 60%);animation:zk-drift2 11s ease-in-out infinite}
+    .zk-glass-blobs .g3{width:120px;height:120px;bottom:30px;left:46%;background:radial-gradient(circle at center,rgba(56,189,248,.28),transparent 60%);animation:zk-drift1 13s ease-in-out infinite}
+    .zk-glass-blobs .g4{width:90px;height:90px;bottom:80px;left:4%;background:radial-gradient(circle at center,rgba(140,90,255,.22),transparent 60%);animation:zk-drift2 8s ease-in-out infinite}
+    .zk-glass-blobs .g5{width:130px;height:130px;top:40px;left:30%;background:radial-gradient(circle at center,rgba(140,90,255,.22),transparent 60%);animation:zk-drift2 10s ease-in-out infinite}
+    @keyframes zk-drift1{0%,100%{transform:translate(0,0)}50%{transform:translate(36px,-28px)}}
+    @keyframes zk-drift2{0%,100%{transform:translate(0,0)}50%{transform:translate(-30px,26px)}}
+    #zk-set-settings-box.zk-nc-dark .zk-glass-blobs .g1{background:radial-gradient(circle at center,rgba(90,120,255,.30),transparent 60%)}
+    #zk-set-settings-box.zk-nc-dark .zk-glass-blobs .g2{background:radial-gradient(circle at center,rgba(142,166,255,.26),transparent 60%)}
+    #zk-set-settings-box.zk-nc-dark .zk-glass-blobs .g3{background:radial-gradient(circle at center,rgba(56,189,248,.22),transparent 60%)}
+    #zk-set-settings-box.zk-nc-dark .zk-glass-blobs .g4{background:radial-gradient(circle at center,rgba(150,90,255,.22),transparent 60%)}
+    #zk-set-settings-box.zk-nc-dark .zk-glass-blobs .g5{background:radial-gradient(circle at center,rgba(150,90,255,.22),transparent 60%)}
     @media (prefers-reduced-motion:reduce){.zk-glass-blobs i{animation:none!important}}
     #zk-set-settings-sidebar,#zk-set-settings-main{position:relative;z-index:1}
     /* ===== 主题切换询问弹层 ===== */
     .zk-ask{position:fixed;inset:0;z-index:2147483645;background:rgba(9,15,26,.42);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;animation:zk-ask-in .18s ease both;pointer-events:auto}
     .zk-ask[hidden]{display:none!important}
     @keyframes zk-ask-in{from{opacity:0}to{opacity:1}}
-    .zk-ask-card{width:392px;max-width:88vw;border-radius:16px;padding:18px 20px 16px;background:var(--nc-surface);border:1px solid var(--nc-card-bd);box-shadow:0 26px 70px var(--nc-shadow),inset 0 1px 0 rgba(255,255,255,.4);color:var(--nc-ink);animation:zk-ask-rise .22s cubic-bezier(.2,.8,.2,1) both}
+    .zk-ask-card{width:392px;max-width:88vw;border-radius:16px;padding:18px 20px 16px;background:var(--nc-pop);backdrop-filter:blur(28px) saturate(1.7);-webkit-backdrop-filter:blur(28px) saturate(1.7);border:1px solid var(--nc-card-bd);box-shadow:0 26px 70px var(--nc-shadow),inset 0 1px 0 rgba(255,255,255,.4);color:var(--nc-ink);animation:zk-ask-rise .22s cubic-bezier(.2,.8,.2,1) both}
     @keyframes zk-ask-rise{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
     .zk-ask-h{display:flex;align-items:center;gap:10px;font-size:14.5px;font-weight:700;color:var(--nc-ink);margin-bottom:8px}
     .zk-ask-ico{width:26px;height:26px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:rgba(22,119,255,.14);color:var(--nc-accent);flex:none}
@@ -8275,20 +9374,21 @@
     .zk-nc-dark .zk-fb-opts label,.zk-nc-dark .zk-fb-tip,.zk-nc-dark .zk-fb-privacy,.zk-nc-dark .zk-fb-desc{color:var(--nc-ink2)!important}
     .zk-nc-dark .zk-about-desc{background:var(--nc-field)!important;border-color:var(--nc-field-bd)!important;color:var(--nc-ink2)!important}
 
-    /* 帮助弹层（#zk-set-help-pop 在 shadow 内、是面板盒子的兄弟 → 只能用宿主类命中） */
+    /* 帮助弹层（#zk-set-help-pop 在 shadow 内、是面板盒子的兄弟 → 只能用宿主类命中）
+       3B：全部走 --nc-* 令牌（与浅色规则同口径），不再写死深色 rgba；面层用 --nc-pop。 */
     :host(.zk-nc-dark) #zk-set-help-backdrop{background:rgba(4,8,16,.5)!important}
-    :host(.zk-nc-dark) #zk-set-help-pop{background:rgba(15,23,40,.62)!important;border:1px solid rgba(120,170,225,.22)!important;box-shadow:0 26px 80px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.05) inset,0 1px 0 rgba(255,255,255,.08) inset!important;color:#dbe7f5!important}
-    :host(.zk-nc-dark) #zk-set-help-pop .zk-set-help-head{background:linear-gradient(90deg,rgba(43,90,153,.30),rgba(30,58,99,.16))!important;color:#eaf3ff!important;border-bottom:1px solid rgba(120,170,225,.18)!important;box-shadow:none!important}
-    :host(.zk-nc-dark) #zk-set-help-pop .zk-set-help-head button{background:rgba(255,255,255,.10)!important;border-color:rgba(140,175,215,.25)!important;color:#c2d4e8!important}
-    :host(.zk-nc-dark) #zk-set-help-pop .zk-set-help-head button:hover{background:rgba(255,255,255,.22)!important;color:#eaf3ff!important}
-    :host(.zk-nc-dark) #zk-set-help-pop .zk-set-help-sec{border-color:rgba(140,175,215,.16)!important;background:rgba(255,255,255,.05)!important;box-shadow:none!important}
+    :host(.zk-nc-dark) #zk-set-help-pop{background:var(--nc-pop)!important;border:1px solid var(--nc-card-bd)!important;box-shadow:0 26px 80px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.05) inset,0 1px 0 rgba(255,255,255,.08) inset!important;color:var(--nc-ink)!important}
+    :host(.zk-nc-dark) #zk-set-help-pop .zk-set-help-head{background:linear-gradient(90deg,var(--nc-side-hl),rgba(30,58,99,.16))!important;color:var(--nc-ink)!important;border-bottom:1px solid var(--nc-line)!important;box-shadow:none!important}
+    :host(.zk-nc-dark) #zk-set-help-pop .zk-set-help-head button{background:var(--nc-btn)!important;border-color:var(--nc-btn-bd)!important;color:var(--nc-ink2)!important}
+    :host(.zk-nc-dark) #zk-set-help-pop .zk-set-help-head button:hover{background:var(--nc-row-hv)!important;color:var(--nc-ink)!important}
+    :host(.zk-nc-dark) #zk-set-help-pop .zk-set-help-sec{border-color:var(--nc-line)!important;background:var(--nc-card)!important;box-shadow:none!important}
     :host(.zk-nc-dark) #zk-set-help-pop .zk-set-help-sec b,
     :host(.zk-nc-dark) #zk-set-help-pop .zk-set-help-sec strong,
-    :host(.zk-nc-dark) #zk-set-help-pop .zk-set-help-sec h4{color:#9ecbff!important}
+    :host(.zk-nc-dark) #zk-set-help-pop .zk-set-help-sec h4{color:var(--nc-accent)!important}
     :host(.zk-nc-dark) #zk-set-help-pop p,
-    :host(.zk-nc-dark) #zk-set-help-pop div:not(.zk-set-help-head){color:#c2d4e8!important}
-    :host(.zk-nc-dark) #zk-set-help-pop code{background:rgba(120,170,225,.14)!important;border-color:rgba(120,170,225,.2)!important;color:#a9c9ff!important}
-    :host(.zk-nc-dark) #zk-set-help-pop .zk-set-help-body{color:#c2d4e8!important}
+    :host(.zk-nc-dark) #zk-set-help-pop div:not(.zk-set-help-head){color:var(--nc-ink2)!important}
+    :host(.zk-nc-dark) #zk-set-help-pop code{background:var(--nc-side-hl)!important;border-color:var(--nc-card-bd)!important;color:var(--nc-accent)!important}
+    :host(.zk-nc-dark) #zk-set-help-pop .zk-set-help-body{color:var(--nc-ink2)!important}
     /* 「第三方服务」引导按钮：出现在视频下载 / 验证码等需要用户自备站点的地方 */
     .zk-doc-btn{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:9px;
       border:1px dashed rgba(22,119,255,.45);background:rgba(22,119,255,.10);color:var(--nc-accent);font:inherit;font-size:12px;
@@ -8299,6 +9399,9 @@
     /* ===== 底栏改成浮动模块：圆角 + 留白，与内容区不再是一条直角横线 ===== */
     #zk-set-settings-footer{margin:0 14px 12px!important;padding:9px 14px!important;border-radius:15px!important;background:var(--nc-card)!important;border:1px solid var(--nc-card-bd)!important;box-shadow:0 12px 26px -18px var(--nc-shadow),inset 0 1px 0 rgba(255,255,255,.32)!important;backdrop-filter:blur(18px) saturate(1.5);-webkit-backdrop-filter:blur(18px) saturate(1.5)}
     @media (max-width:720px){.zk-ui-dock{margin:8px 10px 12px}.zk-ui-tile{height:60px}#zk-set-settings-footer{margin:0 10px 8px!important;padding:8px 10px!important}}
+    /* 3B · 窄屏 dock 收紧：侧栏变横向 tab 条后，dock 只留图标胶囊（标签始终隐藏），
+       避免两列带标签的 tile 把 tab 条撑高、遮挡分类；胶囊居中贴边、不参与横向拉伸。 */
+    @media (max-width:640px){#zk-set-settings-sidebar .zk-ui-dock{margin:0 8px;align-items:center;align-self:center;flex-shrink:0;padding:4px;gap:4px}}
     @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))){
       #zk-set-settings-box{background:#f7fbff!important}
       #zk-set-settings-sidebar{background:#eef7ff!important}
@@ -8373,7 +9476,7 @@
         pop.className = 'zk-sel-pop';
         pop.setAttribute('role', 'listbox');
         pop.innerHTML = Array.prototype.map.call(sel.options, function (o, i) {
-          return '<button type="button" class="zk-sel-opt' + (i === sel.selectedIndex ? ' on' : '') + '" data-i="' + i + '" role="option">' + zkEscH(o.textContent) + '</button>';
+          return '<button type="button" class="zk-sel-opt' + (i === sel.selectedIndex ? ' on' : '') + '" data-i="' + i + '" role="option">' + escHtml(o.textContent) + '</button>';
         }).join('');
         sr.appendChild(pop);
         const r = face.getBoundingClientRect(), hr = box.getBoundingClientRect();
@@ -8433,13 +9536,14 @@
   // body 级浮层（确认框 / 备份管理 / 配置历史）不在 shadow 内，拿不到 --nc-* 令牌，
   // 靠 <html class="nc-ui-dark"> + 一次性注入的样式表统一压暗。
   const NC_UI_DARK_CSS = `
-  /* body 级浮层（不在 shadow 里，拿不到面板令牌）→ 用 html.nc-ui-dark 统一压暗 */
+  /* body 级浮层（不在 shadow 里，拿不到面板令牌）→ 用 html.nc-ui-dark 统一压暗
+     3B：夜间面层与 --nc-pop 夜间值一致（rgba(22,24,34,.78)），内联已带 backdrop-filter，这里只换底色/描边。 */
   html.nc-ui-dark #zk-dlg{background:rgba(4,8,15,.66)!important}
-  html.nc-ui-dark #zk-dlg > div{background:linear-gradient(160deg,#1a2436,#111a2b)!important;color:#dbe7f5!important;box-shadow:0 24px 70px rgba(0,0,0,.62)!important;border:1px solid rgba(120,170,225,.2)!important}
+  html.nc-ui-dark #zk-dlg > div{background:rgba(22,24,34,.78)!important;color:#dbe7f5!important;box-shadow:0 24px 70px rgba(0,0,0,.62)!important;border:1px solid rgba(120,170,225,.2)!important}
   html.nc-ui-dark #zk-dlg > div div{color:#dbe7f5!important}
   html.nc-ui-dark #zk-dlg [data-act="cancel"]{background:rgba(255,255,255,.07)!important;border-color:rgba(120,170,225,.28)!important;color:#bcd2ec!important}
   html.nc-ui-dark #zk-cfg-hist{background:rgba(4,8,15,.66)!important}
-  html.nc-ui-dark #zk-cfg-hist > div{background:linear-gradient(160deg,#1a2436,#111a2b)!important;color:#dbe7f5!important;border:1px solid rgba(120,170,225,.2)!important;box-shadow:0 24px 70px rgba(0,0,0,.62)!important}
+  html.nc-ui-dark #zk-cfg-hist > div{background:rgba(22,24,34,.78)!important;color:#dbe7f5!important;border:1px solid rgba(120,170,225,.2)!important;box-shadow:0 24px 70px rgba(0,0,0,.62)!important}
   html.nc-ui-dark #zk-cfg-hist .zk-hist-row{background:rgba(255,255,255,.04)!important;border-color:rgba(140,175,215,.18)!important}
   html.nc-ui-dark #zk-cfg-hist .zk-hist-row:hover{background:rgba(96,165,250,.12)!important;border-color:rgba(96,165,250,.45)!important}
   html.nc-ui-dark #zk-cfg-hist .zk-hist-row div[style*="color:#0f172a"]{color:#e7eff9!important}
@@ -8449,7 +9553,7 @@
   html.nc-ui-dark #zk-cfg-hist [style*="border-bottom:1px solid #eef2f7"]{border-bottom-color:rgba(140,175,215,.18)!important}
   html.nc-ui-dark #zk-cfg-hist [style*="color:#0f172a"]{color:#e7eff9!important}
   html.nc-ui-dark #zk-bk-mgr{background:rgba(4,8,15,.66)!important}
-  html.nc-ui-dark .zk-bk-mgr-box{background:linear-gradient(160deg,#1a2436,#111a2b)!important;color:#dbe7f5!important;border:1px solid rgba(120,170,225,.2)!important;box-shadow:0 24px 70px rgba(0,0,0,.62)!important}
+  html.nc-ui-dark .zk-bk-mgr-box{background:rgba(22,24,34,.78)!important;color:#dbe7f5!important;border:1px solid rgba(120,170,225,.2)!important;box-shadow:0 24px 70px rgba(0,0,0,.62)!important}
   html.nc-ui-dark .zk-bk-mgr-head{border-bottom-color:rgba(140,175,215,.18)!important;color:#e7eff9!important}
   html.nc-ui-dark .zk-bk-mgr-close{background:rgba(255,255,255,.08)!important;color:#bcd2ec!important}
   html.nc-ui-dark .zk-bk-mgr-close:hover{background:rgba(255,255,255,.16)!important}
@@ -8459,7 +9563,7 @@
   html.nc-ui-dark .zk-bk-mgr-meta{color:#8fa3b8!important}
   html.nc-ui-dark .zk-bk-mgr-btn{background:rgba(255,255,255,.07)!important;border:1px solid rgba(120,170,225,.26)!important;color:#bcd2ec!important}
   html.nc-ui-dark .zk-bk-mgr-btn:hover{background:rgba(22,119,255,.18)!important;border-color:#3b82f6!important;color:#9ecbff!important}
-  html.nc-ui-dark .zk-bk-mgr-foot{border-top-color:rgba(140,175,215,.18)!important;color:#8fa3b8!important}
+  html.nc-ui-dark .zk-bk-mgr-foot{border-top-color:rgba(140,175,215,.18)!important;background:rgba(255,255,255,.04)!important;color:#8fa3b8!important}
 `;
   function ncSyncUiDarkClass() {
     try { document.documentElement.classList.toggle('nc-ui-dark', uiTheme() === 'dark'); } catch (e) {}
@@ -8560,10 +9664,17 @@
                 { name: '暖黄',     rgb: '255,236,179' },   // 偏暖，接近 f.lux 的 3400K
                 { name: '米黄',     rgb: '250,236,205' },   // 米色纸感，明度略高
                 { name: '淡橄榄绿', rgb: '204,232,207' },   // 绿色系，原文护眼色（默认）
-                { name: '暖橙',     rgb: '255,221,170' }    // 黄昏感，最强暖调
+                { name: '暖橙',     rgb: '255,221,170' },   // 黄昏感，最强暖调
+                { name: '月光蓝',   rgb: '214,228,240' },   // 3A 新增：冷蓝灰，夜间低刺激
+                { name: '秋日米棕', rgb: '238,220,190' }    // 3A 新增：暖米棕，纸感更浓
               ] },
             { k: 'baidueyestrength', t: '护眼强度', d: '护眼蒙版的深浅：柔和 / 标准 / 增强，档位越高画面越柔和', type: 'select', opts: [['soft','柔和'],['standard','标准'],['strong','增强']] },
             { k: 'baidueyerest', t: '护眼休息提醒', d: '开启护眼模式后，每 20 分钟提醒你远眺 20 秒（20-20-20 法则）' },
+            // 3A（2.0.0）：日出日落自动开关 + 渐变过渡（默认全关）
+            { k: 'baidueyeSunAuto', t: '日出日落自动开关', d: '按日出日落自动开关护眼模式：日落后自动开、日出后自动关；经纬度留空时按本机时区估算' },
+            { k: 'baidueyeLat', t: '纬度（日出日落）', d: '纬度（-90 ~ 90，如 31.23）；留空则按本机时区估算', type: 'text', tip: '如 31.23，留空按时区估算' },
+            { k: 'baidueyeLon', t: '经度（日出日落）', d: '经度（-180 ~ 180，如 121.47）；留空则按本机时区估算', type: 'text', tip: '如 121.47，留空按时区估算' },
+            { k: 'baidueyeFade', t: '渐变过渡', d: '护眼开关时色温/透明度 0.6 秒平滑过渡，不刺眼' },
             // —— 以下属于「外观 · 页面行为」，与护眼组分开；不要插进护眼那 6 项中间 ——
             { k: 'darkMode', t: '暗黑模式', d: '全站深色主题（与护眼模式二选一即可，可同时开但建议只用一种）' },
             { k: 'cleanCopy', t: '干净复制', d: '复制正文时去掉末尾声明与 utm / spm 等追踪参数' },
@@ -8592,13 +9703,31 @@
             { k: 'kgtwied', t: 'Twitter / X 推广过滤', d: '隐藏推广推文' },            { k: 'ytpRotate', t: 'YouTube 旋转 / 翻转', d: '嵌入旋转 / 翻转 / 填充工具栏（普通视频 + Shorts）' },
             { k: 'kgbiliQuality', t: 'B站画质解锁', d: '未登录状态解锁 1080P 画质选项' },
             { k: 'kgbiliLogin', t: 'B站绕过登录', d: '关闭登录弹窗和"请登录后观看"提示' },
+            // 3A（2.0.0）：B站弹幕过滤（默认关）
+            { k: 'biliDanmaku', t: 'B站弹幕过滤', d: '按关键词/正则过滤 B站弹幕（仅 DOM 渲染的弹幕行；Canvas 弹幕请配合 B站自带屏蔽词）' },
+            { k: 'biliDanmakuKeywords', t: '弹幕过滤词', d: '弹幕过滤词：换行/分号/逗号分隔；/正则/ 或 /正则/i 为正则匹配', type: 'text', tip: '关键词或 /正则/，换行或分号分隔' },
             { k: 'kgyoumv', t: 'YouTube 视频下载按钮', d: '在播放器工具栏加下载按钮，跳转到「视频下载」页里选中的解析站并预填链接' },
             { k: 'kgtwimv', t: 'Twitter / X 视频下载按钮', d: '在推文视频旁添加下载按钮' },
             { k: 'videoSpeed', t: '视频倍速', d: '全站视频统一播放倍速，1x 位于滑块正中；右侧「1x」一键复位', type: 'range' },
-            { k: 'videoSpeedFloat', t: '倍速悬浮球', d: '页面有视频时在角落显示可拖动小球，点开即可切倍速 / 静默播放 / 恢复 1x；无视频页面自动隐藏' }]},
+            { k: 'videoSpeedFloat', t: '倍速悬浮球', d: '页面有视频时在角落显示可拖动小球，点开即可切倍速 / 静默播放 / 恢复 1x；无视频页面自动隐藏' },
+            // 3A（2.0.0）：视频增强（默认全关）
+            { k: 'videoPip', t: '视频画中画', d: '页面有视频时在角落显示「画中画」按钮，点按切入/退出画中画' },
+            { k: 'videoLoop', t: '视频循环播放', d: '全站视频循环播放（新加载的视频也自动循环）' },
+            { k: 'videoShot', t: '视频截图', d: '页面有视频时在角落显示「截图」按钮，点按把当前帧存为 PNG' },
+            { k: 'videoVolMemory', t: '音量记忆', d: '跨页记住上次音量：打开新页面视频时自动恢复上次音量' }]},
           { title: '④ 社区内容 · 广告与登录墙', items: [            { k: 'kgzhihued', t: '知乎广告 + 登录弹窗', d: '过滤知乎广告、关闭登录弹窗并重定向登录页' },
+            // 3A（2.0.0）：知乎低质量回答过滤（默认关）
+            { k: 'zhihuLowQuality', t: '知乎低质量回答过滤', d: '隐藏低质量回答：短回答且低赞，或已折叠且低赞；顶部有恢复条，可一键恢复' },
+            { k: 'zhihuLQMinLen', t: '最短字数', d: '正文少于该字数才算短回答（默认 30 字）', type: 'text', tip: '如 30' },
+            { k: 'zhihuLQMinUpvotes', t: '最少赞同', d: '赞同少于该数才算低赞（默认 5）', type: 'text', tip: '如 5' },
+            { k: 'zhihuLQHideFolded', t: '隐藏已折叠回答', d: '已被知乎折叠且低赞的回答也隐藏（默认关）' },
+            { k: 'zhihuLQWhitelist', t: '保留名单（作者/关键词）', d: '保留名单：作者名或正文命中即永不隐藏；换行/分号/逗号分隔，支持 /正则/', type: 'text', tip: '作者名或关键词，换行或分号分隔' },
             { k: 'kgdoubaned', t: '豆瓣广告 + 登录墙', d: '过滤广告并关闭登录弹窗' },
             { k: 'kgweiboed', t: '微博广告过滤', d: '过滤微博信息流广告' },
+            // 3A（2.0.0）：微博时间线清理（默认关）
+            { k: 'weiboTimeline', t: '微博时间线清理', d: '清理微博时间线：过滤推广/广告与重复推荐内容' },
+            { k: 'weiboTimelineHidePromo', t: '过滤推广/广告', d: '隐藏带「推广 / 广告 / 热推」徽章或广告容器的微博' },
+            { k: 'weiboTimelineHideDup', t: '过滤重复推荐', d: '隐藏与前面已出现微博正文相同的重复推荐（首条保留）' },
             { k: 'kgweixined', t: '微信公号广告过滤', d: '过滤微信公众文章里插入的广告和推广' },
             { k: 'csdnAd', t: 'CSDN 广告过滤', d: '去除 CSDN 广告和登录弹窗' },
             { k: 'xhsclean', t: '小红书广告清理', d: '清理信息流推广、侧栏广告与登录墙' },
@@ -8712,7 +9841,9 @@
           ]},
           { title: 'YouTube 视频旋转', items: [
             { k: 'shortcutYtp', t: '旋转快捷键', d: 'Alt+Shift+R/F/H/V 旋转/填充/翻转视频' }
-          ]}
+          ]},
+          /* 3B：面板内键盘操作说明（纯文字行，带两个 ? 帮助入口） */
+          { title: '面板内键盘操作', note: 'Tab 在面板内移动焦点 · Esc 关闭面板 · Ctrl+Shift+A 打开面板', noteHelp: ['shortcutEsc', 'shortcutTab'], items: [] }
         ]
       },
       {
@@ -8762,7 +9893,7 @@
 
     // 生成切换开关 / 下拉 / 文本 HTML
     function buildSwitch(item, val) {
-      const help = HELP[item.k] ? `<span class="zk-set-help" data-help="${item.k}" title="${t('panel.helpTip')}">?</span>` : '';
+      const help = getHELP()[item.k] ? `<span class="zk-set-help" data-help="${item.k}" title="${t('panel.helpTip')}">?</span>` : '';
       let ctrl = '';
       if (item.type === 'select') {
         ctrl = `<select class="zk-set-select" data-key="${item.k}">` +
@@ -8870,6 +10001,12 @@
         for (const item of sec.items) {
           h += buildSwitch(item, PROXY_SWITCH[item.k] ? readProxy(PROXY_SWITCH[item.k]) : baidu[item.k]);
         }
+        // 3B：纯说明行（无开关）：sec.note 是简中 fallback，走 tp('panel.kbdHint') 取字典；
+        //   noteHelp 列出的 HELP 条目各挂一个 ?，点开即对应帮助弹层。
+        if (sec.note) {
+          const helps = (sec.noteHelp || []).map(k => `<span class="zk-set-help" data-help="${k}" title="${t('panel.helpTip')}">?</span>`).join('');
+          h += `<div class="zk-set-note">${tp('panel.kbdHint', sec.note)}${helps}</div>`;
+        }
         h += '</div>';
       }
       return h;
@@ -8894,7 +10031,7 @@
       }
       let h = '';
       for (const ls of listSections) {
-        const help = HELP[ls.key] ? `<span class="zk-set-help" data-help="${ls.key}" title="${t('panel.helpTip')}">?</span>` : '';
+        const help = getHELP()[ls.key] ? `<span class="zk-set-help" data-help="${ls.key}" title="${t('panel.helpTip')}">?</span>` : '';
         const actions = ls.actions ? `<div class="zk-set-list-actions">` + ls.actions.map(a => `<button type="button" class="zk-set-list-action-btn" data-action="${a.id}">${a.label}</button>`).join('') + `</div>` : '';
         const swRow = ls.switch ? buildSwitch(ls.switch, PROXY_SWITCH[ls.switch.k] ? readProxy(PROXY_SWITCH[ls.switch.k]) : baidu[ls.switch.k]) : '';
         // 【i18n】listSection 的 title/desc/placeholder 也走 tp() 自动 fallback 原值
@@ -8946,10 +10083,10 @@
       #zk-set-settings-header h2{margin:0;font-size:18px;color:#0f172a;font-weight:700;letter-spacing:-.3px}
       #zk-set-settings-close{width:36px;height:36px;border:none;background:#f1f5f9;font-size:22px;line-height:36px;cursor:pointer;color:#64748b;border-radius:50%;transition:all .2s;display:flex;align-items:center;justify-content:center}
       #zk-set-settings-close:hover{background:#e2e8f0;color:#0f172a;transform:rotate(90deg)}
-      .zk-set-search{flex:1;display:flex;align-items:center;gap:4px;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:10px;padding:5px 10px;max-width:340px;margin:0 14px}
+      .zk-set-search{flex:1;display:flex;align-items:center;gap:8px;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;height:36px;padding:0 12px;max-width:340px;margin:0 14px}
       .zk-set-search input{flex:1;border:none;background:transparent;outline:none;font-size:13px;color:#1e293b;min-width:0}
       .zk-set-search input::-webkit-search-cancel-button{display:none}
-      #zk-set-search-clear{display:none;border:none;background:transparent;color:#94a3b8;font-size:18px;cursor:pointer;line-height:1;padding:0 2px}
+      #zk-set-search-clear{display:none;border:none;background:transparent;color:#94a3b8;font-size:18px;cursor:pointer;line-height:20px;width:20px;height:20px;border-radius:50%;text-align:center;padding:0}
       #zk-set-search-clear.show{display:block}
       .zk-set-search-note{padding:12px 26px;color:#64748b;font-size:13px;background:rgba(22,119,255,.05);border-bottom:1px solid #e2e8f0}
       #zk-set-settings-body{flex:1;overflow-y:auto;padding:26px;position:relative}
@@ -9095,18 +10232,18 @@
       /* 【v1.5.1 帮助弹层 · 液态玻璃重构】半透玻璃 + saturate 提亮；四段改为圆角子卡片，
          去掉生硬的下划分隔线。⚠ text-align/direction 必须显式重置：弹层是面板盒子的兄弟节点，
          Shadow DOM 只隔离选择器、可继承属性照样从页面漏进来（站点 body{text-align:center} 会把帮助文字顶成居中）。 */
-      #zk-set-help-pop{position:relative;width:440px;max-width:92vw;max-height:74vh;overflow-y:auto;background:rgba(255,255,255,.66);backdrop-filter:blur(28px) saturate(1.7);-webkit-backdrop-filter:blur(28px) saturate(1.7);border-radius:18px;box-shadow:0 24px 80px rgba(15,23,42,.30),0 0 0 1px rgba(255,255,255,.35) inset,0 1px 0 rgba(255,255,255,.55) inset;border:1px solid rgba(255,255,255,.55);animation:zkSetFadeIn .25s ease;text-align:left;direction:ltr;color:#1e293b}
-      #zk-set-help-pop .zk-set-help-head{padding:13px 18px;background:linear-gradient(90deg,rgba(22,119,255,.14),rgba(56,189,248,.07));color:#0b57d0;font-weight:700;font-size:14px;display:flex;justify-content:space-between;align-items:center;gap:10px;border-radius:18px 18px 0 0;position:sticky;top:0;backdrop-filter:blur(24px) saturate(1.6);-webkit-backdrop-filter:blur(24px) saturate(1.6);border-bottom:1px solid rgba(255,255,255,.5);box-shadow:0 1px 0 rgba(15,23,42,.04)}
-      #zk-set-help-pop .zk-set-help-head button{background:rgba(255,255,255,.55);border:1px solid rgba(148,163,184,.28);color:#475569;width:26px;height:26px;border-radius:50%;cursor:pointer;font-size:15px;line-height:22px;flex-shrink:0;transition:all .2s;backdrop-filter:blur(8px)}
-      #zk-set-help-pop .zk-set-help-head button:hover{background:#fff;color:#0b57d0;transform:rotate(90deg)}
+      #zk-set-help-pop{position:relative;width:440px;max-width:92vw;max-height:74vh;overflow-y:auto;background:var(--nc-pop);backdrop-filter:blur(28px) saturate(1.7);-webkit-backdrop-filter:blur(28px) saturate(1.7);border-radius:18px;box-shadow:0 24px 80px rgba(15,23,42,.30),0 0 0 1px rgba(255,255,255,.35) inset,0 1px 0 rgba(255,255,255,.55) inset;border:1px solid var(--nc-card-bd);animation:zkSetFadeIn .25s ease;text-align:left;direction:ltr;color:var(--nc-ink)}
+      #zk-set-help-pop .zk-set-help-head{padding:13px 18px;background:linear-gradient(90deg,var(--nc-side-hl),rgba(56,189,248,.07));color:var(--nc-accent);font-weight:700;font-size:14px;display:flex;justify-content:space-between;align-items:center;gap:10px;border-radius:18px 18px 0 0;position:sticky;top:0;backdrop-filter:blur(24px) saturate(1.6);-webkit-backdrop-filter:blur(24px) saturate(1.6);border-bottom:1px solid var(--nc-card-bd);box-shadow:0 1px 0 rgba(15,23,42,.04)}
+      #zk-set-help-pop .zk-set-help-head button{background:var(--nc-btn);border:1px solid var(--nc-btn-bd);color:var(--nc-ink2);width:26px;height:26px;border-radius:50%;cursor:pointer;font-size:15px;line-height:22px;flex-shrink:0;transition:all .2s;backdrop-filter:blur(8px)}
+      #zk-set-help-pop .zk-set-help-head button:hover{background:var(--nc-row-hv);color:var(--nc-accent);transform:rotate(90deg)}
       #zk-set-help-pop .zk-set-help-body{padding:14px 16px 16px}
-      #zk-set-help-pop .zk-set-help-sec{margin-bottom:10px;padding:10px 13px;border:1px solid rgba(148,163,184,.16);border-radius:12px;background:rgba(255,255,255,.5);box-shadow:0 1px 3px rgba(15,23,42,.04)}
+      #zk-set-help-pop .zk-set-help-sec{margin-bottom:10px;padding:10px 13px;border:1px solid var(--nc-card-bd);border-radius:12px;background:var(--nc-card);box-shadow:0 1px 3px rgba(15,23,42,.04)}
       #zk-set-help-pop .zk-set-help-sec:last-child{margin-bottom:0}
-      #zk-set-help-pop .zk-set-help-sec h4{margin:0 0 6px;font-size:12.5px;color:#0b57d0;display:flex;align-items:center;gap:7px;font-weight:700;letter-spacing:.3px}
-      #zk-set-help-pop .zk-set-help-sec h4:before{content:'';display:inline-block;width:6px;height:6px;border-radius:50%;background:linear-gradient(135deg,#1677ff,#38bdf8);box-shadow:0 0 6px rgba(56,189,248,.55)}
-      #zk-set-help-pop .zk-set-help-sec p{margin:0;font-size:12.5px;color:#475569;line-height:1.75;word-break:break-word}
-      #zk-set-help-pop .zk-set-help-sec p b{color:#0b57d0;font-weight:700}
-      #zk-set-help-pop code{background:rgba(22,119,255,.08);border:1px solid rgba(22,119,255,.12);color:#0b57d0;border-radius:5px;padding:1px 5px;font-size:11.5px}
+      #zk-set-help-pop .zk-set-help-sec h4{margin:0 0 6px;font-size:12.5px;color:var(--nc-accent);display:flex;align-items:center;gap:7px;font-weight:700;letter-spacing:.3px}
+      #zk-set-help-pop .zk-set-help-sec h4:before{content:'';display:inline-block;width:6px;height:6px;border-radius:50%;background:linear-gradient(135deg,var(--nc-accent),var(--nc-accent2));box-shadow:0 0 6px var(--nc-glow)}
+      #zk-set-help-pop .zk-set-help-sec p{margin:0;font-size:12.5px;color:var(--nc-ink2);line-height:1.75;word-break:break-word}
+      #zk-set-help-pop .zk-set-help-sec p b{color:var(--nc-accent);font-weight:700}
+      #zk-set-help-pop code{background:var(--nc-side-hl);border:1px solid var(--nc-card-bd);color:var(--nc-accent);border-radius:5px;padding:1px 5px;font-size:11.5px}
       /* —— 划词搜索自定义面板样式（安东蓝主题 #1677ff）—— */
       .zkss-root{font-size:13px}
       .zkss-hint-inline{margin-left:auto;font-size:11px;font-weight:400;color:#1677ff;opacity:.75}
@@ -9133,18 +10270,29 @@
         #zk-set-settings-main{min-width:0}
         #zk-set-settings-body{padding:16px 14px}
         #zk-set-settings-header{padding:14px 16px}
-        #zk-set-settings-footer{padding:14px 16px calc(14px + env(safe-area-inset-bottom,0px))}
-        #zk-set-settings-header h2{font-size:16px}
+        #zk-set-settings-footer{padding:14px 16px calc(14px + env(safe-area-inset-bottom,0px));flex-wrap:wrap;white-space:normal}
+        /* 3B · 窄屏标题不折行：h2 是 flex 子项、默认可缩，390px 下「净化增强」会被压成一字一行；
+           nowrap + flex:none 让它占整宽，搜索框 flex:1 自己缩（margin 从 14px 收窄到 8px）。 */
+        #zk-set-settings-header h2{font-size:16px;white-space:nowrap;flex:none}
+        .zk-set-search{margin:0 8px}
         .zk-set-group{padding:14px 14px;margin-bottom:14px}
         .zk-set-row{padding:13px 0}
         .zk-set-row-label{font-size:14px}
         .zk-set-select,.zk-set-text{font-size:16px}
+        /* 3B · 窄屏搜索框也 16px：iOS 上 <16px 的输入框聚焦时会整页放大，面板会被顶出视口 */
+        #zk-set-search{font-size:16px}
         .zk-set-switch{width:52px;height:30px}
         .zk-set-slider:before{height:24px;width:24px}
-        .zk-set-switch input:checked+.zk-set-slider:before{transform:translateX(22px)}
         .zk-set-select,.zk-set-text{max-width:none;width:100%}
-        /* 移动端：右列不再固定 260px（否则窄屏溢出），控件占满剩余宽度 */
-        .zk-set-row > .zk-set-select,.zk-set-row > .zk-set-text{width:auto;max-width:none;flex:1;min-width:0}
+        /* 移动端：右列不再固定 260px（否则窄屏溢出），控件占满剩余宽度。
+           ⚠ 目标必须是 .zk-sel 而不是 .zk-set-select：下拉框是自定义面（.zk-sel > button + 藏起来的原生 select），
+           原生 select 根本不是 .zk-set-row 的直接子元素 —— 旧规则 .zk-set-row > .zk-set-select 从自定义下拉框
+           引入那天起就没命中过，260px 固定宽 + 68px 空槽把 330px 的行吃满，标题/描述被压成一字一行（3B 截图实测）。
+           ⚠ 选择器必须带 #zk-set-settings-box：.zk-sel 的 260px 定宽在玻璃覆盖层（后注入的 <style>），
+           同特异度下后注入者胜，媒体查询里的裸规则拼不过 —— 加 id 提一级特异度才压得住。 */
+        #zk-set-settings-box .zk-set-row > .zk-sel,#zk-set-settings-box .zk-set-row > .zk-set-select,#zk-set-settings-box .zk-set-row > .zk-set-text{width:auto;max-width:none;flex:1;min-width:0}
+        /* 3B · 窄屏藏掉「仅本站」空占位槽（aria-hidden 的对齐用空 span，68px）：行宽本来就紧，空槽纯占地方 */
+        .zk-set-site-ov-empty{display:none}
         .zk-set-row > .zk-set-range{width:auto;flex:1;min-width:0}
         .zk-set-list-item{font-size:13px;padding:9px 10px}
         .zk-set-color input[type="color"]{width:46px;height:34px}
@@ -9301,6 +10449,7 @@
       @media (max-width:720px){
         .zk-dash-grid{grid-template-columns:minmax(0,1fr)}
         .zk-dash-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+        .zk-set-search{max-width:none;margin:0 8px}
       }
       .zk-about-a.open{display:block;animation:zkSetSectionIn .2s ease}
       /* —— 问题反馈（About 页）—— */
@@ -9339,6 +10488,10 @@
     if (uiTheme() === 'dark') box.classList.add('zk-nc-dark');
     ncSyncUiDarkClass();
     const _prevFocus = document.activeElement;
+    // Tab 焦点陷阱：焦点在面板内循环，不跑到面板背后的页面去。
+    //   Esc 不在这里处理 —— 真实按键是 composed 事件，会先经过 document 捕获阶段；
+    //   若 shadow 内再单独处理 Esc，同一按键会被 onDocEsc 与 bootCore 全局 Esc（6b）各关一次。
+    //   Esc 的唯一归属是下面的 onDocEsc（document 捕获），按「顶层弹窗 → 帮助弹层 → 询问层 → 面板」顺序处理。
     sr.addEventListener('keydown', function(e) {
       if (e.key !== 'Tab') return;
       const f = sr.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
@@ -9379,8 +10532,8 @@
         <div id="zk-set-settings-main">
           <div id="zk-set-settings-header">
             <h2>${t('panel.search')}</h2>
-            <div class="zk-set-search"><input id="zk-set-search" type="text" placeholder="${t('panel.searchPh')}" aria-label="${t('panel.search')}"><button id="zk-set-search-clear" type="button" title="${t('panel.clear')}" aria-label="${t('panel.clearAria')}">&times;</button></div>
-            <button id="zk-set-settings-close">&times;</button>
+            <div class="zk-set-search"><svg class="zk-set-search-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="zk-set-search" type="text" placeholder="${t('panel.searchPh')}" aria-label="${t('panel.search')}"><button id="zk-set-search-clear" type="button" title="${t('panel.clear')}" aria-label="${t('panel.clearAria')}">&times;</button></div>
+            <button id="zk-set-settings-close" type="button" title="${t('panel.closeTip')}" aria-label="${t('panel.closeTip')}">&times;</button>
           </div>
           <div id="zk-set-settings-body">${sectionsHtml}</div>
         </div>
@@ -9561,21 +10714,37 @@
       // —— 明暗 ——
       function syncThemeUi() {
         const dark = uiTheme() === 'dark';
+        const mode = uiThemeMode();
         if (themeBtn) {
           themeBtn.classList.toggle('alt', dark);
           themeBtn.setAttribute('aria-checked', dark ? 'true' : 'false');
+          // 三态标题：当前档位 + 下一点切到哪（白天→夜间→跟随系统→白天）
+          //   后缀走 I18N 键 ui.themeNow：硬编码「当前：」在繁中模式下会被 tTree 漏掉（title 属性是
+          //   syncThemeUi() 在 tTree 之后才设置的），t() 会自动 s2t 转繁。
+          const label = mode === 'auto' ? tp('ui.themeAuto', '跟随系统') : dark ? tp('ui.themeDark', '夜间') : tp('ui.themeLight', '白天');
+          themeBtn.title = tp('ui.themeTip', '切换控制面板配色') + t('ui.themeNow', { v: label });
         }
         // 宿主 + 盒子双挂：宿主负责配色令牌（:host(.zk-nc-dark)），盒子负责后代选择器
         box.classList.toggle('zk-nc-dark', dark);
         ncSyncUiDarkClass();
         if (boxEl) boxEl.classList.toggle('zk-nc-dark', dark);
       }
+      // 面板主题跟随：只绑一次系统切换监听；面板开着且档位为 auto 时实时跟随，
+      //   手动切过一次后档位不再是 auto，系统切换不再影响面板（以手动为准）。
+      try { _ncPanelThemeSync = syncThemeUi; } catch (e) {}
+      if (!_ncThemeMediaBound) {
+        _ncThemeMediaBound = true;
+        try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function () { try { if (uiThemeMode() === 'auto' && typeof _ncPanelThemeSync === 'function') _ncPanelThemeSync(); } catch (e) {} }); } catch (e) {}
+      }
       if (themeBtn) {
         themeBtn.addEventListener('click', function (e) {
           e.preventDefault(); e.stopPropagation();
-          const next = uiTheme() === 'dark' ? 'light' : 'dark';
+          // 三态循环：白天 → 夜间 → 跟随系统 → 白天；点一次即手动档位
+          const cur = uiThemeMode();
+          const next = cur === 'light' ? 'dark' : cur === 'dark' ? 'auto' : 'light';
           autoSave('uiTheme', next, true);
           syncThemeUi();
+          const resolved = uiTheme();
           // 「柔和又有科技感」：整块面板亮度轻微回落再复原，像灯被拨了一下
           if (boxEl) {
             boxEl.classList.remove('zk-nc-switching');
@@ -9584,10 +10753,10 @@
             setTimeout(function () { try { boxEl.classList.remove('zk-nc-switching'); } catch (err) {} }, 560);
           }
           // 划词条已经是目标主题 → 不必询问（否则会出现「确认了却什么都没变」的困惑）
-          if (selBarCur() === next) { if (askVisible()) hideAsk(); return; }
-          if (getScriptCfg().uiThemeAskOff) { applySelBarTheme(next); return; }
+          if (selBarCur() === resolved) { if (askVisible()) hideAsk(); return; }
+          if (getScriptCfg().uiThemeAskOff) { applySelBarTheme(resolved); return; }
           if (askVisible()) hideAsk();
-          askFollow(next);
+          askFollow(resolved);
         });
       }
       syncThemeUi();
@@ -9672,6 +10841,28 @@
             try { ncSetVideoFloat(this.checked); } catch (e) {}
             toast(this.checked ? '已开启：页面角落会出现可拖动的倍速悬浮球（关闭本面板即可看到；本页无视频时它半透明待机）' : '已关闭视频倍速悬浮球');
           }
+          // 3A（2.0.0）：新开关即时生效（无需刷新）
+          if (key === 'baidueyeSunAuto' || key === 'baidueyeFade') {
+            try { applyEyeCare(); } catch (e) {}
+          }
+          if (key === 'biliDanmaku') {
+            try { if (this.checked) ncApplyBiliDanmakuFilter(document); else ncRestoreBiliDanmaku(document); } catch (e) {}
+          }
+          if (key === 'zhihuLowQuality') {
+            try { if (this.checked) ncApplyZhihuLowQuality(); else ncRestoreZhihuLowQuality(); } catch (e) {}
+          }
+          if (key === 'weiboTimeline') {
+            try { if (this.checked) ncApplyWeiboTimeline(); else ncRestoreWeiboTimeline(); } catch (e) {}
+          }
+          if (key === 'videoPip' || key === 'videoShot') {
+            try { ncSetVideoEnhance(!!(getScriptCfg().videoPip || getScriptCfg().videoShot)); } catch (e) {}
+          }
+          if (key === 'videoLoop') {
+            try { ncApplyVideoLoop(); } catch (e) {}
+          }
+          if (key === 'videoVolMemory') {
+            try { ncInitVideoEnhanceRuntime(); } catch (e) {}
+          }
           // 说明：站点级生效范围（siteScopeMode）是 select 而非 checkbox，它的提示在下方
           //   「下拉 / 文本 即时保存」分支里，不在本分支。
         }
@@ -9712,6 +10903,17 @@
           if (key === 'baidueyestrength') {
             try { applyEyeCare(); } catch (e) {}
             toast('已立即应用护眼强度');
+          }
+          // 3A：经纬度改后立即重算日出日落（仅日出日落自动开关开启时有效）
+          if (key === 'baidueyeLat' || key === 'baidueyeLon') {
+            try { applyEyeCare(); } catch (e) {}
+          }
+          // 3A：弹幕过滤词 / 知乎阈值与保留名单改后立即重跑过滤（先恢复再重算，阈值放宽后已隐藏的也能回来）
+          if (key === 'biliDanmakuKeywords') {
+            try { if (getScriptCfg().biliDanmaku) { ncRestoreBiliDanmaku(document); ncApplyBiliDanmakuFilter(document); } } catch (e) {}
+          }
+          if (key === 'zhihuLQMinLen' || key === 'zhihuLQMinUpvotes' || key === 'zhihuLQWhitelist') {
+            try { if (getScriptCfg().zhihuLowQuality) { ncRestoreZhihuLowQuality(); ncApplyZhihuLowQuality(); } } catch (e) {}
           }
           // 站点级生效范围（v1.1.0 合并）：改动只在下次加载生效，且可能把「当前站点」直接关进小黑屋
           //   （模式改为「仅名单内生效」而本站不在名单内 = 刷新后脚本在本站消失），必须提前说清楚。
@@ -9910,7 +11112,7 @@
         : '';
       root.innerHTML = ''
         + '<div class="zk-set-group">'
-        +   '<div class="zk-set-group-title"><svg class="zk-set-gicon" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg> 云端配置同步</div>'
+        +   '<div class="zk-set-group-title"><svg class="zk-set-gicon" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg> 云端配置同步 <span class="zk-set-help" data-help="cloudSync" title="' + t('panel.helpTip') + '">?</span></div>'
         +   '<div class="zk-set-row-desc zkcs-note">选择一个云端存储方式后填写对应凭证。开启自动同步后，配置变更会自动上传到云端，启动时按「本地修改时间」自动拉取（本地较新则保留本地）。<b>WebDAV（推荐国内）</b>：坚果云 / Nextcloud 直接可用；<b>GitHub Gist</b>：只需一个 GitHub 访问令牌；<b>Dropbox / OneDrive / Google Drive / Yandex</b>：需要自行获取访问令牌。</div>'
         +   '<div class="zkcs-field"><label>云备份方式</label><select class="zkcs-type">' + typeOptions + '</select></div>'
         +   oauthNotice
@@ -9926,7 +11128,7 @@
         +   '<div class="zkcs-actions">'
         +     '<button class="zkss-btn zkcs-pause" title="临时暂停 / 恢复全部净化（刷新页面后生效）">⏸️ 暂停全部</button>'
         +     '<button class="zkss-btn zkcs-import" title="从本地 JSON 文件导入配置（将覆盖当前配置，需确认）">📥 导入</button>'
-        +     '<button class="zkss-btn zkcs-export" title="把当前配置导出为 JSON 文件以便备份">📤 导出</button>'
+        +     '<button class="zkss-btn zkcs-export" title="把当前配置导出为 JSON 文件以便备份">📤 导出</button><span class="zk-set-help" data-help="configExport" title="' + t('panel.helpTip') + '">?</span>'
         +     '<button class="zkss-btn zkcs-history" title="查看最近 ' + CONFIG_HISTORY_MAX + ' 次配置改动并回滚到其中任意一版">🕘 配置历史</button>'
         +     '<button class="zkss-btn zkcs-resetorder" title="仅恢复左侧菜单分类的默认顺序，不影响其他设置">↕ 恢复菜单顺序</button>'
         +     '<button class="zkss-btn zkcs-reset danger" title="恢复全部默认设置（自定义列表 / 白名单也会被清空；操作后可在「配置历史」中回滚）">🔄 重置</button>'
@@ -9971,6 +11173,11 @@
         persist();
         setStatus(cs.enabled ? '已开启自动同步' : '已关闭自动同步', 'ok');
       };
+      // 3C：本地配置管理行的 ? 是后渲染的（云同步区按分类懒加载，切换 provider 还会重绘），
+      //   openSettings 初次绑定的 .zk-set-help 覆盖不到它，这里每次重绘后单独绑一次 openHelp。
+      root.querySelectorAll('.zk-set-help').forEach(function (icon) {
+        icon.addEventListener('click', function (e) { e.stopPropagation(); openHelp(this.getAttribute('data-help')); });
+      });
       // 异步按钮统一包装：进入时禁用 + 文案切换，结束（成功/异常/超时）后恢复
       function ncAsyncBtn(btn, busyText, fn) {
         if (!btn) return;
@@ -10378,6 +11585,8 @@
         } catch (e) {}
         const errs = (NC_ERR_LOG || []).slice(-3).reverse();
         const host = HOST || (location && location.hostname) || '—';
+        // 选择器体检：只跑当前站已注册的选择器（SELECTOR_REGISTRY v1），命中数展示
+        const selRows = ncSelectorHealthForHost(host);
         const rows = [
           ['当前域名', escHtml(host)],
           ['生效范围', escHtml(modeMap[mode] || mode)],
@@ -10407,9 +11616,48 @@
                   }).join('') + '</ul>'
                 : '<ul><li>无异常记录</li></ul>')
           + '</div>'
+          + '<div class="zk-aw-info zk-aw-sel">'
+          +   '<div class="zk-aw-info-t"><span class="zk-aw-info-dot ok"></span>' + escHtml(t('diag.selTitle')) + '</div>'
+          +   (selRows.length
+                ? '<ul>' + selRows.map(function (r) {
+                    const hit = r.hits > 0;
+                    return '<li><code>' + escHtml(r.sel) + '</code> ' + escHtml(r.use)
+                      + ' — <b class="' + (hit ? 'zk-aw-sel-hit' : 'zk-aw-sel-miss') + '">'
+                      + escHtml(hit ? t('diag.selHits', { n: r.hits }) : (r.hits === 0 ? t('diag.selMiss') : '选择器异常')) + '</b></li>';
+                  }).join('') + '</ul>'
+                  + '<div class="zk-aw-sel-note">' + escHtml(t('diag.selNote')) + '</div>'
+                : '<ul><li>' + escHtml(t('diag.selEmpty')) + '</li></ul>')
+          + '</div>'
+          + (function () {
+              // 隐私请求可视化（第 6 阶段）：本次会话的外部请求去向，按域名+用途分组。
+              //   开关状态按用途读当前配置；云同步读 cloudSync.enabled/type。
+              const cs = (cfg && cfg.cloudSync) || {};
+              const nlSwitch = {
+                favicon: cfg.baidulogo ? t('netlog.on') : t('netlog.off'),
+                baiduLink: cfg.baidulianjie ? t('netlog.on') : t('netlog.off'),
+                translate: cfg.selectionSearch ? t('netlog.on') : t('netlog.off'),
+                captcha: (cfg.captchaApiFast || cfg.captchaApiPrecise || cfg.captchaYunmaToken) ? t('netlog.configured') : t('netlog.unconfigured'),
+                cloud: cs.enabled ? t('netlog.on') + '（' + escHtml(String(cs.type || 'webdav')) + '）' : t('netlog.off'),
+                icon: t('netlog.manual')
+              };
+              const entries = (_ncNetLog || []).slice().reverse();
+              return '<div class="zk-aw-info zk-aw-netlog">'
+                + '<div class="zk-aw-info-t"><span class="zk-aw-info-dot ok"></span>' + escHtml(t('netlog.title')) + '</div>'
+                + (entries.length
+                    ? '<ul>' + entries.map(function (e) {
+                        let when = '';
+                        try { when = new Date(e.last).toLocaleTimeString(); } catch (x) {}
+                        return '<li><code>' + escHtml(e.host) + '</code> ' + escHtml(t('netlog.tag.' + e.tag) || e.tag)
+                          + ' — ' + e.n + ' 次 · ' + escHtml(when) + ' · ' + escHtml(nlSwitch[e.tag] || '') + '</li>';
+                      }).join('') + '</ul>'
+                    + '<div class="zk-aw-sel-note">' + escHtml(t('netlog.note')) + '</div>'
+                    : '<ul><li>' + escHtml(t('netlog.empty')) + '</li></ul>')
+                + '</div>';
+            })()
           + '<div class="zk-aw-diag-acts">'
           +   (ee ? '<button class="zk-aw-back zk-aw-diag-fix" type="button">一键解除本站暂停</button>' : '')
           +   '<button class="zk-aw-back zk-aw-diag-copy" type="button">复制诊断报告</button>'
+          +   '<button class="zk-aw-back zk-aw-diag-copy-sel" type="button">' + escHtml(t('diag.selCopy')) + '</button>'
           + '</div>';
         const copyBtn = box.querySelector('.zk-aw-diag-copy');
         if (copyBtn) copyBtn.addEventListener('click', function () {
@@ -10417,6 +11665,13 @@
           const gen = root.querySelector('#zk-fb-gen'), cp = root.querySelector('#zk-fb-copy');
           if (gen) gen.click();
           setTimeout(function () { if (cp) cp.click(); }, 80);
+        });
+        // 「复制诊断信息」：只含站点、去 query 的 URL、脚本版本、失效选择器、命中数；
+        //   不含用户配置、页面正文，不发网络请求（ncBuildSelectorDiagText）。
+        const selCopyBtn = box.querySelector('.zk-aw-diag-copy-sel');
+        if (selCopyBtn) selCopyBtn.addEventListener('click', function () {
+          try { ncCopyText(ncBuildSelectorDiagText(ncSelectorHealthForHost(host), host)); } catch (e) {}
+          try { if (typeof zkToast === 'function') zkToast(t('diag.selCopied'), { type: 'ok', dur: 1600 }); } catch (e) {}
         });
         // 繁中模式：诊断内容是「构建后才生成」的，必须自己再扫一遍
         try { tTree(box); } catch (e) {}
@@ -10550,6 +11805,14 @@
           .zk-aw-diag-acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:2px}
           .zk-aw-diag-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;padding-top:10px;border-top:1px dashed var(--nc-card-bd);flex-wrap:wrap}
           .zk-aw-diag-ver{font-size:11.5px;color:var(--nc-ink3)}
+          /* 「选择器体检」：命中数行（0 红 / >0 绿）+ 说明小字 */
+          .zk-aw-sel ul{margin:0;padding:0;list-style:none}
+          .zk-aw-sel li{position:relative;font-size:12px;line-height:1.7;color:#475569;padding-left:13px;margin:0 0 3px}
+          .zk-aw-sel li:before{content:'';position:absolute;left:2px;top:.62em;width:4px;height:4px;border-radius:50%;background:#a9c3e0}
+          .zk-aw-sel code{font-family:Consolas,monospace;font-size:11.5px;background:var(--nc-field);border:1px solid var(--nc-card-bd);border-radius:5px;padding:1px 5px;word-break:break-all}
+          .zk-aw-sel-hit{color:#16a34a}
+          .zk-aw-sel-miss{color:#dc2626}
+          .zk-aw-sel-note{font-size:11px;line-height:1.6;color:var(--nc-ink3);margin-top:6px}
           .zk-aw-changelog{margin-top:0}
           .zk-aw-detail{animation:zk-aw-in .28s ease both}
           @keyframes zk-aw-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
@@ -11676,7 +12939,7 @@
     sr.appendChild(helpBackdrop);
 
     function openHelp(key) {
-      const data = HELP[key];
+      const data = getHELP()[key];
       if (!data) return;
       // ⚠【必须转义】HELP 文案是**数据**，里面会正常出现 `<video>`、`<div.serp-item>` 这类写法。
       //   直接塞进 innerHTML 时，浏览器会把 `<video>` 解析成一个真实的空视频元素
@@ -11818,10 +13081,12 @@
       const list = getConfigHistory();
       const box = document.createElement('div');
       box.id = 'zk-cfg-hist';
-      box.style.cssText = 'position:fixed;inset:0;z-index:' + NC_Z_TOP + ';background:rgba(15,23,42,.55);display:flex;align-items:center;justify-content:center;padding:20px;';
+      box.style.cssText = 'position:fixed;inset:0;z-index:' + NC_Z_TOP + ';background:rgba(15,23,42,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:20px;';
       const card = document.createElement('div');
       card.setAttribute('role', 'dialog'); card.setAttribute('aria-modal', 'true');
-      card.style.cssText = 'background:#fff;border-radius:14px;width:520px;max-width:100%;max-height:82vh;display:flex;flex-direction:column;box-shadow:0 20px 60px rgba(0,0,0,.3);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;color:#1f2937;overflow:hidden;';
+      // 3B · 液态玻璃：面层走 --nc-pop 同值（rgba .66）+ blur 28；内层行/按钮的浅色内联值不变，
+      //   夜间仍由 NC_UI_DARK_CSS 里 [style*="..."] 那组规则覆盖（勿改内联色值，否则暗色选择器失效）。
+      card.style.cssText = 'background:rgba(255,255,255,.66);backdrop-filter:blur(28px) saturate(1.7);-webkit-backdrop-filter:blur(28px) saturate(1.7);border:1px solid rgba(255,255,255,.55);border-radius:16px;width:520px;max-width:100%;max-height:82vh;display:flex;flex-direction:column;box-shadow:0 20px 60px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.55);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;color:#1f2937;overflow:hidden;';
 
       const fmtTime = (ts) => { try { return new Date(ts).toLocaleString(); } catch (e) { return String(ts); } };
       const rowsHtml = list.length
@@ -11835,8 +13100,8 @@
             } catch (e) { summary = '快照'; }
             return '<div class="zk-hist-row" data-at="' + h.at + '" style="display:flex;align-items:center;gap:12px;padding:11px 14px;border:1px solid #eef2f7;border-radius:10px;margin-bottom:8px;cursor:pointer;transition:background .15s,border-color .15s">'
               + '<div style="flex:1;min-width:0">'
-              +   '<div style="font-size:13px;font-weight:600;color:#0f172a">' + (i === 0 ? '最近一次改动前 · ' : '') + zkEscH(fmtTime(h.at)) + '</div>'
-              +   '<div style="font-size:11.5px;color:#94a3b8;margin-top:3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">' + zkEscH(summary) + '</div>'
+              +   '<div style="font-size:13px;font-weight:600;color:#0f172a">' + (i === 0 ? '最近一次改动前 · ' : '') + escHtml(fmtTime(h.at)) + '</div>'
+              +   '<div style="font-size:11.5px;color:#94a3b8;margin-top:3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">' + escHtml(summary) + '</div>'
               + '</div>'
               + '<button type="button" class="zk-hist-rollback" data-at="' + h.at + '" style="padding:6px 14px;border:1px solid #bfdbfe;background:#eff6ff;color:#1677ff;font-size:12px;font-weight:600;border-radius:8px;cursor:pointer;flex:0 0 auto">回滚到此</button>'
               + '</div>';
@@ -11884,7 +13149,7 @@
     }
 
     // 关闭
-    function close() { clearInterval(statsTimer); document.removeEventListener('click', onDocClick, true); box.remove(); _syncPauseUI = null; _panelSr = null; try { flushConfig(); } catch (e) {} if (_prevFocus && _prevFocus.focus) { try { _prevFocus.focus(); } catch (e) {} } }
+    function close() { clearInterval(statsTimer); document.removeEventListener('click', onDocClick, true); document.removeEventListener('keydown', onDocEsc, true); box.remove(); _syncPauseUI = null; _ncPanelThemeSync = null; _panelSr = null; try { flushConfig(); } catch (e) {} if (_prevFocus && _prevFocus.focus) { try { _prevFocus.focus(); } catch (e) {} } }
     box._close = close; // 供全局 Esc 监听复用，避免重复注册 keydown 造成泄漏
     box._doPauseToggle = doPauseToggle;
     box._doExport = doExport;
@@ -11912,6 +13177,25 @@
       if (!path.includes(box)) close();
     }
     setTimeout(() => { if (document.body.contains(box)) document.addEventListener('click', onDocClick, true); }, 0);
+    // 3B · 面板 Esc 的唯一归属（焦点在面板内/外都走这里）：
+    //   真实按键是 composed 事件，会先经过 document 捕获阶段；若 shadow 内再单独处理 Esc，
+    //   同一按键会被这里与 bootCore 全局 Esc（6b）各关一次。故 sr 监听只留 Tab 循环，
+    //   Esc 全由这里按「顶层弹窗 → 帮助弹层 → 询问层 → 面板」顺序处理，处理完立即截断事件，
+    //   不让它继续走到 6b（否则云备份刚关掉、6b 发现没弹窗了就会把面板也关掉）。
+    function onDocEsc(e) {
+      if (!e || e.key !== 'Escape') return;
+      if (!document.body.contains(box)) { document.removeEventListener('keydown', onDocEsc, true); return; }
+      // 顶层弹窗开着时让它们先处理 Esc（确认框 / 云备份 / nc-modal / 配置历史各有自己的 Esc），
+      //   这里直接放行、不关面板 —— 否则一按 Esc 会把确认框下面的面板也关掉。
+      if (document.getElementById('zk-dlg') || document.getElementById('zk-bk-mgr') || document.getElementById('nc-modal') || document.getElementById('zk-cfg-hist')) return;
+      const hb = sr.querySelector('#zk-set-help-backdrop');
+      if (hb && hb.classList.contains('show')) { hb.classList.remove('show'); e.stopImmediatePropagation(); return; }
+      const ask = sr.querySelector('#zk-ask-theme');
+      if (ask && !ask.hidden) { ask.hidden = true; e.stopImmediatePropagation(); return; } // 等价于 hideAsk（ask.hidden = true），焦点在哪都生效
+      e.stopImmediatePropagation();
+      close();
+    }
+    document.addEventListener('keydown', onDocEsc, true);
     // 【i18n 方案 C】繁体模式：面板构建完成后把整棵子树的可见文本（含未进字典的
     //   菜单项标题/说明、分组名）统一转繁 —— 这正是「繁体不建第三份字典」的关键：
     //   新功能即使只写了简体中文，繁体模式下也会自动跟着转，永远不会漏翻。
@@ -12021,7 +13305,6 @@
         if (h >= 100 || h === w) return false;
         return attrHit(img);
       }
-      function isInputLike(inp) { return !!(inp && inp.tagName === 'INPUT' && attrHit(inp)); }
 
       function preprocessCanvas(srcCanvas) {
         try {
@@ -12088,6 +13371,7 @@
             if (src && src.indexOf('data:') === 0) { resolve(src.split(',')[1]); return; }
             if (src && (src.indexOf('http') === 0 || src.indexOf('//') === 0) && src.indexOf(window.location.host) === -1) {
               const abs = src.indexOf('//') === 0 ? window.location.protocol + src : src;
+              try { ncNetLog(abs, 'captcha'); } catch (e) {}
               GM_xmlhttpRequest({ url: abs, method: 'GET', responseType: 'blob', timeout: 10000,
                 onload: (r) => { if (r.status !== 200) { reject('跨域拉取失败'); return; } const fr = new FileReader(); fr.onloadend = (e) => resolve(e.target.result.split(',')[1]); fr.readAsDataURL(r.response); },
                 onerror: () => reject('跨域拉取异常'), ontimeout: () => reject('跨域拉取超时') });
@@ -12147,6 +13431,7 @@
           const base = API_FAST();
           // 未填写接口地址：不向任何外部服务器发起请求，静默跳过（仅在调试模式记录）
           if (!base) { dbg('[NetClean:recFast] 未填写极速接口地址，已跳过（脚本不内置第三方打码平台）'); resolve(''); return; }
+          try { ncNetLog(base + '/identify_GeneralCAPTCHA', 'captcha'); } catch (e) {}
           GM_xmlhttpRequest({ method: 'POST', url: base + '/identify_GeneralCAPTCHA', data: JSON.stringify({ ImageBase64: String(code) }),
             headers: { 'Content-Type': 'application/json' }, responseType: 'json', timeout: 15000,
             onload: (r) => {
@@ -12175,6 +13460,7 @@
           postData.version = LIKE996_API_VERSION;
           // 注意：请求会带上你的识别码 idCard 与当前页面网址（header path）。
           // 该地址由你自行填写，请确认对方可信后再启用。
+          try { ncNetLog(base + '/hello', 'captcha'); } catch (e) {}
           GM_xmlhttpRequest({ method: 'POST', url: base + '/hello', data: JSON.stringify(postData),
             headers: { 'Content-Type': 'application/json; charset=UTF-8', 'path': window.location.href }, responseType: 'json', timeout: 20000,
             onload: (r) => {
@@ -12212,6 +13498,7 @@
           const yunmaDev = String(cap().captchaYunmaDev || '').trim();
           const yunmaData = { image: String(code), type: '50100', token: token };
           if (yunmaDev) yunmaData.developer_tag = yunmaDev;
+          try { ncNetLog(api, 'captcha'); } catch (e) {}
           GM_xmlhttpRequest({ method: 'POST', url: api, data: JSON.stringify(yunmaData),
             headers: { 'Content-Type': 'application/json' }, responseType: 'json', timeout: 15000,
             onload: (r) => { const d = r.response || {}; if (d.msg === '识别成功' && d.data && d.data.data) resolve(String(d.data.data));
@@ -12546,23 +13833,26 @@
         if (existing) { try { existing.remove(); } catch (e) {} }
         const host = document.createElement('div');
         host.id = 'nc-modal';
-        host.style.cssText = 'position:fixed;inset:0;z-index:' + NC_Z_TOP + ';display:flex;align-items:center;justify-content:center;background:rgba(15,23,42,.45);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;';
+        // 3B · 夜间态：按当前面板主题给 host 挂 nc-dark，影子样式里用 :host(.nc-dark) 覆盖。
+        try { if (uiTheme() === 'dark') host.classList.add('nc-dark'); } catch (e) {}
+        host.style.cssText = 'position:fixed;inset:0;z-index:' + NC_Z_TOP + ';display:flex;align-items:center;justify-content:center;background:rgba(15,23,42,.45);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;';
         const sr = host.attachShadow({ mode: 'open' });
         sr.innerHTML = `
           <style>
             *{box-sizing:border-box}
-            .nc-modal-wrap{width:${width || '520px'};max-width:94vw;max-height:86vh;display:flex;flex-direction:column;background:rgba(255,255,255,.98);border-radius:16px;box-shadow:0 24px 80px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.2) inset;border:1px solid rgba(255,255,255,.15);animation:ncModalIn .25s ease;pointer-events:auto}
-            .nc-modal-head{padding:14px 18px;background:linear-gradient(90deg,#0f172a,#1e293b);color:#fff;font-weight:700;font-size:15px;display:flex;justify-content:space-between;align-items:center;border-radius:16px 16px 0 0}
+            /* 3B · 液态玻璃：面层 rgba .66 + blur 28（与 --nc-pop 同值；本影子根拿不到面板令牌，用字面量） */
+            .nc-modal-wrap{width:${width || '520px'};max-width:94vw;max-height:86vh;display:flex;flex-direction:column;background:rgba(255,255,255,.66);backdrop-filter:blur(28px) saturate(1.7);-webkit-backdrop-filter:blur(28px) saturate(1.7);border-radius:16px;box-shadow:0 24px 80px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.2) inset;border:1px solid rgba(255,255,255,.55);animation:ncModalIn .25s ease;pointer-events:auto}
+            .nc-modal-head{padding:14px 18px;background:linear-gradient(90deg,rgba(22,119,255,.14),rgba(56,189,248,.07));color:#0b57d0;font-weight:700;font-size:15px;display:flex;justify-content:space-between;align-items:center;border-radius:16px 16px 0 0}
             .nc-modal-head span{letter-spacing:-.2px}
-            .nc-modal-close{width:28px;height:28px;border:none;background:rgba(255,255,255,.15);color:#fff;border-radius:50%;cursor:pointer;font-size:18px;line-height:28px;display:flex;align-items:center;justify-content:center;transition:background .2s,transform .2s}
-            .nc-modal-close:hover{background:rgba(255,255,255,.28);transform:rotate(90deg)}
+            .nc-modal-close{width:28px;height:28px;border:none;background:rgba(255,255,255,.55);color:#475569;border-radius:50%;cursor:pointer;font-size:18px;line-height:28px;display:flex;align-items:center;justify-content:center;transition:background .2s,transform .2s}
+            .nc-modal-close:hover{background:rgba(255,255,255,.85);transform:rotate(90deg)}
             .nc-modal-body{padding:18px;overflow-y:auto;color:#1e293b}
-            .nc-modal-foot{padding:14px 18px;border-top:1px solid #e2e8f0;display:flex;justify-content:flex-end;gap:10px;background:#f8fafc;border-radius:0 0 16px 16px}
+            .nc-modal-foot{padding:14px 18px;border-top:1px solid rgba(15,23,42,.08);display:flex;justify-content:flex-end;gap:10px;background:rgba(255,255,255,.14);border-radius:0 0 16px 16px}
             .nc-btn{border:none;padding:8px 16px;border-radius:8px;cursor:pointer;font-size:13px;font-weight:500;transition:background .2s,color .2s,box-shadow .2s,transform .2s}
             .nc-btn.primary{background:linear-gradient(90deg,#1677ff,#38bdf8);color:#fff;box-shadow:0 2px 8px rgba(22,119,255,.25)}
             .nc-btn.primary:hover{transform:translateY(-1px);box-shadow:0 4px 12px rgba(22,119,255,.35)}
-            .nc-btn.secondary{background:#fff;color:#475569;border:1px solid #cbd5e1}
-            .nc-btn.secondary:hover{background:#f8fafc;border-color:#94a3b8}
+            .nc-btn.secondary{background:rgba(255,255,255,.34);color:#475569;border:1px solid rgba(255,255,255,.62)}
+            .nc-btn.secondary:hover{background:rgba(255,255,255,.55);border-color:#94a3b8}
             .nc-btn.danger{background:transparent;color:#ef4444;border:1px solid #fecaca}
             .nc-btn.danger:hover{background:#fef2f2}
             @keyframes ncModalIn{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
@@ -12570,6 +13860,16 @@
             .nc-btn:focus-visible,.nc-modal-close:focus-visible{outline:2px solid #1677ff;outline-offset:2px}
             @media (prefers-reduced-motion: reduce){.nc-modal-wrap{animation:none!important;transition:none!important}}
             .nc-empty{text-align:center;color:#94a3b8;font-size:13px;padding:22px 0}
+            /* 夜间玻璃：面层 rgba(22,24,34,.78)（与 --nc-pop 夜间值一致） */
+            :host(.nc-dark) .nc-modal-wrap{background:rgba(22,24,34,.78);border-color:rgba(120,170,225,.2);color:#dbe7f5}
+            :host(.nc-dark) .nc-modal-head{background:linear-gradient(90deg,rgba(96,165,250,.16),rgba(59,130,246,.06));color:#eaf2ff}
+            :host(.nc-dark) .nc-modal-close{background:rgba(255,255,255,.08);color:#bcd2ec}
+            :host(.nc-dark) .nc-modal-close:hover{background:rgba(255,255,255,.16)}
+            :host(.nc-dark) .nc-modal-body{color:#c2d4e8}
+            :host(.nc-dark) .nc-modal-foot{background:rgba(255,255,255,.04);border-top-color:rgba(140,175,215,.18)}
+            :host(.nc-dark) .nc-btn.secondary{background:rgba(255,255,255,.07);border-color:rgba(120,170,225,.26);color:#bcd2ec}
+            :host(.nc-dark) .nc-btn.secondary:hover{background:rgba(255,255,255,.14)}
+            :host(.nc-dark) .nc-empty{color:#8fa3b8}
           </style>
           <div class="nc-modal-wrap" role="dialog" aria-modal="true">
             <div class="nc-modal-head"><span>${escapeHtml(title)}</span><button class="nc-modal-close" title="关闭" aria-label="关闭">&times;</button></div>
@@ -12590,14 +13890,14 @@
           const { sr, host, close } = createThemedModal('添加黑名单', '', '420px');
           const body = sr.querySelector('.nc-modal-body');
           body.innerHTML = `<p style="margin:0 0 12px;font-size:13px;color:#475569;line-height:1.6">${escapeHtml(message)}</p>
-            <input type="text" class="nc-prompt-inp" value="${escapeHtml(defaultValue || '')}" style="width:100%;padding:10px 12px;border:1px solid #cbd5e1;border-radius:8px;font-size:13px;outline:none;color:#1e293b;transition:all .2s" placeholder="输入网址片段">`;
+            <input type="text" class="nc-prompt-inp" value="${escapeHtml(defaultValue || '')}" style="width:100%;padding:10px 12px;border:1px solid rgba(255,255,255,.62);background:rgba(255,255,255,.34);border-radius:8px;font-size:13px;outline:none;color:#1e293b;transition:all .2s" placeholder="输入网址片段">`;
           const foot = document.createElement('div'); foot.className = 'nc-modal-foot';
           foot.innerHTML = '<button class="nc-btn primary" data-act="ok">添加规则</button><button class="nc-btn secondary" data-act="cancel">放弃</button>';
           sr.querySelector('.nc-modal-wrap').appendChild(foot);
           const inp = sr.querySelector('.nc-prompt-inp');
           inp.focus(); inp.select();
           inp.addEventListener('focus', () => { inp.style.borderColor = '#1677ff'; inp.style.boxShadow = '0 0 0 3px rgba(22,119,255,.1)'; });
-          inp.addEventListener('blur', () => { inp.style.borderColor = '#cbd5e1'; inp.style.boxShadow = 'none'; });
+          inp.addEventListener('blur', () => { inp.style.borderColor = 'rgba(255,255,255,.62)'; inp.style.boxShadow = 'none'; });
           function done(v) { if (resolved) return; resolved = true; close(); resolve(v); }
           sr.querySelector('[data-act="ok"]').onclick = () => done(inp.value.trim() || null);
           sr.querySelector('[data-act="cancel"]').onclick = () => done(null);
@@ -12614,11 +13914,11 @@
         sr.querySelector('.nc-modal-wrap').appendChild(foot);
         const CSS = `<style>
           .nc-bl-table{width:100%;border-collapse:separate;border-spacing:0;font-size:13px}
-          .nc-bl-table th{padding:10px 12px;background:#f1f5f9;color:#475569;font-weight:600;text-align:left;border-bottom:1px solid #e2e8f0}
+          .nc-bl-table th{padding:10px 12px;background:rgba(255,255,255,.22);color:#475569;font-weight:600;text-align:left;border-bottom:1px solid rgba(15,23,42,.08)}
           .nc-bl-table th:last-child{width:90px;text-align:center}
-          .nc-bl-table td{padding:10px 12px;border-bottom:1px solid #f1f5f9;color:#1e293b;word-break:break-all}
+          .nc-bl-table td{padding:10px 12px;border-bottom:1px solid rgba(15,23,42,.06);color:#1e293b;word-break:break-all}
           .nc-bl-table tr:last-child td{border-bottom:none}
-          .nc-bl-table tr:hover td{background:#f8fafc}
+          .nc-bl-table tr:hover td{background:rgba(255,255,255,.35)}
           .nc-bl-remove{border:none;background:transparent;color:#ef4444;padding:5px 12px;border-radius:6px;cursor:pointer;font-size:12px;font-weight:500;transition:all .2s}
           .nc-bl-remove:hover{background:#fef2f2}
         </style>`;
@@ -12926,6 +14226,8 @@
       r.style.setProperty('--sh-blur', t.glass ? '12px' : '0px');
       r.style.setProperty('--sh-border', p.border);
       ncApplyTransLook(r);
+      // 面板改划词条主题模式后也同步 time 轮询，无需刷新（见下方 ncSelThemeTimeSync）
+      try { ncSelThemeTimeSync(); } catch (e) {}
     }
     ncSelThemeApply = applyTheme; // 暴露给控制面板（明暗切换后让搜索条立即跟随）
 
@@ -12996,6 +14298,29 @@
       if (x == null || y == null) return null;
       return { left: x, top: y, right: x, bottom: y, width: 0, height: 0, fromEvent: true };
     }
+    // 3C：Intl.Segmenter 扩词（ECMA-402 国际化 API，Chrome 87+ / Safari 14.1+ / Firefox 125+，
+    //   平台标准、无第三方代码）。中文没有空格，双击常只选中单个字，搜/译都无意义；
+    //   Segmenter 按语言习惯切出词边界，把短选区扩到整词。纯函数：返回应扩到的
+    //   [start, end)（UTF-16 码元下标，与 Range 在文本节点里的偏移一致），扩不到返回 null。
+    //   限制：只扩「整个选区落在一个 isWordLike 词段内」的情形；Segmenter 的中文切词是
+    //   按 Unicode 词边界规则的启发式结果，不是词典分词，专名/新词边界可能与语感不符，
+    //   此时扩出的仍是合法词段、不会扩错到标点或空格里。
+    function ncWordSegmentFor(text, start, end) {
+      try {
+        if (!text || typeof Intl === 'undefined' || !Intl.Segmenter) return null;
+        if (start == null || end == null || start < 0 || start > end || end > text.length) return null;
+        if (end - start > 12) return null; // 已选够长，不扩
+        var seg = new Intl.Segmenter(undefined, { granularity: 'word' });
+        var parts = seg.segment(text);
+        for (var it = parts[Symbol.iterator](), cur = it.next(); !cur.done; cur = it.next()) {
+          var s = cur.value;
+          if (!s.isWordLike) continue;
+          var a = s.index, b = s.index + s.segment.length;
+          if (start >= a && end <= b && (b - a) > (end - start)) return [a, b];
+        }
+      } catch (e) {}
+      return null;
+    }
     function readSelection(e) {
       const sel = window.getSelection();
       let text = '';
@@ -13028,6 +14353,20 @@
         dbg('[NetClean] readSelection: text 超过 2000 字符上限 (' + text.length + ')，返回 null');
         return null;
       }
+
+      // 3C：短选区（≤12 字）按 Intl.Segmenter 扩到整词：双击中文常只选中单个字，
+      //   扩词后搜索/翻译才有意义。只在选区落在单个文本节点内时扩；扩失败（无 Segmenter /
+      //   已是整词 / 跨词段）一律保持原选区不动。改的是用户当前选区本身（与编辑器双击选词一致）。
+      try {
+        if (sel && sel.rangeCount && text.length <= 12) {
+          var _rg = sel.getRangeAt(0);
+          if (_rg && _rg.startContainer === _rg.endContainer && _rg.startContainer.nodeType === 3) {
+            var _node = _rg.startContainer;
+            var _exp = ncWordSegmentFor(_node.data, _rg.startOffset, _rg.endOffset);
+            if (_exp) { _rg.setStart(_node, _exp[0]); _rg.setEnd(_node, _exp[1]); text = sel.toString().trim(); }
+          }
+        }
+      } catch (e) {}
 
       if (sel && sel.rangeCount) {
         const range = sel.getRangeAt(0);
@@ -13288,6 +14627,7 @@
         }
       }
       return new Promise((resolve, reject) => {
+        try { ncNetLog(url, 'translate'); } catch (e) {} // 记最终去向（含用户代理时记代理地址）
         GM_xmlhttpRequest({
           method: opts.method || 'GET', url,
           headers: opts.headers || {}, data: opts.data, timeout: 15000,
@@ -13299,27 +14639,6 @@
           ontimeout: () => reject(new Error('超时'))
         });
       });
-    }
-    async function googleDict(word) {
-      const url = 'https://content-dictionaryextension-pa.googleapis.com/v1/dictionaryExtensionData?'
-        + new URLSearchParams({ term: word, language: 'en', corpus: 'en', country: 'UK', key: 'AIzaSyA6EEtrDCfBkHV8uU2lgGY-N383ZgAOo7Y' });
-      const data = await gmFetch(url, { headers: { 'x-origin': 'chrome-extension://mgijmajocgfcbeboacabfgobmjgjcoja' } });
-      if (!data || !data.dictionaryData || !data.dictionaryData[0]) return null;
-      const dd = data.dictionaryData[0], entries = dd.entries || [];
-      if (!entries.length) return null;
-      const e = entries[0];
-      const result = { word: e.headword || word, phonetics: [], families: [] };
-      (e.phonetics || []).forEach(p => { if (p.text) result.phonetics.push({ text: p.text, audio: p.oxfordAudio || '' }); });
-      const sfs = e.senseFamilies || (e.senseFamily ? [e.senseFamily] : []);
-      sfs.forEach(sf => {
-        if (!sf) return;
-        const pos = (sf.partsOfSpeech || sf.partsOfSpeechs || []).map(p => p.value).filter(Boolean).join(', ');
-        const defs = (sf.senses || []).map(s => {
-          const d = s.definition; return d ? (d.text || (d.fragments || []).map(f => f.text).join('')) : '';
-        }).filter(Boolean);
-        if (pos || defs.length) result.families.push({ pos, defs });
-      });
-      return result.families.length ? result : null;
     }
     /* 【v1.0.5 增强】dt=bd 追加词典块（词性 + 词条 + 反向翻译），兜底卡不再是干巴巴一行；
        data[0] 仍是逐段译文，data[1] 是 [ [词性, [词条...], [反向...], 分数], ... ] */
@@ -13843,7 +15162,20 @@
     /* —— 启动 —— */
     applyTheme();
     try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { if (ssTheme().mode === 'auto') applyTheme(); }); } catch (_) {}
-    setInterval(() => { if (ssTheme().mode === 'time') applyTheme(); }, 60000);
+    // P0 门控（Lane B 遗留）：划词条 time 模式 60s 轮询只在模式为 time 时注册，
+    //   其它模式取消，不再常驻空转（原先无条件注册，每分钟醒一次只为查模式）。
+    //   与护眼时间表 ncEyeScheduleSync() 同款写法；ncInterval 同 id 先清旧再建新，
+    //   注册即幂等。启动时上面 applyTheme() 内同步一次；面板改模式后 applyTheme()
+    //   再同步，无需刷新（故这里不再单独调一次，避免一次启动注册两次）。
+    function ncSelThemeTimeSync() {
+      try {
+        if (ssTheme().mode === 'time') {
+          ncInterval(function () { try { if (ssTheme().mode === 'time') applyTheme(); } catch (e) {} }, 60000, 'selsearch-time-theme');
+        } else {
+          ncClearIntervalById('selsearch-time-theme');
+        }
+      } catch (e) {}
+    }
 
     /* —— 划词监听（捕获模式，不受页面 stopPropagation 影响）—— */
     function isInTextInput(el) {
@@ -14049,7 +15381,7 @@
             `).join('')}
           </div>
           <div class="adc-onboard-disclaimer">
-            <div class="adc-onboard-disclaimer-title">⚠ 使用条款与免责声明（请先阅读约 5 秒）</div>
+            <div class="adc-onboard-disclaimer-title">${t('legal.readTitle')}</div>
             <ul class="adc-onboard-disclaimer-list">
               <li>本脚本是<strong>在你本地浏览器内运行的浏览增强工具</strong>，所有功能均在你的设备上执行，不收集你的浏览内容。</li>
               <li><strong>广告 / 弹窗过滤</strong>会改变部分网站的展示与营收模式，请知悉并自行评估对网站的影响。</li>
@@ -14061,33 +15393,35 @@
           </div>
         </div>
         <div class="adc-onboard-footer">
+          <label class="adc-onboard-ack"><input type="checkbox" id="adc-ob-ack"> <span>${t('legal.ack')}</span></label>
           <button id="adc-ob-cancel" class="adc-onboard-btn adc-onboard-btn-text" type="button" title="本次不启用，刷新后脚本会再次询问">暂不使用</button>
-          <button id="adc-ob-min" class="adc-onboard-btn adc-onboard-btn-secondary" type="button" data-label="同意并仅保持极简" disabled>同意并仅保持极简（5s）</button>
-          <button id="adc-ob-rec" class="adc-onboard-btn adc-onboard-btn-primary" type="button" data-label="同意并开始常用过滤" disabled>同意并开始常用过滤（5s）</button>
+          <button id="adc-ob-min" class="adc-onboard-btn adc-onboard-btn-secondary" type="button" data-label="同意并仅保持极简" disabled>同意并仅保持极简</button>
+          <button id="adc-ob-rec" class="adc-onboard-btn adc-onboard-btn-primary" type="button" data-label="同意并开始常用过滤" disabled>同意并开始常用过滤</button>
         </div>
       </div>
       <style>
         .adc-onboard-backdrop * { box-sizing:border-box; }
-        .adc-onboard-card { width:600px; max-width:100%; max-height:calc(100vh - 40px); background:#fff; border-radius:24px; box-shadow:0 32px 100px rgba(0,0,0,.35), 0 0 0 1px rgba(255,255,255,.1); overflow:hidden; display:flex; flex-direction:column; animation:adcOnboardIn .35s cubic-bezier(.34,1.56,.64,1); }
+        /* 3B · 液态玻璃：面层走 --nc-pop 同值（rgba .66）+ blur 28；body 级拿不到令牌用字面量，夜间见下方 html.nc-ui-dark 规则。 */
+        .adc-onboard-card { width:600px; max-width:100%; max-height:calc(100vh - 40px); background:rgba(255,255,255,.66); backdrop-filter:blur(28px) saturate(1.7); -webkit-backdrop-filter:blur(28px) saturate(1.7); border:1px solid rgba(255,255,255,.55); border-radius:24px; box-shadow:0 32px 100px rgba(0,0,0,.35), 0 0 0 1px rgba(255,255,255,.1); overflow:hidden; display:flex; flex-direction:column; animation:adcOnboardIn .35s cubic-bezier(.34,1.56,.64,1); }
         @keyframes adcOnboardIn { from { opacity:0; transform:translateY(20px) scale(.96); } to { opacity:1; transform:translateY(0) scale(1); } }
-        .adc-onboard-header { padding:26px 30px 18px; background:linear-gradient(135deg,#f0f9ff 0%,#e0f2fe 100%); border-bottom:1px solid #e0f2fe; display:flex; align-items:center; justify-content:space-between; gap:12px; }
+        .adc-onboard-header { padding:26px 30px 18px; background:linear-gradient(135deg,rgba(240,249,255,.55) 0%,rgba(224,242,254,.45) 100%); border-bottom:1px solid rgba(15,23,42,.08); display:flex; align-items:center; justify-content:space-between; gap:12px; }
         .adc-onboard-brand { display:flex; align-items:center; gap:14px; }
         .adc-onboard-logo { width:48px; height:48px; border-radius:14px; background:linear-gradient(135deg,#1677ff,#38bdf8); display:flex; align-items:center; justify-content:center; font-size:26px; box-shadow:0 8px 20px rgba(22,119,255,.25); }
         .adc-onboard-title { font-size:22px; font-weight:800; color:#0f172a; letter-spacing:-.3px; line-height:1.2; }
         .adc-onboard-subtitle { font-size:12px; color:#64748b; margin-top:4px; }
         .adc-onboard-ver { font-size:12px; font-weight:600; color:#0d9488; background:#ccfbf1; padding:5px 12px; border-radius:20px; border:1px solid #99f6e4; flex-shrink:0; }
         .adc-onboard-body { padding:22px 30px; overflow-y:auto; flex:1; }
-        .adc-onboard-intro { font-size:14px; color:#64748b; line-height:1.7; margin-bottom:20px; padding:12px 16px; background:#f8fafc; border-radius:12px; border:1px solid #f1f5f9; }
+        .adc-onboard-intro { font-size:14px; color:#64748b; line-height:1.7; margin-bottom:20px; padding:12px 16px; background:rgba(255,255,255,.4); border-radius:12px; border:1px solid rgba(255,255,255,.5); }
         .adc-onboard-features { display:grid; grid-template-columns:repeat(2, 1fr); gap:14px; }
-        .adc-onboard-feature { display:flex; gap:12px; padding:16px; background:#f8fafc; border-radius:16px; border:1px solid #f1f5f9; transition:transform .2s, box-shadow .2s, border-color .2s, background .2s; }
-        .adc-onboard-feature:hover { transform:translateY(-2px); box-shadow:0 8px 24px rgba(15,23,42,.08); border-color:#bfdbfe; background:#fff; }
-        .adc-onboard-feature-icon { width:38px; height:38px; flex-shrink:0; border-radius:10px; background:#fff; display:flex; align-items:center; justify-content:center; font-size:20px; box-shadow:0 2px 8px rgba(0,0,0,.06); }
+        .adc-onboard-feature { display:flex; gap:12px; padding:16px; background:rgba(255,255,255,.35); border-radius:16px; border:1px solid rgba(255,255,255,.5); transition:transform .2s, box-shadow .2s, border-color .2s, background .2s; }
+        .adc-onboard-feature:hover { transform:translateY(-2px); box-shadow:0 8px 24px rgba(15,23,42,.08); border-color:#bfdbfe; background:rgba(255,255,255,.6); }
+        .adc-onboard-feature-icon { width:38px; height:38px; flex-shrink:0; border-radius:10px; background:rgba(255,255,255,.55); display:flex; align-items:center; justify-content:center; font-size:20px; box-shadow:0 2px 8px rgba(0,0,0,.06); }
         .adc-onboard-feature-main { min-width:0; flex:1; }
         .adc-onboard-feature-title { font-size:14px; font-weight:700; color:#0f172a; line-height:1.3; display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
         .adc-onboard-feature-badge { font-size:11px; font-weight:600; padding:2px 8px; border-radius:10px; background:#e2e8f0; color:#64748b; }
         .adc-onboard-feature-badge.on { background:#dcfce7; color:#16a34a; }
         .adc-onboard-feature-desc { font-size:12px; color:#64748b; line-height:1.6; margin-top:5px; }
-        .adc-onboard-disclaimer { margin-top:20px; padding:16px 18px; background:#fffbeb; border:1px solid #fde68a; border-radius:14px; }
+        .adc-onboard-disclaimer { margin-top:20px; padding:16px 18px; background:rgba(255,251,235,.6); border:1px solid #fde68a; border-radius:14px; }
         .adc-onboard-disclaimer-title { font-size:13px; font-weight:700; color:#b45309; margin-bottom:10px; }
         .adc-onboard-disclaimer-list { margin:0; padding-left:18px; }
         .adc-onboard-disclaimer-list li { font-size:12px; color:#78350f; line-height:1.7; margin-bottom:6px; }
@@ -14096,10 +15430,13 @@
         .adc-onboard-btn-text { background:transparent; color:#94a3b8; border-color:transparent; }
         .adc-onboard-btn-text:hover { color:#64748b; background:transparent; }
         .adc-onboard-btn:disabled { opacity:.6; cursor:not-allowed; transform:none !important; box-shadow:none; }
-        .adc-onboard-footer { padding:18px 30px 24px; border-top:1px solid #f1f5f9; display:flex; justify-content:flex-end; gap:12px; background:#fff; }
+        /* 3B · 知晓确认行：独占 footer 第一行，勾选后才解锁两个「同意」按钮（不再等计时器）。 */
+        .adc-onboard-ack { display:flex; align-items:flex-start; gap:8px; flex:1 1 100%; font-size:12.5px; color:#475569; line-height:1.6; cursor:pointer; margin-bottom:2px; }
+        .adc-onboard-ack input { margin-top:2px; accent-color:#1677ff; width:15px; height:15px; flex:none; cursor:pointer; }
+        .adc-onboard-footer { padding:18px 30px 24px; border-top:1px solid rgba(15,23,42,.08); display:flex; flex-wrap:wrap; justify-content:flex-end; gap:12px; background:rgba(255,255,255,.14); }
         .adc-onboard-btn { padding:11px 22px; border-radius:10px; font-size:14px; font-weight:600; cursor:pointer; transition:all .2s; border:1px solid transparent; outline:none; }
-        .adc-onboard-btn-secondary { background:#fff; color:#475569; border-color:#e2e8f0; }
-        .adc-onboard-btn-secondary:hover { background:#f8fafc; border-color:#cbd5e1; color:#0f172a; }
+        .adc-onboard-btn-secondary { background:rgba(255,255,255,.5); color:#475569; border-color:rgba(255,255,255,.62); }
+        .adc-onboard-btn-secondary:hover { background:rgba(255,255,255,.65); border-color:#cbd5e1; color:#0f172a; }
         .adc-onboard-btn-primary { background:linear-gradient(135deg,#1677ff,#0ea5e9); color:#fff; box-shadow:0 4px 16px rgba(22,119,255,.25); }
         .adc-onboard-btn-primary:hover { transform:translateY(-1px); box-shadow:0 6px 20px rgba(22,119,255,.35); }
         @media (max-width:560px) {
@@ -14112,8 +15449,31 @@
           .adc-onboard-title { font-size:20px; }
           @media (prefers-reduced-motion: reduce){ .adc-onboard-feature, .adc-onboard-btn, .adc-onboard-card, .adc-onboard-backdrop{transition:none!important;animation:none!important} .adc-onboard-feature:hover{transform:none} }
         }
+        /* 3B · 夜间玻璃：面层 rgba(22,24,34,.78)（与 --nc-pop 夜间值一致）；引导页可能在面板从未打开时弹出，类名由 maybeShowOnboarding 里的 ncSyncUiDarkClass() 同步。 */
+        html.nc-ui-dark .adc-onboard-card{background:rgba(22,24,34,.78);border-color:rgba(120,170,225,.2);color:#dbe7f5}
+        html.nc-ui-dark .adc-onboard-header{background:linear-gradient(135deg,rgba(96,165,250,.16),rgba(59,130,246,.06));border-bottom-color:rgba(140,175,215,.18)}
+        html.nc-ui-dark .adc-onboard-title{color:#eaf2ff}
+        html.nc-ui-dark .adc-onboard-subtitle{color:#a2b6cc}
+        html.nc-ui-dark .adc-onboard-intro{background:rgba(255,255,255,.06);border-color:rgba(140,175,215,.16);color:#c2d4e8}
+        html.nc-ui-dark .adc-onboard-feature{background:rgba(255,255,255,.06);border-color:rgba(140,175,215,.16)}
+        html.nc-ui-dark .adc-onboard-feature:hover{background:rgba(96,165,250,.12);border-color:rgba(96,165,250,.45)}
+        html.nc-ui-dark .adc-onboard-feature-icon{background:rgba(255,255,255,.08)}
+        html.nc-ui-dark .adc-onboard-feature-title{color:#eaf2ff}
+        html.nc-ui-dark .adc-onboard-feature-desc{color:#a2b6cc}
+        html.nc-ui-dark .adc-onboard-disclaimer{background:rgba(250,204,21,.08);border-color:rgba(250,204,21,.3)}
+        html.nc-ui-dark .adc-onboard-disclaimer-title{color:#fbbf24}
+        html.nc-ui-dark .adc-onboard-disclaimer-list li{color:#fde68a}
+        html.nc-ui-dark .adc-onboard-disclaimer-list strong{color:#fcd34d}
+        html.nc-ui-dark .adc-onboard-footer{background:rgba(255,255,255,.04);border-top-color:rgba(140,175,215,.18)}
+        html.nc-ui-dark .adc-onboard-ack{color:#c2d4e8}
+        html.nc-ui-dark .adc-onboard-btn-secondary{background:rgba(255,255,255,.07);border-color:rgba(120,170,225,.26);color:#bcd2ec}
+        html.nc-ui-dark .adc-onboard-btn-secondary:hover{background:rgba(255,255,255,.14);color:#eaf2ff}
+        html.nc-ui-dark .adc-onboard-btn-text{color:#8298b0}
+        html.nc-ui-dark .adc-onboard-btn-text:hover{color:#c2d4e8}
       </style>
     `;
+    // 3B · 引导页可能在面板从未打开时弹出，先同步 html.nc-ui-dark，夜间玻璃规则才能生效。
+    try { ncSyncUiDarkClass(); } catch (e) {}
     (document.body || document.documentElement).appendChild(card);
     const enableRecommended = () => {
       const cfg = getConfig(); const b = cfg.baidu;
@@ -14137,7 +15497,6 @@
     //   * 条款更新后的重新征询（用户此前已同意）→ 视为"已阅新条款、沿用旧同意"，同时写入新指纹，
     //     避免每次开新会话都被反复打扰（否则用户会陷入"每次都弹"的无限提示）。
     const dismissForSession = (notifyUser) => {
-      clearInterval(legalTimer);
       card.remove();
       try { sessionStorage.setItem('adc_legal_skipped', VERSION); } catch (e) {}
       if (LEGAL_ACCEPTED) {
@@ -14146,21 +15505,17 @@
       if (notifyUser) zkToast(t('toast.notAccepted'), { type: 'warn', dur: 4200 });
     };
     skipBtn.onclick = () => dismissForSession(true);
-    minBtn.onclick = () => { clearInterval(legalTimer); acceptAndBoot(); };
-    recBtn.onclick = () => { clearInterval(legalTimer); enableRecommended(); acceptAndBoot(); };
+    minBtn.onclick = () => { acceptAndBoot(); };
+    recBtn.onclick = () => { enableRecommended(); acceptAndBoot(); };
     // 点击遮罩等同「暂不使用」（此前静默关闭、不提示，容易被误认为已同意）
     card.addEventListener('click', e => { if (e.target === card) dismissForSession(true); });
-    // 强制阅读 5 秒后才能点「同意」
-    let legalRemain = 5;
-    const legalTimer = setInterval(() => {
-      legalRemain--;
-      if (legalRemain <= 0) {
-        clearInterval(legalTimer);
-        [minBtn, recBtn].forEach(b => { b.disabled = false; b.textContent = b.dataset.label; });
-      } else {
-        [minBtn, recBtn].forEach(b => { b.textContent = b.dataset.label + '（' + legalRemain + 's）'; });
-      }
-    }, 1000);
+    // 3B · 可跳过但须确认：不再强制等 5 秒，「同意」按钮改为由「我已阅读并知晓」勾选框解锁；
+    //   勾选后立即可以点，不挡启动。同意后仍按原路径写 adc_legal_accepted + 指纹并持久化，之后不再弹。
+    //   「暂不使用」始终可点（不启动，语义不变）。
+    const ackBox = card.querySelector('#adc-ob-ack');
+    const syncAgreeState = () => { const on = !!(ackBox && ackBox.checked); minBtn.disabled = !on; recBtn.disabled = !on; };
+    if (ackBox) ackBox.addEventListener('change', syncAgreeState);
+    syncAgreeState();
   }
 
   // ===== 核心启动逻辑（仅在用户接受使用条款后执行）=====
@@ -14294,9 +15649,11 @@
     try {
       document.addEventListener('keydown', e => {
         if (e.key !== 'Escape') return;
-        // 有我们自己的顶层浮层（主题对话框 / 云备份弹窗）打开时，Esc 交给浮层自己处理，
+        // 有我们自己的顶层浮层（主题对话框 / 云备份弹窗 / nc-modal / 配置历史）打开时，Esc 交给浮层自己处理，
         // 不关闭底下的设置面板 —— 否则按 Esc 会在"引起用户重视"的确认框外把设置面板也关掉。
-        if (document.getElementById('zk-dlg') || document.getElementById('zk-bk-mgr')) return;
+        //   3B 补 nc-modal 与 zk-cfg-hist：它俩也有自己的 Esc，之前漏在放行名单外，
+        //   按 Esc 会先关面板、再关浮层（两层一起关）；补上后只关浮层、面板保留。
+        if (document.getElementById('zk-dlg') || document.getElementById('zk-bk-mgr') || document.getElementById('nc-modal') || document.getElementById('zk-cfg-hist')) return;
         const p = document.getElementById('zk-set-cleaner-settings');
         if (p) { if (typeof p._close === 'function') p._close(); else p.remove(); return; }
         const ob = document.getElementById('adc-onboard');

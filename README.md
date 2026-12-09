@@ -1,14 +1,12 @@
 # 全网净化大师 NetClean
 
-> 广告 / 弹窗屏蔽 + 搜索美化 + 暗黑护眼 + 视频增强 + 划词搜索。
+> 挡广告、清弹窗，把搜索结果收拾干净；划词就能搜、能翻译；护眼、暗黑、视频增强都在一个面板里。
 > 配置只存本地浏览器，不上传。
 
 ![license](https://img.shields.io/badge/license-MIT-blue.svg)
-![version](https://img.shields.io/badge/version-1.5.2-brightgreen.svg)
+![version](https://img.shields.io/badge/version-2.0.0-brightgreen.svg)
 ![tampermonkey](https://img.shields.io/badge/Tampermonkey-4.19%2B-orange.svg)
-![size](https://img.shields.io/badge/size-~1003KB-lightgrey.svg)
-![verified](https://img.shields.io/badge/verify-1456%2F1456-brightgreen.svg)
-![audit](https://img.shields.io/badge/audit-P0%3A0%20P1%3A0-blue.svg)
+![size](https://img.shields.io/badge/size-~1110KB-lightgrey.svg)
 
 ---
 
@@ -45,13 +43,13 @@
 
 ## 📸 截图展示
 
-| 设置面板 | 护眼对比 | 搜索卡片 |
+| 设置面板（浅色） | 设置面板（深色） | 本页体检 · 外部请求 |
 |---|---|---|
-| ![](https://i.hd-r.cn/8c1f2c76-e185-4e0f-b67c-af471f8dcbd3.png) | ![](https://i.imgs.ovh/2026/09/08/63cc51fcad27dec78d93f67c70b856ad.png) | ![](https://i.imgs.ovh/2026/09/08/465199cfb76dc6f4ed9fcc71b1e095b5.png) |
+| ![](https://raw.githubusercontent.com/bigoceans/NetClean/main/images/panel-light.png) | ![](https://raw.githubusercontent.com/bigoceans/NetClean/main/images/panel-dark.png) | ![](https://raw.githubusercontent.com/bigoceans/NetClean/main/images/netlog.png) |
 
-| 划词弹窗 | 数据看板 | 关于页 |
+| 暗黑跟随系统 | WebDAV 同步说明 | 视频增强 |
 |---|---|---|
-| ![](https://i.imgs.ovh/2026/09/08/553e805f7fb8ab6214ae8dd392b42097.png) | ![](https://i.hd-r.cn/320d142a-a072-47d0-a32e-c1b58833a449.png) | ![](https://i.hd-r.cn/fe334c65-31f1-419a-87df-a216b18198d5.png) |
+| ![](https://raw.githubusercontent.com/bigoceans/NetClean/main/images/theme-follow.png) | ![](https://raw.githubusercontent.com/bigoceans/NetClean/main/images/webdav-help.png) | ![](https://raw.githubusercontent.com/bigoceans/NetClean/main/images/video-tools.png) |
 
 ---
 
@@ -66,10 +64,14 @@
 | **禁用第三方 iframe** | 屏蔽跨域嵌入框架 | ⚪ 关 |
 | **关键词 / 网址过滤** | 命中黑名单的搜索结果整条移除 | ⚪ 关 |
 | **干净复制** | 去除链接中的 `utm_*` / `spm` / `from` 等追踪参数 | ⚪ 关 |
-| **护眼模式** | 全屏 multiply 暖色蒙版 + 5 种色板 + 三档强度 | ⚪ 关 |
+| **护眼模式** | 全屏 multiply 暖色蒙版 + 7 种色板 + 三档强度 + 日出日落自动开关 | ⚪ 关 |
 | **20-20-20 休息提醒** | 每 20 分钟提醒远眺（随护眼） | ⚪ 随护眼 |
-| **暗黑模式** | 搜索引擎精修配色，其余站点整页适配 | ⚪ 关 |
+| **暗黑模式** | 搜索引擎精修配色，其余站点整页适配，可跟随系统 | ⚪ 关 |
 | **视频倍速** | 全站 `<video>` 倍速滑块（0.1x~16x）+ 可拖动悬浮球 | ⚪ 1x |
+| **视频画中画 / 循环 / 截图** | 画中画、循环播放、一键截图、音量记忆 | ⚪ 关 |
+| **B站弹幕过滤** | 拦掉不想看的弹幕 | ⚪ 关 |
+| **知乎低质量回答过滤** | 藏掉特别短、没人赞的回答 | ⚪ 关 |
+| **微博时间线清理** | 去掉推广和重复内容 | ⚪ 关 |
 | **B站画质解锁** | 未登录解锁 1080P | ⚪ 关 |
 | **YouTube 旋转 / 翻转 / 填充** | 90°/180°/270° 旋转、水平/垂直翻转、自定义宽高比 | ⚪ 关 |
 | **吾爱破解自动签到** | 访问 52pojie.cn 自动签到 | ⚪ 关 |
@@ -99,7 +101,7 @@
 2. 打开[脚本安装地址](https://update.greasyfork.org/scripts/594888/%E5%85%A8%E7%BD%91%E5%87%80%E5%8C%96%E5%A4%A7%E5%B8%88%20NetClean%20%E2%80%94%20%E5%B9%BD%E5%91%8A%E8%BF%87%E6%BB%A4%20%2B%20%E5%88%92%E8%AF%8D%E6%90%9C%E7%B4%A2%20%2B%20%E6%90%9C%E7%B4%A2%E7%BE%8E%E5%8C%96.user.js) 或从 [GreasyFork 页面](https://greasyfork.org/zh-CN/scripts/594888) 点「安装」。
 3. 浏览器要求：Chrome / Edge 88+、Firefox 86+、Safari 14+；油猴 Tampermonkey 4.19+。
 
-也可从 [GitHub Releases](https://github.com/bigoceans/netclean/releases) 下载 `netclean.user.js` 拖入浏览器。
+认准 GreasyFork：油猴只会从 GreasyFork 检查更新，所以请从上面这个地址安装。从 GitHub 直接下的文件，下次检查更新时会被 GreasyFork 上的版本覆盖回去——想尝鲜测试版也请等 GreasyFork 同步之后再装。
 
 ---
 
@@ -139,7 +141,8 @@ shadow-DOM 容器（`#zk-set-cleaner-settings`），不污染页面 DOM。左栏
 
 暖色蒙版让白底变柔，**不改变屏幕蓝光发射量**。要真正降蓝光请用系统级护眼（Windows Night Light / macOS Night Shift / f.lux）。
 
-- 全屏 `multiply` 暖色蒙版，5 种夜览配色，三档强度（.16 / .26 / .38）。multiply 是颜色相乘，不反色、不影响视频。
+- 全屏 `multiply` 暖色蒙版，7 种夜览配色，三档强度（.16 / .26 / .38）。multiply 是颜色相乘，不反色、不影响视频。
+- 日出日落自动开关：填上经纬度，太阳下山自动开、天亮自动关；开关时颜色慢慢过渡，不会一下闪变。
 - 20-20-20 提醒：每 20 分钟提示「远眺 20 英尺外 20 秒」，可单独关闭。
 
 | 方案 | 降蓝光 | 视觉柔和 | 视频反色 |
@@ -153,7 +156,9 @@ shadow-DOM 容器（`#zk-set-cleaner-settings`），不污染页面 DOM。左栏
 ## 🎬 视频功能
 
 - **倍速**：全站 `<video>` 滑块 0.1x~16x（1x 居中）+ 右侧「1x」复位；可拖动悬浮球（倍速 / 静音 / 复位），位置记忆。检测穿透 shadow DOM。
+- **画中画 / 循环 / 截图**：视频上多一排小按钮，点一下就能画中画、循环播放或截一张图；音量这回记住了，换个页面不用重新调。
 - **B站画质**：未登录解锁 1080P（依赖播放器接口，改版可能失效）。
+- **B站弹幕**：能拦掉不想看的弹幕（页面里的弹幕，播放器画布里的拦不到）。
 - **YouTube 旋转 / 翻转 / 填充**：`Ctrl + Shift + Y` 触发，CSS transform 实现。
 
 ---
@@ -200,7 +205,7 @@ shadow-DOM 容器（`#zk-set-cleaner-settings`），不污染页面 DOM。左栏
 1. 设置 → 配置同步 → 填服务器地址（如 `https://dav.jianguoyun.com/dav/`）、用户名、密码。
 2. 测试连接 → 上传 / 下载。
 
-配置在本地用你的 WebDAV 密码做 XOR 加密 + Base64 后上传，属**基础混淆**而非强加密；只在可信服务上同步，忘记密码则已同步配置无法恢复。
+配置在本地用你的 WebDAV 密码加密后上传；换了密码、以前同步上去的备份就打不开了——换密码前先把配置下载备份一份。
 
 ---
 
@@ -291,7 +296,7 @@ shadow-DOM 容器（`#zk-set-cleaner-settings`），不污染页面 DOM。左栏
 
 ```json
 {
-  "_nc": { "app": "NetClean", "schema": 1, "version": "1.5.2", "exportedAt": 1761799999999 },
+  "_nc": { "app": "NetClean", "schema": 1, "version": "2.0.0", "exportedAt": 1761799999999 },
   "baidu": { "uiTheme": "dark", "adBlock": true },
   "siteScopeList": ["gov.cn"],
   "pingbikw": ["广告词"]
@@ -376,7 +381,26 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 
 完整版本史（含实现细节）见 [CHANGELOG.md](CHANGELOG.md)。
 
-### v1.5.2（当前版本 · 2026-12-08）
+### v2.0.0（当前版本 · 2026-12-08）
+
+这次是大更新，里里外外翻了一遍。不过升级不用你操心：直接更新就行，配置都在，不用重设。
+
+**更好用了**
+- B站能拦弹幕了；知乎那些特别水的回答可以藏掉；微博时间线也能清干净一点。
+- 视频多了画中画、循环播放和截图，音量这回记住了，换个页面不用重新调。
+- 护眼多了两个新配色，还能按日出日落自动开关，天黑了自己变暖。
+- 暗黑模式能跟系统走了，系统切深色，它就跟着切。
+
+**更稳了**
+- 网站一改版，以前动不动就失效的功能，现在自己会想办法适应；设置里「本页体检」能看到哪些地方还好好的。
+- 配置文件万一坏了，会自己从备份里找一份好的恢复，不会一坏就全丢。
+- 同步到 WebDAV 的配置，现在是真的加密了。
+
+**升级前注意一件事**：如果你要换 WebDAV 密码，先把配置下载备份一份再换，不然以前同步上去的备份就打不开了。
+
+**样子也收拾了一下**：设置面板和各种弹窗现在是统一的玻璃质感；左下角语言和明暗按钮还是原来那个小胶囊，没加多余的字。
+
+### v1.5.2（2026-12-08）
 
 界面细化：面板玻璃质感增强，左下角改为一个胶囊内两枚圆形状态按钮，简繁 / 明暗切换加入形变动画。
 
@@ -385,26 +409,6 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 - **简→繁 笔画动效**：点「简」字，13 笔错峰飞散、繁字 17 笔飞入拼装（逐笔路径来自 hanzi-writer）。
 - **切换不卡顿**：语言切换改为原地换字，不再重建整个面板——动画完整播放、滚动位置不丢。
 - **太阳⇄月亮**：太阳光芒为 8 个圆点，切换时收拢淡出、咬合圆滑入成月牙；月牙更饱满。
-- **文档精简**：四份文档全量去除冗长的内部实现交代，保留必要说明与口径数字。
-
-验证：全量回归 **54 个 verify 脚本 / 1456 项断言 / 失败 0 / EXIT=0**。
-
-### v1.5.1（2026-10-30）
-
-第三方站点外置：脚本里不再出现任何可选第三方服务的域名，清单与填写方法只写在文档里。
-
-- **视频下载**：去掉预置解析站与兜底地址，未配置时只提示不跳转；「恢复默认」改为「清空全部」。
-- **验证码**：算术接口地址改为自填，留空即跳过、不发请求；不再预授权第三方域名，首次调用由管理器询问。
-- **面板引导**：视频下载页与验证码凭证栏旁新增「查看可用清单 →」，一键跳到第三方服务章节。
-- **跟随修复**：划词条 / 翻译面板跟随明暗真正生效；翻译面板可单独设明暗、透明度、毛玻璃。
-- **外观实时预览**：调参立即看到效果；面板控件随配置变化 120ms 内自动刷新。
-- **透明度语义**：滑块 0~100，越高越透明；旧数据自动迁移。
-- **分组与帮助**：护眼项归拢，补齐 6 个漏掉面板的功能，帮助内容全量更新。
-- **配置契约**：导出带 `_nc` 信封、导入统一入口，未知字段保留，新旧版本互导自动迁移。
-
-升级提示：视频下载列表会清空，需自行添加一次；用到算术验证码需补填接口地址。
-
-验证：全量回归 **51 个 verify 脚本 / 1404 项断言 / 失败 0 / EXIT=0**。
 
 更早版本见 [CHANGELOG.md](CHANGELOG.md)。
 
@@ -412,9 +416,9 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 
 ## 🗓️ Roadmap
 
-- **近期**：护眼模式时间表（白天 / 夜间自动切色温）；再补 3 种护眼预设色。
-- **中远期**：B站弹幕过滤、知乎低质答案过滤、微博时间线净化。
-- **远期**：云端黑名单订阅（可选）、TypeScript 重构。
+- **近期**：选择器自愈覆盖更多站点；暗黑模式再补几个精细站点。
+- **中远期**：划词搜索接 AI 摘要（可选）；视频截图接本地文字识别（可选）。
+- **远期**：云端黑名单订阅（可选）。
 - **永不计划**：追踪 / 收集浏览数据、广告变现、强制服务端依赖。
 
 有需求请在 [GitHub Issues](https://github.com/bigoceans/netclean/issues) 提。
@@ -449,5 +453,5 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 ---
 
 **最后更新**：2026-12-08
-**当前版本**：v1.5.2
+**当前版本**：v2.0.0
 **作者**：bigoceans
