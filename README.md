@@ -4,9 +4,9 @@
 > 配置只存本地浏览器，不上传。
 
 ![license](https://img.shields.io/badge/license-MIT-blue.svg)
-![version](https://img.shields.io/badge/version-2.0.0-brightgreen.svg)
+![version](https://img.shields.io/badge/version-2.0.1-brightgreen.svg)
 ![tampermonkey](https://img.shields.io/badge/Tampermonkey-4.19%2B-orange.svg)
-![size](https://img.shields.io/badge/size-~1110KB-lightgrey.svg)
+![size](https://img.shields.io/badge/size-~1116KB-lightgrey.svg)
 
 ---
 
@@ -50,6 +50,10 @@
 | 暗黑跟随系统 | WebDAV 同步说明 | 视频增强 |
 |---|---|---|
 | ![](https://raw.githubusercontent.com/bigoceans/NetClean/main/images/theme-follow.png) | ![](https://raw.githubusercontent.com/bigoceans/NetClean/main/images/webdav-help.png) | ![](https://raw.githubusercontent.com/bigoceans/NetClean/main/images/video-tools.png) |
+
+| 划词翻译 · 长文收起 |
+|---|
+| ![](https://raw.githubusercontent.com/bigoceans/NetClean/main/images/sel-trans-longtext.png) |
 
 ---
 
@@ -328,7 +332,7 @@ shadow-DOM 容器（`#zk-set-cleaner-settings`），不污染页面 DOM。左栏
 - 匹配规则：当前域名包含该条目（填 `baidu.com` 覆盖全部子域）。
 - 改模式或名单后需刷新页面。
 - 命中的站点右下角出现「⏸ 本站已暂停」徽标，点开可一键解封。
-- 油猴菜单「🚫 只暂停当前网站」/「▶️ 恢复当前网站」直接增删名单并切模式。
+- 只停当前站：模式切为「名单内不生效」，名单里填当前域名，刷新后生效。
 
 ---
 
@@ -381,7 +385,17 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 
 完整版本史（含实现细节）见 [CHANGELOG.md](CHANGELOG.md)。
 
-### v2.0.0（当前版本 · 2026-12-08）
+### v2.0.1（当前版本 · 2026-12-10）
+
+这次是小修一版，改的都是顺手能感觉到的地方。升级直接更新就行，配置都在，不用重设。
+
+- 面板各选项的图标不再一直转了，悬浮到那一行或者点一下时才动一下；系统开了减弱动效的也不转。
+- 设置面板右下角多了个回到顶部按钮，拉到底也能一键回到第一项。
+- 划词翻译长文本：原文、译文太长会先收起来，点展开再看全文，弹窗不会再被撑满。
+- 油猴菜单从 6 项精简到 4 项：打开控制面板、暂停全部网站净化、本页为什么没净化？、复制诊断报告。只暂停当前网站和暗黑模式归属收进设置面板里了，需要的话在面板里找。
+- 还修了两个小毛病：划词长文的原文之前整段摊开、收不起来；划词工具栏在个别页面（比如早就打开的标签页）会变黑，跟面板里设的浅色对不上。
+
+### v2.0.0（2026-12-08）
 
 这次是大更新，里里外外翻了一遍。不过升级不用你操心：直接更新就行，配置都在，不用重设。
 
@@ -399,16 +413,6 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 **升级前注意一件事**：如果你要换 WebDAV 密码，先把配置下载备份一份再换，不然以前同步上去的备份就打不开了。
 
 **样子也收拾了一下**：设置面板和各种弹窗现在是统一的玻璃质感；左下角语言和明暗按钮还是原来那个小胶囊，没加多余的字。
-
-### v1.5.2（2026-12-08）
-
-界面细化：面板玻璃质感增强，左下角改为一个胶囊内两枚圆形状态按钮，简繁 / 明暗切换加入形变动画。
-
-- **液态玻璃**：面板内嵌彩色光斑缓慢漂移，头部 / 卡片 / 输入框 / 下拉 / 按钮全部半透明，光斑整体透上来——不依赖网页背景，任何站点都看得出玻璃。
-- **左下角状态按钮**：语言与明暗收进一个胶囊，两枚 40px 圆按钮、无文字标注，只显示当前状态（简 / 浅）；点圆按钮任意位置都切换。胶囊散淡绿光表示已自动保存，统计数字改在 hover 提示里。
-- **简→繁 笔画动效**：点「简」字，13 笔错峰飞散、繁字 17 笔飞入拼装（逐笔路径来自 hanzi-writer）。
-- **切换不卡顿**：语言切换改为原地换字，不再重建整个面板——动画完整播放、滚动位置不丢。
-- **太阳⇄月亮**：太阳光芒为 8 个圆点，切换时收拢淡出、咬合圆滑入成月牙；月牙更饱满。
 
 更早版本见 [CHANGELOG.md](CHANGELOG.md)。
 
@@ -452,6 +456,6 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 
 ---
 
-**最后更新**：2026-12-08
-**当前版本**：v2.0.0
+**最后更新**：2026-12-10
+**当前版本**：v2.0.1
 **作者**：bigoceans

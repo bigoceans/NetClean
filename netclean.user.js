@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         全网净化大师 NetClean — 广告过滤 + 划词搜索 + 搜索美化
 // @namespace    https://github.com/bigoceans
-// @version      2.0.0
+// @version      2.0.1
 // @author       bigoceans
 // @description  全站广告/弹窗屏蔽（百度/Google/Bing/360/知乎/微博/B站/优酷/腾讯视频/微信公号/YouTube 等 19 个站点）+ 搜索结果卡片式美化、关键词网址过滤、干净复制、暗黑护眼模式 + 视频倍速、B站画质解锁、YouTube 旋转/翻转/填充、linux.do 社区增强（楼层号 / 新标签 / 分享）+ 划词搜索（多引擎 + 划词翻译，默认开启）。支持配置导入/导出/WebDAV 同步、零数据外传；详细隐私声明与功能说明见主页 README。
 // @icon64       data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAMAAADDpiTIAAADAFBMVEVHcExbov8VbfI9i/oVbvIUa/Epe/UMX+Vaov9Omv8cev4QZuwaef5sr/89jf5Ml/9Wnv9Vnv9xsv9sr/9hp/9tsP////8Tb/YSbvUTcPcSbfQSbPMPZesPZuwOZOoQZ+0Ra/IQaO4Vdv4Vdf0Qae8OYugRavEkgf8hf/8aev8cfP8eff8XeP8Wd/8RavAUcfgOY+kNYOYohP8Ucvkxiv8Ra/ERafArhv8phf9Omv8VdPwZef8Uc/olgv9nq/9KmP8igP9Lmv8RbPJqrf9co/8QaO9Zov8uiP9hp/9epf8sh/9hpv8gfv9Snv8Uc/tFlf8MX+VGl/8jgP89kf9Unf9VoP8VdPsvif9RnP9Jmf9prP8NYedFlv8ng/8be/9Bkf9ZoP8TcPgce/8Ucvo5j/8SbfNbpP8Ucfk7kP9cov9ur/9Nm/84i/86jf9Dkv9Vn/9mqf81iv8ffv8/kP9jqf9iqP8hd/YQZ+4NYeZepv83jv9lqP8+kv9DlP9lqv82jf9Zof9FlP80jP9Tn/9Kl/9Clf9Unv9Pm/9Jlv9MmP8adfpvsP8mg/9Mmf8kevkZdPhOnP8yiP9Hlv9hpf8mffk9jv9Dk/9Rnf9Xof9Zo/8mgv8TbvQecvEYef8+j/8xh/8gdfMcdfYTcfhxsf8/k/9Il/9fpP9Vof9Omf84jP8xhfxPnf8ZcvU8j/9TnP8hevtsrv8OY+hWnv87jv8jePc1iP0vg/xAkv8vhv9Rm/87jP4pf/pBk/8abe5dpP8Wb/Qvhf8pgv9AlP9jp/8jfv4dd/lYn/9Fk/9bof8kfPwshP8MXuQzif8def1urv8gefkXcfYcb+9zsv8bd/w2if8tgvwPZu0Tb/c5ivwqg/9Sm/9HlP8yhv0mfvsngP0qgfwlf/5Xn/9epP9oqv9Hlf8gfP1BkP8Xd/9nqv9pq/9Ilf8qgPsYa+wshf8ZbO0XautMl/9Klf4ugfoWaeouh/+uz/0VaOqbxP3R5P6/2f6Juf3f7P/3+v/r8/8Sa/Fal/SEBwF6AAAAFnRSTlMAcGQviKwc2JVN5EnIt8DqudPs0erdo6c8AwAALSRJREFUeAHs1c1rU9vXwPEe83tK8kD67h/TiSIWsRSRy1WoF8GM5NaX1su1A5FKiyVNKAUfJa1OOpH26VUsUgnSIE6EmpEDuYNgnbRKqR21/8Fvn5ecvdd+WWef9CQ5Sff3EMj8s/ZaHQ2pM2VZyXS6/3RfX9/Lr04vQfNIt0BfFJ0X+gP0C+kHbX9//x7oIdIn0AjoGdKqvKGhoXJ5YKC3t6cnaVmpzsbY1LkEgT89/1UoYv/z7eG/ujpWLo+NjZFfeWy13EsGIdFswePYp/u/KjL+Mn/SGIyMQ7m3FacgZaX79PAF/1tIQP0tJi73P+P0A3ZPnb445r+qbIiL13ebLmcGelpoCDoRfIn/vPHH/e22Mpnp7h6rs9m2wSWsfgTf+NfmXy5nyFfeKvfGexF0Bukb/9r9MxkyAGQT9MZ2D1hpHfN5JATc6bwqubir/kNo309fnHaRVJs4j46JM01PT2dgPVazrcUSyT6tN18P/z9OmH9ma6s7Ga9TkEpr7vz6+7P8vyT8beFv15NqtrofdvmNf538Sb3xuARWH2qu9g8SJ7110xZ3lj4Nqt/DxDF/TJxteBhTH0OC6ApvoY2t7uaPQAh+4x+t/9bOzs5Gk0cgDH+s/B+2if/GTjO3gHUa4qP8LeOP8cfO36m3OSOQSgc8/Xkkpb8gHuwviDvq95BCiCP8q4qGxPTFUf8N2BWv9W89qcb7J7/G2H+/ef6B/JH7OzOQbDA/d/yNf3P9Sd2NvAMJsP2NfxP8Of4rVzau9CQa9vznbXQZu8JfKe6iMwWLs+o0W73ao0eYONPk5KQHf9EtlPguTf/g+007YeIb6rJZiL/u9O1bY5aA+/wx/Tr7nzH+Mn+7RiwB9/ob/zj6r693130JpGVHHwO/JfrricN4cffWu9V08QVxlf8wCaqjN17pj4Mz7ezs8OZqcb5vybryJ/qP5//F+NfZf3Ott45nwHoZpf954x+5v1PdzkDya3z89xvtv9sy/ptrdToD6ZeyMP8vXm8lofy/fv0SXjyrvv+omqa4p05Tidut+u0KYf6seLmcQfKovTBvPpl4tc1qaz114E/0N8z/F/D/YfxD+m+une1NRO2f6ouhP8b/EOFvc397BLpT0fpbL1vM/9OJ9t/cHFyz6uKPicNCXHzQGRBUR198tUk7Th0TJw3T9MX9LthNg0Rxqr6hKpvNhhGH6oOgNbsIJyBp/FvPP3+YNP4S/pj6Z0X/9WP5k6KagLbyf4b477aX/1o+F8kEaPl/QcQxfyj+48cPiM7kut/3guqfqslevNTfFV8lqcARfj1xqk6D6ig42+joKKa+piwfwQTE3n+y4f66/E33X8sfHXsCjH/N/jvN98/nD485AZbxb77/t9r984cH1rH851/KxGFvEX9MHAbV7/kJF99Rp10EycVd9FU3ir770Q8RHyuXy9OqeH/KPTExgYmj/t+YZOgq/jzo0C13jAlIzQfz19f/vvE/pv9hLpeq1T/RZ/xr9t+IiT+pO1HjAPQfb/0b/1r4o/ef/dlbm39axo+KI/x/COL7UJ12HwTVP31Si3P+w2wQHRP3uuCGi2+x6PbW96vKZ52U4qOjo9/4KPrc3FxN4p477aCrFv9klP5njH/z/HO5o2R4fys+/pON9r/QZv5kAqyw/olbdfPfb0P/iXj7546OEiEHoP+WGOaPvngQBL8Heug3Kcbq8/7PSFR8ddfvI5/KP0jc76odVN9gQsRddCZBHRHX8GfF/Y68esP5J2Pnj/Fz/rvGX/DfHk+G8bduzbeQ/zPjH+R/dHCwben7J/oivPiIuB09+CHFoTpNT5y99UEX3xP31ZkDLyT6C+KIetiLL4rDDpgWuzu1ByBt/NvO/+Bgpkv/ADTK/37U/rut4L/ZFP/tbd0jkPjSJv76/CfDf/sooXsA3mL+mDjskczfE3/48KFSHPF/wInbKcRFfx3wTGZra2sHojMFiVN1ztpvjoSALyws5JFmQUHiXEddmgcgtv4PmuyP8cfff3t7RucIDLw1/i3ofxDsPzMz3h3sn3x7y/g3zz8fib+c3y4Z5J/ixZX+euKMOm0ShFz8kWfPhpV9BIniFH1a0XOSB3/VDaqj4kxLS0ujIKiuBq++ej8IfkjSW/ign1D9M9P4+0TAAKTPG//29ScT0IX7W8a/Bv/R1vEfX0yhA9Cvx6/vf//E+W8i/mtN9x8f79VfAKy4xFzJ/0hfXOb/wEtfnOnFixcXQFA94+eJ70B1Pf/1dUScNOcnff6IOFXPIUHybTaJOOxGwUIG4HQU/veMf3z9Sd2aC6A5/g8a7T9x0vzHl9UrYCBy/8k29B9tbX9kBVi8v5643X15GP+Inwg+LPe/6QTRx7TEq+q0MC9+HT56iT8i7qnn1Z09e3YWpC3uqNN8+kU74fpXe6daAafj6f8R879g/MP637jRHbgA4us/ZPyP7b9XkK+AfuN/IvxJXTL/FKKu8tcXhz0AKcQdde7g211Q5ME/d4PomDjbpUs+/ZIdJz7HNoi0AOLRD7XFaT9JUP0z2yLmzbf3d0oyAGnj3xj/w6b77+1JVkCitf2ngT9c+hPGn/Pf20sIA5A8If7Z1vaficZ/LykMwEBYcX3/kZERPXEbncmnf2EnF3fRM15XJWH+V9h4cKc5eVB8jaQSP3SblbSyslKVf+pUtXbb9hPEHXUa5r8nrdTN+1vGv6X8F4/lv1copLgBSBv/+vnPyv1zkfjXwG/XBf07W9//aqv64/zbka9/r86gC4D5B4iPQHXcXxB30C8g2eq0GsUddRr0x8Adcagu8z9L4sxzTK44Vd+GzbBB9TDif4OW2e5aYAD6jb+m/1p7+C8vgxuQCLX+jX8Qf17kj5v/8jJ7A6yaDz7nHyzOnXrf/wWT5OL74hlEXOV/iQTVMXHMXxQ/66f2Zk69108QRIe3HhOX+au8C0LsDUjX6n+xMf7PjX/k/iXmBnSeEP8l489Gb4AVif8D499S/nun5BdAX3zkgTrIz4PbYRcfqNOuIv5Z0BW/JSHMH4qvCeJQXeq/srLCqx9Q7suXL8+APoMWQZj/XjWJeEEvegMGmugv5zf+dfcvVbqr/gnjf/L8yQSUEt4AWMb/BPoXCn9Z3gCk78vD/DHxj6Sbil6AoD8Gzol7PXYj6JdotYrDWP1r15TipBzN9nYD6jTRP6S4r07T97/rvHtalzcAA5H734zaf6IV/J+2mH+p4vonWts/C/yXjL+2f6mUcAbAalt/jN/4l0rLp5wBSIYVx/z1xaenn8v6fzulvydO1a+QVOKI/201+MJCPo+I2634PQVx6jOiOFUfV/SeJPhri99VJ/gXKoWkMwD9xj/G/tyjj8y/UCmV/u1yBuCT8Y/QH1n4x/cPWPhh3n+lUKqUKrZ/ogX9L7WqP84/Xq/1z/uT7U8+MgEJMgBWKH9MXN8foivFSVnaJb4lECI+h4m7XfMC+tTfFc+RhI3vqc+om5paBEF0KM6ue16c9obkqr/z4sVLaMTe7RQZgKTx9/mvyfnbzr86AHv/IQPQg/EbfwX/AfCfaSl/ewK8EegiA9Cvf/6Nf2j/qVj6u/oldwBGEHEVvyg+NDSkJe6q00T/x35ZbXHaE5IHf9sN8J+D6oqN76jnvJ5Kcra+H4/+WVtc298Tr6qH8L4jPn62jo7ONvW/bfxxf/dvZ0fK+J9If68EOwC1+g8Bf5y/DfwvN8//XdT+pVMdlkJ/GHQT6QVI5q8Gn6DqWdIlRZj/nJ8gPrjAdg3G+a+wcS+epBL/7LYo6cOHD1X5907a4ssFNk4c97/DV8GzOpLx8M8a/3r4B/BX7vzHG4C2979m/GUV/6ejJ+DiC/7B4vKjD/0fg2oSZ289e/HPeUF1ycX3xXOCOFSX+k9NTfHozLkPEJf6v3Gr3vp3gRf/DlZFo2Klq6P3Ytz8l1rBf0r0H289/2KRDEC8/fX5jX8N/mQABtrEfxD4L7Sa/5um+FeK/2sPACZei78oPjGBXHyV/+vXr6vyT5yg+iDNFV+g6meRVkBA//p15cUnqcGr6jTMf9nPE2fQMXG3f7ww/r9I//IVZVUqHavDxr/K32z/u432LxZf8QNg/I/vfyMS/1r5Q/kXix2x93+C+5+Lub+Kf9nnb6p/seOmGl5P3ENngv6sPu+/BBqleeIAnekcCPNHLv7Tnz8vq7PVp/yo/QcSh856//67UpxUoL3jg/7/gGTItBDcfN+9DWD8T6Z/9QQYf03+RZ+/Lfy/exvA+Efj/3uL+bsb4KYGv+hfk7jo/9rPVqdB8cHBQVHcQ4fis7OzK5J+s3PYr1cTxan6Imicxr33qjpN9H/jh4mXSiVEXK1fi/93WEd7+a8Y/3D+8gHA+I1/W/lLByDo/OvxG//4+xdfverQEYePXub/WEgEX6LqoyREfBCq066BoD9Uf1oNEafqNFv9g997EK8uilP1AkklDvsHhInz3P8HKmrEP/9X7gA02n/U+EfuX6zJ/7szAG3n/5vx1zr/5P3bA2D8T7L/qw6lPyIuqivE6dX3ewK6jfkvLCzobXxHnXYdxPkL4lR9nCSIe+h/q/vzzz/fgN6BAsT/y179/tZN3XEc919h9uPJNKRlj4YUMiVITBXsQaVuDJUCGVKrsi5oQWOIaNJ9kLbqVhYk6HYRSeBBG4lb1Ia1NEOCS4NIImgKbalCIJdWa/cDkKIhIdoykrj+cW3u7Gtf28c+Pj62z9c+vtlb2wOexNV9fc451OJLSM8FetHXvyI7GU7gyP8OxP8viP8WEP9xTVG08c3sjw6A2v/JYv2Ps/FflQzRzJBWN6//ScH/4r8cXRL/pOK4R5/iwXfAO0/9zsgHP3jh27f+IVV0UxuBF38HUsC889QnFif4j+D8abyx5ifpEzan/x8bPn4rRcvZ/zE+/H0D2Ez+miKGamrHU/i/zsI/ET9bf28AL28a/3G5KWIz5Ney+aP8b+Vy/Wf0PynEiz9AFrd6BRvRP6m4gz4eLNJ/P5L56NvdH8VvpUsTu3cHwa1m8NEff9KNf8kNe+KT+ceTn0YSNpf/HbIhkpMe7W5/lB8/gK71H4/lb98Cfwvwd7P/ZWHz+O/XmvH8Vob8p03jjxkAFh7rn0Dc7K6ISP7bkVB1svgL7qM/P//447NmtPxWTXn38PAwK3EsvNMSEtn7TSTT+x1fVN5h//AAePffmc5fU8RENbXN4R8cwANd6G/yNxLyWymNzeAfGEBafr79D6liqtRD3e9/WXgg8tDfQ4ie/7f04seRxt12hkL4x1D/eaTZ2S9S8rcnsPp6uNHR0Y78gXaR/iHxS5cuUYq/GVdi/8uB1uwEYP+7CvZ/VBIzJZ1L7T8C6B/LT+vvDqCs/mNkf9nI5i+KhlxG/9O0/p0BdKd/QxEZpCx3sf+a8CQ2RuIE/rD/di/CjX8v+cX39ZTEgr/9DvzVhx754ofUL9kt4Uri/06g03FdxreGSyjIP3z8o/hT+i9qmW9/3zugdas/fgA8+ZP4Cf4/VdnxW6lPpPNf4twfO4Cy+BOOv8yW30ruSn97APdE90pa/zhxT33cLErcacwO4V+M9v9CYe8vispZjP9IRARwovg7MWX3/9LK+y+hC/0Bjr9zCbDwz8LP3t8aQEH+24H8V0GOv3MJTCTn59t/Tug2f1mH8xdFXe4y/zmBRE4vTum/PdhOJBQdEd8ffePPzu622mF1VoXkt1IvhMUvkV58f1uT+F8MRsX9qa8vA81hErrJf14DPf7OJaB1kz86gJL73yvB81tJz3ePPzKAkvs/oeTjL4rKNOWLz79/ewCv4KL3jxQ3O04l3lH3Ivgfc+n3We3olMf138n3DJD86cUvkroaCOsf5R7jbw2gK/znc7r+O0knusN/TkjMz6X/z3K7/jspD3eFf2cAbB78h7BPfZQ/nTj64ns3frvfWw0PD2tG3v6iaDTI4kgbOP/rTnHkV8/4+hQXvbfTpJvA0H9LUf45X/+d5Hz8Y/mz+NsDKIn/vgh/tRh/UVS58P8yi397AOX2vyP3599LeaGE/n7+9gDo/THiEeo7Q+JoWP9FM9v9mJOl7oX6D9udLeD59zIumPZbzVBynHgHnd47+s5n528OAN7/XoL//oz+jSL5rQ6V239S4Ml/HvGfjfcfkov2F0Wt1P6BAfDrjz3+w1LR+lZSmf0nhWhxkv92Qnj/kLjZvJctPuup48XR1KLt7VQsuKfuldH/E7cI7n8HmoyrWhVK7K8ULd9JifBPxF+Mv38AgP5jZP9jafz3cXL+rdTs/meK8fcNoGT+vNz/yAIA/YP8jPzdARDFt2xJeuN76l6W+qLbMaR9SCT/GSeu/J0FoOok8TPEEO9gBPJE/LZ/ZwD/98+aVE5/ZwCl85eK9sYsoJT+9gDy8V/san9rASX0rwp3hUrtHzrxnvr8/HwmcV9DQ6Nc+ouifBFTr1kC/8OfkErrXY1OKJ//kFy0dIIF8O4fGsBD/Ps3inaO7hCGn2//4ACC/NT+Y7n531+0Mqmny+ZfFYLikeiBA281FtEi0jGkFP6m+tDQ61ajo6MzetHIxE5cjBE/jOQH/sz6f7CQ9/tOk7RVEwygBP6jatHE5Jqw/u+z9kcGUAZ/uWjhuCSu/OP4kQGUwV8r2jc+uVT+dW8A2wmh/ij4fgL4rFkUeJR4B93XaKcvitalqRGp3oOEWCfyR0vgXQ8nFOUfzR/t/1SzaFyq9pbI3x0Av/4u/+gOpWhauox/lMe/LsSLR9DH+id68LHiVge8pKJlaVOuhtTvQwppf/auL5K3VzVpH35IOwBO/bWiXemTifw8+eMGwKn/tF40a4ImyuKPGQCn/qNK0ahJUl7M4v9+fv7hAZDY91u54vPpxWdQdQr/AxKMlGHA/F35vsiI/lax/K/akbgjwZ0qnYSS+K8CHVUJaFjiBZ79Xf7QAHj1P6ACOWka0B9Wy+EfGECc/2JB/gehmMRWC+ovL5fCHx1AtP7Y2CLSsZT+1Cf+wAmrg04zTSAlfW5SB/rTylWM97ukSN7BEO5Q0d6hhDL4H5ShjqlSrSpQf1srg79/APz6P21AIcnVKti4jOdL4O8NYCe//ifAjMSJan0C7I/LJfCvCFhyEnhqcXr/g0gjv4R6pkV9rVpdAxuA/vi7ifqPG9nf7cPY4viPHhX49x+RwIgU8xTVFbA/L2fyfzUPf2cAXPv/AQxI1Ez/ugb25/X/FupfofC3B5D2wc/FH/ACEFumf70F9/cl7v2PCmPB6P0T8CcS99fXt0UH8zEs/3rdgPvA735uReJ2yuz9nhmFdyghD38Sf5x/nwzGI0pt/zrgFaPx7h8aQN7+RH7Lv68Jx7PXHsBeuC80efcPDoA7/5EGnI4+Zw9gEu6REZc59z8qMBFn6d+HpsLhOC8A6BugYryjS+X/Xrij9Amc+x+HsxEnbP5KfQLuG/pjfPsjA+DQv08DtJns3ACgb0BWflh//wA48A/y923N4wWoVQDfACnv45/M3zeAtP7ZTjxOva9vaWnQbtSAoznn+FcqlXNwXzHOkNQ/cHO8O/9JEkZ6xiwZ+SkkgWv/wWU4mabnX6k04b4zwZc/yu8NgE//QcC7WfP5VzS478hc+58S4sWx+EO46P37CA36UsBc9DWff21NB/uQ0rbeg3hHZJF+bPYebdn9nQHw6r8FjEWUfP5mgFfNWzz72wPg1b+vAcdy3u9fq52H+9Iyz/7WAPbx6j84CHcuVeT812o1FexTEs/+5gCI/MMEdXrxkZFo8SUrV/y5rf42DDCVVsC/1gL7VHPPnj2x/B987ETiDoX4PhvoFFUCz/4zYChq0B/yCri6h5o/d//AAPjy33gNzKQV8p+CuwL+CeNP5Kf1RwcQyV+M/8YyFIka8oe8AiY49kcGEGAfio7En8B/EGlr0H9DgyI5j/Gf+hzqa40o76ieienZ2E6lGQAb/yB/Bv8NCUhExvibC5ChPsexv28AefuT+G3/DaBL2ZjD+ddqVQPmeyrH/t4AOPTfUGBAzuL9a7VpmO8pHPufEtrwfvowfyLxkSj12Avfadu2bf12A02YAxnlPzUFc+UofPm/jSTw69/fDzIA/Uqk/9RJkEegybG/MwA+/ftBOKYj/c3/XYD4okHNn7+/PQCe/D3+/n4dQEOOPv9WMsAndVbHH8D/bQHPnsK/jxDZf5svv38/AIZSJfpP1RSAAYAd94/IYbyDHRE49gcYgHGF7D819Qb7d0cvyj+e/4gzgCEu/a8zfwL0Vpz/1EqL/Vc59rcHwKn/deaHcTrW3+wc668aHPsfEXIX3/ChB8XtBtr19vY2GUss0/ivrKwy/myzCP+P6PzRAXDmz3oAGo2/tQANfADc+CMD4M2/V2Hq0KDzNwew0GD6YYVjf/8AuPNnOgB9ldrfbFpn+GmVY3/fAOD9tyGh/gNItn+vytC/lcR/ZaXFcAHq950ivB9sR+C+3YyRt9MjbgLH/gwH0Pw6mf/KyudNZh+XsvnH8mfx7wxglEf/XonZGVxL6r+wUGf2dalg/yME/0eETOCpxa/78om3u2q2qx0jAr1RqSX0b7fM6BmQg/63mqH+Xndaufp33hnyv+02lv72ACAOPAP/AZnJ7+9e/4n8F8yusHkGZI792wPI+8K/Tue/axeLAehaNY1/ewALUxqLS0Dm2N8aQJH+AyT/AS37j69eqaT3X7hxbY3BM6Rx7G8OIH//AX+o/y6k5aw/ffNCPYu/uYCFhZaS9V9x9la7B7Hevm4PdFuwbwe7BelILPcjdwf6RuDY//Br2X545Ww9o785gBs3Mk/ga479AwPgy//wTCb+aR9/Sn9zAWYLN7JN4DTH/ugA8vbvJfsfPpz6N9elVr2S+fzb/jduXLv2VUvSU/9bsP5x/Dn5fyMwEN/Y2CCIX/ehx4F79bRrpvvJm9pa3YqZ/7Vr6+u15ZTXQBPG/xYm/v4B8Oe/S03ze8vtw8/W37wDzD6X0yxS5cP/bqy/bwD8+ff0SEl/bEU7X+/E3P+r9ZvrJ7XE94DEs783gPT+28D8fygnOvrS8hVXH8L/q/X19Zs31+vTyS4CjWd/dwBp/f36Qf8BJLz/n9tZ6j9x6/j39CxT/sa6Iq++Ua2a7FVY//YEzGotWdEp/3F7f+HU8f61ncv9m3Yd65deeulXZoj33wPg30I78h0k0/u7vizu77n92O4HTj8SePbveTj+5zVUefn8pIlfde0T+f+PvXppbSS7Ajhen6IWpqfHltxuvRw3CCdgOSAMJhvhhQjOylrYi5Cts8giq+ySCTSEns5GbRh6YSZeNPQkHRIGr5oee6XOaNFoBoZZCDwEhnHaolRPUanSs26pVKrHuVXnVs35ALeEfv97TyD/4fTurhV5sPwXvsfsPw4Aqf/D33oKoGsGELm/EYDuKYALzP6jALD6P3zoZwVE6e9nBaD2HwaA178u8d5HFVqdKPz/cS6qPn6W5OBfRuNvBoDYvy7y/kZSbuj63ymSz58kLvXfmvnP81P2NwLA7F9v8b5HFXVa/h1F9f97nlD0bzbd+L34/4TzzB+Hf/2vfJBR23fw/s9aUqAf8you/z0n/w2bv1sA3vmp+dfrg0B/Oq8JOqy/LmjBfskAt/9PuUiff9/+dZkPOtI1mP+tLgX+GTJu/8UB4PCvKoH/eSOBcxD/MPw8r+D2XxgACv9qtfo6xH/P8+oX4f1D8fP8Z7j9FwWAxb/691D/Ps8LF+H8PxZC/oB/4vZfEAAa/2pVDQmgKSH8f2hrIT8vIfd3DoCG/1Ew/2rYG2jsgZug/p2w9Rkv0Iz/hOSf+j+P03+di9jfK//Ev6qENuC1diD/XksL/+12MH9Xfkh/pwBQ+Vf/EB7BuIeP/fs/C//2GNOh4b+yzH/Vs79DALj8czkJwmG2Bjz69wCef2PkmP23SX+S3/SfDwCbfw5gBxij6f7uvw7w/BujYPefCwCdf+5rEAleO/dz/69h/Pkr7P72APD5A+0AY9re738L6JMSen9bABj9cyKQBq949W9DfVFE708GgNI/dw7FwXe9+b8G++Cn6P2JAHD65+oqGIjuxV8H+5y6a+VH6b/PoffP5QQwEU1f7n+jgX1OnPffmvnP88fgbwkAlb+FP5frgonwg7sl/r27AdzXziH9m003/qD+0wB+hdc/9wtAE+mZ+/2/lABrexyZ/56T/4YH/0kA3vmj98/VRTgUXnT174F+CqX/OuE/DoDG9Qfzr9V+CajC6y7+tzrkl94z4L/GMeBfq8mALNrd4vt/B7hseJkF/2EAKPyrzv4mf63WhryY8sL7fwsZGv9fFvzNAPD71/4FeTP56wX+34MugMFjFvyNABjwr52KoDSfON//L0EzE5nwX+No+B9B+5/+G5KGFx39+6CV8VcW/qn/c2z+tgBg/b3yL/c/PQXdzlrHwb/XAfWXPfu78tP2JwPA63/6Z1AdwcG/J4B+ogvkv7LMfzWUPxEAYv/Tr1RQns68P+wDoL6J3H+b9Cf5F/lbA8DsX6wpoD7ynH8fdMnwClb/fdLfEgBq/2LxLwNQoBubP/QD8A0j/rMAkPsXi8BPgM2/B/8AMOH/O44V/+LPVFCiDukP/AA8ZsV/EgB+f+gnQCT8eyLo4W1m/McBsOBf/Ar0CdA+sfo/0yDPVt8y4z8KgAn/YgP2CWhZ/Hst0KPbZYJ/y4kfif+HXPz+OW/+xeJD0CdA/X7m3wM9WfoorH+z6cYP6W8GwIp/sdgGvaf61L+vgx7couu/5+S/EdD/Q86NH5l/oShBOglT/74Aea5URuO/TvqvzfvbAgjKH41/oQC6qrXLif8PGuS5XQb8J/y2ALD7FwoypJQ+9ofdAAJT/kQAkflXnf1rS/0LfwKlGvvDboArpvytAWDxX8xvjAhIpX058r+E3AAKW/6WAJjwL/xcBcTSh/49yA0gvWXLfxZAUP+jSP0LhRaglmD6w26A1zP/5yz4TwMI6++VP6x/oQjINRi+AP0BYFJL/F354/CfBMCMf+H4j4Abu2P6d+DO025C+a8s818F9x8HwJD/cVGBA1MM/5eQ50Xlv036k/x+/N9xrPkfH9clMDDZfAFksOOkN7j895f5v3v3Acec//Hxb8DEtMt+/xLsNP4Fe/5mAKz5HzdEMDK939fBDlMY9DcCYM+/0QB7tZV+X4E6S2bR/wOORf/G/zQotH4fKibthkV/WwCM+DcKbSi121uoltpM+pMBsOLfaOQFILZOB+ggYeo/z4/YnwggAv8ckH/+byqMW6sFc456EdS/2XTjp+1vDYAl/3y+C3RxgZ6SJ3T895z8NwD9LQHg929Y/PPHIszNhXlJxPj910n/NW/+0wC88+Pwz+drMszdhRj5I8T+dn7CfxIAO/756TyFubwAo75i1n8cAEX/qrN/LbR/Pv+FFrf8aDSdXf9RAPH5e+V38s/nW3HTj6bLsP8wAFb9KxUlbntzFJb973F+/I+Q+VcqQtz6PC+M+Bn1NwLw7++Vn75/pS7H7S+/XeTvyo/F/x7HtH+lcqXG6692AvqvLPNfjcTfFgBz/pXKdbwBvKDvv036k/xh/ckAGPSvnLXi9O+i8d9f5m/nH/kTATDpf3amxOevMO9vDYBBf4P/7KwkxuUvsu9vCYBZ/1JJiMdfSID/LACG/UslOQ5/OQn+0wCY9i+VpOj9pUT4TwJg3L9UUqP2V4f+8/yM+Y8DoOKfi9C/VNKi9dcC+Tebbvxx+I8CSIB/qRRtABT895z8Nyj7DwPA6N/w61/6LkX+66T/WnB/IwA3fpb8v9v80X+Of87fxm8EgNk/78t/M7ICEuR/n4P0rzr710D8K4S/nd/0j6qAJPmTAdD198ofxH9zPD/6+/QnAmDfP4oCkuVvDcCZny1/+gWY/AnytwQQ7vpj8d/c1Gjyawv8Xfkx+88CSIp/JqPS81eD+a8s81+NzX8aQHL8MxmJlr9E3X+b9Cf5afhPAkiSfyYj0/GXsfjvL/O38y/2HweQLP9MRqThLybHf8o/DoAJ/zPv/lQKSKb/MIDk+Wey4AUk1N8MIIH+RgEKrL+SUH8jgET6ZzIl0AIS63+fS6h/JpvtalD82u9N/3n+BPjbAgjsn8Pnn81+qsL4q++D+DebbvxY/B9xyfXPZl/JEP7yBbz/npP/Rgz+RABx+Tco+WezGTG8v1iO13+d9F+D9bcGkDx/Y5Sw/soWVn87/5z/PQ/+lgBi9s9T8c/uvB6E4R+cJ9x/FoBf/6qzfw3Ev0L42/l9+BvzXgruL10l3X8aALC/V/4g/u78dv9s9ls5qL/weeL9JwEk13/HGDGYv7iVfP9RAEfJ9t/ZaQfxbw/5E+4/DMAvP3P+OzvXA7/8g+tF/q78rPmbAaTAf2fnRvLnLz0N6L+yzH8Vlb8RQCr8Dw+/Efz4Cx/T998m/Un+qPwfcSnxN0b07q9sofHfX+Zv5/fn/5JLjf/hYcurfytJ/vdd/ScBIPM/o+F/cPC15Gn960n2f0T6jwNIh//BwbeCh/X/eZr8RwGw75/15H9wcKJ4Wv/p8X/ApcP/YDK7n6lu/OqLlPmbAaTKf3f3wmUNCBdj/3n+hPobAfj2zzHtb4zi/vwH8G823fgx+z/g0ue/u3vtuAbUazr+e07+G0j8xwFE599A4H9y0nFYA0Infv910n+Nvv8ogLT5n5wczq0BpYzZ384/538voP8wgMj983H7n5yUnxBrQD3fSo//S4u/GcBy/6qzfw3Ev0L42/lp+Zf/cyPP/OWnKfOf8JsBhPb3yh/E350/hL8xb8SJv/gmtf4PuCT52/kP7fxW/3J5qzsw+QfdrfT6DwNIjf8J4V8u//rKWAPy1ZQ/hf5GAO781P3/z14d4zaOZAEYfiiySLTEAywMw7BhSVhHMiEoMhpoGFDWEBg5EdCJA11BZ1gseg8gOPENHG80MTHAHGGSieYAnQ5NS5aqSFWRVBWrinzvCt//3jPpv17//PXrp8hfyN8F/zH02j+b6Rn+FzL/a+v9jwJAf43+c9af5TfpfwgA/c37L2T+PP/5/p8BoH8X/K9q+6/AuP8L+uvyv5f5r1a7ANC/r/4fAbjlf4v+6vzzADrmvyz3n6F/if97AL30nx78i/w98s8CEPr/G/15/+1WxO+a/wrQX6X/Y5n/xGJ/LgC1/j/QX+A/Yv1vzPhvAP1t8+f5C/6XCv2ZALT436G/Sf83if8GfuP8v5X7f1fi/8D48/zor8V/LPLfwN+1/KvyN/EX86O/Fv8NDBz15/mfeH70r+If7gPonP8z579m/F/RP/dfhRD995O/5/5C/m76v1+ACP0r+V/I/K9d9M8CoF/RX63/nPVn+e3yj2MKPvob8V/I/Hl+Lf6pD/5X9HfS/0qBfxz7QNr0f0F/Xf73Mv9VmX9K4Av698t/c+Qfx0PwrPa/RX+t/lkAgdP+y3L/GfpX848DgP933n968C/y99s/AYConB/93/m3In73/eMwC4CifzP/xzL/iVP+Kc0C8JX4/0B/gf+I9b+xxD+O/SwAgv7m/Hn+gv+lVv+UZAF46vzv0N+k/1td/zj2sgDgT97/uxL/B8af50d/Lf5jmT/DH8fv/hB9O2/9m/iL+dG/Jf8wD8C33p/nf+L50b+Rf+rnARDn/Z85/zXj/4r+5f5xTPIAvB76C/l7458EeQAwQH/W/0Lmf90J/zj88AeK/k3956w/y2+7f0p3ARD01+u/kPnz/K34JwnZBeChv+X+V1r8U28XAAx0+L+gvy7/e5n/qop/Eu79gaJ/N/03Iv+UfgZArPC/Rf82/ZOEfAYQOOG/LPefoX8z/zT4DACizvhPD/5FfvQ/8k8OHyD7Aej/r+1WxN89//TwAbIfgP5i/8cy/4nL/kly9AF2P6Cq/w/0F/iPWP8bW/3DY//8B6C/Xn+ev+B/2aZ/cvwB8h9Q0/8O/U36v53rnzIfAICe5f/A+PP86K/FfyzzjwX+CWX94Us1/ib+Yn70b8//wJ+kQy4AGFjiz/M/8fzor8A/CXl/8B3xf+b814z/K/pX8k/9QgBeZ/2F/P30T5KgEADQfvpfyPyvO+if0qI/DNFf7D9n/Vl+p/yTZFgSAETor8B/IfPn+U34h2X+QNDfBv8r/f4JKQ0ABo39X9Bfl/+9zH9V37/8AOxPAPq76b+p7J+eOAAfJ6Ad/1v0N+d/6gDkJ8AS/2W5/wz9z/c/fQCyE+CU//TgX+RH/1P+pw9AdgJ64r/divi77S86AAAR+uf8Bf9JZ/xFB4A5AQw/+pf6j1j/Gwf806EwAKDor8Kf5y/4X5ryp2J/8Mr879DfpP+bQn/ZAQDwZf4PjD/Pj/5a/Mcy/7iivy/zBxjs+Zv4i/nRvz3/Uv40lPsDac+f53/i+dFfrX9KKgQA1Br/Z85/zfi/on9df1rFH4K/3PUX8vfePw0qBQCkq/4XMv/rbvtXegAfT6Dv/nPWn+V31Z9W9YdggP5V/Bcyf57fqH/VB5A/AfRvxf+qTf/KD+B9/NP+L+ivy/9e5r86w9+v4w8Qob/F/pv6/mE9f/B+V+Z/i/7m/VOvZgBAWvNflvvP0F+hP6nrD+Bb5T89+Bf50V/m79f3B6Dd8N9uRfz98KdN/AGi7vs/lvlPuuYfNvMHb4D+B/8R63/jkH/QMAAYon8Ff56/4H9p1j8dNvUHIOjfsv+ben/S3D8r4Nif50d/Lf5jmX/cnj+Af9pfzI/+7fkL+FP/PP9dAQr8ef4nnh/9rfTPC2jD/5nzXzP+r+hvyj8rwFJ/IT/6K/PPC3DP/0Lmf43+1QvotP+c9Wf50T8fgv4LmT/Pb9yfqPNnCkD/Zv5XLvsDDAfor9T/Xua/Oss/HKr1B/Ai9Dfiv2nkH6j2z4ZW8L9Ffxv8qQb+bPzz/Zfl/jP0V+nv6/EHIO34Tw/+RX70l/oTXf4AXmS3/3Yr4u+Hf+jp88/Gd9f/scx/0jV/bed/P+Q/PfAfsf437vhrPP/7CWiP/Xn+gv+lUX8a6PffHQH0P9//TbV/C+u/PwLor8Z/LPOPq/u3tP67IzBAfzP+p/jD1tZ/N77An+d/4vnRX7W/3zJ/Nh5t7P/M+a8Z/1f0r+tPvfb9syFRa/5C/r77h0Mj/HkCAyv8L2T+1x32b/358wk45T9n/Vl+F/0N8xcT6IT/QubP85vyt4A/TyBCfzG/Hn9L+N9nSNG/4vqX+q8a+NOhaXVmAn+A/mf7b6r6h35gWrw4hKJ/O/6WLf9hAhId+S/L/Wfof5Z/SCxcfraBOv7Tg3+RH/15f2q3/r4BOmjBf7sV8XfQP3RCfzdeFoFJ/8cy/4m7/hm+Z9q0QQR+9D/7/Ues/411/qHvIP5xBTT6w0l/nr/gf6nZP9v7Fuz/Ka8OagAAYRiKHsggWeffB04miS+BUy/7Fl6TWtpLDCGqMrtH+t8vfzoUwEuew3/0PjTW9zhEZgAAAABJRU5ErkJggg==
@@ -73,7 +73,7 @@
   // 导致「#kw 里输入关键词 → 回车 → 进入 /s?wd=... 搜索结果页后脚本整体失效」的恶性 bug（B-划词-02）。
   const HREF = () => location.href;
   const IS_MOBILE = /(phone|pad|pod|iPhone|iPod|ios|iPad|Android|Mobile|BlackBerry|IEMobile|MQQBrowser|JUC|Fennec|wOSBrowser|BrowserNG|WebOS|Symbian|Windows Phone)/i.test(navigator.userAgent);
-  const VERSION = '2.0.0';
+  const VERSION = '2.0.1';
   // 第三方服务文档入口：脚本自身**不内置任何第三方站点**（解析站 / OCR 接口等），
   //   可用清单与填写方法统一写在 README「第三方服务」章节；面板里只放一个跳文档的按钮。
   const NC_DOC = {
@@ -680,7 +680,7 @@
       selectionSearch: true, selSearchShowTranslate: true, selSearchAlwaysShowOpenLink: false
     },
     // ⚠ 站点级名单（siteScopeList）刻意**不再预填**敏感站点：
-    //   若仍预填，用户只想「只暂停当前网站」也会把整份预设名单一并激活（预设里全是银行/政务站）。
+    //   若仍预填，用户只想停掉当前网站也会把整份预设名单一并激活（预设里全是银行/政务站）。
     //   预设站点改由面板「导入预设敏感站点」按钮按需补齐，不再默认躺在名单里。
     pingbiurl: [], pingbikw: [],
     // ① 站点级名单：「仅名单内生效」与「名单内不生效」两个模式共用这一份（v1.1.0 合并前是两份名单）
@@ -1207,14 +1207,9 @@
     // 全局暂停（影响所有网站）
     'menu.pauseOn':        { 'zh-CN': '⏸️ 暂停全部网站净化' },
     'menu.pauseOff':       { 'zh-CN': '▶️ 恢复全部网站净化' },
-    // 本站暂停（只影响当前网站；命名与上一项刻意拉开差异词位置，避免"双胞胎菜单"点错）
-    'menu.pauseSiteOn':    { 'zh-CN': '🚫 只暂停当前网站' },
-    'menu.pauseSiteOff':   { 'zh-CN': '▶️ 恢复当前网站' },
-    // 暗黑归属是「自动 → 交给网站 → 强制脚本接管 → 自动」三态循环，
-    // 故菜单只显示"下一步动作"，三个状态各自可见（旧文案只写了两个状态，"恢复自动判断"无处可寻）。
-    'menu.darkAuto':       { 'zh-CN': '🌙 暗黑模式：交给网站自理' },
-    'menu.darkSkip':       { 'zh-CN': '🌙 暗黑模式：改由脚本接管' },
-    'menu.darkForce':      { 'zh-CN': '🌙 暗黑模式：恢复自动判断' },
+    // 菜单精简（6 → 4）：「只暂停当前网站」与「暗黑模式归属」已收进面板，
+    //   前者见「名单管理 → ① 站点级 · 生效范围」，后者是暗黑模式行右侧的「仅本站」；
+    //   菜单只留面板外真正需要快速触达的项。对应 key 与切换函数已随注册一并删除。
     'panel.title':         { 'zh-CN': '⚙️ 控制面板' },
     'panel.search':        { 'zh-CN': '搜索设置' },
     'panel.searchPh':      { 'zh-CN': '搜索设置项…' },
@@ -1234,6 +1229,7 @@
     'ui.themeAuto':        { 'zh-CN': '跟随系统' },
     /* 3B（2.0.0）：面板键盘提示 + 使用条款确认 */
     'panel.closeTip':      { 'zh-CN': '关闭面板（Esc）' },
+    'panel.toTop':         { 'zh-CN': '回到顶部' },
     'panel.kbdHint':       { 'zh-CN': 'Tab 在面板内移动焦点 · Esc 关闭面板 · Ctrl+Shift+A 打开面板' },
     'legal.ack':           { 'zh-CN': '我已阅读并知晓上述使用条款与免责声明' },
     'legal.readTitle':     { 'zh-CN': '⚠ 使用条款与免责声明（请阅读后勾选确认）' },
@@ -1244,6 +1240,12 @@
     'ui.followNever':      { 'zh-CN': '不再提示（以后自动跟随控制面板）' },
     'ui.followNo':         { 'zh-CN': '保持原样' },
     'ui.followYes':        { 'zh-CN': '一起跟随' },
+    /* 划词翻译长文本：原文 / 译文分块 + 展开收起（只写 zh-CN，繁体自动 s2t） */
+    'sel.srcLabel':        { 'zh-CN': '原文' },
+    'sel.expandSrc':      { 'zh-CN': '展开原文' },
+    'sel.collapseSrc':    { 'zh-CN': '收起原文' },
+    'sel.expandTrans':    { 'zh-CN': '展开译文' },
+    'sel.collapseTrans':  { 'zh-CN': '收起译文' },
     'toast.needReload':    { 'zh-CN': '，刷新后生效' },
     'toast.opening':       { 'zh-CN': '正在打开云备份管理…' },
     'toast.openFailed':    { 'zh-CN': '打开失败：' },
@@ -3927,47 +3929,32 @@
     } catch (e) { console.error('[NetClean] 菜单项注册/更新失败', e); }
   }
 
-  // 当前站点是否**真的被暂停**（口径与启动闸 / ncTogglePauseSite 一致：单向 HOST.includes(条目)）
-  // ⚠ 必须连带判断模式：合并后「名单里有条目」不等于「本站被暂停」——
-  //   模式为「全部站点」或「仅名单内生效」时，名单内有条目也不代表本站停用。
-  //   否则菜单会显示「▶️ 恢复当前网站」，而网站其实正在正常运行 —— 又是一次「状态看不出来」。
-  function ncIsSitePaused() {
-    try { return ncSiteScopeMode() === 'except' && !!ncSiteScopeHit(); } catch (e) { return false; }
-  }
   function ncMenuLabelPauseGlobal() { return BLOCKING_PAUSED ? t('menu.pauseOff') : t('menu.pauseOn'); }
-  function ncMenuLabelPauseSite() { return ncIsSitePaused() ? t('menu.pauseSiteOff') : t('menu.pauseSiteOn'); }
-  function ncMenuLabelDarkOwner() {
-    try {
-      const cfg = getScriptCfg();
-      const host = String(HOST || (location && location.hostname) || '').toLowerCase();
-      if (!host) return t('menu.darkAuto');
-      { const _o = ncSiteOverride(cfg, 'darkMode', host); if (_o === 'force') return t('menu.darkForce'); if (_o === 'skip') return t('menu.darkSkip'); }
-      return t('menu.darkAuto');
-    } catch (e) { return t('menu.darkAuto'); }
-  }
   // 只刷新「已经注册过」的项：早退页面（暂停名单 / 仅在名单内网站运行）走不到阶段 6，
   // 若在这里无脑创建，会让这些页面凭空多出一项本来不该有的菜单。
   function ncRefreshMenuSlot(slot, label, fn) {
     if (!_ncMenuReg[slot]) return;
     ncMenuUpsert(slot, label, fn);
   }
-  // 状态变更后调用：刷新三条状态化菜单的文案
+  // 状态变更后调用：刷新状态化菜单的文案（只剩全局暂停这一条是状态化的；
+  // 「只暂停当前网站」与「暗黑归属」已收进面板，见阶段 0 注释）。
   function ncUpdateMenuLabels() {
     try { ncRefreshMenuSlot('pauseToggle', ncMenuLabelPauseGlobal(), ncTogglePauseGlobal); } catch (e) {}
-    try { ncRefreshMenuSlot('pauseSite', ncMenuLabelPauseSite(), ncTogglePauseSite); } catch (e) {}
-    try { ncRefreshMenuSlot('darkOwner', ncMenuLabelDarkOwner(), ncToggleDarkHostOwnership); } catch (e) {}
   }
 
   // 阶段 0：菜单先落地
   // ── 注册顺序说明（Tampermonkey 菜单按注册时间自上而下排列，无法运行时重排）──
-  //   高频优先：① 控制面板（配置入口）② 暂停/恢复（最高频临时操作）③ 急救诊断（早退时唯一出路）④ 暗黑归属（低频）。
+  //   只留 4 项，高频优先：① 控制面板（配置入口）② 暂停/恢复（最高频临时操作）③ 急救诊断（早退时唯一出路）。
+  //   砍掉的两项与替代入口：
+  //     ·「只暂停当前网站」—— 它是改配置（刷新后才生效），不是真·快捷操作；替代入口在面板「名单管理 → ① 站点级 · 生效范围」
+  //       （模式切为「名单内不生效」并填当前域名）；反向解封走「本站已暂停」胶囊 / 急救面板，一键即可。
+  //     ·「暗黑模式归属」—— 低频，且面板里已有同款：暗黑模式行右侧「仅本站」就是同一套三态覆盖（自动/让行/强制）。
   //   之所以把「控制面板/暂停」也放在早退检查之前注册：菜单排序由注册时机决定，
   //   若只在 bootCore 里注册就会排在「急救」之后（实测用户找不到常用的面板入口）。
   //   早退场景下这两项依然可用：面板会显示「本站已暂停」状态并给出恢复引导，
   //   暂停项在未运行时切换无副作用——不会造成误操作。
   try { ncMenuUpsert('panel', t('menu.panel'), () => openSettings()); } catch (e) { console.error('[NetClean] 阶段 0 面板菜单注册失败', e); }
   try { ncMenuUpsert('pauseToggle', ncMenuLabelPauseGlobal(), ncTogglePauseGlobal); } catch (e) { console.error('[NetClean] 阶段 0 暂停菜单注册失败', e); }
-  try { ncMenuUpsert('pauseSite', ncMenuLabelPauseSite(), ncTogglePauseSite); } catch (e) { console.error('[NetClean] 阶段 0 本站暂停菜单注册失败', e); }
   try { ncMenuUpsert('rescue', t('menu.rescue'), ncOpenRescue); } catch (e) { console.error('[NetClean] 阶段 0 急救菜单注册失败', e); }
   // 面板打不开时的兜底：直接从油猴菜单复制诊断报告（不依赖任何 UI）
   try { ncMenuUpsert('feedbackCopy', t('menu.feedbackCopy'), ncCopyDiagnostics); } catch (e) { console.error('[NetClean] 阶段 0 诊断菜单注册失败', e); }
@@ -4012,54 +3999,6 @@
     ncShowPausedBadge();
     NC_EARLY_EXIT_HIT = true;
   })();
-
-  // 「本站暂停 / 恢复」：针对「当前这一个站点」快速开关（区别于全局暂停）。
-  // 场景：用户在某个银行/内网站点发现脚本干扰了页面，想临时放过这一站、但不想影响其他站点。
-  // 实现（v1.1.0 合并后）：在当前 HOST 与 siteScopeList 之间切换，并把模式置为「名单内不生效」。
-  //   ⚠ 模式必须一起改：只往名单里加条目而不改模式的话，条目会躺在一份「全部站点」模式下完全不生效，
-  //   用户点了等于没点 —— 这正是合并前「要先去别处开总开关」那个坑的复现，必须在这一处堵死。
-  // 注意：站点级范围是启动早期判定的（刷新后才生效），故切换后必须提示用户刷新页面。
-  // 匹配口径必须与 ncSiteScopeHit() 保持一致（单向 HOST.includes(条目)）：
-  //   ⚠ 不可用双向 includes —— 否则在 baidu.com 页面遇到名单里的 www.baidu.com 时，
-  //   启动判定「本站未暂停」，而本函数却会误判「已暂停」并静默删掉那条条目。
-  function ncTogglePauseSite() {
-    try {
-      const c = getConfig();
-      if (!Array.isArray(c.siteScopeList)) c.siteScopeList = [];
-      if (!c.baidu) c.baidu = {};
-      // 只删「与当前 HOST 同口径」的条目；同时把用户手输的等值条目（如带 www / 带协议）也一并归一识别，
-      // 但绝不因条目是当前 HOST 的父/子串而误删。
-      const norm = (s) => String(s || '').trim().toLowerCase().replace(/^https?:\/\//, '').replace(/\/.*$/, '');
-      const hostNorm = norm(HOST);
-      const idx = c.siteScopeList.findIndex(u => {
-        if (!u) return false;
-        const un = norm(u);
-        return un === hostNorm || HOST.toLowerCase().includes(un);
-      });
-      const paused = idx >= 0 && ncSiteScopeMode() === 'except';
-      if (paused) {
-        const removed = c.siteScopeList.splice(idx, 1)[0];
-        // 名单清空后模式自动退回「全部站点」：否则会留下「空名单 + 名单内不生效」的组合，
-        // 状态看起来像「名单还在管着我」，实际什么也没管。
-        if (!c.siteScopeList.length) c.baidu.siteScopeMode = 'all';
-        setConfig(c);
-        notify('▶️ 已恢复本站运行（移除 ' + removed + '）· 刷新页面后生效', 'ok');
-      } else {
-        if (idx < 0) c.siteScopeList.push(hostNorm);
-        const wasOnly = ncSiteScopeMode() === 'only';
-        c.baidu.siteScopeMode = 'except';
-        setConfig(c);
-        notify('⏸️ 已把「生效范围」切为「名单内不生效」，本站' + (idx < 0 ? '（' + hostNorm + '）' : '') + '暂停 · 刷新页面后生效'
-          + (wasOnly ? '（原「仅名单内生效」模式已被替换，名单内其余站点同样会暂停）' : ''), 'warn');
-      }
-      flushConfig();
-      // 菜单改名：本站未暂停→「🚫 只暂停当前网站」，已暂停→「▶️ 恢复当前网站」
-      try { ncUpdateMenuLabels(); } catch (e) {}
-    } catch (e) {
-      console.error('[NetClean] 本站暂停切换失败', e);
-      try { notify('操作失败：' + ((e && e.message) || e), 'err'); } catch (x) {}
-    }
-  }
 
   // 全局暂停：白名单后不初始化任何功能
   function isPaused() { return BLOCKING_PAUSED; }
@@ -4980,9 +4919,10 @@
       }
       /* 链接内关键词高亮保持暖橙（后置覆盖链接蓝） */
       html.adc-dark-mode #wrapper_wrapper #content_left a em{color:#ffb454!important}
-      /* 百度 CSS 变量修正：首页组件消费 html 内联的 --sh-* 变量（白底/深字来源），
-         样式表 !important 可覆盖非 important 的内联变量，整体翻转成暗色 token */
-      html.adc-dark-mode{--sh-bg-rgb:26,26,46!important;--sh-text:#e0e0e0!important;--sh-hover-rgb:255,255,255!important;--sh-hover-op:.08!important;--sh-opacity:1!important;--sh-blur:0px!important;--sh-border:rgba(255,255,255,.08)!important}
+      /* 划词工具条 / 翻译面板不再跟站点暗黑走：它们的 --sh-* 变量由
+         ncApplySelThemeToHost() 直接写在 #sh-bar / #sh-trans 宿主自身上，只跟面板里
+         「划词工具栏主题」设置走；此处不再用 !important 把变量翻成暗色 token
+         （旧行为：百度开全局暗黑时工具条被强制变暗，哪怕面板设的是浅色）。 */
       /* 百度首页：顶部导航条 / 热榜卡片 / 底部栏（#head 双 id 链提高特异性） */
       html.adc-dark-mode #head :is(#s-top-bar,#s-top-left,#s-hotsearch-wrapper,#hotsearch-content-wrapper,.s-hotsearch-title,.s-hotsearch-content,.hotsearch-item,#lm-new,#bottom_layer,#head_wrapper,.s-center-box,.s-top-nav){
         background:#16213e!important;color:#ccc!important
@@ -8028,27 +7968,6 @@
           force: Array.isArray(cfg.darkForceHosts) ? cfg.darkForceHosts.slice() : [] };
       } } catch (e) {}
   }
-  // 暗黑模式按站点让行 / 强制接管（供油猴菜单调用）
-  function ncToggleDarkHostOwnership() {
-    try {
-      const cfg = getScriptCfg();
-      const host = String(HOST || location.hostname || '').toLowerCase();
-      if (!host) return;
-      ncMigrateSiteOverrides(cfg);
-      const ov = cfg.siteOverrides.darkMode || (cfg.siteOverrides.darkMode = { skip: [], force: [] });
-      ov.skip = Array.isArray(ov.skip) ? ov.skip : []; ov.force = Array.isArray(ov.force) ? ov.force : [];
-      const i = ov.skip.indexOf(host); const j = ov.force.indexOf(host);
-      if (i >= 0) { ov.skip.splice(i, 1); ov.force.push(host); notify('本站：已强制由脚本接管暗黑'); }
-      else if (j >= 0) { ov.force.splice(j, 1); notify('本站：已恢复自动判断'); }
-      else { ov.skip.push(host); notify('本站：交给网站自己的暗黑模式'); }
-      try { setConfig(getConfig()); } catch (e) { dbg('[NetClean] 保存「本站暗黑归属」失败', e); }
-      applyDarkMode();
-      // 菜单改名：三态循环（自动 → 交给网站 → 脚本接管 → 自动），菜单名显示"下一步动作"，
-      // 否则「恢复自动判断」这一态在菜单里完全不可见，用户会以为卡住了。
-      try { ncUpdateMenuLabels(); } catch (e) {}
-    } catch (e) {}
-  }
-
   // 页面本身已是深色（暗黑系站点）：跳过反色，避免被洗成刺眼亮色
   function ncSiteAlreadyDark() {
     try {
@@ -8923,7 +8842,7 @@
     shortcutEsc: { title: '关闭面板快捷键', effect: '在控制面板内按 Esc 关闭面板；焦点回到打开面板前的位置。帮助弹层开着时，先按一次 Esc 关帮助，再按一次关面板。', impl: 'openSettings() 在 shadow root 与 document 上注册 keydown 监听，命中 Escape 即调 close()；close() 会清计时器、解绑监听并把焦点还给 _prevFocus。', maintain: 'Esc 不关闭时先看焦点是否在面板内（点过页面空白处会让焦点离开面板）；云备份/确认框等顶层弹窗开着时，Esc 先关它们。', risk: '仅关闭面板，不改任何设置；面板未保存的内容已随改随存，不会丢失。' },
     shortcutTab: { title: '面板内 Tab 焦点循环', effect: 'Tab / Shift+Tab 在面板内循环移动焦点，不会把焦点丢到面板背后的页面上去；打开面板时焦点默认落在关闭按钮上。', impl: 'shadow root 上的 keydown 监听拦截 Tab：焦点在首个可聚焦元素时 Shift+Tab 跳到末尾，在末尾时 Tab 跳回开头；打开后 30ms 把焦点放到 #zk-set-settings-close。', maintain: '焦点循环失效时检查 sr keydown 监听是否被其它脚本拦截；焦点还回逻辑在 close() 里读 _prevFocus。', risk: '纯键盘导航行为，不改设置；仅影响面板打开期间的焦点走向。' },
     haokanPauseAd: { title: '好看视频暂停广告屏蔽', effect: '自动关闭好看视频（haokan.baidu.com）播放时点击暂停弹出的联盟暂停广告（.lianmeng-pause），每次暂停都会即时关掉，避免反复弹出影响观看。', impl: 'initHaokanPauseAd() 在 haokan 域初始化：①注入 CSS 把 .lianmeng-pause 永久 display:none 兜底防闪烁；②MutationObserver 监听该广告容器出现或加上 -show 显示态时，即时点击官方关闭按钮 .mediago-pause-close，并强制移除显示态/隐藏兜底；③监听 <video> 的 pause 事件与 1.2s 自愈轮询双保险，确保每次暂停都关得掉。', maintain: '失效时检查三处选择器：广告容器 .lianmeng-pause、显示态类 -show、关闭按钮 .mediago-pause-close 是否被好看前端改名；逻辑集中在 initHaokanPauseAd()。', risk: '属于针对性屏蔽，关闭后好看视频暂停广告恢复弹出；仅作用于好看视频域名，不影响其他站点与脚本其余功能；CSS 隐藏层仅针对 .lianmeng-pause 广告容器，不会误伤正常播放控件。' },
-    siteScopeList: { title: '① 站点级 · 生效范围', effect: '决定脚本在哪些站点运行，结构是「一个模式 + 一份名单」。全部站点 = 不限制；仅名单内生效 = 只处理名单内的站点，其余站点注入后秒退（近零开销）；名单内不生效 = 名单内站点整站暂停，不注入任何净化/美化/划词/验证码。', impl: '启动早期由 ncSiteScopeGate() 判定：模式为「名单内不生效」且命中名单 → ncMarkEarlyExit() 置早退标记；模式为「仅名单内生效」且不在名单、也不是内置已知站点 → 同样置早退标记，不做任何 DOM/CSS/Observer 工作。油猴 @match 是静态元数据、运行时不可改，故以「注入后早退」实现「域名内」而非真删 @match。', maintain: '名单按「当前域名包含该条目」匹配，填主域名即可覆盖子域（如 baidu.com）。三种添加方式：① 列表手动增删改；② 油猴菜单「🚫 只暂停当前网站」一键切本站（会自动把模式置为「名单内不生效」）；③「导入预设敏感站点」补齐银行/支付/政务清单。均需刷新页面后生效。', risk: '选「仅名单内生效」后，不在名单的站点所有功能停用；选「名单内不生效」后，名单内站点广告会恢复。误配时改回「全部站点」即恢复。匹配为子串包含，短域名（如 gov.cn）会覆盖其所有子域。即使被暂停，油猴菜单仍保留「🔍 本页为什么没净化？」入口，页面右下角也会出现「本站已暂停」胶囊，可就地一键解封。' },
+    siteScopeList: { title: '① 站点级 · 生效范围', effect: '决定脚本在哪些站点运行，结构是「一个模式 + 一份名单」。全部站点 = 不限制；仅名单内生效 = 只处理名单内的站点，其余站点注入后秒退（近零开销）；名单内不生效 = 名单内站点整站暂停，不注入任何净化/美化/划词/验证码。', impl: '启动早期由 ncSiteScopeGate() 判定：模式为「名单内不生效」且命中名单 → ncMarkEarlyExit() 置早退标记；模式为「仅名单内生效」且不在名单、也不是内置已知站点 → 同样置早退标记，不做任何 DOM/CSS/Observer 工作。油猴 @match 是静态元数据、运行时不可改，故以「注入后早退」实现「域名内」而非真删 @match。', maintain: '名单按「当前域名包含该条目」匹配，填主域名即可覆盖子域（如 baidu.com）。三种添加方式：① 列表手动增删改；② 在上方把模式切为「名单内不生效」再填当前域名（刷新后生效）；③「导入预设敏感站点」补齐银行/支付/政务清单。均需刷新页面后生效。', risk: '选「仅名单内生效」后，不在名单的站点所有功能停用；选「名单内不生效」后，名单内站点广告会恢复。误配时改回「全部站点」即恢复。匹配为子串包含，短域名（如 gov.cn）会覆盖其所有子域。即使被暂停，油猴菜单仍保留「🔍 本页为什么没净化？」入口，页面右下角也会出现「本站已暂停」胶囊，可就地一键解封。' },
     captchaEnabled: { title: '启用验证码识别', effect: '开启后按「触发方式」自动识别并填充网页验证码（数英/算术/滑动）。默认关闭，按需开启。', impl: 'initCaptcha() 据此闸门初始化；关闭时整模块不加载、零开销。', maintain: '接口失效见各引擎说明；整页不识别先查本开关与油猴是否已启用脚本。', risk: '仅影响验证码自动填写；关闭后需手动输入。属绕过安全校验功能，请仅在合规场景使用。' },
     captchaTrigger: { title: '验证码触发方式', effect: '控制识别模块的常驻程度：手动（点按钮才扫，最省）/ 白名单站点（仅白名单自动）/ 全局常驻（全站扫描，最耗）。', impl: 'initCaptcha() 按此值决定：manual 仅挂浮动按钮、不观察者；whitelist 仅当 HOST 在 captchaWhitelist 时挂观察者+轮询；global 全站常驻观察者+1.5s 轮询。', maintain: '性能敏感者选 manual/whitelist；global 会全页 MutationObserver + 周期轮询，开销最大。', risk: 'global 模式对浏览器性能压力明显，默认 manual；白名单模式需先填「验证码自动启用站点」。' },
     netlog: { title: '外部请求（本次会话）', effect: '在「关于 → 本页体检」里列出本次会话脚本对外发过的所有请求去向：网站图标、百度跳转解析、翻译/词典、验证码识别、云同步/备份、图标本地化，每行给出去向域名、用途、次数、最后时间与对应开关状态。', impl: '各中心调用点发 GM_xmlhttpRequest 前记一行 ncNetLog(url, tag)（01-core 的 _ncNetLog，仅内存、不落盘，上限 40 条）；翻译/词典统一走 gmFetch 一个 choke 点，云同步统一走 ncCloudRequest + 两个 WebDAV 请求函数；renderDiag() 按域名+用途分组渲染。', maintain: '新增外部请求调用点时，须在发请求前补一行 ncNetLog，否则体检页看不到它；verify_netlog.js 会静态核对调用点数。', risk: '只读展示，不新增任何请求；日志只记域名与次数，不含请求内容与账号信息，刷新页面即清空。' },
@@ -9005,12 +8924,17 @@
   }
   const ZK_ICON_CSS = `
     .zk-ic{position:relative;width:28px;height:28px;border-radius:9px;background:linear-gradient(145deg,rgba(56,189,248,.2),rgba(22,119,255,.05));border:1px solid rgba(125,211,252,.22);display:inline-flex;align-items:center;justify-content:center;flex:none;overflow:hidden;font-size:0}
-    .zk-ic svg{width:17px;height:17px;transform-origin:50% 50%;animation:zk-ic-spin 18s linear infinite;color:#7dd3fc}
-    .zk-ic-ring{position:absolute;inset:2px;border-radius:7px;border:1px dashed rgba(125,211,252,.22);animation:zk-ic-spin 26s linear infinite reverse;pointer-events:none}
-    #zk-set-settings-sidebar .zk-set-cat:hover .zk-ic svg,#zk-set-settings-sidebar .zk-set-cat.active .zk-ic svg{animation-duration:1.8s;color:#bae6fd}
-    #zk-set-settings-sidebar .zk-set-cat:hover .zk-ic-ring{animation-duration:3s}
+    /* 交互特效（替代常驻旋转）：平时静止，省电、不晃眼；只有悬浮该分类行或点按时才转一圈。
+       悬浮：图标 0.9s 转一圈、虚线环 1.6s 反向转一圈；点按：.zk-ic-click 由分类点击处理挂上，0.6s 转一圈后摘掉。
+       常驻的 18s/26s infinite 已删；真正的加载 spinner（sh-spin，瞬时 1s）不在这里，不动。 */
+    .zk-ic svg{width:17px;height:17px;transform-origin:50% 50%;color:#7dd3fc}
+    .zk-ic-ring{position:absolute;inset:2px;border-radius:7px;border:1px dashed rgba(125,211,252,.22);pointer-events:none}
+    #zk-set-settings-sidebar .zk-set-cat:hover .zk-ic svg{animation:zk-ic-spin .9s cubic-bezier(.4,0,.2,1) 1;color:#bae6fd}
+    #zk-set-settings-sidebar .zk-set-cat:hover .zk-ic-ring{animation:zk-ic-spin 1.6s linear 1 reverse}
+    .zk-ic-click svg{animation:zk-ic-spin .6s cubic-bezier(.4,0,.2,1) 1}
+    .zk-ic-click .zk-ic-ring{animation:zk-ic-spin 1s linear 1 reverse}
     @keyframes zk-ic-spin{to{transform:rotate(360deg)}}
-    @media (prefers-reduced-motion:reduce){.zk-ic svg,.zk-ic-ring{animation:none}}
+    @media (prefers-reduced-motion:reduce){.zk-ic svg,.zk-ic-ring{animation:none!important}}
   `;
   const PANEL_GLASS_CSS = `
     /* ===== 配色令牌层 =====
@@ -9084,6 +9008,16 @@
     #zk-set-settings-sidebar .zk-set-cat:hover .zk-ic svg,#zk-set-settings-sidebar .zk-set-cat.active .zk-ic svg{color:var(--nc-accent)}
     #zk-set-settings-sidebar .zk-ic-ring{border-color:rgba(22,119,255,.20)}
     #zk-set-settings-main{background:var(--nc-main)!important;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);position:relative}
+    /* 回到顶部：液态玻璃圆钮，浮在主区右下角；内容滚动超过 240px 才出现（.show 由滚动监听挂上）。
+       配色全走令牌（--nc-pop 面层 / --nc-card-bd 描边 / --nc-accent 箭头 / --nc-shadow 投影），
+       浅/深两套主题共用同一套规则，只换令牌值；窄屏放大到 44px，保证手机上能点到。
+       inset 顶光 rgba(255,255,255,.35) 是面板玻璃的通用手法（侧栏 active 项、头部边框同款），浅/深共用。 */
+    #zk-set-settings-main .zk-set-to-top{position:absolute;right:18px;bottom:18px;z-index:5;width:40px;height:40px;border-radius:50%;border:1px solid var(--nc-card-bd);background:var(--nc-pop);color:var(--nc-accent);box-shadow:0 8px 24px var(--nc-shadow),inset 0 1px 0 rgba(255,255,255,.35);backdrop-filter:blur(16px) saturate(1.5);-webkit-backdrop-filter:blur(16px) saturate(1.5);display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:0;transform:translateY(10px) scale(.92);pointer-events:none;transition:opacity .22s,transform .22s}
+    #zk-set-settings-main .zk-set-to-top.show{opacity:1;transform:none;pointer-events:auto}
+    #zk-set-settings-main .zk-set-to-top:hover{background:var(--nc-card);transform:translateY(-2px)}
+    #zk-set-settings-main .zk-set-to-top:focus-visible{outline:2px solid var(--nc-accent);outline-offset:2px}
+    #zk-set-settings-main .zk-set-to-top svg{width:18px;height:18px;display:block}
+    @media (max-width:640px){#zk-set-settings-main .zk-set-to-top{right:12px;bottom:12px;width:44px;height:44px}}
     /* 头部不再单独做玻璃：它必须和面板同层透明，光斑才能连成一片（图1 就是这样）。
        原来叠加 --nc-bar + backdrop-filter 会在顶部糊出一条实心白带。 */
     #zk-set-settings-header{background:transparent!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border-bottom:1px solid rgba(255,255,255,.35)!important;box-shadow:none!important;position:relative;z-index:2}
@@ -9814,7 +9748,7 @@
         listSections: [
           // ① 站点级 —— 模式单选（全部站点 / 仅名单内生效 / 名单内不生效）+ 三态共用同一份名单
           { key: 'siteScopeList', title: '① 站点级 · 生效范围',
-            desc: '决定脚本在哪些站点运行：上方选模式，下方填名单。名单匹配规则为「当前域名包含该条目」（填 baidu.com 即覆盖其全部子域），填主域名即可。也可点油猴菜单「🚫 只暂停当前网站」一键增减本站，无需手输域名。',
+            desc: '决定脚本在哪些站点运行：上方选模式，下方填名单。名单匹配规则为「当前域名包含该条目」（填 baidu.com 即覆盖其全部子域），填主域名即可。想只停当前站：上方模式切为「名单内不生效」，下方填当前域名，刷新后生效。',
             placeholder: '如 icbc.com.cn（填主域名即可）',
             switch: { k: 'siteScopeMode', t: '生效范围', d: '决定脚本在哪些站点运行：全部站点 = 不限；仅名单内生效 = 只在下方名单内的站点运行，其余站点注入后秒退（近零开销）；名单内不生效 = 名单内站点整站暂停（不注入任何净化/美化/划词/验证码）。改动需刷新页面生效。',
               type: 'select', opts: [['all', '全部站点'], ['only', '仅名单内生效'], ['except', '名单内不生效']] },
@@ -10536,6 +10470,7 @@
             <button id="zk-set-settings-close" type="button" title="${t('panel.closeTip')}" aria-label="${t('panel.closeTip')}">&times;</button>
           </div>
           <div id="zk-set-settings-body">${sectionsHtml}</div>
+          <button type="button" id="zk-set-to-top" class="zk-set-to-top" title="${t('panel.toTop')}" aria-label="${t('panel.toTop')}"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg></button>
         </div>
       </div>
       <!-- 切换明暗后主动询问：划词搜索条要不要跟着换配色（可勾「不再提示」）。
@@ -11741,7 +11676,11 @@
           .zk-aw-stage[hidden],.zk-aw-detail[hidden],.zk-aw-intro[hidden]{display:none!important}
           .zk-aw-wheel{width:min(460px,84vw);height:auto;overflow:visible;animation:zk-aw-float 7s ease-in-out infinite}
           @keyframes zk-aw-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
-          .zk-aw-ring{transform-origin:230px 230px;animation:zk-aw-spin 30s linear infinite;opacity:.75}
+          /* 常驻旋转改交互特效（与分类图标同理）：虚线环与中心提示圈平时静止，悬浮整个圆盘时才各转一圈。
+             7s 浮动是位移呼吸（非旋转、幅度 4px），保留；减弱动效时浮动与旋转全停。 */
+          .zk-aw-ring{transform-origin:230px 230px;opacity:.75}
+          .zk-aw-wheel:hover .zk-aw-ring{animation:zk-aw-spin 5s linear 1}
+          .zk-aw-wheel:hover .zk-aw-core-hint{animation:zk-aw-spin 6s linear 1 reverse}
           @keyframes zk-aw-spin{to{transform:rotate(360deg)}}
           .zk-aw-g{cursor:pointer;outline:none;transform-origin:230px 230px;transition:transform .3s cubic-bezier(.2,.8,.2,1),filter .3s}
           .zk-aw-g:hover,.zk-aw-g:focus-visible{transform:scale(1.035);filter:brightness(1.06) drop-shadow(0 10px 22px rgba(22,119,255,.24))}
@@ -11758,7 +11697,7 @@
           .zk-aw-core-g{cursor:pointer;transform-origin:230px 230px;transition:transform .25s,filter .25s}
           .zk-aw-core-g:hover,.zk-aw-core-g:focus-visible{transform:scale(1.03);filter:drop-shadow(0 10px 24px rgba(22,119,255,.22))}
           .zk-aw-core-g:focus-visible .zk-aw-core{stroke:#1677ff;stroke-width:3}
-          .zk-aw-core-hint{transform-origin:230px 230px;animation:zk-aw-spin 40s linear infinite;transition:stroke .25s}
+          .zk-aw-core-hint{transform-origin:230px 230px;transition:stroke .25s}
           .zk-aw-core-g:hover .zk-aw-core-hint,.zk-aw-core-g:focus-visible .zk-aw-core-hint{stroke:rgba(22,119,255,.55)}
           .zk-aw-core{fill:#fff;stroke:rgba(22,119,255,.18);stroke-width:2;filter:drop-shadow(0 8px 24px rgba(22,119,255,.18))}
           .zk-aw-core-name{fill:#0f172a;font-size:20px;font-weight:800;letter-spacing:.3px}
@@ -11831,7 +11770,7 @@
           .zk-aw-intro a{color:#1677ff;text-decoration:none}
           .zk-aw-intro a:hover{text-decoration:underline}
           @media (max-width:720px){.zk-aw-wheel{width:min(360px,92vw)}.zk-aw-preview{width:210px}.zk-aw-lab{font-size:14px}.zk-aw-sub{font-size:10px}}
-          @media (prefers-reduced-motion:reduce){.zk-aw-wheel,.zk-aw-ring{animation:none}.zk-aw-g{transition:none}}
+          @media (prefers-reduced-motion:reduce){.zk-aw-wheel,.zk-aw-ring,.zk-aw-core-hint{animation:none}.zk-aw-g{transition:none}}
         </style>
         <div class="zk-about zk-aw">
           <div class="zk-aw-stage">
@@ -11913,7 +11852,7 @@
               <div class="zk-aw-info">
                 <div class="zk-aw-info-t"><span class="zk-aw-info-dot tip"></span>遇到问题</div>
                 <ul>
-                  <li>只停这一个站：油猴菜单「🚫 只暂停当前网站」</li>
+                  <li>只停这一个站：设置面板 → 名单管理 → ① 站点级 · 生效范围（模式切为「名单内不生效」并填当前域名）</li>
                   <li>全部暂停：菜单「⏸️ 暂停全部网站净化」</li>
                   <li>本站没生效：菜单「🔍 本页为什么没净化？」</li>
                 </ul>
@@ -12383,9 +12322,6 @@
 
     // 列表渲染（支持就地编辑 / 上移 / 下移 / 删除，且全部转义）
     function renderList(listKey) {
-      // 站点级生效范围名单在面板内被增删改后，本站可能从「运行中」翻转为「已暂停」（或反向），
-      // 而这条路径不经过 ncTogglePauseSite —— 必须在这里补一次菜单改名，否则菜单名会与真实状态脱节。
-      if (listKey === 'siteScopeList') { try { ncUpdateMenuLabels(); } catch (e) {} }
       const container = sr.querySelector(`.zk-set-list[data-list="${listKey}"] .zk-set-items`);
       if (!container) return;
       const arr = cfg[listKey] || [];
@@ -12423,12 +12359,18 @@
             if (act === 'del') {
               if (!(await zkConfirm('确定删除「' + list[idx] + '」？删除后 5 秒内可撤销。', { title: '删除条目', okText: '确定删除', danger: true }))) return;
               const removed = list[idx];
+              // 站点级名单删空时模式自动退回「全部站点」：与「清空名单」同款处理，
+              // 否则会留下「空名单 + 名单内不生效」的假管控状态。原先由油猴菜单「恢复当前网站」守着这条不变量，
+              // 菜单精简（6 → 4）后改由面板单条删除守；撤销时把模式也一并恢复。
+              const modeBeforeDel = listKey === 'siteScopeList' ? (cfg.baidu && cfg.baidu.siteScopeMode) : null;
               list.splice(idx, 1);
+              if (listKey === 'siteScopeList' && list.length === 0 && modeBeforeDel === 'except') cfg.baidu.siteScopeMode = 'all';
               setConfig(cfg); renderList(listKey);
               zkToast('已删除「' + removed + '」', { type: 'ok', action: { label: '撤销', fn: () => {
                 const cur = cfg[listKey] || [];
                 if (cur.indexOf(removed) !== -1) return;   // 已被重新加回，不重复插入
                 cur.splice(Math.min(idx, cur.length), 0, removed);
+                if (listKey === 'siteScopeList' && modeBeforeDel === 'except') cfg.baidu.siteScopeMode = 'except';
                 setConfig(cfg); renderList(listKey); toast('已恢复「' + removed + '」', 'ok');
               } } });
             } else if (act === 'up' && idx > 0) {
@@ -12808,6 +12750,26 @@
     });
 
     
+    // ===== 回到顶部 =====
+    // 内容区（#zk-set-settings-body）是滚动容器；滚动超过 240px 才亮出右下角玻璃圆钮，
+    // 点按平滑回顶。减弱动效（prefers-reduced-motion）时直接回顶，不做平滑滚动。
+    const toTopBtn = sr.querySelector('#zk-set-to-top');
+    const toTopBody = sr.querySelector('#zk-set-settings-body');
+    function updateToTop() {
+      if (!toTopBtn || !toTopBody) return;
+      toTopBtn.classList.toggle('show', toTopBody.scrollTop > 240);
+    }
+    if (toTopBody) toTopBody.addEventListener('scroll', updateToTop, { passive: true });
+    if (toTopBtn && toTopBody) toTopBtn.addEventListener('click', () => {
+      let reduced = false;
+      try { reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+      try {
+        if (typeof toTopBody.scrollTo === 'function' && !reduced) toTopBody.scrollTo({ top: 0, behavior: 'smooth' });
+        else toTopBody.scrollTop = 0;
+      } catch (e) { toTopBody.scrollTop = 0; }
+    });
+    updateToTop();
+
     // 分类切换
     const cats = sr.querySelectorAll('.zk-set-cat');
     const sections = sr.querySelectorAll('.zk-set-section');
@@ -12821,6 +12783,7 @@
       searchClear.classList.remove('show');
       sr.querySelectorAll(NC_FILTER_ROWS + ', .zk-set-group').forEach(el => el.style.removeProperty('display'));
       const note = sr.querySelector('#zk-set-search-note'); if (note) note.remove();
+      updateToTop(); // 过滤会改变内容高度，重新判断回顶按钮显隐
     }
     function applyFilter() {
       const q = (searchInput.value || '').trim().toLowerCase();
@@ -12853,11 +12816,23 @@
       let note = sr.querySelector('#zk-set-search-note');
       if (!note) { note = document.createElement('div'); note.id = 'zk-set-search-note'; note.className = 'zk-set-search-note'; sr.querySelector('#zk-set-settings-body').prepend(note); }
       note.textContent = total ? ('匹配到 ' + total + ' 项，已展开相关分类') : '没有匹配的设置项';
+      updateToTop(); // 过滤会改变内容高度，重新判断回顶按钮显隐
     }
     searchInput.addEventListener('input', applyFilter);
     searchClear.addEventListener('click', () => { searchInput.value = ''; applyFilter(); searchInput.focus(); });
     cats.forEach(cat => {
-      cat.addEventListener('click', () => {
+      cat.addEventListener('click', (e) => {
+        // 点按反馈：该行图标转一圈（.zk-ic-click，动画结束即摘掉）。
+        // 只认真实点击：面板打开时 cats[0].click() 与搜索过滤触发的 act.click() 都是程序化点击，不转。
+        if (e && e.isTrusted) {
+          const ic = cat.querySelector('.zk-ic');
+          if (ic) {
+            ic.classList.remove('zk-ic-click');
+            void ic.offsetWidth; // 强制重排，否则连续点击不会重启动画
+            ic.classList.add('zk-ic-click');
+            setTimeout(() => ic.classList.remove('zk-ic-click'), 700);
+          }
+        }
         clearFilter();
         cats.forEach(c => c.classList.remove('active'));
         sections.forEach(s => s.classList.remove('active'));
@@ -12872,6 +12847,7 @@
           if (aw && typeof aw._ncAwReset === 'function') { try { aw._ncAwReset(); } catch (e) {} }
         }
         sr.querySelector('#zk-set-settings-header h2').textContent = cat.textContent.trim();
+        updateToTop(); // 切换分类后内容高度变了，重新判断回顶按钮显隐
       });
     });
     cats[0].click();
@@ -14214,18 +14190,32 @@
       if (mode === 'time') { const h = new Date().getHours(); return (h < 6 || h >= 18) ? 'dark' : 'light'; }
       return THEME_PRESETS[mode] ? mode : 'dark';
     }
-    function applyTheme() {
+    // 划词条主题只跟面板里的「划词工具栏主题」设置走（ssTheme()，每次现读现算）：
+    //   主题变量除了写到 <html> 上，还要写到 #sh-bar / #sh-trans 宿主元素自身上。
+    //   宿主自带 inline 变量后，工具条不再依赖 <html> 的 inline style 存活——
+    //   ① 其它标签页改了主题，本页配置缓存已同步（allconfig 跨页监听）但 applyTheme() 没重跑时，
+    //      下一次划词仍按新设置出条（旧行为：沿用初始化时的旧变量，百度浅色、同花顺深色）；
+    //   ② 站点暗黑的 html.adc-dark-mode{--sh-...!important} 覆盖不到宿主自身声明；
+    //   ③ 页面脚本清空 <html> style 也不会把工具条打回 :root 深色默认值。
+    //   （元素自身声明永远胜过继承值，与 !important 无关；Shadow DOM 内按钮继承宿主变量。）
+    function ncApplySelThemeToHost(el) {
+      if (!el || !el.style) return;
       const t = ssTheme();
       const p = THEME_PRESETS[resolveTheme(t.mode || 'dark')] || THEME_PRESETS.dark;
-      const r = document.documentElement;
-      r.style.setProperty('--sh-bg-rgb', p.bg);
-      r.style.setProperty('--sh-text', p.text);
-      r.style.setProperty('--sh-hover-rgb', p.hover);
-      r.style.setProperty('--sh-hover-op', p.hop);
-      r.style.setProperty('--sh-opacity', 1 - (t.opacity != null ? t.opacity : 0));   // 存的透明度 → CSS alpha
-      r.style.setProperty('--sh-blur', t.glass ? '12px' : '0px');
-      r.style.setProperty('--sh-border', p.border);
-      ncApplyTransLook(r);
+      el.style.setProperty('--sh-bg-rgb', p.bg);
+      el.style.setProperty('--sh-text', p.text);
+      el.style.setProperty('--sh-hover-rgb', p.hover);
+      el.style.setProperty('--sh-hover-op', p.hop);
+      el.style.setProperty('--sh-opacity', 1 - (t.opacity != null ? t.opacity : 0));   // 存的透明度 → CSS alpha
+      el.style.setProperty('--sh-blur', t.glass ? '12px' : '0px');
+      el.style.setProperty('--sh-border', p.border);
+      ncApplyTransLook(el);
+    }
+    function applyTheme() {
+      ncApplySelThemeToHost(document.documentElement);
+      // 面板在本页改主题后，正在显示的工具条/翻译面板也立即跟随（不只下一次划词）
+      try { if (bar) ncApplySelThemeToHost(bar); } catch (e) {}
+      try { if (transPanel) ncApplySelThemeToHost(transPanel); } catch (e) {}
       // 面板改划词条主题模式后也同步 time 轮询，无需刷新（见下方 ncSelThemeTimeSync）
       try { ncSelThemeTimeSync(); } catch (e) {}
     }
@@ -14507,8 +14497,9 @@
       // 自包含 inline 布局（bar.style.cssText 全量重置）：display:flex + 全部布局值，
       //   与 head CSS 选择器无关 —— 即使 head <style> 被 wipe，bar 仍保持横排+正确外观。
       // 注意：cssText 是赋值而非 +=，因为 bar 是新建元素，无任何 inline 属性需要保留。
-      // 布局值里的 var(--sh-*) 仍可解析：applyTheme() 已经把这些变量写到 <html>.style 上
-      //   （inline style，不在 <style> 标签里，不受 head 清空影响）。
+      // 布局值里的 var(--sh-*) 以宿主自身声明为准（见 ncApplySelThemeToHost，下方 cssText
+      // 赋值后立即写）；<html> 上的变量只作回落。宿主声明不受 head 清空、站点暗黑
+      // !important 覆盖、跨标签页主题未重跑的影响。
       bar.style.cssText =
         'position:fixed;' +
         'z-index:2147483647;' +
@@ -14529,6 +14520,9 @@
         'will-change:opacity,transform;' +
         '-webkit-backdrop-filter:blur(var(--sh-blur));' +
         'backdrop-filter:blur(var(--sh-blur))';
+      // 主题变量写宿主自身（必须在 cssText 赋值之后，cssText 会整段重置 inline style）：
+      // 现读面板设置，工具条只跟它走。
+      try { ncApplySelThemeToHost(bar); } catch (e) {}
       (document.documentElement || document.body).appendChild(bar);
       placeBar(rect);
       // 驱动 show 动画：inline opacity/transform 覆盖初始 translateY(6px) scale(.96)，
@@ -14578,6 +14572,8 @@
         '-webkit-backdrop-filter:blur(var(--sh-blur));' +
         'backdrop-filter:blur(var(--sh-blur));' +
         'overflow:hidden';
+      // 主题变量写宿主自身（必须在 cssText 赋值之后）：翻译面板与工具条同规则，只跟面板设置走。
+      try { ncApplySelThemeToHost(transPanel); } catch (e) {}
       (document.documentElement || document.body).appendChild(transPanel);
       const h = transPanel.offsetHeight;
       // 【B-划词-07】transPanel 现在是 position:fixed，用 viewport 坐标不再加 scrollY
@@ -14599,6 +14595,22 @@
       });
       _tsr.querySelectorAll('.sh-tr-suggest').forEach(el => {
         el.onclick = ev => { ev.stopPropagation(); removeTransPanel(); doTranslateAndShow(el.textContent, rect); };
+      });
+      // 长文展开/收起：切换所在块的 .sh-tr-open（原文块 / 译文包），按钮文案随之翻转；
+      // 展开后卡片变高，若底边超出视口就把整卡往上挪一点，避免译文尾巴看不到。
+      _tsr.querySelectorAll('.sh-tr-more').forEach(el => {
+        el.onclick = ev => {
+          ev.stopPropagation();
+          const box = el.closest('.sh-tr-src, .sh-tr-trans-wrap');
+          if (!box) return;
+          const open = box.classList.toggle('sh-tr-open');
+          el.textContent = open ? (el.dataset.less || '') : (el.dataset.more || '');
+          try {
+            const r = transPanel.getBoundingClientRect();
+            const over = r.bottom - (window.innerHeight - 10);
+            if (over > 0) transPanel.style.top = Math.max(10, (parseFloat(transPanel.style.top) || 0) - over) + 'px';
+          } catch (e) {}
+        };
       });
     }
     function repositionTransPanel(rect) {
@@ -14890,8 +14902,25 @@
       if (url) { try { const a = new Audio(url); a.play().catch(() => speak(word, lang)); return; } catch (_) {} }
       if (word) speak(word, lang);
     }
+    /* 划词头统一截断 + 原文块共用：
+       head 只放前 40 字（+…），全文一律走 body 的可收起原文块 ——
+       iciba 句子翻译会把整段原文当 d.word / o.src 塞进 head；上一轮只修了
+       renderTransRich，renderIciba / renderFull / renderDict 仍全文摊开
+       （MIT License 约 1000 字直接把弹窗撑满，Na 2026-12-10 真机反馈）。
+       srcBlock：原文 >120 字才出块（默认收起 3 行 + 展开/收起按钮），
+       短文本返回 ''，不添一块 UI；样式/展开接线与上一轮同一套。 */
+    function headWord(s) {
+      const t = String(s == null ? '' : s);
+      return t.length > 40 ? t.slice(0, 40) + '…' : t;
+    }
+    function srcBlock(src) {
+      if (!src || src.length <= 120) return '';
+      return '<div class="sh-tr-src"><div class="sh-tr-src-label">' + esc(t('sel.srcLabel')) + '</div>'
+        + '<div class="sh-tr-src-text">' + esc(src) + '</div>'
+        + '<button type="button" class="sh-tr-more" data-more="' + esc(t('sel.expandSrc')) + '" data-less="' + esc(t('sel.collapseSrc')) + '">' + esc(t('sel.expandSrc')) + '</button></div>';
+    }
     function renderDict(d) {
-      let html = '<div class="sh-tr-head"><span class="sh-tr-word">' + esc(d.word) + '</span>';
+      let html = '<div class="sh-tr-head"><span class="sh-tr-word">' + esc(headWord(d.word)) + '</span>';
       if (d.phonetics.length) {
         d.phonetics.forEach((p, i) => {
           html += '<span class="sh-tr-speak" data-audio="' + esc(p.audio) + '" data-word="' + esc(d.word) + '" data-lang="en-US">' + ICON_SPK + '</span>'
@@ -14901,6 +14930,7 @@
         html += '<span class="sh-tr-speak" data-word="' + esc(d.word) + '" data-lang="en-US">' + ICON_SPK + '</span>';
       }
       html += '</div><div class="sh-tr-body">';
+      html += srcBlock(d.word);
       d.families.forEach(f => {
         if (f.pos) html += '<div class="sh-tr-pos">' + esc(f.pos) + '</div>';
         f.defs.slice(0, 3).forEach(def => {
@@ -14913,8 +14943,7 @@
       return html;
     }
     function renderTranslate(text, from, engine) {
-      const src = text.length > 40 ? text.slice(0, 40) + '…' : text;
-      return '<div class="sh-tr-head"><span class="sh-tr-word">' + esc(src) + '</span>'
+      return '<div class="sh-tr-head"><span class="sh-tr-word">' + esc(headWord(text)) + '</span>'
         + '<span class="sh-tr-speak" data-word="' + esc(text) + '"></span></div>'
         + '<div class="sh-tr-body"><div class="sh-tr-trans">' + esc(text) + '</div></div>'
         + '<div class="sh-tr-engine">' + esc(engine) + '</div>';
@@ -14923,11 +14952,19 @@
        主译文 + 词性/词条/反向翻译（Google dt=bd）+ 多译者候选（MyMemory matches），
        不再是干巴巴一行字。所有块可选，缺就跳过 */
     function renderTransRich(o) {
-      let html = '<div class="sh-tr-head"><span class="sh-tr-word">' + esc(o.src.length > 40 ? o.src.slice(0, 40) + '…' : o.src) + '</span>'
+      let html = '<div class="sh-tr-head"><span class="sh-tr-word">' + esc(headWord(o.src)) + '</span>'
         + '<span class="sh-tr-speak" data-word="' + esc(o.src) + '" data-lang="' + (o.from === 'zh' || detectLang(o.src) === 'zh' ? 'zh-CN' : 'en-US') + '">' + ICON_SPK + '</span>'
         + (o.from ? '<span class="sh-tr-ph"><span class="sh-tr-spk">检测</span>' + esc(o.from) + '</span>' : '')
         + '</div><div class="sh-tr-body">';
-      html += '<div class="sh-tr-trans">' + esc(o.text) + '</div>';
+      // 长文本分块：原文超过 120 字时单独成块（默认收起 3 行，可展开看全文）；
+      // 译文超过 600 字默认收起 8 行，可展开。短文本保持原样，不多一块 UI。
+      html += srcBlock(o.src);
+      if (o.text && o.text.length > 600) {
+        html += '<div class="sh-tr-trans-wrap"><div class="sh-tr-trans sh-tr-clamp">' + esc(o.text) + '</div>'
+          + '<button type="button" class="sh-tr-more" data-more="' + esc(t('sel.expandTrans')) + '" data-less="' + esc(t('sel.collapseTrans')) + '">' + esc(t('sel.expandTrans')) + '</button></div>';
+      } else {
+        html += '<div class="sh-tr-trans">' + esc(o.text) + '</div>';
+      }
       (o.families || []).forEach(f => {
         html += '<div class="sh-tr-def">';
         if (f.pos) html += '<span class="sh-tr-pos" style="display:inline-block;margin-right:6px">' + esc(f.pos) + '</span>';
@@ -14949,13 +14986,14 @@
     }
     function renderIciba(d, transText, engineName) {
       const lang = d.isZh ? 'zh-CN' : 'en-US';
-      let html = '<div class="sh-tr-head"><span class="sh-tr-word">' + esc(d.word) + '</span>'
+      let html = '<div class="sh-tr-head"><span class="sh-tr-word">' + esc(headWord(d.word)) + '</span>'
         + '<span class="sh-tr-speak" data-word="' + esc(d.word) + '" data-lang="' + lang + '">' + ICON_SPK + '</span>';
       d.phonetics.forEach(p => {
         if (p.text) html += '<span class="sh-tr-ph"><span class="sh-tr-spk">' + esc(p.label) + '</span>/' + esc(p.text) + '/</span>';
         if (p.audio) html += '<span class="sh-tr-speak" data-audio="' + esc(p.audio) + '" data-word="' + esc(d.word) + '" data-lang="' + lang + '">' + ICON_SPK + '</span>';
       });
       html += '</div><div class="sh-tr-body">';
+      html += srcBlock(d.word);
       if (d.families.length) {
         d.families.forEach(f => {
           if (f.pos) html += '<div class="sh-tr-pos">' + esc(f.pos) + '</div>';
@@ -14986,12 +15024,13 @@
       const src = o.src || '';
       const isZh = o.srcLang === 'zh';
       const lang = isZh ? 'zh-CN' : 'en-US';
-      let html = '<div class="sh-tr-head"><span class="sh-tr-word">' + esc(src) + '</span>'
+      let html = '<div class="sh-tr-head"><span class="sh-tr-word">' + esc(headWord(src)) + '</span>'
         + '<span class="sh-tr-speak" data-word="' + esc(src) + '" data-lang="' + lang + '">' + ICON_SPK + '</span>';
       if (isZh && o.baiduDict && o.baiduDict.pinyin) html += '<span class="sh-tr-pinyin">' + esc(o.baiduDict.pinyin) + '</span>';
       html += '</div>';
       if (!isZh && o.dict && o.dict.word) html += '<span class="sh-tr-speak" data-word="' + esc(o.dict.word) + '" data-lang="en-US">' + ICON_SPK + '</span>';
       html += '<div class="sh-tr-body">';
+      html += srcBlock(src);
       if (o.dict && o.dict.phonetics && o.dict.phonetics.length) {
         html += '<div class="sh-tr-phs">';
         o.dict.phonetics.forEach((p, i) => { html += '<span class="sh-tr-ph"><span class="sh-tr-spk">' + (i === 0 ? '英' : '美') + '</span>/' + esc(p.text) + '/</span>'; });
@@ -15130,23 +15169,40 @@
 .sh-btn:active{transform:scale(.92)}
 .sh-btn svg,.sh-btn img{width:22px;height:22px;pointer-events:none}
 .sh-tr-head{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:12px 14px 8px}
-.sh-tr-word{font-size:18px;font-weight:700}
+.sh-tr-word{font-size:18px;font-weight:700;min-width:0;overflow-wrap:break-word}
 .sh-tr-speak{cursor:pointer;opacity:.7;transition:opacity .15s;display:flex;align-items:center}.sh-tr-speak:hover{opacity:1}
 .sh-tr-speak svg{width:18px;height:18px}
 .sh-tr-ph{font-size:14px;opacity:.7;font-family:Consolas,monospace}
 .sh-tr-ph .sh-tr-spk{font-size:11px;opacity:.6;margin-right:2px}
 .sh-tr-phs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:6px}
-.sh-tr-body{padding:0 14px 12px;max-height:320px;overflow-y:auto}
+/* 长文本可读：正文区可滚动（52vh/380px 取小）、滚动条细且与玻璃风格一致；
+   所有文本块都允许断词换行，长串 URL/无空格长句不再被 overflow:hidden 横向截断；
+   译文保留换行（pre-wrap），多段译文不再挤成一段。 */
+.sh-tr-body{padding:0 14px 12px;max-height:min(52vh,380px);overflow-y:auto;scrollbar-width:thin;scrollbar-color:rgba(128,128,128,.45) transparent}
+.sh-tr-body::-webkit-scrollbar{width:6px}
+.sh-tr-body::-webkit-scrollbar-track{background:transparent}
+.sh-tr-body::-webkit-scrollbar-thumb{background:rgba(128,128,128,.45);border-radius:3px}
 .sh-tr-pos{font-size:12px;font-style:italic;opacity:.6;margin:8px 0 2px;font-weight:600}
-.sh-tr-def{font-size:13px;line-height:1.6;padding:2px 0 2px 12px;position:relative}
+.sh-tr-def{font-size:13px;line-height:1.6;padding:2px 0 2px 12px;position:relative;overflow-wrap:break-word}
 .sh-tr-def::before{content:'';position:absolute;left:2px;top:9px;width:4px;height:4px;border-radius:50%;background:currentColor;opacity:.4}
-.sh-tr-trans-extra{margin-top:8px;padding-top:8px;border-top:1px dashed rgba(128,128,128,.3);font-size:13px;opacity:.85}
+.sh-tr-trans-extra{margin-top:8px;padding-top:8px;border-top:1px dashed rgba(128,128,128,.3);font-size:13px;opacity:.85;overflow-wrap:break-word}
 .sh-tr-pinyin{font-size:14px;opacity:.75;font-style:italic;font-family:Consolas,monospace}
-.sh-tr-en-list{font-size:14px;font-weight:600;line-height:1.5;margin:6px 0 10px;padding:6px 10px;background:rgba(22,119,255,.08);border-radius:6px;border-left:3px solid #1677ff}
+.sh-tr-en-list{font-size:14px;font-weight:600;line-height:1.5;margin:6px 0 10px;padding:6px 10px;background:rgba(22,119,255,.08);border-radius:6px;border-left:3px solid #1677ff;overflow-wrap:break-word}
 .sh-tr-defs{margin-top:6px}
-.sh-tr-ex{margin:4px 0 4px 24px;font-size:12px;font-style:italic;opacity:.7;padding-left:8px;border-left:2px solid currentColor}
+.sh-tr-ex{margin:4px 0 4px 24px;font-size:12px;font-style:italic;opacity:.7;padding-left:8px;border-left:2px solid currentColor;overflow-wrap:break-word}
 .sh-tr-def-num{display:inline-block;min-width:18px;height:18px;line-height:18px;text-align:center;font-size:11px;font-weight:600;background:#1677ff;color:#fff;border-radius:9px;margin-right:6px;vertical-align:middle}
-.sh-tr-trans{font-size:14px;font-weight:600;margin-top:4px}
+.sh-tr-trans{font-size:14px;font-weight:600;margin-top:4px;overflow-wrap:break-word;white-space:pre-wrap;line-height:1.7}
+/* 原文 / 译文分块 + 长文展开收起：原文超过 120 字才出现原文块（默认收起 3 行），
+   译文超过 600 字默认收起 8 行；点「展开」后整块展开，卡片底边若超出视口会自动上移。
+   中性半透明底 + 已有 #1677ff 点缀色，浅/深主题（--tr-*/--sh-*）下都可读。 */
+.sh-tr-src{margin:2px 0 8px;padding:8px 10px;border:1px solid rgba(128,128,128,.22);border-radius:8px;background:rgba(128,128,128,.07)}
+.sh-tr-src-label{font-size:11px;opacity:.55;margin-bottom:4px}
+.sh-tr-src-text{font-size:13px;line-height:1.65;opacity:.85;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:break-word;white-space:pre-wrap}
+.sh-tr-src.sh-tr-open .sh-tr-src-text{display:block}
+.sh-tr-trans-wrap .sh-tr-trans.sh-tr-clamp{display:-webkit-box;-webkit-line-clamp:8;-webkit-box-orient:vertical;overflow:hidden}
+.sh-tr-trans-wrap.sh-tr-open .sh-tr-trans.sh-tr-clamp{display:block}
+.sh-tr-more{margin-top:6px;padding:2px 10px;font-size:12px;line-height:1.6;color:#1677ff;background:transparent;border:1px solid rgba(22,119,255,.35);border-radius:999px;cursor:pointer}
+.sh-tr-more:hover{background:rgba(22,119,255,.08)}
 .sh-tr-engine{font-size:11px;opacity:.4;text-align:right;padding:4px 14px}
 .sh-tr-loading{padding:20px;text-align:center;opacity:.5;font-size:13px}
 .sh-tr-loading svg{width:20px;height:20px;animation:sh-spin 1s linear infinite}
@@ -15641,9 +15697,9 @@
     // 阶段 5：启动 DOM 监听引擎
     try { startObserver(); } catch (e) { console.error('[NetClean] 阶段 5 DOM 监听引擎启动失败', e); }
 
-    // 阶段 6：菜单注册（仅补「暗黑归属」——其余三条已在「阶段 0」提前注册，
-    //   详见阶段 0 处的注册顺序说明。此处绝不能重复注册 panel/pauseToggle，否则 TM 菜单出现重复项。）
-    try { ncMenuUpsert('darkOwner', ncMenuLabelDarkOwner(), ncToggleDarkHostOwnership); } catch (e) { console.error('[NetClean] 阶段 6 暗黑归属菜单注册失败', e); }
+    // 阶段 6：菜单补注册位（已无补注册项 —— 4 条菜单全在「阶段 0」提前注册，
+    //   详见阶段 0 处的注册顺序说明。此处绝不能重复注册 panel/pauseToggle，否则 TM 菜单出现重复项。
+    //   曾经的「暗黑归属」补注册已随菜单精简删除：暗黑按站覆盖改走面板内「仅本站」。）
 
     // 阶段 6b：全局 Esc 关闭已打开的设置面板 / 欢迎页（单次注册，无 keydown 泄漏）
     try {
