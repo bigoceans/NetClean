@@ -4,9 +4,9 @@
 > 配置只存本地浏览器，不上传。
 
 ![license](https://img.shields.io/badge/license-MIT-blue.svg)
-![version](https://img.shields.io/badge/version-2.0.1-brightgreen.svg)
+![version](https://img.shields.io/badge/version-2.0.2-brightgreen.svg)
 ![tampermonkey](https://img.shields.io/badge/Tampermonkey-4.19%2B-orange.svg)
-![size](https://img.shields.io/badge/size-~1116KB-lightgrey.svg)
+![size](https://img.shields.io/badge/size-~1117KB-lightgrey.svg)
 
 ---
 
@@ -385,7 +385,11 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 
 完整版本史（含实现细节）见 [CHANGELOG.md](CHANGELOG.md)。
 
-### v2.0.1（当前版本 · 2026-12-10）
+### v2.0.2（当前版本 · 2026-12-11）
+
+- 知乎问题页：自动展开回答不再把你点的「收起」顶回去；每条回答只自动展开一次，你亲手收起的不会再被展开。
+
+### v2.0.1（2026-12-10）
 
 这次是小修一版，改的都是顺手能感觉到的地方。升级直接更新就行，配置都在，不用重设。
 
@@ -394,25 +398,6 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 - 划词翻译长文本：原文、译文太长会先收起来，点展开再看全文，弹窗不会再被撑满。
 - 油猴菜单从 6 项精简到 4 项：打开控制面板、暂停全部网站净化、本页为什么没净化？、复制诊断报告。只暂停当前网站和暗黑模式归属收进设置面板里了，需要的话在面板里找。
 - 还修了两个小毛病：划词长文的原文之前整段摊开、收不起来；划词工具栏在个别页面（比如早就打开的标签页）会变黑，跟面板里设的浅色对不上。
-
-### v2.0.0（2026-12-08）
-
-这次是大更新，里里外外翻了一遍。不过升级不用你操心：直接更新就行，配置都在，不用重设。
-
-**更好用了**
-- B站能拦弹幕了；知乎那些特别水的回答可以藏掉；微博时间线也能清干净一点。
-- 视频多了画中画、循环播放和截图，音量这回记住了，换个页面不用重新调。
-- 护眼多了两个新配色，还能按日出日落自动开关，天黑了自己变暖。
-- 暗黑模式能跟系统走了，系统切深色，它就跟着切。
-
-**更稳了**
-- 网站一改版，以前动不动就失效的功能，现在自己会想办法适应；设置里「本页体检」能看到哪些地方还好好的。
-- 配置文件万一坏了，会自己从备份里找一份好的恢复，不会一坏就全丢。
-- 同步到 WebDAV 的配置，现在是真的加密了。
-
-**升级前注意一件事**：如果你要换 WebDAV 密码，先把配置下载备份一份再换，不然以前同步上去的备份就打不开了。
-
-**样子也收拾了一下**：设置面板和各种弹窗现在是统一的玻璃质感；左下角语言和明暗按钮还是原来那个小胶囊，没加多余的字。
 
 更早版本见 [CHANGELOG.md](CHANGELOG.md)。
 
@@ -456,6 +441,6 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 
 ---
 
-**最后更新**：2026-12-10
-**当前版本**：v2.0.1
+**最后更新**：2026-12-11
+**当前版本**：v2.0.2
 **作者**：bigoceans

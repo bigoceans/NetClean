@@ -9,7 +9,17 @@
 
 ---
 
-### v2.0.1（当前版本 · 2026-12-10）
+### v2.0.2（当前版本 · 2026-12-11）
+
+知乎收起保护：自动展开不再把用户点的「收起」顶回去（PR #4 的修法由维护者直接在 src/ 落地，PR 本身未合）。
+
+**🔧 变更**
+- **知乎自动展开只点一次**：新增 `zhihuAnswerRoot()` / `zhihuHookUserCollapse()` / `zhihuExpandOnce()`（`src/08-sites.js`）。展开按钮加文案过滤（只点含「展开」或「阅读全文」的，跳过「收起」与空文本）；每条回答 WeakSet 记账只展开一次；捕获阶段监听带 `[data-zop-retract-question]` 的收起按钮，用户亲手收起的回答永不再展开；点击成功后再记账（抛错可重试）。
+- **AUTO_UNFOLD 知乎行收窄**：去掉 `hide: ['.ContentItem-rightButton']` 与 `height: ['.RichContent-inner--collapsed']`，不再藏收起按钮、不再强改折叠高度；`zhihuCss` 的去遮罩样式仍保留。
+- **根因**：`processZhihu()` 曾对 `.Button.ContentItem-expandButton` 无条件逐个 click，碰上 MutationObserver 重跑（任何 DOM 变动 120ms 防抖后重跑全部 handler），用户点「收起」后立刻又被点开。**已知残留**：记账靠 WeakSet 存回答根节点身份，若知乎连 `.RichContent` 本体都重建，记账会丢、bug 会回来；常规情况下节点复用，不换方案。
+- **验证**：新 guard `verify/verify_zhihu_collapse.js`（28 项：静态 10 + 运行时 18，含旧逻辑 bug 复现、收起保持折叠、幂等、hook 独立生效、诱饵按钮、抛错重试、AUTO_UNFOLD 行），4 组变异测试全部按预期失败；全量回归 85 文件 0 失败。
+
+### v2.0.1（2026-12-10）
 
 小修一版：面板图标改成交互才动、设置面板加回到顶部、划词长文收起、油猴菜单 6 项精简到 4 项，另修两个划词 bug。升级直接更新，配置都在。
 
