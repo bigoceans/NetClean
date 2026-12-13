@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         全网净化大师 NetClean — 广告过滤 + 划词搜索 + 搜索美化
 // @namespace    https://github.com/bigoceans
-// @version      2.0.4
+// @version      2.1.0
 // @author       bigoceans
 // @description  全站广告/弹窗屏蔽（百度/Google/Bing/360/知乎/微博/B站/优酷/腾讯视频/微信公号/YouTube 等 19 个站点）+ 搜索结果卡片式美化、关键词网址过滤、干净复制、暗黑护眼模式 + 视频倍速、B站画质解锁、YouTube 旋转/翻转/填充、linux.do 社区增强（楼层号 / 新标签 / 分享）+ 划词搜索（多引擎 + 划词翻译，默认开启）。支持配置导入/导出/WebDAV 同步、零数据外传；详细隐私声明与功能说明见主页 README。
 // @icon64       data:image/png;base64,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
@@ -73,7 +73,7 @@
   // 导致「#kw 里输入关键词 → 回车 → 进入 /s?wd=... 搜索结果页后脚本整体失效」的恶性 bug（B-划词-02）。
   const HREF = () => location.href;
   const IS_MOBILE = /(phone|pad|pod|iPhone|iPod|ios|iPad|Android|Mobile|BlackBerry|IEMobile|MQQBrowser|JUC|Fennec|wOSBrowser|BrowserNG|WebOS|Symbian|Windows Phone)/i.test(navigator.userAgent);
-  const VERSION = '2.0.4';
+  const VERSION = '2.1.0';
   // 第三方服务文档入口：脚本自身**不内置任何第三方站点**（解析站 / OCR 接口等），
   //   可用清单与填写方法统一写在 README「第三方服务」章节；面板里只放一个跳文档的按钮。
   const NC_DOC = {
@@ -1280,6 +1280,9 @@
     'panel.add': { 'zh-CN': '添加' },
     'panel.apiGuide': { 'zh-CN': '如何获取' },
     'panel.reset1x': { 'zh-CN': '恢复 1x 正常倍速' },
+    'panel.recommended': { 'zh-CN': '本站推荐' },
+    'panel.recGeneric': { 'zh-CN': '本站暂无专属功能，先看看通用项' },
+    'panel.recHint': { 'zh-CN': '点一行跳到对应设置，开关可直接切换' },
     'cat.adblock': { 'zh-CN': '净化增强' },
     'cat.captcha': { 'zh-CN': '验证码识别' },
     'cat.selsearch': { 'zh-CN': '划词搜索' },
@@ -1802,6 +1805,8 @@
    *  - 配置可选 AES-GCM 真加密后上传（PBKDF2 派生，WebCrypto 原生，不引库），密钥即用户填写的 WebDAV 密码；
    *    老 XOR（enc:）只读兼容，解出后下次上传静默升级为 enc2:
    *  ================================================================ */
+  // 网络请求失败文案（3 处共用：WebDAV 与云盘请求 onerror 无状态时提示同一排查方向）
+  const NC_NO_RESP = '（服务器无响应：常见于油猴跨域授权被拒——若为自定义域名请在油猴弹窗/设置中允许；或网络不通、地址有误）';
   // 老 XOR 只留解密（xorDecrypt）：旧 enc: 备份能解出；写侧已删，不再产生新 XOR 密文。
   function xorDecrypt(cipher, key) {
     if (!cipher || !key) return cipher;
@@ -1920,7 +1925,7 @@
         /* 【v1.0.5】onerror 无 HTTP 状态 = 请求没到服务器（TM 跨域拦截 / 断网 / 域名错），
            与「服务器回了错误码」（有 status）区分开，提示不同的排查方向 */
         onerror: r => reject(Object.assign(new Error('网络请求失败'
-          + (r && r.status ? ' HTTP ' + r.status : '（服务器无响应：常见于油猴跨域授权被拒——若为自定义域名请在油猴弹窗/设置中允许；或网络不通、地址有误）')),
+          + (r && r.status ? ' HTTP ' + r.status : NC_NO_RESP)),
           { resp: r })),
         ontimeout: () => reject(new Error('请求超时'))
       });
@@ -2131,14 +2136,6 @@
       return _cloudSyncDownFail(force, e.message + (t ? '：' + t : ''));
     }
   }
-  // 测试连接：依次 PROPFIND 根、尝试写入临时文件再删除，验证账号/密码/可写
-  async function cloudSyncTest() {
-    const cfg = getConfig();
-    const cs = cfg.cloudSync || {};
-    const p = getCloudProvider(cs.type);
-    return p.test(cfg);
-  }
-
   // ===== 云备份文件管理（WebDAV：列出/创建/导入/删除/下载）=====
   function webdavDirOfPath(p) {
     let s = (p || '').trim().replace(/[\\]+/g, '/').replace(/^\//, '');
@@ -2180,7 +2177,7 @@
         /* 【v1.0.5】onerror 无 HTTP 状态 = 请求没到服务器（TM 跨域拦截 / 断网 / 域名错），
            与「服务器回了错误码」（有 status）区分开，提示不同的排查方向 */
         onerror: r => reject(Object.assign(new Error('网络请求失败'
-          + (r && r.status ? ' HTTP ' + r.status : '（服务器无响应：常见于油猴跨域授权被拒——若为自定义域名请在油猴弹窗/设置中允许；或网络不通、地址有误）')),
+          + (r && r.status ? ' HTTP ' + r.status : NC_NO_RESP)),
           { resp: r })),
         ontimeout: () => reject(new Error('请求超时'))
       });
@@ -2425,7 +2422,7 @@
         data: opts.data, responseType: opts.responseType || 'text', timeout: opts.timeout || 20000,
         onload: r => resolve(r),
         onerror: r => reject(Object.assign(new Error('网络请求失败'
-          + (r && r.status ? ' HTTP ' + r.status : '（服务器无响应：常见于油猴跨域授权被拒——若为自定义域名请在油猴弹窗/设置中允许；或网络不通、地址有误）')),
+          + (r && r.status ? ' HTTP ' + r.status : NC_NO_RESP)),
           { resp: r })),
         ontimeout: () => reject(new Error('请求超时'))
       });
@@ -9950,6 +9947,26 @@
     /* 3B · 窄屏 dock 收紧：侧栏变横向 tab 条后，dock 只留图标胶囊（标签始终隐藏），
        避免两列带标签的 tile 把 tab 条撑高、遮挡分类；胶囊居中贴边、不参与横向拉伸。 */
     @media (max-width:640px){#zk-set-settings-sidebar .zk-ui-dock{margin:0 8px;align-items:center;align-self:center;flex-shrink:0;padding:4px;gap:4px}}
+    /* ===== 2.1.0 · 本站推荐栏（净化增强页右侧；窄屏移到该页顶部）===== */
+    .zk-rec-wrap{display:flex;gap:16px;align-items:flex-start}
+    .zk-rec-main{flex:1;min-width:0}
+    .zk-rec-rail{flex:0 0 248px;position:sticky;top:0;background:var(--nc-card);border:1px solid var(--nc-card-bd);border-radius:14px;padding:12px 12px 8px;box-shadow:0 8px 24px var(--nc-shadow)}
+    .zk-rec-head{display:flex;align-items:baseline;gap:8px;margin-bottom:4px}
+    .zk-rec-title{font-size:13px;font-weight:700;color:var(--nc-ink)}
+    .zk-rec-site{font-size:11px;color:var(--nc-ink3)}
+    .zk-rec-note{font-size:11.5px;color:var(--nc-ink2);line-height:1.6;margin-bottom:6px}
+    .zk-rec-row{display:flex;align-items:center;gap:10px;padding:9px 8px;border-radius:10px;cursor:pointer}
+    .zk-rec-row:hover{background:var(--nc-row-hv)}
+    .zk-rec-row:focus-visible{outline:2px solid var(--nc-accent);outline-offset:1px}
+    .zk-rec-info{flex:1;min-width:0}
+    .zk-rec-name{font-size:13px;font-weight:600;color:var(--nc-ink)}
+    .zk-rec-desc{font-size:11.5px;color:var(--nc-ink2);line-height:1.55;margin-top:1px}
+    .zk-rec-switch{flex:none}
+    .zk-rec-foot{font-size:11px;color:var(--nc-ink4);line-height:1.6;padding:8px 4px 4px}
+    .zk-set-alias{display:none!important}
+    .zk-rec-flash{animation:zkRecFlash 1.2s ease}
+    @keyframes zkRecFlash{0%{background:var(--nc-glow);box-shadow:0 0 0 2px var(--nc-accent)}100%{background:transparent;box-shadow:0 0 0 0 transparent}}
+    @media (max-width:640px){.zk-rec-wrap{flex-direction:column}.zk-rec-rail{flex:none;width:100%;position:static;order:-1}}
     @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))){
       #zk-set-settings-box{background:#f7fbff!important}
       #zk-set-settings-sidebar{background:#eef7ff!important}
@@ -10198,14 +10215,14 @@
         key: 'adblock', label: '净化增强', icon: '🛡',
         sections: [
                     { title: '① 通用防护与外观（全站生效）', items: [
-            { k: 'kgpingbis', t: '被动去广告', d: '通用算法扫描悬浮/弹窗牛皮癣广告。作用范围可选：仅已知站点（默认，轻）/ 全站（更重，慎开）/ 关闭', type: 'select', opts: [['known','仅已知站点（默认）'],['all','全站（更重）'],['off','关闭']] },
-            { k: 'kgpingbiiframe', t: '禁用第三方 iframe', d: '屏蔽来自其他域名的内嵌框架，阻断联盟广告与跟踪' },
+            { k: 'kgpingbis', al:'ad', t: '被动去广告', d: '通用算法扫描悬浮/弹窗牛皮癣广告。作用范围可选：仅已知站点（默认，轻）/ 全站（更重，慎开）/ 关闭', type: 'select', opts: [['known','仅已知站点（默认）'],['all','全站（更重）'],['off','关闭']] },
+            { k: 'kgpingbiiframe', al:'iframe', t: '禁用第三方 iframe', d: '屏蔽来自其他域名的内嵌框架，阻断联盟广告与跟踪' },
             // 【护眼归位】护眼模式 + 护眼色 + 护眼强度同框（v1.1.0 起），避免开关与取色器分居两页
-            { k: 'baidueye', t: '护眼模式', d: '全站护眼蒙版（视觉柔和）+ 20-20-20 休息提醒，覆盖全站、视频不反色' },
-            { k: 'baidueyeScheduleEnabled', t: '护眼时间表', d: '按起止时间自动开关护眼模式（如 07:00–22:00 日间开、夜间关），开启后时间表接管手动开关' },
-            { k: 'baidueyeScheduleOn', t: '开始时间', d: '护眼模式自动开启时间（HH:MM，24 小时制）', type: 'text', tip: 'HH:MM' },
-            { k: 'baidueyeScheduleOff', t: '结束时间', d: '护眼模式自动关闭时间（HH:MM，24 小时制）', type: 'text', tip: 'HH:MM' },
-            { k: 'baidueyecolor', t: '护眼色', d: '选预设暖色调（Kindle/Night Shift 风格）或用取色器自定义', type: 'color',
+            { k: 'baidueye', p:'eyecare', t: '护眼模式', d: '全站护眼蒙版（视觉柔和）+ 20-20-20 休息提醒，覆盖全站、视频不反色' },
+            { k: 'baidueyeScheduleEnabled', p:'eyecare', t: '护眼时间表', d: '按起止时间自动开关护眼模式（如 07:00–22:00 日间开、夜间关），开启后时间表接管手动开关' },
+            { k: 'baidueyeScheduleOn', p:'eyecare', t: '开始时间', d: '护眼模式自动开启时间（HH:MM，24 小时制）', type: 'text', tip: 'HH:MM' },
+            { k: 'baidueyeScheduleOff', p:'eyecare', t: '结束时间', d: '护眼模式自动关闭时间（HH:MM，24 小时制）', type: 'text', tip: 'HH:MM' },
+            { k: 'baidueyecolor', p:'eyecare', t: '护眼色', d: '选预设暖色调（Kindle/Night Shift 风格）或用取色器自定义', type: 'color',
               // 暖色调色板：昏黄/暖黄系（Kindle/Night Shift/f.lux 经典夜览配色），跟 mix-blend-mode:multiply 让画面更柔和
               presets: [
                 { name: '羊皮纸黄', rgb: '244,236,216' },   // Kindle 经典护眼，柔和
@@ -10216,84 +10233,84 @@
                 { name: '月光蓝',   rgb: '214,228,240' },   // 3A 新增：冷蓝灰，夜间低刺激
                 { name: '秋日米棕', rgb: '238,220,190' }    // 3A 新增：暖米棕，纸感更浓
               ] },
-            { k: 'baidueyestrength', t: '护眼强度', d: '护眼蒙版的深浅：柔和 / 标准 / 增强，档位越高画面越柔和', type: 'select', opts: [['soft','柔和'],['standard','标准'],['strong','增强']] },
-            { k: 'baidueyerest', t: '护眼休息提醒', d: '开启护眼模式后，每 20 分钟提醒你远眺 20 秒（20-20-20 法则）' },
+            { k: 'baidueyestrength', p:'eyecare', t: '护眼强度', d: '护眼蒙版的深浅：柔和 / 标准 / 增强，档位越高画面越柔和', type: 'select', opts: [['soft','柔和'],['standard','标准'],['strong','增强']] },
+            { k: 'baidueyerest', p:'eyecare', t: '护眼休息提醒', d: '开启护眼模式后，每 20 分钟提醒你远眺 20 秒（20-20-20 法则）' },
             // 3A（2.0.0）：日出日落自动开关 + 渐变过渡（默认全关）
-            { k: 'baidueyeSunAuto', t: '日出日落自动开关', d: '按日出日落自动开关护眼模式：日落后自动开、日出后自动关；经纬度留空时按本机时区估算' },
-            { k: 'baidueyeLat', t: '纬度（日出日落）', d: '纬度（-90 ~ 90，如 31.23）；留空则按本机时区估算', type: 'text', tip: '如 31.23，留空按时区估算' },
-            { k: 'baidueyeLon', t: '经度（日出日落）', d: '经度（-180 ~ 180，如 121.47）；留空则按本机时区估算', type: 'text', tip: '如 121.47，留空按时区估算' },
-            { k: 'baidueyeFade', t: '渐变过渡', d: '护眼开关时色温/透明度 0.6 秒平滑过渡，不刺眼' },
+            { k: 'baidueyeSunAuto', p:'eyecare', t: '日出日落自动开关', d: '按日出日落自动开关护眼模式：日落后自动开、日出后自动关；经纬度留空时按本机时区估算' },
+            { k: 'baidueyeLat', p:'eyecare', t: '纬度（日出日落）', d: '纬度（-90 ~ 90，如 31.23）；留空则按本机时区估算', type: 'text', tip: '如 31.23，留空按时区估算' },
+            { k: 'baidueyeLon', p:'eyecare', t: '经度（日出日落）', d: '经度（-180 ~ 180，如 121.47）；留空则按本机时区估算', type: 'text', tip: '如 121.47，留空按时区估算' },
+            { k: 'baidueyeFade', p:'eyecare', t: '渐变过渡', d: '护眼开关时色温/透明度 0.6 秒平滑过渡，不刺眼' },
             // —— 以下属于「外观 · 页面行为」，与护眼组分开；不要插进护眼那 6 项中间 ——
-            { k: 'darkMode', t: '暗黑模式', d: '全站深色主题（与护眼模式二选一即可，可同时开但建议只用一种）' },
-            { k: 'cleanCopy', t: '干净复制', d: '复制正文时去掉末尾声明与 utm / spm 等追踪参数' },
-            { k: 'autoUnfold', t: '通用自动展开', d: '自动展开简书 / 知乎 / B站专栏等站点的折叠内容（CSDN 由上方「CSDN 自动展开」负责）' },
-            { k: 'linkBypass', t: '外链直达', d: '跳过 link.zhihu.com / link.juejin.cn / link.weibo.com 等中转页，直接打开目标网址' },
-            { k: 'customSelectors', t: '自定义选择器规则', d: '补充要隐藏的元素选择器（分号或换行分隔，也可写完整 CSS 规则）；站点改版导致内置规则失效时用它兜底', type: 'text', tip: '.ad-banner; #promo' }
+            { k: 'darkMode', al:'dark mode', t: '暗黑模式', d: '全站深色主题（与护眼模式二选一即可，可同时开但建议只用一种）' },
+            { k: 'cleanCopy', al:'clean copy', t: '干净复制', d: '复制正文时去掉末尾声明与 utm / spm 等追踪参数' },
+            { k: 'autoUnfold', al:'auto unfold', t: '通用自动展开', d: '自动展开简书 / 知乎 / B站专栏等站点的折叠内容（CSDN 由上方「CSDN 自动展开」负责）' },
+            { k: 'linkBypass', al:'link', t: '外链直达', d: '跳过 link.zhihu.com / link.juejin.cn / link.weibo.com 等中转页，直接打开目标网址' },
+            { k: 'customSelectors', al:'selector', t: '自定义选择器规则', d: '补充要隐藏的元素选择器（分号或换行分隔，也可写完整 CSS 规则）；站点改版导致内置规则失效时用它兜底', type: 'text', tip: '.ad-banner; #promo' }
           ]},
-          { title: '② 搜索引擎 · 净化与美化', items: [            { k: 'kgbaidued', t: '百度广告过滤', d: '过滤百度搜索系全站广告（含知道 / 百科 / 文库 / 贴吧）' },
-            { k: 'kggoogleed', t: 'Google 广告过滤', d: '过滤 Google 搜索广告' },
-            { k: 'kg360ed', t: '360 广告过滤', d: '过滤 360 搜索及子站广告' },
-            { k: 'kgbinged', t: 'Bing 广告过滤', d: '过滤 Bing 搜索广告' },
-            { k: 'kgyandexed', t: 'Yandex 广告过滤', d: '过滤 Yandex 搜索广告' },            { k: 'baiducss', t: '百度卡片式美化', d: '百度搜索结果现代卡片式布局' },
-            { k: 'googlecss', t: 'Google 卡片美化', d: 'Google 搜索结果现代卡片式布局' },
-            { k: 'bingcss', t: 'Bing 卡片美化', d: 'Bing 搜索结果现代卡片式布局' },
-            { k: 'yandexcss', t: 'Yandex 卡片美化', d: 'Yandex 搜索结果现代卡片式布局' },
-            { k: 'so360css', t: '360 卡片美化', d: '360 搜索结果现代卡片式布局' },
-            { k: 'baidulogo', t: '搜索结果网站图标', d: '在搜索结果中显示网站 favicon' },
-            { k: 'baidulianjie', t: '链接直达优化', d: '跳过百度跳转链接，直达原始网页' },
-            { k: 'baiduhot', t: '隐藏热搜 / AI 栏', d: '隐藏百度热搜推荐和 AI 辅助侧边栏' },
-            { k: 'googleAI', t: '隐藏 AI 概述', d: '隐藏 Google AI Overview' },
-            { k: 'bingAI', t: '隐藏 Bing Copilot', d: '隐藏 Bing 搜索页的 AI / Copilot 侧边栏与深度搜索区' },
-            { k: 'baidumenu', t: '页面快捷入口', d: '在百度页面显示控制面板入口' }]},
-          { title: '③ 视频平台 · 净化与增强', items: [            { k: 'kgyoued', t: 'YouTube / 优酷 / 腾讯 广告过滤', d: '自动跳过三家平台的贴片广告（同一开关，同时覆盖三家）' },
-            { k: 'kgbilied', t: 'B站广告过滤', d: '过滤 B站推广卡片、直播广告、小火箭广告' },
-            { k: 'haokanPauseAd', t: '好看视频暂停广告', d: '自动关闭好看视频暂停时弹出的联盟暂停广告' },
-            { k: 'kgtwied', t: 'Twitter / X 推广过滤', d: '隐藏推广推文' },            { k: 'ytpRotate', t: 'YouTube 旋转 / 翻转', d: '嵌入旋转 / 翻转 / 填充工具栏（普通视频 + Shorts）' },
-            { k: 'kgbiliQuality', t: 'B站画质解锁', d: '未登录状态解锁 1080P 画质选项' },
-            { k: 'kgbiliLogin', t: 'B站绕过登录', d: '关闭登录弹窗和"请登录后观看"提示' },
+          { title: '② 搜索引擎 · 净化与美化', items: [            { k: 'kgbaidued', p:'baidu', t: '百度广告过滤', d: '过滤百度搜索系全站广告（含知道 / 百科 / 文库 / 贴吧）' },
+            { k: 'kggoogleed', p:'google', t: 'Google 广告过滤', d: '过滤 Google 搜索广告' },
+            { k: 'kg360ed', p:'360', t: '360 广告过滤', d: '过滤 360 搜索及子站广告' },
+            { k: 'kgbinged', p:'bing', t: 'Bing 广告过滤', d: '过滤 Bing 搜索广告' },
+            { k: 'kgyandexed', p:'yandex', t: 'Yandex 广告过滤', d: '过滤 Yandex 搜索广告' },            { k: 'baiducss', p:'baidu', t: '百度卡片式美化', d: '百度搜索结果现代卡片式布局' },
+            { k: 'googlecss', p:'google', t: 'Google 卡片美化', d: 'Google 搜索结果现代卡片式布局' },
+            { k: 'bingcss', p:'bing', t: 'Bing 卡片美化', d: 'Bing 搜索结果现代卡片式布局' },
+            { k: 'yandexcss', p:'yandex', t: 'Yandex 卡片美化', d: 'Yandex 搜索结果现代卡片式布局' },
+            { k: 'so360css', p:'360', t: '360 卡片美化', d: '360 搜索结果现代卡片式布局' },
+            { k: 'baidulogo', p:'baidu', t: '搜索结果网站图标', d: '在搜索结果中显示网站 favicon' },
+            { k: 'baidulianjie', p:'baidu', t: '链接直达优化', d: '跳过百度跳转链接，直达原始网页' },
+            { k: 'baiduhot', p:'baidu', t: '隐藏热搜 / AI 栏', d: '隐藏百度热搜推荐和 AI 辅助侧边栏' },
+            { k: 'googleAI', p:'google', t: '隐藏 AI 概述', d: '隐藏 Google AI Overview' },
+            { k: 'bingAI', p:'bing', t: '隐藏 Bing Copilot', d: '隐藏 Bing 搜索页的 AI / Copilot 侧边栏与深度搜索区' },
+            { k: 'baidumenu', p:'baidu', t: '页面快捷入口', d: '在百度页面显示控制面板入口' }]},
+          { title: '③ 视频平台 · 净化与增强', items: [            { k: 'kgyoued', p:'yt', al:'youtube youku tencent 优酷 腾讯视频 油管', t: 'YouTube / 优酷 / 腾讯 广告过滤', d: '自动跳过三家平台的贴片广告（同一开关，同时覆盖三家）' },
+            { k: 'kgbilied', p:'bili', t: 'B站广告过滤', d: '过滤 B站推广卡片、直播广告、小火箭广告' },
+            { k: 'haokanPauseAd', p:'haokan', t: '好看视频暂停广告', d: '自动关闭好看视频暂停时弹出的联盟暂停广告' },
+            { k: 'kgtwied', p:'twitter', t: 'Twitter / X 推广过滤', d: '隐藏推广推文' },            { k: 'ytpRotate', p:'yt', t: 'YouTube 旋转 / 翻转', d: '嵌入旋转 / 翻转 / 填充工具栏（普通视频 + Shorts）' },
+            { k: 'kgbiliQuality', p:'bili', t: 'B站画质解锁', d: '未登录状态解锁 1080P 画质选项' },
+            { k: 'kgbiliLogin', p:'bili', t: 'B站绕过登录', d: '关闭登录弹窗和"请登录后观看"提示' },
             // 3A（2.0.0）：B站弹幕过滤（默认关）
-            { k: 'biliDanmaku', t: 'B站弹幕过滤', d: '按关键词/正则过滤 B站弹幕（仅 DOM 渲染的弹幕行；Canvas 弹幕请配合 B站自带屏蔽词）' },
-            { k: 'biliDanmakuKeywords', t: '弹幕过滤词', d: '弹幕过滤词：换行/分号/逗号分隔；/正则/ 或 /正则/i 为正则匹配', type: 'text', tip: '关键词或 /正则/，换行或分号分隔' },
+            { k: 'biliDanmaku', p:'bili', t: 'B站弹幕过滤', d: '按关键词/正则过滤 B站弹幕（仅 DOM 渲染的弹幕行；Canvas 弹幕请配合 B站自带屏蔽词）' },
+            { k: 'biliDanmakuKeywords', p:'bili', t: '弹幕过滤词', d: '弹幕过滤词：换行/分号/逗号分隔；/正则/ 或 /正则/i 为正则匹配', type: 'text', tip: '关键词或 /正则/，换行或分号分隔' },
             // 2.0.4：B站系列融合（默认全关）
-            { k: 'biliComments', t: 'B站未登录评论', d: '没登录也能看视频评论：最热/最新、无限加载，只读不发言' },
-            { k: 'biliNoPause', t: 'B站防自动暂停', d: '拦住未登录自动暂停和登录弹窗；自己点的暂停照常生效' },
-            { k: 'biliHomeRefresh', t: 'B站首页刷新免登录', d: '未登录时首页下拉刷新不再要求登录' },
-            { k: 'biliLiveQuality', t: 'B站直播最高画质', d: '进直播间自动切最高画质；手动换后 5 分钟内不干预' },
-            { k: 'biliMobile', t: 'B站移动端优化', d: '手机网页端：去掉登录催促和下载横幅，恢复倍速按钮' },
-            { k: 'kgyoumv', t: 'YouTube 视频下载按钮', d: '在播放器工具栏加下载按钮，跳转到「视频下载」页里选中的解析站并预填链接' },
-            { k: 'kgtwimv', t: 'Twitter / X 视频下载按钮', d: '在推文视频旁添加下载按钮' },
-            { k: 'videoSpeed', t: '视频倍速', d: '全站视频统一播放倍速，1x 位于滑块正中；右侧「1x」一键复位', type: 'range' },
-            { k: 'videoSpeedFloat', t: '倍速悬浮球', d: '页面有视频时在角落显示可拖动小球，点开即可切倍速 / 静默播放 / 恢复 1x；无视频页面自动隐藏' },
+            { k: 'biliComments', p:'bili', t: 'B站未登录评论', d: '没登录也能看视频评论：最热/最新、无限加载，只读不发言' },
+            { k: 'biliNoPause', p:'bili', t: 'B站防自动暂停', d: '拦住未登录自动暂停和登录弹窗；自己点的暂停照常生效' },
+            { k: 'biliHomeRefresh', p:'bili', t: 'B站首页刷新免登录', d: '未登录时首页下拉刷新不再要求登录' },
+            { k: 'biliLiveQuality', p:'bili', t: 'B站直播最高画质', d: '进直播间自动切最高画质；手动换后 5 分钟内不干预' },
+            { k: 'biliMobile', p:'bili', t: 'B站移动端优化', d: '手机网页端：去掉登录催促和下载横幅，恢复倍速按钮' },
+            { k: 'kgyoumv', p:'yt', t: 'YouTube 视频下载按钮', d: '在播放器工具栏加下载按钮，跳转到「视频下载」页里选中的解析站并预填链接' },
+            { k: 'kgtwimv', p:'twitter', t: 'Twitter / X 视频下载按钮', d: '在推文视频旁添加下载按钮' },
+            { k: 'videoSpeed', al:'video speed', t: '视频倍速', d: '全站视频统一播放倍速，1x 位于滑块正中；右侧「1x」一键复位', type: 'range' },
+            { k: 'videoSpeedFloat', al:'speed', t: '倍速悬浮球', d: '页面有视频时在角落显示可拖动小球，点开即可切倍速 / 静默播放 / 恢复 1x；无视频页面自动隐藏' },
             // 3A（2.0.0）：视频增强（默认全关）
-            { k: 'videoPip', t: '视频画中画', d: '页面有视频时在角落显示「画中画」按钮，点按切入/退出画中画' },
-            { k: 'videoLoop', t: '视频循环播放', d: '全站视频循环播放（新加载的视频也自动循环）' },
-            { k: 'videoShot', t: '视频截图', d: '页面有视频时在角落显示「截图」按钮，点按把当前帧存为 PNG' },
-            { k: 'videoVolMemory', t: '音量记忆', d: '跨页记住上次音量：打开新页面视频时自动恢复上次音量' }]},
-          { title: '④ 社区内容 · 广告与登录墙', items: [            { k: 'kgzhihued', t: '知乎广告 + 登录弹窗', d: '过滤知乎广告、关闭登录弹窗并重定向登录页' },
+            { k: 'videoPip', al:'pip', t: '视频画中画', d: '页面有视频时在角落显示「画中画」按钮，点按切入/退出画中画' },
+            { k: 'videoLoop', al:'loop', t: '视频循环播放', d: '全站视频循环播放（新加载的视频也自动循环）' },
+            { k: 'videoShot', al:'screenshot', t: '视频截图', d: '页面有视频时在角落显示「截图」按钮，点按把当前帧存为 PNG' },
+            { k: 'videoVolMemory', al:'volume', t: '音量记忆', d: '跨页记住上次音量：打开新页面视频时自动恢复上次音量' }]},
+          { title: '④ 社区内容 · 广告与登录墙', items: [            { k: 'kgzhihued', p:'zhihu', t: '知乎广告 + 登录弹窗', d: '过滤知乎广告、关闭登录弹窗并重定向登录页' },
             // 3A（2.0.0）：知乎低质量回答过滤（默认关）
-            { k: 'zhihuLowQuality', t: '知乎低质量回答过滤', d: '隐藏低质量回答：短回答且低赞，或已折叠且低赞；顶部有恢复条，可一键恢复' },
-            { k: 'zhihuLQMinLen', t: '最短字数', d: '正文少于该字数才算短回答（默认 30 字）', type: 'text', tip: '如 30' },
-            { k: 'zhihuLQMinUpvotes', t: '最少赞同', d: '赞同少于该数才算低赞（默认 5）', type: 'text', tip: '如 5' },
-            { k: 'zhihuLQHideFolded', t: '隐藏已折叠回答', d: '已被知乎折叠且低赞的回答也隐藏（默认关）' },
-            { k: 'zhihuLQWhitelist', t: '保留名单（作者/关键词）', d: '保留名单：作者名或正文命中即永不隐藏；换行/分号/逗号分隔，支持 /正则/', type: 'text', tip: '作者名或关键词，换行或分号分隔' },
-            { k: 'kgdoubaned', t: '豆瓣广告 + 登录墙', d: '过滤广告并关闭登录弹窗' },
-            { k: 'kgweiboed', t: '微博广告过滤', d: '过滤微博信息流广告' },
+            { k: 'zhihuLowQuality', p:'zhihu', t: '知乎低质量回答过滤', d: '隐藏低质量回答：短回答且低赞，或已折叠且低赞；顶部有恢复条，可一键恢复' },
+            { k: 'zhihuLQMinLen', p:'zhihu', t: '最短字数', d: '正文少于该字数才算短回答（默认 30 字）', type: 'text', tip: '如 30' },
+            { k: 'zhihuLQMinUpvotes', p:'zhihu', t: '最少赞同', d: '赞同少于该数才算低赞（默认 5）', type: 'text', tip: '如 5' },
+            { k: 'zhihuLQHideFolded', p:'zhihu', t: '隐藏已折叠回答', d: '已被知乎折叠且低赞的回答也隐藏（默认关）' },
+            { k: 'zhihuLQWhitelist', p:'zhihu', t: '保留名单（作者/关键词）', d: '保留名单：作者名或正文命中即永不隐藏；换行/分号/逗号分隔，支持 /正则/', type: 'text', tip: '作者名或关键词，换行或分号分隔' },
+            { k: 'kgdoubaned', p:'douban', t: '豆瓣广告 + 登录墙', d: '过滤广告并关闭登录弹窗' },
+            { k: 'kgweiboed', p:'weibo', t: '微博广告过滤', d: '过滤微博信息流广告' },
             // 3A（2.0.0）：微博时间线清理（默认关）
-            { k: 'weiboTimeline', t: '微博时间线清理', d: '清理微博时间线：过滤推广/广告与重复推荐内容' },
-            { k: 'weiboTimelineHidePromo', t: '过滤推广/广告', d: '隐藏带「推广 / 广告 / 热推」徽章或广告容器的微博' },
-            { k: 'weiboTimelineHideDup', t: '过滤重复推荐', d: '隐藏与前面已出现微博正文相同的重复推荐（首条保留）' },
-            { k: 'kgweixined', t: '微信公号广告过滤', d: '过滤微信公众文章里插入的广告和推广' },
-            { k: 'csdnAd', t: 'CSDN 广告过滤', d: '去除 CSDN 广告和登录弹窗' },
-            { k: 'xhsclean', t: '小红书广告清理', d: '清理信息流推广、侧栏广告与登录墙' },
-            { k: 'juejinclean', t: '掘金广告清理', d: '清理掘金信息流与侧栏广告' },
-            { k: 'sfclean', t: '思否广告清理', d: '清理思否广告位与登录墙' }]},
-          { title: '⑤ 社区内容 · 增强', items: [            { k: 'csdnLink', t: 'CSDN 外链直达', d: '跳过 CSDN 外链重定向' },
-            { k: 'csdnExpand', t: 'CSDN 自动展开', d: '自动展开全文和代码块' },
-            { k: 'csdnClean', t: 'CSDN 纯净阅读', d: '隐藏侧边栏，文章居中显示' },
-            { k: 'kgweibomv', t: '微博视频下载', d: '在微博视频旁添加下载按钮' },
-            { k: 'pojieSignIn', t: '吾爱破解自动签到', d: '进入吾爱破解论坛后自动完成每日签到' },            { k: 'ldNewTab', t: 'linux.do 标题新标签', d: '点击话题标题时在新标签页打开' },
-            { k: 'ldFloor', t: 'linux.do 帖子内楼层号', d: '在帖子页每个回复头部显示「N 楼」（楼主显示「楼主」）' },
-            { k: 'ldQuickShare', t: 'linux.do 快捷分享', d: '帖子页右下角显示「分享」按钮，一键复制标题 / 分类 / 标签 / 链接' }]},
+            { k: 'weiboTimeline', p:'weibo', t: '微博时间线清理', d: '清理微博时间线：过滤推广/广告与重复推荐内容' },
+            { k: 'weiboTimelineHidePromo', p:'weibo', t: '过滤推广/广告', d: '隐藏带「推广 / 广告 / 热推」徽章或广告容器的微博' },
+            { k: 'weiboTimelineHideDup', p:'weibo', t: '过滤重复推荐', d: '隐藏与前面已出现微博正文相同的重复推荐（首条保留）' },
+            { k: 'kgweixined', p:'weixin', t: '微信公号广告过滤', d: '过滤微信公众文章里插入的广告和推广' },
+            { k: 'csdnAd', p:'csdn', t: 'CSDN 广告过滤', d: '去除 CSDN 广告和登录弹窗' },
+            { k: 'xhsclean', p:'xiaohongshu', t: '小红书广告清理', d: '清理信息流推广、侧栏广告与登录墙' },
+            { k: 'juejinclean', p:'juejin', t: '掘金广告清理', d: '清理掘金信息流与侧栏广告' },
+            { k: 'sfclean', p:'segmentfault', t: '思否广告清理', d: '清理思否广告位与登录墙' }]},
+          { title: '⑤ 社区内容 · 增强', items: [            { k: 'csdnLink', p:'csdn', t: 'CSDN 外链直达', d: '跳过 CSDN 外链重定向' },
+            { k: 'csdnExpand', p:'csdn', t: 'CSDN 自动展开', d: '自动展开全文和代码块' },
+            { k: 'csdnClean', p:'csdn', t: 'CSDN 纯净阅读', d: '隐藏侧边栏，文章居中显示' },
+            { k: 'kgweibomv', p:'weibo', t: '微博视频下载', d: '在微博视频旁添加下载按钮' },
+            { k: 'pojieSignIn', p:'pojie', t: '吾爱破解自动签到', d: '进入吾爱破解论坛后自动完成每日签到' },            { k: 'ldNewTab', p:'linuxdo', t: 'linux.do 标题新标签', d: '点击话题标题时在新标签页打开' },
+            { k: 'ldFloor', p:'linuxdo', t: 'linux.do 帖子内楼层号', d: '在帖子页每个回复头部显示「N 楼」（楼主显示「楼主」）' },
+            { k: 'ldQuickShare', p:'linuxdo', t: 'linux.do 快捷分享', d: '帖子页右下角显示「分享」按钮，一键复制标题 / 分类 / 标签 / 链接' }]},
           // ⑧ 内容屏蔽（关键词 / 网址）原在「净化增强」组，但它的**名单**（pingbikw / pingbiurl）
           //   一直挂在「名单管理」组 —— 开关与名单分居两处，用户按直觉去「名单管理」找开关会扑空。
           //   v1.1.0：整节迁到「名单管理」，与③内容级名单同页，开关与名单终于同框。
@@ -10303,22 +10320,22 @@
         key: 'captcha', label: '验证码识别', icon: '🔑',
         sections: [
           { title: '① 基础开关', items: [
-            { k: 'captchaEnabled', t: '启用验证码识别', d: '总开关。默认关闭，按需开启；关闭后本页所有设置均不生效。⚠ 免责声明：本分组所接 OCR / 验证码识别服务（含极速 / 精准 / 云码）均为第三方提供，与本脚本无隶属或合作关系；填写接口后，验证码图片与识别码会发送至你所填写的服务器，请仅使用你信任的服务并自行保管账号凭证；脚本不内置任何接口、不收取任何费用，亦不对第三方服务做任何担保。' },
-            { k: 'captchaTrigger', t: '触发方式', d: '手动：点悬浮「识」按钮才扫描（零常驻开销，推荐）；白名单：仅下方名单站点自动扫描；全局：全站常驻扫描（最耗性能，不推荐）。', type: 'select', opts: [['manual','手动（推荐·最省）'],['whitelist','白名单站点'],['global','全局常驻（最耗）']] }
+            { k: 'captchaEnabled', p:'captcha', t: '启用验证码识别', d: '总开关。默认关闭，按需开启；关闭后本页所有设置均不生效。⚠ 免责声明：本分组所接 OCR / 验证码识别服务（含极速 / 精准 / 云码）均为第三方提供，与本脚本无隶属或合作关系；填写接口后，验证码图片与识别码会发送至你所填写的服务器，请仅使用你信任的服务并自行保管账号凭证；脚本不内置任何接口、不收取任何费用，亦不对第三方服务做任何担保。' },
+            { k: 'captchaTrigger', p:'captcha', t: '触发方式', d: '手动：点悬浮「识」按钮才扫描（零常驻开销，推荐）；白名单：仅下方名单站点自动扫描；全局：全站常驻扫描（最耗性能，不推荐）。', type: 'select', opts: [['manual','手动（推荐·最省）'],['whitelist','白名单站点'],['global','全局常驻（最耗）']] }
           ]},
           { title: '② 识别引擎与凭证', items: [
-            { k: 'captchaEngine', t: '识别引擎', d: '自动：极速接口优先，失败后回退精准；极速：免识别码，但需填写下方接口地址（数英/算术）；精准：需下方识别码（支持滑块）。', type: 'select', opts: [['auto','自动（极速优先）'],['fast','极速（免识别码·需接口地址）'],['precise','精准（需识别码·含滑块）']] },
-            { k: 'captchaApiFast', t: '极速接口地址', d: '「极速」引擎调用的服务地址。留空 = 极速引擎直接跳过，不向任何外部服务器发送数据。请自行搭建或选用可信 OCR 服务后填写；验证码图片将上传至该地址。脚本不内置任何服务商，点右侧「如何获取」查看可选服务与填写方式。', type: 'text', tip: '粘贴你信任的 OCR 服务地址（可自建/社区/商业接口）', preset: 'captchaApiFast' },
-            { k: 'captchaApiPrecise', t: '精准接口地址', d: '「精准」引擎（含滑块）调用的服务地址。留空 = 精准引擎直接跳过。填写后验证码图片、识别码与当前网页网址会发送给该服务器；脚本不内置任何服务商，点右侧「如何获取」在文档里挑一个可用接口。', type: 'text', tip: '粘贴你选定的接口地址', preset: 'captchaApiPrecise' },
-            { k: 'captchaPreciseId', t: '精准引擎识别码', d: '仅「精准 / 自动」模式需要，由你所填写的接口服务方提供（位数见该服务说明）。留空则精准模式跳过识别。', type: 'text', tip: '服务方给你的识别码' },
-            { k: 'captchaMathApi', t: '算术接口地址', d: '仅「算术验证码」（如「3+5=?」图片）需要。脚本不内置任何服务商，请填入一个支持 {image, type, token} JSON 协议的识别接口地址；留空则算术图跳过识别，不会上传任何内容。', type: 'text', tip: '如 https://你的服务/api/ocr', preset: 'captchaMathApi' },
-            { k: 'captchaYunmaToken', t: '算术验证码 Token', d: '仅「算术验证码」需要（如「3+5=?」图片）。需你自备支持算术图的 OCR 服务 Token（多为按次计费），脚本不内置任何服务商；点右侧「如何获取」查看可选服务。留空则算术图跳过识别。', type: 'text', tip: '服务方给你的 Token', preset: 'captchaYunmaToken' },
-            { k: 'captchaYunmaDev', t: '开发者标识（可选）', d: '你所选识别服务后台的「开发者标识」，用于把调用归属到你的账号。可选，留空则请求不带该标识（由服务方自行归属），不影响识别功能。', type: 'text', tip: '服务方的开发者标识（可留空）' }
+            { k: 'captchaEngine', p:'captcha', t: '识别引擎', d: '自动：极速接口优先，失败后回退精准；极速：免识别码，但需填写下方接口地址（数英/算术）；精准：需下方识别码（支持滑块）。', type: 'select', opts: [['auto','自动（极速优先）'],['fast','极速（免识别码·需接口地址）'],['precise','精准（需识别码·含滑块）']] },
+            { k: 'captchaApiFast', p:'captcha', t: '极速接口地址', d: '「极速」引擎调用的服务地址。留空 = 极速引擎直接跳过，不向任何外部服务器发送数据。请自行搭建或选用可信 OCR 服务后填写；验证码图片将上传至该地址。脚本不内置任何服务商，点右侧「如何获取」查看可选服务与填写方式。', type: 'text', tip: '粘贴你信任的 OCR 服务地址（可自建/社区/商业接口）', preset: 'captchaApiFast' },
+            { k: 'captchaApiPrecise', p:'captcha', t: '精准接口地址', d: '「精准」引擎（含滑块）调用的服务地址。留空 = 精准引擎直接跳过。填写后验证码图片、识别码与当前网页网址会发送给该服务器；脚本不内置任何服务商，点右侧「如何获取」在文档里挑一个可用接口。', type: 'text', tip: '粘贴你选定的接口地址', preset: 'captchaApiPrecise' },
+            { k: 'captchaPreciseId', p:'captcha', t: '精准引擎识别码', d: '仅「精准 / 自动」模式需要，由你所填写的接口服务方提供（位数见该服务说明）。留空则精准模式跳过识别。', type: 'text', tip: '服务方给你的识别码' },
+            { k: 'captchaMathApi', p:'captcha', t: '算术接口地址', d: '仅「算术验证码」（如「3+5=?」图片）需要。脚本不内置任何服务商，请填入一个支持 {image, type, token} JSON 协议的识别接口地址；留空则算术图跳过识别，不会上传任何内容。', type: 'text', tip: '如 https://你的服务/api/ocr', preset: 'captchaMathApi' },
+            { k: 'captchaYunmaToken', p:'captcha', t: '算术验证码 Token', d: '仅「算术验证码」需要（如「3+5=?」图片）。需你自备支持算术图的 OCR 服务 Token（多为按次计费），脚本不内置任何服务商；点右侧「如何获取」查看可选服务。留空则算术图跳过识别。', type: 'text', tip: '服务方给你的 Token', preset: 'captchaYunmaToken' },
+            { k: 'captchaYunmaDev', p:'captcha', t: '开发者标识（可选）', d: '你所选识别服务后台的「开发者标识」，用于把调用归属到你的账号。可选，留空则请求不带该标识（由服务方自行归属），不影响识别功能。', type: 'text', tip: '服务方的开发者标识（可留空）' }
           ]},
           { title: '③ 智能与防护', items: [
-            { k: 'captchaAutoFind', t: '自动查找验证码', d: '无手动规则时，按属性关键词（code/captcha/yzm…）自动定位验证码与输入框并填充。' },
-            { k: 'captchaShowHint', t: '显示提示条', d: '顶部灰条显示识别状态（识别中 / 完成 / 错误）。' },
-            { k: 'captchaSlide', t: '滑动验证码', d: '启用滑动拼图 / 滑块行为验证码的自动识别与拖拽。需「精准引擎 + 识别码」。' }
+            { k: 'captchaAutoFind', p:'captcha', t: '自动查找验证码', d: '无手动规则时，按属性关键词（code/captcha/yzm…）自动定位验证码与输入框并填充。' },
+            { k: 'captchaShowHint', p:'captcha', t: '显示提示条', d: '顶部灰条显示识别状态（识别中 / 完成 / 错误）。' },
+            { k: 'captchaSlide', p:'captcha', t: '滑动验证码', d: '启用滑动拼图 / 滑块行为验证码的自动识别与拖拽。需「精准引擎 + 识别码」。' }
           ]}
         ]
       },
@@ -10326,10 +10343,10 @@
         key: 'selsearch', label: '划词搜索', icon: '✏️',
         sections: [
           { title: '总开关', items: [
-            { k: 'selectionSearch', t: '启用划词搜索', d: '选中网页文字弹出搜索工具条（默认开启，修改后刷新页面生效）' },
-            { k: 'selSearchShowTranslate', t: '显示翻译按钮', d: '工具条末尾显示「译」按钮，点按划词翻译' },
-            { k: 'selSearchTransAuto', t: '自动翻译', d: '划词后立即自动翻译（默认关闭，避免打扰）' },
-            { k: 'selSearchAlwaysShowOpenLink', t: '打开链接按钮常驻', d: '无论选中内容是否像地址，都显示「打开网站」按钮（默认关闭）' }
+            { k: 'selectionSearch', p:'selsearch', t: '启用划词搜索', d: '选中网页文字弹出搜索工具条（默认开启，修改后刷新页面生效）' },
+            { k: 'selSearchShowTranslate', p:'selsearch', t: '显示翻译按钮', d: '工具条末尾显示「译」按钮，点按划词翻译' },
+            { k: 'selSearchTransAuto', p:'selsearch', t: '自动翻译', d: '划词后立即自动翻译（默认关闭，避免打扰）' },
+            { k: 'selSearchAlwaysShowOpenLink', p:'selsearch', t: '打开链接按钮常驻', d: '无论选中内容是否像地址，都显示「打开网站」按钮（默认关闭）' }
           ]}
         ],
         custom: 'selsearch'
@@ -10346,8 +10363,8 @@
           // 「全局增强」section 已撤销：darkMode（暗黑模式）与 cleanCopy（干净复制）归位到
           // 「净化增强 → ① 通用防护（全站生效）」与护眼模式同框；界面语言 uiLang 移至左栏。
           { title: '统计与显示', items: [
-            { k: 'adStats', t: '广告拦截统计', d: '统计并显示本次/累计/当前站点拦截数量。关闭后不再扫描 DOM，可略微降低开销，设置面板仍显示「统计已关闭」' },
-            { k: 'adBadge', t: '右下角拦截计数角标', d: '在页面右下角常驻一个小盾牌，显示本次已拦截的广告数量，点击可查看明细（本次/累计/当前站点）。默认关闭，避免遮挡页面内容。' }
+            { k: 'adStats', al:'stats', t: '广告拦截统计', d: '统计并显示本次/累计/当前站点拦截数量。关闭后不再扫描 DOM，可略微降低开销，设置面板仍显示「统计已关闭」' },
+            { k: 'adBadge', al:'badge', t: '右下角拦截计数角标', d: '在页面右下角常驻一个小盾牌，显示本次已拦截的广告数量，点击可查看明细（本次/累计/当前站点）。默认关闭，避免遮挡页面内容。' }
           ]}
         ]
       },
@@ -10390,11 +10407,11 @@
         key: 'shortcuts', label: '快捷键', icon: '⌨️',
         sections: [
           { title: '全局快捷键', items: [
-            { k: 'shortcutPanel', t: '打开控制面板', d: 'Ctrl+Shift+A 一键打开设置面板' },
-            { k: 'shortcutPause', t: '暂停/恢复净化', d: 'Ctrl+Shift+P 全局暂停或恢复广告净化' }
+            { k: 'shortcutPanel', al:'panel shortcut', t: '打开控制面板', d: 'Ctrl+Shift+A 一键打开设置面板' },
+            { k: 'shortcutPause', al:'pause', t: '暂停/恢复净化', d: 'Ctrl+Shift+P 全局暂停或恢复广告净化' }
           ]},
           { title: 'YouTube 视频旋转', items: [
-            { k: 'shortcutYtp', t: '旋转快捷键', d: 'Alt+Shift+R/F/H/V 旋转/填充/翻转视频' }
+            { k: 'shortcutYtp', p:'yt', t: '旋转快捷键', d: 'Alt+Shift+R/F/H/V 旋转/填充/翻转视频' }
           ]},
           /* 3B：面板内键盘操作说明（纯文字行，带两个 ? 帮助入口） */
           { title: '面板内键盘操作', note: 'Tab 在面板内移动焦点 · Esc 关闭面板 · Ctrl+Shift+A 打开面板', noteHelp: ['shortcutEsc', 'shortcutTab'], items: [] }
@@ -10444,6 +10461,103 @@
       sortable.forEach(g => groups.push(g));
       pinned.forEach(g => groups.push(g));
     })();
+
+    // 2.1.0：平台别名 + 本站推荐 + 组内聚类（三者共用 item 上的 p 标记）
+    //   p 驱动聚类与搜索别名；al 为空时用 NC_ALIAS[p]，有值时优先用 al。
+    //   别名只写平台名/俗称/缩写，平台内各开关共用一条，不逐项抄名字，体积最小。
+    const NC_ALIAS = {
+      bili: 'bilibili 哔哩哔哩 b站', yt: 'youtube 油管', twitter: 'twitter 推特 x',
+      weibo: 'weibo 微博', zhihu: 'zhihu 知乎', baidu: 'baidu 百度',
+      google: 'google 谷歌', bing: 'bing 必应', '360': '360 so', yandex: 'yandex',
+      haokan: 'haokan 好看视频', douban: 'douban 豆瓣', weixin: 'weixin 微信 公众号',
+      csdn: 'csdn', xiaohongshu: 'xiaohongshu 小红书 xhs', juejin: 'juejin 掘金',
+      segmentfault: 'segmentfault 思否 sf', pojie: '52pojie 吾爱破解 pojie',
+      linuxdo: 'linux.do linuxdo', captcha: 'captcha 验证码',
+      selsearch: 'selection search 划词', eyecare: 'eye care 护眼'
+    };
+    // 推荐表：[平台, 站名, host 特征, 默认推荐 keys, [页面特征, keys][]]
+    //   host 匹配：('.' + HOST + '.') 含 '.特征.'（子域/区域域名都命中，x.com 不会误撞 box.com）；
+    //   页面规则按顺序取第一条命中，否则用默认 keys；顺序：具体 host 在前（haokan 在 baidu 前）。
+    //   推荐只放布尔开关（videoSpeed 是 range 滑块，不进栏）。
+    const NC_REC_MAP = [
+      ['bili', '哔哩哔哩', 'bilibili.com',
+        ['biliHomeRefresh', 'kgbilied', 'kgbiliQuality', 'biliComments', 'biliNoPause', 'biliDanmaku', 'biliMobile'],
+        [['/video/', ['biliComments', 'kgbiliQuality', 'biliNoPause', 'kgbiliLogin', 'biliDanmaku']],
+         ['live', ['biliLiveQuality', 'kgbilied', 'kgbiliQuality']]]],
+      ['haokan', '好看视频', 'haokan.baidu.com', ['haokanPauseAd']],
+      ['baidu', '百度', 'baidu.com', ['kgbaidued', 'baiducss', 'baidulianjie', 'baiduhot', 'baidumenu', 'baidulogo']],
+      ['zhihu', '知乎', 'zhihu.com', ['kgzhihued', 'zhihuLowQuality', 'autoUnfold', 'linkBypass']],
+      ['weibo', '微博', 'weibo.com', ['kgweiboed', 'weiboTimeline', 'kgweibomv']],
+      ['google', '谷歌', 'google.com', ['kggoogleed', 'googlecss', 'googleAI']],
+      ['bing', '必应', 'bing.com', ['kgbinged', 'bingcss', 'bingAI']],
+      ['360', '360 搜索', 'so.com', ['kg360ed', 'so360css']],
+      ['yandex', 'Yandex', 'yandex', ['kgyandexed', 'yandexcss']],
+      ['yt', 'YouTube', 'youtube.com', ['kgyoued', 'ytpRotate', 'kgyoumv']],
+      ['yt', 'YouTube', 'youtu.be', ['kgyoued', 'ytpRotate', 'kgyoumv']],
+      ['youku', '优酷', 'youku.com', ['kgyoued']],
+      ['tencent', '腾讯视频', 'v.qq.com', ['kgyoued']],
+      ['twitter', 'Twitter / X', 'twitter.com', ['kgtwied', 'kgtwimv']],
+      ['twitter', 'Twitter / X', 'x.com', ['kgtwied', 'kgtwimv']],
+      ['csdn', 'CSDN', 'csdn.net', ['csdnAd', 'csdnExpand', 'csdnClean', 'csdnLink']],
+      ['douban', '豆瓣', 'douban.com', ['kgdoubaned']],
+      ['xiaohongshu', '小红书', 'xiaohongshu.com', ['xhsclean']],
+      ['juejin', '掘金', 'juejin.cn', ['juejinclean']],
+      ['segmentfault', '思否', 'segmentfault.com', ['sfclean']],
+      ['weixin', '微信公众号', 'mp.weixin.qq.com', ['kgweixined']],
+      ['linuxdo', 'linux.do', 'linux.do', ['ldNewTab', 'ldFloor', 'ldQuickShare']],
+      ['pojie', '吾爱破解', '52pojie.cn', ['pojieSignIn']]
+    ];
+    // 无专属推荐的站：通用项（都在净化增强 ① 组，跳转不出本组）
+    const NC_REC_GENERIC = ['darkMode', 'baidueye', 'cleanCopy', 'autoUnfold'];
+    // 当前站点的画像：{ p, site, keys }，没命中返回 null
+    function ncSiteProfile() {
+      const h = '.' + String(HOST || '').toLowerCase() + '.';
+      const href = String((typeof location !== 'undefined' && location.href) || '');
+      for (const e of NC_REC_MAP) {
+        if (h.indexOf('.' + e[2] + '.') < 0) continue;
+        let keys = e[3];
+        const pages = e[4] || [];
+        for (const pg of pages) {
+          if (pg[0] === '' || href.indexOf(pg[0]) >= 0) { keys = pg[1]; break; }
+        }
+        return { p: e[0], site: e[1], keys: keys };
+      }
+      return null;
+    }
+    const NC_PROFILE = ncSiteProfile();
+    // item.k → item（推荐栏取标题/描述用；复用 groups 里现成的 t/d，不另写文案）
+    const ITEM_BY_KEY = {};
+    groups.forEach(g => {
+      (g.sections || []).forEach(sec => (sec.items || []).forEach(it => { ITEM_BY_KEY[it.k] = it; }));
+      (g.listSections || []).forEach(ls => { if (ls.switch) ITEM_BY_KEY[ls.switch.k] = ls.switch; });
+    });
+    // 组内按平台聚类：同一平台的项排在一起（键 = 平台首次出现位置，通用项用自身下标锚定，
+    //   相对顺序不动）；当前站点的平台键为 -1，提到组最前面。只改顺序，不改功能与开关。
+    function ncClusterItems(items, curP) {
+      const first = {};
+      items.forEach((it, i) => { if (it.p && first[it.p] === undefined) first[it.p] = i; });
+      return items.map((it, i) => ({ it: it, k: it.p ? (it.p === curP ? -1 : first[it.p]) : i, i: i }))
+        .sort((a, b) => (a.k - b.k) || (a.i - b.i)).map(x => x.it);
+    }
+    // 本站推荐栏：只挂在「净化增强」组右侧（桌面）；窄屏 CSS 里改到该页顶部。
+    function buildRecRail() {
+      const prof = NC_PROFILE;
+      const keys = prof ? prof.keys : NC_REC_GENERIC;
+      const rows = keys.map(k => {
+        const it = ITEM_BY_KEY[k];
+        if (!it) return '';
+        return '<div class="zk-rec-row" data-key="' + k + '" tabindex="0" role="button">'
+          + '<div class="zk-rec-info"><div class="zk-rec-name">' + escHtml(tp('item.t.' + k, it.t)) + '</div>'
+          + '<div class="zk-rec-desc">' + escHtml(tp('item.d.' + k, it.d)) + '</div></div>'
+          + '<label class="zk-set-switch zk-rec-switch"><input type="checkbox"' + (baidu[k] ? ' checked' : '') + '><span class="zk-set-slider"></span></label></div>';
+      }).join('');
+      return '<aside class="zk-rec-rail">'
+        + '<div class="zk-rec-head"><span class="zk-rec-title">' + escHtml(tp('panel.recommended', '本站推荐')) + '</span>'
+        + (prof ? '<span class="zk-rec-site">' + escHtml(prof.site) + '</span>' : '') + '</div>'
+        + (prof ? '' : '<div class="zk-rec-note">' + escHtml(tp('panel.recGeneric', '本站暂无专属功能，先看看通用项')) + '</div>')
+        + '<div class="zk-rec-list">' + rows + '</div>'
+        + '<div class="zk-rec-foot">' + escHtml(tp('panel.recHint', '点一行跳到对应设置，开关可直接切换')) + '</div></aside>';
+    }
 
     // 生成切换开关 / 下拉 / 文本 HTML
     function buildSwitch(item, val) {
@@ -10530,8 +10644,11 @@
           siteOvBtn = '<button type="button" class="zk-set-site-ov' + _cls + '" data-key="' + item.k + '" title="在本站单独开启/关闭此功能">'+ _txt + '</button>';
         } catch (e) {}
       }
+      // 2.1.0：搜索别名（名称 + 描述 + 别名一起匹配；别名不进可见文本，只进 textContent 供搜索命中）
+      const _al = item.al || (item.p ? (NC_ALIAS[item.p] || '') : '');
+      const _aliasHtml = _al ? `<span class="zk-set-alias">${_al}</span>` : '';
       return `<div class="zk-set-row" data-key="${item.k}">
-        <div class="zk-set-row-info"><div class="zk-set-row-label">${tLabel}${help}</div><div class="zk-set-row-desc">${tDesc}</div></div>
+        <div class="zk-set-row-info"><div class="zk-set-row-label">${tLabel}${help}</div><div class="zk-set-row-desc">${tDesc}</div>${_aliasHtml}</div>
         ${ctrl}${siteOvBtn}
       </div>`;
     }
@@ -10552,7 +10669,8 @@
         const secKey = 'sec.' + sec.title;
         const secTitle = tp(secKey, sec.title);
         h += `<div class="zk-set-group" data-group="${sec.title}"><div class="zk-set-group-title"><span class="zk-set-group-title-text">${secTitle}</span>${buildGroupToggle(sec)}</div>`;
-        for (const item of sec.items) {
+        // 2.1.0：组内按平台聚类重排（当前站点平台置顶）；只改顺序，不改功能与开关
+        for (const item of ncClusterItems(sec.items, NC_PROFILE ? NC_PROFILE.p : '')) {
           h += buildSwitch(item, PROXY_SWITCH[item.k] ? readProxy(PROXY_SWITCH[item.k]) : baidu[item.k]);
         }
         // 3B：纯说明行（无开关）：sec.note 是简中 fallback，走 tp('panel.kbdHint') 取字典；
@@ -10610,7 +10728,13 @@
       // 旧写法是 if(custom){...}else{...}，导致 custom 组的 sections 被整体跳过 ——
       // 划词的 4 个总开关（含「启用划词搜索」）在面板里根本不渲染，用户想关都关不掉。
       // 顺序：总开关在上，自定义详细面板在下。
-      if (g.sections) sectionsHtml += buildSectionsHtml(g.sections);
+      if (g.sections) {
+        const sHtml = buildSectionsHtml(g.sections);
+        // 2.1.0：净化增强页右侧挂「本站推荐」栏（桌面右侧栏；窄屏 CSS 里改到该页顶部）
+        sectionsHtml += (g.key === 'adblock')
+          ? '<div class="zk-rec-wrap"><div class="zk-rec-main">' + sHtml + '</div>' + buildRecRail() + '</div>'
+          : sHtml;
+      }
       if (g.listSections) sectionsHtml += buildListSectionsHtml(g.listSections);
       if (g.custom) sectionsHtml += `<div class="zkss-root" data-zkss="${g.custom}"></div>`;
       sectionsHtml += '</div>';
@@ -11361,7 +11485,9 @@
     }
 
     // 自动保存：所有 checkbox toggle 即时写入
-    sr.querySelectorAll('.zk-set-switch input[type="checkbox"]').forEach(cb => {
+    //   2.1.0：只绑主行里的开关（.zk-set-row 内）；推荐栏的开关另有专属绑定，
+    //   若也走这里，closest('.zk-set-row') 会取到 null 而抛错。
+    sr.querySelectorAll('.zk-set-row .zk-set-switch input[type="checkbox"]').forEach(cb => {
       cb.addEventListener('change', function() {
         const row = this.closest('.zk-set-row');
         const key = row.getAttribute('data-key');
@@ -11418,11 +11544,57 @@
           if (key === 'videoVolMemory') {
             try { ncInitVideoEnhanceRuntime(); } catch (e) {}
           }
+          // 2.1.0：主行改了，推荐栏里的同一开关也要跟着变（双向同步的另一半）
+          try { const _rs = sr.querySelector('.zk-rec-row[data-key="' + key + '"] input[type="checkbox"]'); if (_rs) _rs.checked = this.checked; } catch (e) {}
           // 说明：站点级生效范围（siteScopeMode）是 select 而非 checkbox，它的提示在下方
           //   「下拉 / 文本 即时保存」分支里，不在本分支。
         }
       });
     });
+
+    // 2.1.0：本站推荐栏 —— 点行跳转 + 高亮，开关直切（走主行同一个 change 处理）
+    (function bindRecRail() {
+      const rail = sr.querySelector('.zk-rec-rail');
+      if (!rail) return;
+      function jumpToSetting(key) {
+        const row = sr.querySelector('.zk-set-row[data-key="' + key + '"]');
+        if (!row) return;
+        const sec = row.closest('.zk-set-section');
+        if (sec && !sec.classList.contains('active')) {
+          const cat = sr.querySelector('.zk-set-cat[data-cat="' + sec.getAttribute('data-section') + '"]');
+          if (cat) cat.click();
+        }
+        try {
+          let reduced = false;
+          try { reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+          if (typeof row.scrollIntoView === 'function') row.scrollIntoView({ block: 'center', behavior: reduced ? 'auto' : 'smooth' });
+        } catch (e) {}
+        row.classList.remove('zk-rec-flash'); void row.offsetWidth; row.classList.add('zk-rec-flash');
+        setTimeout(() => { try { row.classList.remove('zk-rec-flash'); } catch (e) {} }, 1400);
+      }
+      rail.addEventListener('click', e => {
+        if (e.target.closest('.zk-rec-switch')) return; // 开关自己处理，不跳转
+        const row = e.target.closest('.zk-rec-row');
+        if (row) jumpToSetting(row.getAttribute('data-key'));
+      });
+      rail.addEventListener('keydown', e => {
+        if (e.key !== 'Enter' && e.key !== ' ') return;
+        const row = e.target.closest('.zk-rec-row');
+        if (!row || e.target.closest('.zk-rec-switch')) return;
+        e.preventDefault();
+        jumpToSetting(row.getAttribute('data-key'));
+      });
+      rail.querySelectorAll('.zk-rec-switch input[type="checkbox"]').forEach(cb => {
+        cb.addEventListener('change', function () {
+          const row = this.closest('.zk-rec-row');
+          const key = row && row.getAttribute('data-key');
+          if (!key) return;
+          const mainCb = sr.querySelector('.zk-set-row[data-key="' + key + '"] input[type="checkbox"]');
+          if (mainCb) { mainCb.checked = this.checked; mainCb.dispatchEvent(new window.Event('change', { bubbles: true })); }
+          else autoSave(key, this.checked, true);
+        });
+      });
+    })();
 
     // 「如何获取」引导按钮：只跳 README 的第三方服务章节，不会自动写入任何地址（脚本不内置任何服务商）。
     sr.querySelectorAll('.zk-set-preset-btn').forEach(btn => {
@@ -13403,12 +13575,15 @@
       searchClear.classList.remove('show');
       sr.querySelectorAll(NC_FILTER_ROWS + ', .zk-set-group').forEach(el => el.style.removeProperty('display'));
       const note = sr.querySelector('#zk-set-search-note'); if (note) note.remove();
+      // 2.1.0：搜索时推荐栏藏起来（它的行不参与过滤计数，留着会误导）；清空搜索时恢复
+      const _rail = sr.querySelector('.zk-rec-rail'); if (_rail) _rail.style.removeProperty('display');
       updateToTop(); // 过滤会改变内容高度，重新判断回顶按钮显隐
     }
     function applyFilter() {
       const q = (searchInput.value || '').trim().toLowerCase();
       searchClear.classList.toggle('show', !!searchInput.value);
       if (!q) { clearFilter(); const act = sr.querySelector('.zk-set-cat.active') || cats[0]; if (act) act.click(); return; }
+      const _rail = sr.querySelector('.zk-rec-rail'); if (_rail) _rail.style.display = 'none';
       let total = 0;
       sections.forEach(s => {
         const rows = s.querySelectorAll(NC_FILTER_ROWS);
@@ -15529,6 +15704,7 @@
        （MIT License 约 1000 字直接把弹窗撑满，Na 2026-12-10 真机反馈）。
        srcBlock：原文 >120 字才出块（默认收起 3 行 + 展开/收起按钮），
        短文本返回 ''，不添一块 UI；样式/展开接线与上一轮同一套。 */
+    const TR_HEAD = '<div class="sh-tr-head"><span class="sh-tr-word">'; // 划词翻译头（5 条渲染路径共用）
     function headWord(s) {
       const t = String(s == null ? '' : s);
       return t.length > 40 ? t.slice(0, 40) + '…' : t;
@@ -15540,7 +15716,7 @@
         + '<button type="button" class="sh-tr-more" data-more="' + esc(t('sel.expandSrc')) + '" data-less="' + esc(t('sel.collapseSrc')) + '">' + esc(t('sel.expandSrc')) + '</button></div>';
     }
     function renderDict(d) {
-      let html = '<div class="sh-tr-head"><span class="sh-tr-word">' + esc(headWord(d.word)) + '</span>';
+      let html = TR_HEAD + esc(headWord(d.word)) + '</span>';
       if (d.phonetics.length) {
         d.phonetics.forEach((p, i) => {
           html += '<span class="sh-tr-speak" data-audio="' + esc(p.audio) + '" data-word="' + esc(d.word) + '" data-lang="en-US">' + ICON_SPK + '</span>'
@@ -15563,7 +15739,7 @@
       return html;
     }
     function renderTranslate(text, from, engine) {
-      return '<div class="sh-tr-head"><span class="sh-tr-word">' + esc(headWord(text)) + '</span>'
+      return TR_HEAD + esc(headWord(text)) + '</span>'
         + '<span class="sh-tr-speak" data-word="' + esc(text) + '"></span></div>'
         + '<div class="sh-tr-body"><div class="sh-tr-trans">' + esc(text) + '</div></div>'
         + '<div class="sh-tr-engine">' + esc(engine) + '</div>';
@@ -15572,7 +15748,7 @@
        主译文 + 词性/词条/反向翻译（Google dt=bd）+ 多译者候选（MyMemory matches），
        不再是干巴巴一行字。所有块可选，缺就跳过 */
     function renderTransRich(o) {
-      let html = '<div class="sh-tr-head"><span class="sh-tr-word">' + esc(headWord(o.src)) + '</span>'
+      let html = TR_HEAD + esc(headWord(o.src)) + '</span>'
         + '<span class="sh-tr-speak" data-word="' + esc(o.src) + '" data-lang="' + (o.from === 'zh' || detectLang(o.src) === 'zh' ? 'zh-CN' : 'en-US') + '">' + ICON_SPK + '</span>'
         + (o.from ? '<span class="sh-tr-ph"><span class="sh-tr-spk">检测</span>' + esc(o.from) + '</span>' : '')
         + '</div><div class="sh-tr-body">';
@@ -15606,7 +15782,7 @@
     }
     function renderIciba(d, transText, engineName) {
       const lang = d.isZh ? 'zh-CN' : 'en-US';
-      let html = '<div class="sh-tr-head"><span class="sh-tr-word">' + esc(headWord(d.word)) + '</span>'
+      let html = TR_HEAD + esc(headWord(d.word)) + '</span>'
         + '<span class="sh-tr-speak" data-word="' + esc(d.word) + '" data-lang="' + lang + '">' + ICON_SPK + '</span>';
       d.phonetics.forEach(p => {
         if (p.text) html += '<span class="sh-tr-ph"><span class="sh-tr-spk">' + esc(p.label) + '</span>/' + esc(p.text) + '/</span>';
@@ -15644,7 +15820,7 @@
       const src = o.src || '';
       const isZh = o.srcLang === 'zh';
       const lang = isZh ? 'zh-CN' : 'en-US';
-      let html = '<div class="sh-tr-head"><span class="sh-tr-word">' + esc(headWord(src)) + '</span>'
+      let html = TR_HEAD + esc(headWord(src)) + '</span>'
         + '<span class="sh-tr-speak" data-word="' + esc(src) + '" data-lang="' + lang + '">' + ICON_SPK + '</span>';
       if (isZh && o.baiduDict && o.baiduDict.pinyin) html += '<span class="sh-tr-pinyin">' + esc(o.baiduDict.pinyin) + '</span>';
       html += '</div>';
