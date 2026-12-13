@@ -9,7 +9,20 @@
 
 ---
 
-### v2.0.3（当前版本 · 2026-12-13）
+### v2.0.4（当前版本 · 2026-12-13）
+
+提升部分站点稳定性：B站未登录也能看评论、防自动暂停、首页刷新免登录，直播自动切最高画质，手机网页端去掉登录催促和下载横幅（灵感取自 GreasyFork DD1969 B站系列脚本与 542804「未登录自由看」的机制思路，只借鉴思路、未复制代码）。
+
+**🔧 变更**
+- **B站未登录评论（视频页）**：新增 `ncBiliInitComments()` / `ncBiliWbiSign()` / `ncBiliApi()`（`src/08-sites.js`）+ `biliComments` 开关（默认关）。未登录时 B站不渲染评论区；本模块用免登录 view 接口取 aid，再经页面世界 WBI 签名桥（`installBilibiliPageHooks()` 内，复用 2.0.3 的 MD5 + mixin key，不在内容世界复制签名代码）调 `x/v2/reply/wbi/main`，自绘只读评论区：最热/最新切换、无限加载、置顶去重、子回复预览 + 展开全部（`x/v2/reply/reply`）、图片、VIP 粉名；失败给明确原因（UP 主关评论 12061、B站限流 -352），任何一步出错只留一行提示、原生评论区不动；登录后不启动。**范围**：只覆盖视频页（番剧页 URL 里没有 BV，取 aid 要另调 pgc 接口，本轮不做）；动态/专栏/空间评论暂不支持。
+- **B站防自动暂停**：`installBilibiliPageHooks()` 新增 `biliNoPause` 分支（默认关，未登录生效）：拦 `miniLogin` 登录脚本挂载，`getMediaInfo` 恒报 `absolutePlayTime: 0`，`pause` 只放行 800ms 内有真实操作（点击/触摸/按键）的调用；播完（ended）不经过拦截，不会跳回开头重播。
+- **B站首页刷新免登录**：`installBilibiliPageHooks()` 新增 `biliHomeRefresh` 分支（默认关，未登录生效）：请求 `top/feed/rcmd` 前先删 `buvid3` cookie。
+- **B站直播最高画质**：`installBilibiliPageHooks()` 新增 `biliLiveQuality` 分支（默认关，已登录生效）：每秒看 `livePlayer.getPlayerInfo()`，不是 `qualityCandidates[0]` 就调 `switchQuality` 切过去；针对参考脚本反馈区的翻车点加了三道保险——切完 10 秒内不再动（防反复横跳）、用户手动换过画质后 5 分钟内不再干预、一局内最多干预 3 次后收手；换房间后计数清零。
+- **B站移动端优化**：新增 `biliMobile` 开关（默认关），`injectCSS()` B站移动端分支隐藏 `m-nav-openapp` / `fixed-openapp` / `openapp-dialog` 等登录催促与下载 App 横幅，强制显示倍速按钮。轻量清理：简介/选集/评论重建等重型改造（参考脚本 497732 的做法，依赖 m 站 Vue 结构）不在本轮。
+- **页面世界 hook 集合化**：`installBilibiliQualityUnlock()` 改名 `installBilibiliPageHooks()`，按开关传入 flags，各分支在页面世界内自查登录态；画质分支逻辑未变。
+- **验证**：新 guard `verify/verify_bili_series.js`（32 项：静态 16 + 运行时 16，含签名桥 postMessage 协议实跑、置顶去重、排序切换、12061/-352、子回复展开、登录态、失败放行），3 组变异测试全部按预期失败；全量回归 86 文件 0 失败；体积 +22,358 字节（+1.995%，净增长红线 2% 以内，余 56 字节）。
+
+### v2.0.3（2026-12-13）
 
 B站画质解锁重写：旧版等于一直没生效，重写后未登录也能选 1080P（来源：GreasyFork 评论，yfei 2026-12-13，附同类脚本 542804）。
 

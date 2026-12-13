@@ -4,9 +4,9 @@
 > 配置只存本地浏览器，不上传。
 
 ![license](https://img.shields.io/badge/license-MIT-blue.svg)
-![version](https://img.shields.io/badge/version-2.0.3-brightgreen.svg)
+![version](https://img.shields.io/badge/version-2.0.4-brightgreen.svg)
 ![tampermonkey](https://img.shields.io/badge/Tampermonkey-4.19%2B-orange.svg)
-![size](https://img.shields.io/badge/size-~1131KB-lightgrey.svg)
+![size](https://img.shields.io/badge/size-~1153KB-lightgrey.svg)
 
 ---
 
@@ -385,13 +385,13 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 
 完整版本史（含实现细节）见 [CHANGELOG.md](CHANGELOG.md)。
 
-### v2.0.3（当前版本 · 2026-12-13）
+### v2.0.4（当前版本 · 2026-12-13）
+
+- B站更顺手了：没登录也能看视频评论（最热/最新、无限加载，只读不发言），播着播着被暂停、弹登录窗的问题拦住了，首页下拉刷新不再被要求登录；直播间自动切最高画质（你手动换过画质后，5 分钟内不再自动干预）；手机网页端去掉了登录催促和下载 App 的横幅，倍速按钮回来了。都在设置面板「视频平台」那组里，默认全关，按需打开。
+
+### v2.0.3（2026-12-13）
 
 - B站画质解锁重写了：旧版一直没生效（hook 的地方不对、接口地址也过期了）；重写后未登录也能选 1080P。更新后请在设置里确认「B站画质解锁」已开启，再开视频试一下。
-
-### v2.0.2（2026-12-11）
-
-- 知乎问题页：自动展开回答不再把你点的「收起」顶回去；每条回答只自动展开一次，你亲手收起的不会再被展开。
 
 更早版本见 [CHANGELOG.md](CHANGELOG.md)。
 
@@ -436,5 +436,5 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 ---
 
 **最后更新**：2026-12-13
-**当前版本**：v2.0.3
+**当前版本**：v2.0.4
 **作者**：bigoceans

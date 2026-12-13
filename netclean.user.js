@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         全网净化大师 NetClean — 广告过滤 + 划词搜索 + 搜索美化
 // @namespace    https://github.com/bigoceans
-// @version      2.0.3
+// @version      2.0.4
 // @author       bigoceans
 // @description  全站广告/弹窗屏蔽（百度/Google/Bing/360/知乎/微博/B站/优酷/腾讯视频/微信公号/YouTube 等 19 个站点）+ 搜索结果卡片式美化、关键词网址过滤、干净复制、暗黑护眼模式 + 视频倍速、B站画质解锁、YouTube 旋转/翻转/填充、linux.do 社区增强（楼层号 / 新标签 / 分享）+ 划词搜索（多引擎 + 划词翻译，默认开启）。支持配置导入/导出/WebDAV 同步、零数据外传；详细隐私声明与功能说明见主页 README。
 // @icon64       data:image/png;base64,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
@@ -73,7 +73,7 @@
   // 导致「#kw 里输入关键词 → 回车 → 进入 /s?wd=... 搜索结果页后脚本整体失效」的恶性 bug（B-划词-02）。
   const HREF = () => location.href;
   const IS_MOBILE = /(phone|pad|pod|iPhone|iPod|ios|iPad|Android|Mobile|BlackBerry|IEMobile|MQQBrowser|JUC|Fennec|wOSBrowser|BrowserNG|WebOS|Symbian|Windows Phone)/i.test(navigator.userAgent);
-  const VERSION = '2.0.3';
+  const VERSION = '2.0.4';
   // 第三方服务文档入口：脚本自身**不内置任何第三方站点**（解析站 / OCR 接口等），
   //   可用清单与填写方法统一写在 README「第三方服务」章节；面板里只放一个跳文档的按钮。
   const NC_DOC = {
@@ -620,6 +620,8 @@
       kgbilied: false, kgbiliLogin: false, kgbiliQuality: false,
       // 3A（2.0.0）：B站弹幕过滤 —— 关键词/正则（换行或分号分隔），默认关
       biliDanmaku: false, biliDanmakuKeywords: '',
+      // 2.0.4：B站系列融合（未登录评论 / 防自动暂停 / 首页刷新免登录 / 直播最高画质 / 移动端优化，默认关）
+      biliComments: false, biliNoPause: false, biliHomeRefresh: false, biliLiveQuality: false, biliMobile: false,
       kgweiboed: false, kgweibomv: false,
       // 3A（2.0.0）：微博时间线清理 —— 推广/广告 + 重复推荐，默认关
       weiboTimeline: false, weiboTimelineHidePromo: false, weiboTimelineHideDup: false,
@@ -1345,6 +1347,11 @@
     'item.t.ytpRotate': { 'zh-CN': 'YouTube 旋转 / 翻转' },
     'item.t.kgbiliQuality': { 'zh-CN': 'B站画质解锁' },
     'item.t.kgbiliLogin': { 'zh-CN': 'B站绕过登录' },
+    'item.t.biliComments': { 'zh-CN': 'B站未登录评论' },
+    'item.t.biliNoPause': { 'zh-CN': 'B站防自动暂停' },
+    'item.t.biliHomeRefresh': { 'zh-CN': 'B站首页刷新免登录' },
+    'item.t.biliLiveQuality': { 'zh-CN': 'B站直播最高画质' },
+    'item.t.biliMobile': { 'zh-CN': 'B站移动端优化' },
     'item.t.kgyoumv': { 'zh-CN': 'YouTube 视频下载' },
     'item.t.kgtwimv': { 'zh-CN': 'Twitter / X 视频下载' },
     'item.t.kgzhihued': { 'zh-CN': '知乎广告 + 登录弹窗' },
@@ -1442,6 +1449,11 @@
     'item.d.ytpRotate': { 'zh-CN': '嵌入旋转 / 翻转 / 填充工具栏（普通视频 + Shorts）' },
     'item.d.kgbiliQuality': { 'zh-CN': '未登录状态解锁 1080P 画质选项' },
     'item.d.kgbiliLogin': { 'zh-CN': '关闭登录弹窗和"请登录后观看"提示' },
+    'item.d.biliComments': { 'zh-CN': '未登录也能看视频评论：最热/最新，无限加载，只读不发言' },
+    'item.d.biliNoPause': { 'zh-CN': '拦住未登录自动暂停和登录弹窗；自己点的暂停照常生效' },
+    'item.d.biliHomeRefresh': { 'zh-CN': '未登录时首页下拉刷新不再要求登录' },
+    'item.d.biliLiveQuality': { 'zh-CN': '进直播间自动切最高画质；手动换后 5 分钟内不干预' },
+    'item.d.biliMobile': { 'zh-CN': '手机网页端：去掉登录催促和下载横幅，恢复倍速按钮' },
     'item.d.kgyoumv': { 'zh-CN': '播放器工具栏添加下载按钮，跳转设置页所选站点并预填链接' },
     'item.d.kgtwimv': { 'zh-CN': '在推文视频旁添加下载按钮' },
     'item.d.kgzhihued': { 'zh-CN': '过滤知乎广告、关闭登录弹窗并重定向登录页' },
@@ -4454,6 +4466,41 @@
       );
     }
 
+    // === B站未登录评论（2.0.4，自绘容器样式；颜色用页面继承 + 半透明分隔线，浅深主题都可读）===
+    if (cfg.biliComments && on.bili) {
+      rules.push(
+        '.nc-bili-comments{margin:16px 0;font-size:14px;line-height:1.6}',
+        '.nc-bili-cmt-head2{display:flex;align-items:center;gap:12px;border-bottom:1px solid rgba(128,128,128,.25);padding-bottom:8px}',
+        '.nc-bili-cmt-title{font-size:18px;font-weight:600}',
+        '.nc-bili-cmt-sort button,.nc-bili-cmt-retry{border:1px solid rgba(128,128,128,.4);background:transparent;border-radius:12px;padding:2px 10px;cursor:pointer;color:inherit}',
+        '.nc-bili-cmt-sort button{margin-right:6px;font-size:12px}',
+        '.nc-bili-cmt-sort button.on{background:#00a1d6;border-color:#00a1d6;color:#fff}',
+        '.nc-bili-cmt-note{margin-left:auto;font-size:12px}',
+        '.nc-bili-cmt-item{display:flex;gap:12px;padding:14px 0;border-bottom:1px solid rgba(128,128,128,.15)}',
+        '.nc-bili-cmt-face img{width:48px;height:48px;border-radius:50%}',
+        '.nc-bili-cmt-body{flex:1;min-width:0}',
+        '.nc-bili-cmt-name{color:#00a1d6;font-weight:600;margin-right:8px}',
+        '.nc-bili-cmt-name.nc-bili-cmt-vip{color:#fb7299}',
+        '.nc-bili-cmt-time{font-size:12px;opacity:.6}',
+        '.nc-bili-cmt-text{margin:4px 0;word-break:break-word;white-space:pre-wrap}',
+        '.nc-bili-cmt-pics img{max-width:120px;max-height:120px;border-radius:6px;margin:4px 6px 0 0}',
+        '.nc-bili-cmt-sub{background:rgba(128,128,128,.08);border-radius:6px;padding:8px 10px;margin-top:8px}',
+        '.nc-bili-cmt-subitem{padding:2px 0}',
+        '.nc-bili-cmt-more{border:none;background:transparent;color:#00a1d6;cursor:pointer;padding:4px 0}',
+        '.nc-bili-cmt-actions{font-size:12px;margin-top:4px}',
+        '.nc-bili-cmt-status{text-align:center;padding:16px 0;opacity:.7}'
+      );
+    }
+
+    // === B站移动端优化（2.0.4，轻量清理：登录催促 / 下载 App 横幅藏掉，倍速按钮恢复；不重建页面）===
+    if (cfg.biliMobile && on.bili) {
+      rules.push(
+        '.m-nav-openapp,.fixed-openapp,.openapp-dialog,.caution-dialog,.gsl-callapp-dom,m-open-app.m-video-main-launchapp,.stat-openApp,.reserve-float-btn,.m-navbar .face{display:none!important}',
+        '.gsl-control-btn.gsl-control-btn-quality{display:none!important}',
+        '.gsl-control-btn-speed{display:flex!important}'
+      );
+    }
+
     // === 豆瓣 ===
     if (cfg.kgdoubaned && on.douban) {
       rules.push(
@@ -6133,7 +6180,7 @@
     if (!inHost('bilibili.com')) return;
     const cfg = getScriptCfg();
 
-    // 未登录画质解锁：不在此处装 hook（见 installBilibiliQualityUnlock，须在 boot 阶段 2
+    // 页面世界 hook：不在此处装（见 installBilibiliPageHooks，须在 boot 阶段 2
     //   document-start 时注入页面世界；等 observer 空闲回调再装，播放器多半已请求完 playurl）
 
     // 登录弹窗处理
@@ -6152,6 +6199,9 @@
     if (cfg.biliDanmaku && (inHref('bilibili.com/video/') || inHref('bilibili.com/bangumi/'))) {
       ncApplyBiliDanmakuFilter(document);
     }
+
+    // 2.0.4：B站系列融合 —— 未登录评论（视频页），独立于 kgbilied
+    if (cfg.biliComments) ncBiliInitComments();
 
     if (!cfg.kgbilied) return;
 
@@ -6205,6 +6255,185 @@
     }
   }
 
+  // --- B站未登录评论（2.0.4） ---
+  //   未登录时 B站不渲染评论区；本模块用免登录 view 接口取 aid，再经页面世界 WBI 签名桥
+  //   调 x/v2/reply/wbi/main 自绘评论区（只读）。失败只留一行提示；登录后不启动。
+  var ncBiliCommentsState = { bvid: '', loaded: false, sort: 2, nextOffset: '', loading: false, done: false, aid: 0 };
+  function ncBiliCurrentBvid() {
+    var m = location.pathname.match(/\/video\/(BV[0-9A-Za-z]+)/);
+    return m ? m[1] : '';
+  }
+  // 经页面世界签名桥给参数做 WBI 签名（MD5 + mixin key 只在页面世界里，内容世界不复制）
+  function ncBiliWbiSign(params) {
+    return new Promise(function (resolve, reject) {
+      var id = 'nc' + Date.now() + Math.floor(Math.random() * 1e6);
+      var done = false;
+      var finish = function (fn, arg) { if (done) return; done = true; window.removeEventListener('message', onMsg); fn(arg); };
+      var onMsg = function (ev) {
+        var d = ev && ev.data;
+        if (!d || d.id !== id) return;
+        if (d.__ncBili === 'sign-ok') finish(resolve, d.qs); else if (d.__ncBili === 'sign-err') finish(reject, new Error('sign failed'));
+      };
+      window.addEventListener('message', onMsg);
+      window.postMessage({ __ncBili: 'sign', id: id, params: params }, '*');
+      setTimeout(function () { finish(reject, new Error('sign timeout')); }, 8000);
+    });
+  }
+  // 带 WBI 签名的评论接口请求
+  function ncBiliApi(path, params) {
+    return ncBiliWbiSign(params).then(function (qs) {
+      return fetch('https://api.bilibili.com' + path + '?' + qs, { credentials: 'include' });
+    }).then(function (res) { return res.json(); });
+  }
+  function ncBiliSubItem(s) {
+    var sm = (s && s.member) || {};
+    var sc = (s && s.content) || {};
+    return '<div class="nc-bili-cmt-subitem"><b>' + escHtml(sm.uname || '') + '</b>：' + escHtml(sc.message || '') + '</div>';
+  }
+  function ncBiliCommentTime(ctime) {
+    var d = new Date((ctime || 0) * 1000);
+    if (isNaN(d.getTime())) return '';
+    var pad = function (n) { return (n < 10 ? '0' : '') + n; };
+    return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()) + ' ' + pad(d.getHours()) + ':' + pad(d.getMinutes());
+  }
+  function ncBiliCommentItem(r) {
+    var mem = (r && r.member) || {};
+    var c = (r && r.content) || {};
+    var vip = mem.vip && mem.vip.vipStatus === 1;
+    var avatar = escHtml(mem.avatar || '');
+    var like = (r && r.like) ? '👍 ' + r.like : '';
+    var sub = '';
+    var subs = (r && r.replies) || [];
+    if (subs.length) {
+      sub = '<div class="nc-bili-cmt-sub">' + subs.slice(0, 3).map(ncBiliSubItem).join('') + '</div>';
+    }
+    var more = (r && r.rcount > 3) ? '<button class="nc-bili-cmt-more" data-rpid="' + (r.rpid || '') + '">展开全部 ' + r.rcount + ' 条回复</button>' : '';
+    var pics = '';
+    if (Array.isArray(c.pictures) && c.pictures.length) {
+      pics = '<div class="nc-bili-cmt-pics">' + c.pictures.slice(0, 6).map(function (p) {
+        var src = escHtml((p && (p.img_src || p.img)) || '');
+        return src ? '<img src="' + src + '" loading="lazy" alt="">' : '';
+      }).join('') + '</div>';
+    }
+    return '<div class="nc-bili-cmt-item"><div class="nc-bili-cmt-face">' + (avatar ? '<img src="' + avatar + '" loading="lazy" alt="">' : '') + '</div>' +
+      '<div class="nc-bili-cmt-body"><div><span class="nc-bili-cmt-name' + (vip ? ' nc-bili-cmt-vip' : '') + '">' + escHtml(mem.uname || 'UP主') + '</span>' +
+      '<span class="nc-bili-cmt-time">' + ncBiliCommentTime(r && r.ctime) + '</span></div>' +
+      '<div class="nc-bili-cmt-text">' + escHtml(c.message || '') + '</div>' + pics + sub + more +
+      (like ? '<div class="nc-bili-cmt-actions">' + escHtml(like) + '</div>' : '') + '</div></div>';
+  }
+  function ncBiliCommentsContainer() {
+    var host = $('#comment') || $('.comment-container') || $('#commentapp');
+    if (!host || !host.parentNode) return null;
+    var box = document.getElementById('nc-bili-comments');
+    if (box) return box;
+    box = document.createElement('div');
+    box.id = 'nc-bili-comments';
+    box.className = 'nc-bili-comments';
+    box.innerHTML = '<div class="nc-bili-cmt-head2"><span class="nc-bili-cmt-title">评论</span>' +
+      '<span class="nc-bili-cmt-sort"><button data-sort="2" class="on">最热</button><button data-sort="0">最新</button></span>' +
+      '<span class="nc-bili-cmt-note">未登录只读 · NetClean 加载</span></div>' +
+      '<div class="nc-bili-cmt-list"></div>' +
+      '<div class="nc-bili-cmt-status">加载中…</div>';
+    host.parentNode.insertBefore(box, host);
+    return box;
+  }
+  function ncBiliLoadComments(reset) {
+    var st = ncBiliCommentsState;
+    if (st.loading || (st.done && !reset)) return;
+    var box = document.getElementById('nc-bili-comments');
+    if (!box) return;
+    var list = box.querySelector('.nc-bili-cmt-list');
+    var status = box.querySelector('.nc-bili-cmt-status');
+    if (reset) { st.nextOffset = ''; st.done = false; list.innerHTML = ''; }
+    st.loading = true;
+    if (status) status.textContent = '加载中…';
+    var params = { type: 1, oid: st.aid, mode: st.sort, ps: 20 };
+    if (st.nextOffset) params.pagination_str = st.nextOffset;
+    ncBiliApi('/x/v2/reply/wbi/main', params).then(function (json) {
+      st.loading = false;
+      if (!json || json.code !== 0 || !json.data) {
+        var code = json && json.code;
+        var msg = '评论加载失败，稍后再试';
+        if (code === 12061) msg = 'UP 主已关闭评论区';
+        else if (code === -352) msg = 'B站限流了（-352），稍后再试';
+        else if (code === -404) msg = '视频不存在或已删除';
+        if (status) status.textContent = msg + '（' + (code == null ? '?' : code) + '）';
+        return;
+      }
+      var d = json.data;
+      var replies = d.replies || [];
+      if (d.top_replies && d.top_replies.length && !st.nextOffset) {
+        var topIds = {};
+        replies.forEach(function (r) { if (r) topIds[r.rpid] = 1; });
+        replies = d.top_replies.filter(function (r) { return r && !topIds[r.rpid]; }).concat(replies);
+      }
+      if (!replies.length && !st.nextOffset) { if (status) status.textContent = '暂无评论'; st.done = true; return; }
+      list.insertAdjacentHTML('beforeend', replies.map(ncBiliCommentItem).join(''));
+      var next = d.cursor && d.cursor.pagination_reply && d.cursor.pagination_reply.next_offset;
+      st.nextOffset = next || '';
+      if (!next || !replies.length) { st.done = true; if (status) status.textContent = '已加载全部评论'; }
+      else if (status) status.textContent = '下滑加载更多';
+    }).catch(function () {
+      st.loading = false;
+      if (status) status.innerHTML = '评论加载失败，请刷新页面后重试 <button class="nc-bili-cmt-retry">重试</button>';
+      var btn = box.querySelector('.nc-bili-cmt-retry');
+      if (btn) btn.addEventListener('click', function () { ncBiliLoadComments(true); });
+    });
+  }
+  function ncBiliLoadSubReplies(rpid, btn) {
+    var st = ncBiliCommentsState;
+    var params = { type: 1, oid: st.aid, root: rpid, pn: 1, ps: 10 };
+    btn.disabled = true; btn.textContent = '加载中…';
+    var fail = function () { btn.textContent = '加载失败，点击重试'; btn.disabled = false; };
+    ncBiliApi('/x/v2/reply/reply', params).then(function (json) {
+      if (!json || json.code !== 0 || !json.data || !json.data.replies) { fail(); return; }
+      var html = json.data.replies.map(ncBiliSubItem).join('');
+      var wrap = btn.previousElementSibling;
+      if (wrap && wrap.classList.contains('nc-bili-cmt-sub')) wrap.innerHTML = html; else btn.insertAdjacentHTML('beforebegin', '<div class="nc-bili-cmt-sub">' + html + '</div>');
+      btn.remove();
+    }).catch(fail);
+  }
+  function ncBiliInitComments() {
+    try { if (document.cookie.indexOf('DedeUserID') !== -1) return; } catch (e) { return; }
+    if (!inHref('bilibili.com/video/')) return;
+    var bvid = ncBiliCurrentBvid();
+    if (!bvid) return;
+    var st = ncBiliCommentsState;
+    if (st.bvid === bvid && st.loaded) return;
+    if (st.bvid !== bvid) { st.bvid = bvid; st.loaded = false; st.nextOffset = ''; st.done = false; st.aid = 0; }
+    var box = ncBiliCommentsContainer();
+    if (!box) return;
+    st.loaded = true;
+    if (!box._ncBiliBound) {
+      box._ncBiliBound = true;
+      box.querySelectorAll('.nc-bili-cmt-sort button').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var s = Number(btn.getAttribute('data-sort'));
+          if (s === st.sort) return;
+          st.sort = s;
+          box.querySelectorAll('.nc-bili-cmt-sort button').forEach(function (b) { b.classList.toggle('on', b === btn); });
+          ncBiliLoadComments(true);
+        });
+      });
+      box.addEventListener('click', function (ev) {
+        var t = ev.target;
+        if (t && t.classList && t.classList.contains('nc-bili-cmt-more')) ncBiliLoadSubReplies(t.getAttribute('data-rpid'), t);
+      });
+      window.addEventListener('scroll', function () {
+        if (st.loading || st.done) return;
+        if (window.innerHeight + window.scrollY > document.body.scrollHeight - 800) ncBiliLoadComments(false);
+      }, { passive: true });
+    }
+    fetch('https://api.bilibili.com/x/web-interface/view?bvid=' + encodeURIComponent(bvid), { credentials: 'include' })
+      .then(function (res) { return res.json(); })
+      .then(function (json) {
+        if (!json || json.code !== 0 || !json.data) { var s2 = box.querySelector('.nc-bili-cmt-status'); if (s2) s2.textContent = '视频信息获取失败'; return; }
+        st.aid = json.data.aid;
+        ncBiliLoadComments(true);
+      })
+      .catch(function () { var s3 = box.querySelector('.nc-bili-cmt-status'); if (s3) s3.textContent = '视频信息获取失败'; });
+  }
+
   // B站未登录画质解锁（2026-12-13 重写，修 GreasyFork yfei 2026-12-13 反馈「B站画质解锁无效」）
   //   旧版三处失效：① @inject-into content 下 hook 的是 content 世界的 XHR，页面播放器
   //   （页面世界里独立的 fetch/XHR）根本走不到；② URL 仍匹配已下线的 /x/player/v2，
@@ -6213,16 +6442,27 @@
   //   把自包含脚本注入页面世界，同时 hook fetch + XHR：playurl 按 qn=80 + try_look=1
   //   重新 WBI 签名请求并归一化响应，player/wbi/v2 改写画质字段，并吞掉 SSR 的低画质
   //   __playinfo__。页面世界与 content 世界隔离，注入脚本只能用页面原生 API（无 GM_*、无 dbg）。
-  //   注入体是自包含字符串：里面不用反引号 / ${}（外层是模板字面量），不用 </script>。
-  function installBilibiliQualityUnlock() {
-    if (installBilibiliQualityUnlock._done) return;
-    installBilibiliQualityUnlock._done = true;
+  // B站页面世界 hook 集合（2.0.4：画质解锁 + 防自动暂停 + 首页刷新免登录 + 直播最高画质 + WBI 签名桥）
+  //   flags 由 boot 阶段 2b 传入；各分支自查登录态：画质/防暂停/首页刷新/签名桥只在未登录时生效，
+  //   直播分支只在已登录时生效。注入体是自包含字符串：里面不用反引号 / ${}。
+  function installBilibiliPageHooks() {
+    if (installBilibiliPageHooks._done) return;
+    installBilibiliPageHooks._done = true;
     if (!inHost('bilibili.com')) return;
-    try { if (document.cookie.indexOf('DedeUserID') !== -1) return; } catch (e) { return; }
+    var cfg = getScriptCfg();
+    var loggedIn = false;
+    try { loggedIn = document.cookie.indexOf('DedeUserID') !== -1; } catch (e) { loggedIn = false; }
+    var flags = {
+      quality: !!cfg.kgbiliQuality, noPause: !!cfg.biliNoPause, homeRefresh: !!cfg.biliHomeRefresh,
+      live: !!cfg.biliLiveQuality, comments: !!cfg.biliComments
+    };
+    if (!flags.quality && !flags.noPause && !flags.homeRefresh && !flags.live && !flags.comments) return;
     var PAYLOAD = `(function () {
   'use strict';
-  if (window.__ncBiliQualityInstalled) return;
-  window.__ncBiliQualityInstalled = true;
+  if (window.__ncBiliPageHooksInstalled) return;
+  window.__ncBiliPageHooksInstalled = true;
+  var NC_FLAGS = ` + JSON.stringify(flags) + `;
+  var NC_LOGGED_IN = ` + (loggedIn ? 'true' : 'false') + `;
   var TARGET_QN = 80;
   var K = [0xd76aa478, 0xe8c7b756, 0x242070db, 0xc1bdceee, 0xf57c0faf, 0x4787c62a, 0xa8304613, 0xfd469501, 0x698098d8, 0x8b44f7af, 0xffff5bb1, 0x895cd7be, 0x6b901122, 0xfd987193, 0xa679438e, 0x49b40821, 0xf61e2562, 0xc040b340, 0x265e5a51, 0xe9b6c7aa, 0xd62f105d, 0x02441453, 0xd8a1e681, 0xe7d3fbc8, 0x21e1cde6, 0xc33707d6, 0xf4d50d87, 0x455a14ed, 0xa9e3e905, 0xfcefa3f8, 0x676f02d9, 0x8d2a4c8a, 0xfffa3942, 0x8771f681, 0x6d9d6122, 0xfde5380c, 0xa4beea44, 0x4bdecfa9, 0xf6bb4b60, 0xbebfbc70, 0x289b7ec6, 0xeaa127fa, 0xd4ef3085, 0x04881d05, 0xd9d4d039, 0xe6db99e5, 0x1fa27cf8, 0xc4ac5665, 0xf4292244, 0x432aff97, 0xab9423a7, 0xfc93a039, 0x655b59c3, 0x8f0ccc92, 0xffeff47d, 0x85845dd1, 0x6fa87e4f, 0xfe2ce6e0, 0xa3014314, 0x4e0811a1, 0xf7537e82, 0xbd3af235, 0x2ad7d2bb, 0xeb86d391];
   var SHIFTS = [7, 12, 17, 22, 7, 12, 17, 22, 7, 12, 17, 22, 7, 12, 17, 22, 5, 9, 14, 20, 5, 9, 14, 20, 5, 9, 14, 20, 5, 9, 14, 20, 4, 11, 16, 23, 4, 11, 16, 23, 4, 11, 16, 23, 4, 11, 16, 23, 6, 10, 15, 21, 6, 10, 15, 21, 6, 10, 15, 21, 6, 10, 15, 21];
@@ -6378,17 +6618,19 @@
     res.clone = function () { return reusableJsonResponse(text, { status: status, statusText: statusText, headers: headers }); };
     return res;
   }
-  try {
-    Object.defineProperty(window, '__playinfo__', {
-      get: function () { return null; },
-      set: function () {},
-      configurable: true
-    });
-    var _ssr = document.createElement('script');
-    _ssr.textContent = 'window.playurlSSRData = {};';
-    document.documentElement.appendChild(_ssr);
-    document.documentElement.removeChild(_ssr);
-  } catch (e) {}
+  if (NC_FLAGS.quality && !NC_LOGGED_IN) {
+    try {
+      Object.defineProperty(window, '__playinfo__', {
+        get: function () { return null; },
+        set: function () {},
+        configurable: true
+      });
+      var _ssr = document.createElement('script');
+      _ssr.textContent = 'window.playurlSSRData = {};';
+      document.documentElement.appendChild(_ssr);
+      document.documentElement.removeChild(_ssr);
+    } catch (e) {}
+  }
   var nativeFetch = window.fetch.bind(window);
   function fetchPlayurl(rawUrl, useTryLook) {
     var url;
@@ -6421,7 +6663,10 @@
     window.fetch = function (input, init) {
       var self = this, args = arguments;
       var rawUrl = typeof input === 'string' ? input : (input && input.url ? input.url : '');
-      if (isPlayerV2(rawUrl)) {
+      if (NC_FLAGS.homeRefresh && !NC_LOGGED_IN && rawUrl.indexOf('top/feed/rcmd') !== -1) {
+        try { document.cookie = 'buvid3=;expires=Thu, 01 Jan 1970 00:00:01 GMT;domain=.bilibili.com;path=/'; } catch (e) {}
+      }
+      if (NC_FLAGS.quality && !NC_LOGGED_IN && isPlayerV2(rawUrl)) {
         return origFetch.apply(self, args).then(function (res) {
           return res.clone().text().then(function (text) {
             var patched = patchPlayerV2Text(text);
@@ -6430,7 +6675,7 @@
           }).catch(function () { return res; });
         });
       }
-      if (!isPlayurl(rawUrl)) return origFetch.apply(self, args);
+      if (!NC_FLAGS.quality || NC_LOGGED_IN || !isPlayurl(rawUrl)) return origFetch.apply(self, args);
       return unlockPlayurl(rawUrl).then(function (json) {
         if (!json) return origFetch.apply(self, args);
         return reusableJsonResponse(JSON.stringify(json));
@@ -6438,8 +6683,8 @@
     };
   }
   var XHR = window.XMLHttpRequest;
-  if (XHR && !XHR.prototype.__ncBiliQualityPatched) {
-    XHR.prototype.__ncBiliQualityPatched = true;
+  if (XHR && !XHR.prototype.__ncBiliPageHooksPatched) {
+    XHR.prototype.__ncBiliPageHooksPatched = true;
     var origOpen = XHR.prototype.open;
     var origSend = XHR.prototype.send;
     XHR.prototype.open = function (method, url) {
@@ -6449,7 +6694,7 @@
     XHR.prototype.send = function () {
       var xhr = this;
       var rawUrl = xhr.__ncBiliUrl;
-      if (rawUrl && (isPlayerV2(rawUrl) || isPlayurl(rawUrl))) {
+      if (NC_FLAGS.quality && !NC_LOGGED_IN && rawUrl && (isPlayerV2(rawUrl) || isPlayurl(rawUrl))) {
         var patchedOnce = false;
         var applyPatch = function () {
           if (patchedOnce || xhr.readyState !== 4) return;
@@ -6477,6 +6722,102 @@
       return origSend.apply(this, arguments);
     };
   }
+  // —— 2.0.4：WBI 签名桥（供内容世界评论模块调 x/v2/reply/wbi/main 用；只签名，不读 cookie 以外数据）——
+  if (NC_FLAGS.comments && !NC_LOGGED_IN) {
+    window.addEventListener('message', function (ev) {
+      var d = ev && ev.data;
+      if (!d || d.__ncBili !== 'sign') return;
+      var id = d.id;
+      signQuery(d.params || {}).then(function (qs) {
+        window.postMessage({ __ncBili: 'sign-ok', id: id, qs: qs }, '*');
+      }).catch(function () {
+        window.postMessage({ __ncBili: 'sign-err', id: id }, '*');
+      });
+    });
+  }
+  // —— 2.0.4：防自动暂停（未登录）——
+  //   拦 miniLogin 脚本挂载；getMediaInfo 恒报 absolutePlayTime: 0；pause 只放行 800ms 内有真实操作
+  //   （点击/触摸/按键）的调用。播完（ended）不经过 pause 拦截，不会跳回开头重播。
+  if (NC_FLAGS.noPause && !NC_LOGGED_IN) {
+    var ncLastUserAction = 0;
+    var ncMarkAction = function () { ncLastUserAction = Date.now(); };
+    window.addEventListener('pointerdown', ncMarkAction, true);
+    window.addEventListener('keydown', ncMarkAction, true);
+    try {
+      var _origAppend = Node.prototype.appendChild;
+      Node.prototype.appendChild = function (child) {
+        try {
+          if (child && child.tagName === 'SCRIPT' && child.src && child.src.indexOf('miniLogin') !== -1) return child;
+        } catch (e) {}
+        return _origAppend.call(this, child);
+      };
+    } catch (e) {}
+    var ncPauseTries = 0;
+    var ncPauseTimer = setInterval(function () {
+      ncPauseTries++;
+      var p = window.player;
+      if (p && typeof p.getMediaInfo === 'function' && !p.__ncBiliNoPause) {
+        p.__ncBiliNoPause = true;
+        try {
+          var _origGetMediaInfo = p.getMediaInfo.bind(p);
+          p.getMediaInfo = function () {
+            var info = _origGetMediaInfo();
+            try { if (info && typeof info === 'object') info.absolutePlayTime = 0; } catch (e) {}
+            return info;
+          };
+        } catch (e) {}
+        try {
+          var _origPause = p.pause.bind(p);
+          p.pause = function () {
+            if (Date.now() - ncLastUserAction < 800) return _origPause();
+            return undefined;
+          };
+        } catch (e) {}
+        clearInterval(ncPauseTimer);
+      } else if (ncPauseTries > 120) {
+        clearInterval(ncPauseTimer);
+      }
+    }, 500);
+  }
+  // —— 2.0.4：直播最高画质（已登录）——
+  //   每秒看 livePlayer：不是最高就切 qualityCandidates[0]；切完 10 秒内不再动（防反复横跳）；
+  //   用户手动换过画质后 5 分钟内不再干预；一局内最多干预 3 次；换房间后计数清零。
+  if (NC_FLAGS.live && NC_LOGGED_IN) {
+    var ncLiveLastQn = 0, ncLiveManualUntil = 0, ncLiveSwitchedAt = 0, ncLiveExpectQn = 0;
+    var ncLiveAttempts = 0, ncLiveGiveUp = false, ncLivePath = location.pathname;
+    setInterval(function () {
+      try {
+        var now = Date.now();
+        if (location.pathname !== ncLivePath) {
+          ncLivePath = location.pathname;
+          ncLiveLastQn = ncLiveExpectQn = ncLiveAttempts = 0; ncLiveGiveUp = false; ncLiveManualUntil = 0;
+        }
+        if (ncLiveGiveUp) return;
+        var lp = window.livePlayer;
+        if (!lp || typeof lp.getPlayerInfo !== 'function' || typeof lp.switchQuality !== 'function') return;
+        var info = lp.getPlayerInfo();
+        if (!info || !info.playurl) return;
+        var cands = info.qualityCandidates || [];
+        if (!cands.length) return;
+        var top = cands[0] && cands[0].qn;
+        if (!top) return;
+        var cur = info.quality;
+        if (cur !== ncLiveLastQn) {
+          if (ncLiveLastQn !== 0 && cur !== ncLiveExpectQn && now - ncLiveSwitchedAt > 10000) ncLiveManualUntil = now + 300000;
+          ncLiveLastQn = cur;
+        }
+        if (now < ncLiveManualUntil) return;
+        if (cur === top) return;
+        if (now - ncLiveSwitchedAt < 10000) return;
+        lp.switchQuality(top);
+        ncLiveSwitchedAt = now;
+        ncLiveExpectQn = top;
+        ncLiveLastQn = top;
+        ncLiveAttempts++;
+        if (ncLiveAttempts >= 3) ncLiveGiveUp = true;
+      } catch (e) {}
+    }, 1000);
+  }
 })();`;
     try {
       var s = document.createElement('script');
@@ -6485,7 +6826,7 @@
       if (!root) return;
       root.appendChild(s);
       if (s.parentNode) s.parentNode.removeChild(s);
-    } catch (e) { dbg('[NetClean] B站画质解锁注入失败', e); }
+    } catch (e) { dbg('[NetClean] B站页面 hook 注入失败', e); }
   }
 
   // --- 豆瓣 ---
@@ -9069,7 +9410,12 @@
     biliDanmaku: { title: 'B站弹幕过滤', effect: '按关键词/正则过滤 B站视频弹幕，屏蔽刷屏、剧透、引战弹幕。', impl: 'ncApplyBiliDanmakuFilter() 扫描 .bpx-player-dm / .danmaku-item 等 DOM 弹幕行，命中关键词清单即 display:none；processBilibili 在视频/番剧页每次重跑时覆盖新出现的弹幕行。', maintain: '关键词在下方「弹幕过滤词」里改；B站改弹幕容器 class 时更新 ncApplyBiliDanmakuFilter() 的选择器。', risk: '诚实说明：B站大部分弹幕画在 canvas 上，DOM 过滤够不着，Canvas 弹幕请配合 B站自带「弹幕屏蔽词」；DOM 弹幕行隐藏是 display:none，关开关即恢复。' },
     biliDanmakuKeywords: { title: '弹幕过滤词', effect: '弹幕过滤的关键词/正则清单：弹幕文本命中任一条即隐藏。', impl: 'ncParseKwList() 按换行/分号/逗号切分，形如 /…/ 或 /…/i 的条目当正则，无效正则退化为纯文本匹配。', maintain: '每行一个词；正则需包在斜杠里，如 /剧透.*/i。', risk: '只过滤弹幕文本，不碰视频与评论；关键词过宽（如单字「啊」）会误伤大量弹幕，建议用具体词或正则。' },
     kgbiliLogin: { title: '绕过登录限制', effect: '关闭 B站「请登录后观看」提示与登录弹窗，直接观看。', impl: 'processBilibili 隐藏登录遮罩并放行受限播放器。', maintain: 'B站调整登录策略时，在 processBilibili 登录绕过段更新处理。', risk: '部分番剧/会员内容仍受服务端限制无法绕过；属于灰色功能，平台严打时可能失效。' },
-    kgbiliQuality: { title: '画质解锁', effect: '未登录状态解锁 B站 1080P 等高画质选项。', impl: 'installBilibiliQualityUnlock() 在 document-start 向页面世界注入脚本，同时 hook fetch/XHR：playurl 按 qn=80+try_look=1 重新 WBI 签名请求并归一化响应，player/wbi/v2 改写画质字段。', maintain: 'B站改播放器接口/WBI 签名时，在 installBilibiliQualityUnlock() 内调整接口匹配与签名字段映射。', risk: '依赖拦截 player API 与 WBI 签名，B站升级加密可能失效；属于灰色功能，不影响其他屏蔽。' },
+    kgbiliQuality: { title: '画质解锁', effect: '未登录状态解锁 B站 1080P 等高画质选项。', impl: 'installBilibiliPageHooks() 在 document-start 向页面世界注入脚本，同时 hook fetch/XHR：playurl 按 qn=80+try_look=1 重新 WBI 签名请求并归一化响应，player/wbi/v2 改写画质字段。', maintain: 'B站改播放器接口/WBI 签名时，在 installBilibiliPageHooks() 内调整接口匹配与签名字段映射。', risk: '依赖拦截 player API 与 WBI 签名，B站升级加密可能失效；属于灰色功能，不影响其他屏蔽。' },
+    biliComments: { title: 'B站未登录评论', effect: '没登录也能看视频评论区：最热/最新切换、无限加载、子回复展开；只读，不发言、不点赞。', impl: 'ncBiliInitComments() 用免登录 view 接口取 aid，经页面世界 WBI 签名桥调 x/v2/reply/wbi/main。', maintain: 'B站改评论接口/WBI 字段时，在 ncBiliInitComments()/签名桥里调整；挂点 #comment/.comment-container/#commentapp。', risk: '只覆盖视频页，番剧/动态/专栏/空间评论暂不支持；B站限流（-352）或 UP 主关评论（12061）时会显示原因；登录后不启动。' },
+    biliNoPause: { title: 'B站防自动暂停', effect: '未登录播着播着被暂停、弹登录窗的问题，拦住它；你自己点的暂停照常生效。', impl: '页面世界分支：拦 miniLogin 脚本挂载，getMediaInfo 恒报 absolutePlayTime: 0，pause 只放行 800ms 内有真实操作的调用。', maintain: 'B站换检测手段时，在防暂停分支调整拦截点；全屏长按倍速与个人空间风控是已知薄弱点。', risk: '灰色功能，B站升级检测可能周期性失效；播完（ended）不受影响，不会跳回开头重播。' },
+    biliHomeRefresh: { title: 'B站首页刷新免登录', effect: '未登录时首页下拉刷新不再被要求登录，继续刷推荐。', impl: 'fetch 拦截里：请求 top/feed/rcmd 前先删 buvid3 cookie。', maintain: 'B站换推荐接口时，在首页刷新分支更新接口名。', risk: '只影响首页推荐流；删 cookie 可能让推荐变少，可接受。' },
+    biliLiveQuality: { title: 'B站直播最高画质', effect: '进直播间自动切到最高画质；你手动换过画质后，5 分钟内不再自动干预。', impl: '直播分支：每秒看 livePlayer.getPlayerInfo()，不是 qualityCandidates[0] 就调 switchQuality 切过去；切完 10 秒内不再动，一局内最多干预 3 次。', maintain: 'B站改直播播放器接口时，在直播分支调整。', risk: '需要登录；4K 直播吃带宽，切到最高后卡顿请手动降画质（5 分钟内不会再自动切回去）。' },
+    biliMobile: { title: 'B站移动端优化', effect: '手机网页端：去掉登录催促和下载 App 横幅，恢复倍速按钮。', impl: 'injectCSS() B站移动端分支隐藏 m-nav-openapp / fixed-openapp / openapp-dialog 等横幅，强制显示 .gsl-control-btn-speed。', maintain: 'm 站改版时，在 injectCSS() 移动端分支补。', risk: '轻量清理：简介/选集/评论重建不在本轮；m 站偶尔跳登录页是 B站侧问题。' },
     kgdoubaned: { title: '豆瓣广告 + 登录墙', effect: '过滤豆瓣广告并关闭强制登录弹窗，正常浏览小组/电影。', impl: 'processDouban 隐藏广告与登录遮罩 DOM。', maintain: '失效时在 processDouban 更新广告/弹窗选择器。', risk: '关闭后广告与登录墙恢复；部分深度内容仍需登录属平台限制。' },
     kgweiboed: { title: '微博广告过滤', effect: '过滤微博信息流中的推广/广告微博。', impl: 'processWeibo 识别并隐藏含「推荐/广告」标记的微博卡片。', maintain: '失效时在 processWeibo 更新广告识别规则或容器选择器。', risk: '关闭恢复微博广告；算法推荐广告偶有漏网。' },
     weiboTimeline: { title: '微博时间线清理', effect: '清理微博时间线：过滤推广/广告与重复推荐内容，让信息流只剩正常微博。', impl: 'ncApplyWeiboTimeline() 遍历 .vue-recycle-scroller__item-view：推广由 ncWeiboIsPromo() 认徽章/广告容器，去重按正文归一化（去空白后前 120 字）判同文、首条保留；命中即 display:none 并打 data-nc-wb-hidden 标记。', maintain: '两个子开关可单独开关推广/去重；微博改信息流容器 class 时更新 ncApplyWeiboTimeline() 的选择器。', risk: '去重按正文判同文，同一文案的转发会被视为重复而隐藏后续条；隐藏是 display:none，关开关即恢复全部。' },
@@ -9908,6 +10254,12 @@
             // 3A（2.0.0）：B站弹幕过滤（默认关）
             { k: 'biliDanmaku', t: 'B站弹幕过滤', d: '按关键词/正则过滤 B站弹幕（仅 DOM 渲染的弹幕行；Canvas 弹幕请配合 B站自带屏蔽词）' },
             { k: 'biliDanmakuKeywords', t: '弹幕过滤词', d: '弹幕过滤词：换行/分号/逗号分隔；/正则/ 或 /正则/i 为正则匹配', type: 'text', tip: '关键词或 /正则/，换行或分号分隔' },
+            // 2.0.4：B站系列融合（默认全关）
+            { k: 'biliComments', t: 'B站未登录评论', d: '没登录也能看视频评论：最热/最新、无限加载，只读不发言' },
+            { k: 'biliNoPause', t: 'B站防自动暂停', d: '拦住未登录自动暂停和登录弹窗；自己点的暂停照常生效' },
+            { k: 'biliHomeRefresh', t: 'B站首页刷新免登录', d: '未登录时首页下拉刷新不再要求登录' },
+            { k: 'biliLiveQuality', t: 'B站直播最高画质', d: '进直播间自动切最高画质；手动换后 5 分钟内不干预' },
+            { k: 'biliMobile', t: 'B站移动端优化', d: '手机网页端：去掉登录催促和下载横幅，恢复倍速按钮' },
             { k: 'kgyoumv', t: 'YouTube 视频下载按钮', d: '在播放器工具栏加下载按钮，跳转到「视频下载」页里选中的解析站并预填链接' },
             { k: 'kgtwimv', t: 'Twitter / X 视频下载按钮', d: '在推文视频旁添加下载按钮' },
             { k: 'videoSpeed', t: '视频倍速', d: '全站视频统一播放倍速，1x 位于滑块正中；右侧「1x」一键复位', type: 'range' },
@@ -15860,9 +16212,9 @@
     // 阶段 2：网络层拦截
     try { initRequestInterceptor(); } catch(e) { console.error('[NetClean] 阶段 2 网络拦截初始化失败', e); }
 
-    // 阶段 2b：B站未登录画质解锁（须在 document-start、播放器发请求前注入页面世界；
-    //   不能等 observer 调度 processBilibili，那时播放器往往已请求完 playurl）
-    try { if (getScriptCfg().kgbiliQuality) installBilibiliQualityUnlock(); } catch (e) { console.error('[NetClean] 阶段 2b B站画质解锁注入失败', e); }
+    // 阶段 2b：B站页面世界 hook（2.0.4：画质解锁 / 防自动暂停 / 首页刷新免登录 / 直播最高画质 / WBI 签名桥；
+    //   须在 document-start、播放器发请求前注入；开关在 installBilibiliPageHooks 内按需取用。）
+    try { installBilibiliPageHooks(); } catch (e) { console.error('[NetClean] 阶段 2b B站页面 hook 注入失败', e); }
 
     // 阶段 3：通用功能初始化（逐个模块 try/catch 隔离，任一模块异常只跳过该模块，不影响其余功能）
     // 【B-划词-03 调试增强】开启 __NC_DEBUG 时输出每个模块的初始化结果，便于诊断"SPA 后划词失效"
