@@ -1224,7 +1224,7 @@
     /* 左栏底部「语言 / 明暗」双联开关 + 划词条跟随询问（只写 zh-CN，繁体自动 s2t） */
     'ui.lang':             { 'zh-CN': '语言' },
     'ui.theme':            { 'zh-CN': '主题' },
-    'ui.themeTip':         { 'zh-CN': '切换控制面板配色：白天 → 夜间 → 跟随系统（循环切换）' },
+    'ui.themeTip':         { 'zh-CN': '切换控制面板配色：白天 ⇄ 夜间' },
     'ui.themeNow':         { 'zh-CN': '（当前：{v}）' },
     'ui.themeLight':       { 'zh-CN': '白天' },
     'ui.themeDark':        { 'zh-CN': '夜间' },
@@ -1740,7 +1740,7 @@
       return v === 'dark' ? 'dark' : 'light';
     } catch (e) { return 'light'; }
   }
-  // 面板主题的原始档位（light / dark / auto），供三态循环按钮与跟随监听判断
+  // 面板主题的原始档位（light / dark / auto），供跟随监听与标题显示判断（切换按钮已改为两态，不再经过 auto）
   function uiThemeMode() {
     try { const v = getScriptCfg().uiTheme; return (v === 'dark' || v === 'auto') ? v : 'light'; } catch (e) { return 'light'; }
   }
@@ -9964,9 +9964,18 @@
     .zk-rec-switch{flex:none}
     .zk-rec-foot{font-size:11px;color:var(--nc-ink4);line-height:1.6;padding:8px 4px 4px}
     .zk-set-alias{display:none!important}
-    .zk-rec-flash{animation:zkRecFlash 1.2s ease}
+    .zk-rec-flash{animation:zkRecFlash 3s ease both}
+    /* 减弱动效下动画被禁：静态描边兜底，高亮照样留够 3 秒（到时由 setTimeout 摘掉类名） */
+    .zk-set-row.zk-rec-flash{box-shadow:0 0 0 2px var(--nc-accent)}
     @keyframes zkRecFlash{0%{background:var(--nc-glow);box-shadow:0 0 0 2px var(--nc-accent)}100%{background:transparent;box-shadow:0 0 0 0 transparent}}
-    @media (max-width:640px){.zk-rec-wrap{flex-direction:column}.zk-rec-rail{flex:none;width:100%;position:static;order:-1}}
+    /* 2.1.0 修复批：推荐栏抽走 264px 后，带固定 260px 控件的行（下拉 .zk-sel/输入框/滑块/取色器）文本只剩约 32px、压成一字一行（桌面复发 3B 窄屏同款问题）。栏页内控件改 flex:1 让渡宽度、藏掉空占位槽；与 3B 的 640px 修法同款，特异度同样带 #zk-set-settings-box。 */
+    #zk-set-settings-box .zk-rec-main .zk-set-row > .zk-sel,
+    #zk-set-settings-box .zk-rec-main .zk-set-row > .zk-set-select,
+    #zk-set-settings-box .zk-rec-main .zk-set-row > .zk-set-text,
+    #zk-set-settings-box .zk-rec-main .zk-set-row > .zk-set-range,
+    #zk-set-settings-box .zk-rec-main .zk-set-row > .zk-set-color-wrap{width:auto;max-width:none;flex:1;min-width:0}
+    #zk-set-settings-box .zk-rec-main .zk-set-site-ov-empty{display:none}
+    @media (max-width:900px){.zk-rec-wrap{flex-direction:column}.zk-rec-rail{flex:none;width:100%;position:static;order:-1}}
     @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))){
       #zk-set-settings-box{background:#f7fbff!important}
       #zk-set-settings-sidebar{background:#eef7ff!important}
@@ -11397,7 +11406,7 @@
         if (themeBtn) {
           themeBtn.classList.toggle('alt', dark);
           themeBtn.setAttribute('aria-checked', dark ? 'true' : 'false');
-          // 三态标题：当前档位 + 下一点切到哪（白天→夜间→跟随系统→白天）
+          // 标题：当前档位（白天/夜间/跟随系统；跟随系统只来自旧配置，按钮已改为两态、不再经过它）
           //   后缀走 I18N 键 ui.themeNow：硬编码「当前：」在繁中模式下会被 tTree 漏掉（title 属性是
           //   syncThemeUi() 在 tTree 之后才设置的），t() 会自动 s2t 转繁。
           const label = mode === 'auto' ? tp('ui.themeAuto', '跟随系统') : dark ? tp('ui.themeDark', '夜间') : tp('ui.themeLight', '白天');
@@ -11418,9 +11427,9 @@
       if (themeBtn) {
         themeBtn.addEventListener('click', function (e) {
           e.preventDefault(); e.stopPropagation();
-          // 三态循环：白天 → 夜间 → 跟随系统 → 白天；点一次即手动档位
-          const cur = uiThemeMode();
-          const next = cur === 'light' ? 'dark' : cur === 'dark' ? 'auto' : 'light';
+          // 两态切换：每次点击按解析后的当前主题取反（浅→深→浅……）；
+          //   旧三态循环（白天→夜间→跟随系统→白天）会在浅色系统上点到 auto 时毫无变化，看着像“每隔一次失效”。
+          const next = uiTheme() === 'dark' ? 'light' : 'dark';
           autoSave('uiTheme', next, true);
           syncThemeUi();
           const resolved = uiTheme();
@@ -11570,7 +11579,7 @@
           if (typeof row.scrollIntoView === 'function') row.scrollIntoView({ block: 'center', behavior: reduced ? 'auto' : 'smooth' });
         } catch (e) {}
         row.classList.remove('zk-rec-flash'); void row.offsetWidth; row.classList.add('zk-rec-flash');
-        setTimeout(() => { try { row.classList.remove('zk-rec-flash'); } catch (e) {} }, 1400);
+        setTimeout(() => { try { row.classList.remove('zk-rec-flash'); } catch (e) {} }, 3200);
       }
       rail.addEventListener('click', e => {
         if (e.target.closest('.zk-rec-switch')) return; // 开关自己处理，不跳转

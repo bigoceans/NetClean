@@ -6,7 +6,7 @@
 ![license](https://img.shields.io/badge/license-MIT-blue.svg)
 ![version](https://img.shields.io/badge/version-2.1.0-brightgreen.svg)
 ![tampermonkey](https://img.shields.io/badge/Tampermonkey-4.19%2B-orange.svg)
-![size](https://img.shields.io/badge/size-~1165KB-lightgrey.svg)
+![size](https://img.shields.io/badge/size-~1167KB-lightgrey.svg)
 
 ---
 
@@ -390,6 +390,9 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 - 控制面板多了「本站推荐」：在哪个站打开面板，「净化增强」页右侧就出现这个站最相关的设置（比如 B站视频页优先推未登录评论、画质解锁、防自动暂停），点一行直接跳到那项，栏里的开关不用跳转就能开；手机窄屏时推荐栏挪到这一页顶部。
 - 设置项不再按站名散着放：同一平台的排在一起（B站的连在一起、百度的连在一起）；在哪个站打开面板，那个站的那一坨提到最前面。
 - 面板顶部搜索支持英文名和俗称了：打 bilibili、youtube、weibo、zhihu 都能搜到对应的设置，不用非打中文名。
+- 面板里个别设置项（被动去广告、弹幕过滤词这些带下拉框/输入框的）的标题之前被压成了一字一行，现在恢复正常了。
+- 推荐栏点过去之后，目标那行的蓝框会多停留一会儿（3 秒），不用赶着看了。
+- 左下角明暗切换按钮之前每隔一次点着没反应，现在每次点都切换。
 
 ### v2.0.4（2026-12-13）
 
