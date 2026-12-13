@@ -4,9 +4,9 @@
 > 配置只存本地浏览器，不上传。
 
 ![license](https://img.shields.io/badge/license-MIT-blue.svg)
-![version](https://img.shields.io/badge/version-2.0.2-brightgreen.svg)
+![version](https://img.shields.io/badge/version-2.0.3-brightgreen.svg)
 ![tampermonkey](https://img.shields.io/badge/Tampermonkey-4.19%2B-orange.svg)
-![size](https://img.shields.io/badge/size-~1117KB-lightgrey.svg)
+![size](https://img.shields.io/badge/size-~1131KB-lightgrey.svg)
 
 ---
 
@@ -385,19 +385,13 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 
 完整版本史（含实现细节）见 [CHANGELOG.md](CHANGELOG.md)。
 
-### v2.0.2（当前版本 · 2026-12-11）
+### v2.0.3（当前版本 · 2026-12-13）
+
+- B站画质解锁重写了：旧版一直没生效（hook 的地方不对、接口地址也过期了）；重写后未登录也能选 1080P。更新后请在设置里确认「B站画质解锁」已开启，再开视频试一下。
+
+### v2.0.2（2026-12-11）
 
 - 知乎问题页：自动展开回答不再把你点的「收起」顶回去；每条回答只自动展开一次，你亲手收起的不会再被展开。
-
-### v2.0.1（2026-12-10）
-
-这次是小修一版，改的都是顺手能感觉到的地方。升级直接更新就行，配置都在，不用重设。
-
-- 面板各选项的图标不再一直转了，悬浮到那一行或者点一下时才动一下；系统开了减弱动效的也不转。
-- 设置面板右下角多了个回到顶部按钮，拉到底也能一键回到第一项。
-- 划词翻译长文本：原文、译文太长会先收起来，点展开再看全文，弹窗不会再被撑满。
-- 油猴菜单从 6 项精简到 4 项：打开控制面板、暂停全部网站净化、本页为什么没净化？、复制诊断报告。只暂停当前网站和暗黑模式归属收进设置面板里了，需要的话在面板里找。
-- 还修了两个小毛病：划词长文的原文之前整段摊开、收不起来；划词工具栏在个别页面（比如早就打开的标签页）会变黑，跟面板里设的浅色对不上。
 
 更早版本见 [CHANGELOG.md](CHANGELOG.md)。
 
@@ -441,6 +435,6 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 
 ---
 
-**最后更新**：2026-12-11
-**当前版本**：v2.0.2
+**最后更新**：2026-12-13
+**当前版本**：v2.0.3
 **作者**：bigoceans

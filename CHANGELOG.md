@@ -9,7 +9,17 @@
 
 ---
 
-### v2.0.2（当前版本 · 2026-12-11）
+### v2.0.3（当前版本 · 2026-12-13）
+
+B站画质解锁重写：旧版等于一直没生效，重写后未登录也能选 1080P（来源：GreasyFork 评论，yfei 2026-12-13，附同类脚本 542804）。
+
+**🔧 变更**
+- **画质解锁重写**：新增 `installBilibiliQualityUnlock()`（`src/08-sites.js`，boot 阶段 2b 调用），旧 `unlockBilibiliQuality()` 已删。document-start 时把自包含脚本注入页面世界，同时 hook fetch + XHR；playurl 按 `qn=80 + try_look=1` 重新 WBI 签名请求（自写 MD5 + mixin key，nav 取 key，1 小时缓存），不达标再无 try_look 重试一次，取较优者归一化（清 need_login/need_vip/isPreview，quality/accept_quality 对齐 dash 最高档，support_formats 解锁）；player/wbi/v2 改写画质字段（login_mid / level_info / accept_quality / quality / vip）；吞掉 SSR 灌入的低画质 `__playinfo__`；任何一步失败都回退原请求（fail-open，不影响播放）。`kgbiliQuality` 默认仍关。
+- **根因（三处叠加）**：① `@inject-into content` 下 hook 的是 content 世界的 XHR，页面播放器（页面世界独立的 fetch/XHR）根本走不到；② URL 仍匹配已下线的 `/x/player/v2`，现接口是 `/x/player/wbi/v2`（WBI 签名），`includes` 恒为 false（node 实测）；③ 从不碰真正出流的 playurl，且装得太晚（observer 空闲回调，播放器多半已请求完）；`support_formats` 的需登录锁也没清。
+- **已知残留**：本机出口 IP 被 B站限流（view 接口 -412），playurl 只回 480p 流，完整出流效果未在本机复现，待捞海真机验收（Fold6 / Windows，未登录开视频，看画质菜单能否选 1080P 且实际出 1080P 流）；机制本身以参考脚本 542804（v5.0.0-alpha.5，在真浏览器上可用）为准。
+- **验证**：单元测试（MD5 5 条向量与 node crypto 一致；WBI 重签名与 node md5 一致；fetch playurl / v2 / XHR v2 改写均 PASS；try_look 不达标重试、nav 失败回退原请求均 PASS；SSR `__playinfo__` 吞掉 PASS）；全量回归 85 文件 0 失败；体积 +13,795 字节（+1.206%，净增长红线 2% 以内）。
+
+### v2.0.2（2026-12-11）
 
 知乎收起保护：自动展开不再把用户点的「收起」顶回去（PR #4 的修法由维护者直接在 src/ 落地，PR 本身未合）。
 
