@@ -9511,7 +9511,7 @@
       :host{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:auto;height:auto;background:transparent;animation:none;backdrop-filter:none;-webkit-backdrop-filter:none;z-index:2147483646;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;display:block;pointer-events:none}
       :host *{box-sizing:border-box}
       
-      #zk-set-settings-box button,#zk-set-settings-box label,#zk-set-settings-box .zk-set-cat,#zk-set-settings-box .zk-set-group-title,#zk-set-settings-box .zk-set-row-t,#zk-set-settings-box .zk-set-row-d,#zk-set-settings-box summary{-webkit-user-select:none;user-select:none}
+      #zk-set-settings-box,#zk-set-settings-box *{-webkit-user-select:none;user-select:none}
       #zk-set-settings-box input,#zk-set-settings-box textarea{-webkit-user-select:text;user-select:text}
       @media (prefers-reduced-motion: reduce){ :host, :host *{animation:none!important;transition:none!important} }
       #zk-set-settings-box{width:980px;max-width:96vw;height:720px;max-height:94vh;pointer-events:auto;background:rgba(255,255,255,.98);border-radius:20px;box-shadow:0 32px 100px rgba(0,0,0,.42),0 0 0 1px rgba(255,255,255,.12) inset,0 0 80px rgba(22,119,255,.06);display:flex;overflow:hidden;color:#1f2937;border:1px solid rgba(255,255,255,.15)}
@@ -13614,6 +13614,8 @@
       return null;
     }
     function readSelection(e) {
+
+      try { if (e && e.composedPath && e.composedPath().some(function (n) { return n && n.id === 'zk-set-settings-box'; })) return null; } catch (err) {}
       const sel = window.getSelection();
       let text = '';
       if (sel && sel.rangeCount) text = sel.toString().trim();
