@@ -47,7 +47,6 @@
 - **瘦身**：S2T 字库 2741→488 对（按 src 实际用字裁剪，全表存 verify/s2t_full_table.json 供覆盖守卫）；i18n 扁平化（436 条去 zh-CN 壳）+ sec.* 重复 125 条 + item.t/d 与 groups 重复 168 条删除；icon64 512→128px 压图（12.4KB→2.3KB）。974,864→922,758 字节。新增 verify_slimming.js（8 项）+ verify/size_audit.js 体积审计。@resource 方案否决（国内安装时拉取风险）。
 - **文档**：默认值表对齐代码（被动去广告默认仅已知站点、关键词过滤默认开名单空）；linux.do 功能表 + 站点列表补行；加密写明 AES-GCM+PBKDF2；favicon 服务商写明 favicon.yandex.net；仓库链接大小写统一 NetClean；i18n/新手引导 XOR 旧文案清除；云盘类型切换后下拉重新增强。
 - **未做（已评估）**：通用网络拦截在 content 世界对页面请求无效（架构问题单独定方案）；MD5 两套跨世界无法共享；默认值产品决策（站点过滤默认开/首次引导）待定。
-- **验证**：新增 `verify_gemini_fixes.js` 35 项 + 变异测试；bili 守卫假签名桥改带 source 的 MessageEvent；v110 shadow 识别时序适配节流。
 
 ### v3.0.0（2026-12-14）
 
