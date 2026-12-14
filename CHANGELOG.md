@@ -24,7 +24,7 @@
 
 ### v3.0.2（2026-12-14）
 
-Gemini 100 条审计核实后修真 Bug 约 36 条（P0 误删/定时器/迁移 → P1 转义/协议/脱敏/云盘匹配 → P2 小交互）。文件 924,849 字节。CSS 合并/弹窗统一/云盘抽象留下一版。
+修复一批问题：站点规则误删、护眼提醒、干净复制、转义与协议校验、云同步文件名匹配等。文件 924,849 字节。
 
 **🔧 变更**
 - **P0 站点误删**：百度视频删 `[id*="pc"]` 删父级改精确隐藏；掘金 `[class*="ad"]` 收窄词边界；百度 adone/adtwo 改前缀；知乎蓝按钮规则删；360 旅游需广告文案才删；知乎折叠改精确节点文本；google.com.hk 处理器/SERP/美化补齐。
@@ -37,7 +37,7 @@ Gemini 100 条审计核实后修真 Bug 约 36 条（P0 误删/定时器/迁移 
 
 ### v3.0.1（2026-12-14）
 
-外部审查（Gemini 两轮）核实后全修：硬 Bug 8、安全 5、架构 4、性能 5、工程文档 7。文件 922,758 字节（瘦身后）。
+修复一批问题：硬 Bug、安全、架构、性能与文档对齐，并瘦身。文件 922,758 字节。
 
 **🔧 变更**
 - **硬 Bug**：`countBlockedAds` Set 当 Array（计数从未工作）→ `Array.from`；精准验证码未定义常量 `LIKE996_API_VERSION` → `OCR_API_VERSION`；`passiveAdBlock` jQuery `:visible` 选择器抛错；划词 CSS 注释 `--tr-*/` 提前结束吃掉 `.sh-tr-src`；`gmFetch` 代理 `{url}` 不替换；YouTube 按钮点击现查当前 `<video>`（SPA 切视频不再失效）；域名全线改后缀边界匹配（inHost/KNOWN_DOMAINS/siteScope/handlerRegistry/验证码白名单/急救面板），dropbox/netflix 不再误认 x.com；KNOWN_DOMAINS 补 yandex/小红书/掘金/SegmentFault/linux.do/微博移动版。
