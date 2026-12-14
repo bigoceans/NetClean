@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         全网净化大师 NetClean — 广告过滤 + 划词搜索 + 搜索美化
 // @namespace    https://github.com/bigoceans
-// @version      3.0.1
+// @version      3.0.2
 // @author       bigoceans
 // @description  全站广告/弹窗屏蔽（百度/Google/Bing/360/知乎/微博/B站/优酷/腾讯视频/微信公号/YouTube 等 21 个站点）+ 搜索结果卡片式美化、关键词网址过滤、干净复制、暗黑护眼模式 + 视频倍速、B站画质解锁、YouTube 旋转/翻转/填充、linux.do 社区增强（楼层号 / 新标签 / 分享）+ 划词搜索（多引擎 + 划词翻译，默认开启）。支持配置导入/导出/WebDAV 同步、零数据外传；详细隐私声明与功能说明见主页 README。
 // @icon64       data:image/png;base64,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
@@ -69,11 +69,11 @@
 
   const HREF = () => location.href;
   const IS_MOBILE = /(phone|pad|pod|iPhone|iPod|ios|iPad|Android|Mobile|BlackBerry|IEMobile|MQQBrowser|JUC|Fennec|wOSBrowser|BrowserNG|WebOS|Symbian|Windows Phone)/i.test(navigator.userAgent);
-  const VERSION = '3.0.1';
+  const VERSION = '3.0.2';
 
   const NC_DOC = {
-    readme: 'https://github.com/bigoceans/netclean/blob/main/README.md',
-    thirdParty: 'https://github.com/bigoceans/netclean/blob/main/README.md#third-party',
+    readme: 'https://github.com/bigoceans/NetClean/blob/main/README.md',
+    thirdParty: 'https://github.com/bigoceans/NetClean/blob/main/README.md#third-party',
     greasy: 'https://greasyfork.org/scripts/594888'
   };
 
@@ -654,18 +654,20 @@
   function _ncFaviconCacheSave(store) {
     _ncFaviconStore = store;
     if (_ncFaviconSaveTimer) return;
-    _ncFaviconSaveTimer = setTimeout(function () {
-      _ncFaviconSaveTimer = null;
-      try {
-        const st = _ncFaviconStore || {};
-        const keys = Object.keys(st);
-        if (keys.length > NC_FAVICON_CACHE_MAX) {
-          keys.sort(function (a, b) { return (st[a].ts || 0) - (st[b].ts || 0); });
-          for (let i = 0; i < keys.length - NC_FAVICON_CACHE_MAX; i++) delete st[keys[i]];
-        }
-        if (typeof GM_setValue === 'function') GM_setValue(NC_FAVICON_CACHE_KEY, JSON.stringify(st));
-      } catch (e) {}
-    }, 1000);
+    _ncFaviconSaveTimer = setTimeout(function () { _ncFaviconSaveTimer = null; flushFaviconCache(); }, 1000);
+  }
+  function flushFaviconCache() {
+    if (_ncFaviconSaveTimer) { clearTimeout(_ncFaviconSaveTimer); _ncFaviconSaveTimer = null; }
+    if (!_ncFaviconStore) return;
+    try {
+      const st = _ncFaviconStore;
+      const keys = Object.keys(st);
+      if (keys.length > NC_FAVICON_CACHE_MAX) {
+        keys.sort(function (a, b) { return (st[a].ts || 0) - (st[b].ts || 0); });
+        for (let i = 0; i < keys.length - NC_FAVICON_CACHE_MAX; i++) delete st[keys[i]];
+      }
+      if (typeof GM_setValue === 'function') GM_setValue(NC_FAVICON_CACHE_KEY, JSON.stringify(st));
+    } catch (e) {}
   }
   function _ncFaviconCacheGet(domain) {
     const now = Date.now();
@@ -805,7 +807,7 @@
     const o = {
       id: String(e.id), name: e.name == null ? '' : String(e.name),
       icon: e.icon != null ? String(e.icon) : '',
-      url: e.url ? String(e.url) : '',
+      url: (e.url && /^https?:\/\//i.test(String(e.url))) ? String(e.url) : '',
       enabled: e.enabled !== false,
       order: Number(e.order) || 999
     };
@@ -867,7 +869,7 @@
       if (!prevSnapshot || typeof prevSnapshot !== 'string') return;
       const prevArr = GM_getValue('configHistory', []);
       const list = Array.isArray(prevArr) ? prevArr : [];
-      if (list.length && list[0] && list[0].data === prevSnapshot) return;
+      if (list.some(function (x) { return x && x.data === prevSnapshot; })) return;
       list.unshift({ at: Date.now(), label: label || '', data: prevSnapshot });
       GM_setValue('configHistory', list.slice(0, CONFIG_HISTORY_MAX));
     } catch (e) {
@@ -924,6 +926,7 @@
         }
       } catch (e) {}
       try { flushConfig(); } catch (e) {}
+      try { flushFaviconCache(); } catch (e) {}
 
       try {
         const c = getConfig();
@@ -1183,8 +1186,8 @@
   let _s2tData = null;
   function getS2TData() {
     if (_s2tData) return _s2tData;
-  const S2T_FROM = '万与专业东丝丢两严个临为举么义乐习书乱于云产亲仅从仓们价众优会传伤体余侧俩储关内册写冲决况冻净准减几凭凶击划则刚创删别剧务动劲劳势匀区协单占卫却历压厌参双发变叠台叶号后吗听启员响哔唤团围国图圆场坏块坚坛墙声壳处备复够头夸夹夺学宁实审宽对导将尔尝尽层属师带帧帮幂干并广库应废开异弃张弹强归当录彻征径忆怀态总恒恶悬惯懒战户扑执扩扫扰抛抢护报担拟拢拦拨择挂挡挤捞损换据携摊撑攒敛数断无旧时昼显晓晖暂术机杀杂权杠条来极构标栈栏树样档桥检楼榄槛横欢残毕汇污没泄浅测浏浓渐温游溃滚滞满滤灯点炼烁烂热爱状独环现电画癣盐监盖盘着码础确碍离种积称稳竖竞笔签简类紧红约级纬纯纳纵纸纹线组细终绍经绑结绕绘给络绝统继续维绿缀缓编缘缝缩网职联肿胀胜胶脉脏脑脚脱腾节范荐获营蓝虚虽补装见观规视览觉触计认讨让训议讯记许论设访证评识诊词译试诚话询该详语误说请诺读课谁调谓谨负责败账质购贴贵费资赋赖赞赶趋踪车轨转轮软轴轻载较辅辑输辖辞边达迁过运还这进远违连迟迹适选递逻遗邮邻采释里鉴针钉钟钥钩钮钳银铺链销锁错锚键镜长门闪闭问闲间闸阅阈队阳阴阶际陈险随隐隶难静韩页顶项顺须顾顿预领频题颜额风飘飞饼馈马驱驻验黄齐齿';
-  const S2T_TO   = '萬與專業東絲丟兩嚴個臨為舉麼義樂習書亂於雲產親僅從倉們價眾優會傳傷體餘側倆儲關內冊寫衝決況凍淨準減幾憑兇擊劃則剛創刪別劇務動勁勞勢勻區協單佔衛卻歷壓厭參雙發變疊臺葉號後嗎聽啟員響嗶喚團圍國圖圓場壞塊堅壇牆聲殼處備復夠頭誇夾奪學寧實審寬對導將爾嘗盡層屬師帶幀幫冪幹並廣庫應廢開異棄張彈強歸當錄徹徵徑憶懷態總恆惡懸慣懶戰戶撲執擴掃擾拋搶護報擔擬攏攔撥擇掛擋擠撈損換據攜攤撐攢斂數斷無舊時晝顯曉暉暫術機殺雜權槓條來極構標棧欄樹樣檔橋檢樓欖檻橫歡殘畢匯汙沒洩淺測瀏濃漸溫遊潰滾滯滿濾燈點煉爍爛熱愛狀獨環現電畫癬鹽監蓋盤著碼礎確礙離種積稱穩豎競筆籤簡類緊紅約級緯純納縱紙紋線組細終紹經綁結繞繪給絡絕統繼續維綠綴緩編緣縫縮網職聯腫脹勝膠脈髒腦腳脫騰節範薦獲營藍虛雖補裝見觀規視覽覺觸計認討讓訓議訊記許論設訪證評識診詞譯試誠話詢該詳語誤說請諾讀課誰調謂謹負責敗賬質購貼貴費資賦賴贊趕趨蹤車軌轉輪軟軸輕載較輔輯輸轄辭邊達遷過運還這進遠違連遲跡適選遞邏遺郵鄰採釋裡鑑針釘鍾鑰鉤鈕鉗銀鋪鏈銷鎖錯錨鍵鏡長門閃閉問閒間閘閱閾隊陽陰階際陳險隨隱隸難靜韓頁頂項順須顧頓預領頻題顏額風飄飛餅饋馬驅駐驗黃齊齒';
+  const S2T_FROM = '万与专业东丝丢两严个临为举么义乐习书乱于云产亲仅从仓们价众优会传伤体余侧俩储关内册写冲决况冻净准减几凭凶击划则刚创删别剧务动劲劳势匀区协单占卫却历压厌参双发变叠台叶号后吗听启员响哔唤团围国图圆场坏块坚坛墙声壳处备复够头夸夹夺学宁实审宽对导将尔尝尽层属师带帧帮幂干并广库应废开异弃张弹强归当录彻征径忆怀态总恒恶悬惯懒战户扑执扩扫扰抛抢护报担拟拢拦拨择挂挡挤捞损换据携摊撑攒敛数断无旧时昼显晓晖暂术机杀杂权杠条来极构标栈栏树样档桥检楼榄槛横欢残毕汇污没泄浅测浏浓渐温游溃滚滞满滤灯点炼烁烂热爱状独环现电画癣盐监盖盘着码础确碍离种积称稳竖竞笔签简类紧红约级纬纯纳纵纸纹线组细终绍经绑结绕绘给络绝统继续维绿缀缓编缘缝缩网职联肿胀胜胶脉脏脑脚脱腾节范荐获营蓝虚虽补装见观规视览觉触计认讨让训议讯记许论设访证评识诊词译试诚话询该详语误说请诺读课谁调谓谨负责败账质购贴贵费资赋赖赞赶趋踪车轨转轮软轴轻载较辅辑输辖辞边达迁过运还这进远违连迟迹适选递逻遗邮邻采释里鉴针钉钟钥钩钮钳银铺链销锁错锚键镜长门闪闭问闲间闸阅阈队阳阴阶际陈险随隐隶难静韩页顶项顺须顾顿预领频题颜额风飘飞饼馈马驱驻验黄齐齿汉';
+  const S2T_TO   = '萬與專業東絲丟兩嚴個臨為舉麼義樂習書亂於雲產親僅從倉們價眾優會傳傷體餘側倆儲關內冊寫衝決況凍淨準減幾憑兇擊劃則剛創刪別劇務動勁勞勢勻區協單佔衛卻歷壓厭參雙發變疊臺葉號後嗎聽啟員響嗶喚團圍國圖圓場壞塊堅壇牆聲殼處備復夠頭誇夾奪學寧實審寬對導將爾嘗盡層屬師帶幀幫冪幹並廣庫應廢開異棄張彈強歸當錄徹徵徑憶懷態總恆惡懸慣懶戰戶撲執擴掃擾拋搶護報擔擬攏攔撥擇掛擋擠撈損換據攜攤撐攢斂數斷無舊時晝顯曉暉暫術機殺雜權槓條來極構標棧欄樹樣檔橋檢樓欖檻橫歡殘畢匯汙沒洩淺測瀏濃漸溫遊潰滾滯滿濾燈點煉爍爛熱愛狀獨環現電畫癬鹽監蓋盤著碼礎確礙離種積稱穩豎競筆籤簡類緊紅約級緯純納縱紙紋線組細終紹經綁結繞繪給絡絕統繼續維綠綴緩編緣縫縮網職聯腫脹勝膠脈髒腦腳脫騰節範薦獲營藍虛雖補裝見觀規視覽覺觸計認討讓訓議訊記許論設訪證評識診詞譯試誠話詢該詳語誤說請諾讀課誰調謂謹負責敗賬質購貼貴費資賦賴贊趕趨蹤車軌轉輪軟軸輕載較輔輯輸轄辭邊達遷過運還這進遠違連遲跡適選遞邏遺郵鄰採釋裡鑑針釘鍾鑰鉤鈕鉗銀鋪鏈銷鎖錯錨鍵鏡長門閃閉問閒間閘閱閾隊陽陰階際陳險隨隱隸難靜韓頁頂項順須顧頓預領頻題顏額風飄飛餅饋馬驅駐驗黃齊齒漢';
 
   const S2T_WORDS = [['复制', '複製'], ['重复', '重複'], ['复选', '複選'], ['回复', '回覆'], ['复杂', '複雜'], ['干净', '乾淨'], ['签名', '簽名'], ['软件', '軟體'], ['硬件', '硬體'], ['鼠标', '滑鼠'], ['内存', '記憶體'], ['视频', '視頻']];
     _s2tData = { FROM: S2T_FROM, TO: S2T_TO, WORDS: S2T_WORDS };
@@ -1267,7 +1270,7 @@
 
   function tp(key, fb) {
     const e = getI18N()[key];
-    if (!e) return fb;
+    if (!e) return twText(fb);
     const s = t(key);
     return (s == null || s === '') ? fb : s;
   }
@@ -1897,6 +1900,12 @@
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(url), 1500);
   }
+  function ncCloudNameHit(cfg, name) {
+    if (/^netclean-(backup|config)/i.test(name || '')) return true;
+    const cs = (cfg && cfg.cloudSync) || {};
+    const mainName = (cs.path || '').split('/').pop();
+    return !!mainName && name === mainName;
+  }
   const CLOUD_PROVIDERS = {
     webdav: {
       label: 'WebDAV（坚果云 / Nextcloud / OwnCloud）',
@@ -2008,7 +2017,7 @@
           gists.forEach(g => {
             const fname = Object.keys(g.files || {})[0];
             const f = fname ? g.files[fname] : null;
-            if (f && /^netclean-(backup|config)/i.test(f.filename || '')) {
+            if (f && ncCloudNameHit(cfg, f.filename || '')) {
               files.push({ id: g.id, name: f.filename, size: f.size || 0, mtime: new Date(g.updated_at || g.created_at).getTime(), raw: g });
             }
           });
@@ -2090,7 +2099,7 @@
           const r = await this._request(cs.oauthToken, { url: 'https://api.dropboxapi.com/2/files/list_folder', method: 'POST', json: true, data: JSON.stringify({ path: folder === '/' ? '' : folder }) });
           if (r.status < 200 || r.status >= 300) return { ok: false, msg: '列出文件失败 HTTP ' + r.status + ' ' + (r.responseText || '') };
           const data = ncSafeJsonParse(r.responseText || '{}');
-          const files = (data.entries || []).filter(e => e['.tag'] === 'file' && /^netclean-(backup|config)/i.test(e.name)).map(e => ({ id: e.id, name: e.name, size: e.size || 0, mtime: new Date(e.client_modified || e.server_modified).getTime(), raw: e }));
+          const files = (data.entries || []).filter(e => e['.tag'] === 'file' && ncCloudNameHit(cfg, e.name)).map(e => ({ id: e.id, name: e.name, size: e.size || 0, mtime: new Date(e.client_modified || e.server_modified).getTime(), raw: e }));
           return { ok: true, files, mainName: null };
         } catch(e) { return { ok: false, msg: e.message }; }
       },
@@ -2189,7 +2198,7 @@
           const r = await this._request(cs.oauthToken, { url, method: 'GET' });
           if (r.status < 200 || r.status >= 300) return { ok: false, msg: '列出文件失败 HTTP ' + r.status };
           const data = ncSafeJsonParse(r.responseText || '{}');
-          const files = (data.value || []).filter(e => e.file && /^netclean-(backup|config)/i.test(e.name)).map(e => ({ id: e.id, name: e.name, size: e.size || 0, mtime: new Date(e.lastModifiedDateTime || 0).getTime(), raw: e }));
+          const files = (data.value || []).filter(e => e.file && ncCloudNameHit(cfg, e.name)).map(e => ({ id: e.id, name: e.name, size: e.size || 0, mtime: new Date(e.lastModifiedDateTime || 0).getTime(), raw: e }));
           return { ok: true, files, mainName: null };
         } catch(e) { return { ok: false, msg: e.message }; }
       },
@@ -2268,7 +2277,7 @@
           const r = await this._request(cs.oauthToken, { url: 'https://www.googleapis.com/drive/v3/files?q=' + encodeURIComponent(q) + '&orderBy=modifiedTime desc', method: 'GET' });
           if (r.status < 200 || r.status >= 300) return { ok: false, msg: '列出文件失败 HTTP ' + r.status };
           const data = ncSafeJsonParse(r.responseText || '{}');
-          const files = (data.files || []).filter(e => !e.mimeType.includes('folder') && /^netclean-(backup|config)/i.test(e.name)).map(e => ({ id: e.id, name: e.name, size: parseInt(e.size || '0', 10), mtime: new Date(e.modifiedTime || 0).getTime(), raw: e }));
+          const files = (data.files || []).filter(e => !e.mimeType.includes('folder') && ncCloudNameHit(cfg, e.name)).map(e => ({ id: e.id, name: e.name, size: parseInt(e.size || '0', 10), mtime: new Date(e.modifiedTime || 0).getTime(), raw: e }));
           return { ok: true, files, mainName: null };
         } catch(e) { return { ok: false, msg: e.message }; }
       },
@@ -2358,7 +2367,7 @@
           if (r.status < 200 || r.status >= 300) return { ok: false, msg: '列出文件失败 HTTP ' + r.status };
           const data = ncSafeJsonParse(r.responseText || '{}');
           const items = (data._embedded && data._embedded.items) || [];
-          const files = items.filter(e => e.type === 'file' && /^netclean-(backup|config)/i.test(e.name)).map(e => ({ id: e.path, name: e.name, size: e.size || 0, mtime: new Date(e.modified || 0).getTime(), raw: e }));
+          const files = items.filter(e => e.type === 'file' && ncCloudNameHit(cfg, e.name)).map(e => ({ id: e.path, name: e.name, size: e.size || 0, mtime: new Date(e.modified || 0).getTime(), raw: e }));
           return { ok: true, files, mainName: null };
         } catch(e) { return { ok: false, msg: e.message }; }
       },
@@ -2597,7 +2606,7 @@
       const v = b[k];
       if (v && typeof v === 'object') return;
 
-      if (/pass|token|key|secret|pwd|credential|preciseid|yunmadev|^captchaapi/i.test(k)) {
+      if (/pass|token|key|secret|pwd|credential|preciseid|yunmadev|^captchaapi|baidueye(lat|lon)/i.test(k)) {
         out[k] = v ? '***' : '';
         return;
       }
@@ -3000,10 +3009,17 @@
       if (typeof raw === 'string') { try { raw = JSON.parse(raw); } catch (e) { raw = null; } }
       if (raw == null) { return; }
 
-      var rawV = (raw && typeof raw === 'object' && typeof raw.configVersion === 'number') ? raw.configVersion : 0;
+      var rawV = (raw && typeof raw === 'object' && typeof raw.configVersion === 'number') ? raw.configVersion : 1;
       var c0 = getConfig();
       c0.configVersion = rawV;
+
+      if (rawV < 2 && raw && typeof raw === 'object') {
+        if (!raw.selSearchTheme) delete c0.selSearchTheme;
+        if (!raw.selSearchTransLook) delete c0.selSearchTransLook;
+      }
       ncRunMigrations(c0);
+      if (!c0.selSearchTheme && DEFAULT_CONFIG.selSearchTheme) c0.selSearchTheme = JSON.parse(JSON.stringify(DEFAULT_CONFIG.selSearchTheme));
+      if (!c0.selSearchTransLook && DEFAULT_CONFIG.selSearchTransLook) c0.selSearchTransLook = JSON.parse(JSON.stringify(DEFAULT_CONFIG.selSearchTransLook));
 
       if (c0 && c0.baidu && ('baiduAutoNext' in c0.baidu)) { delete c0.baidu.baiduAutoNext; try { setConfig(c0); } catch (e) {} }
     } catch (e) {}
@@ -3401,7 +3417,7 @@
 
       mobile: { root: '#b_results', unit: '#b_results > li.b_algo',
         on: () => inHref('/search?') && inHref('q=') } },
-    { host: 'google.com', root: '#rso',          unit: null, title: 'h3',
+    { host: 'google.com', hosts: ['google.com', 'google.com.hk'], root: '#rso',          unit: null, title: 'h3',
       on: () => inHref('/search?'),
 
       mobile: { root: '#rso', unit: null, title: 'h3',
@@ -3438,6 +3454,7 @@
     let killTimer = null;
     try {
       let el = document.getElementById(elId);
+      if (el && el.querySelector('.zk-toast-action') && !action) return;
       if (el) el.remove();
       el = document.createElement('div');
       el.id = elId;
@@ -3647,7 +3664,7 @@
     if (cfg.kgbaidued && on.baidu) {
       rules.push(
         '#PCallpagesidebar1,#PCallpagesidebar2,.bdvideo-adver-carousel,.section-ad,.full-collunm-ad,.top-ad-cont,.side-content{display:none!important}',
-        '[id*="adone"],[id*="adtwo"],#pallcommoncolumnad,#index_right_top,#qzfcadid,#pcshortchannelTopRight,#detail_adm_right,.ctt-adver1-banner{display:none!important}',
+        '[id^="adone"],[id^="adtwo"],#pallcommoncolumnad,#index_right_top,#qzfcadid,#pcshortchannelTopRight,#detail_adm_right,.ctt-adver1-banner{display:none!important}',
         '[id*="PCDetailPageTopRightList"],[id*="channelBannerAdver"],[id*="adv-carousel-item"],[id*="FeedAdSys"],[id*="TabAd"]{display:none!important}',
         '#searchPagefeedBanner,#searchResultAdOne,#searchHotShortSeven,#searchHotShortSevenTwo{display:none!important}'
       );
@@ -3711,7 +3728,6 @@
         '.KfeCollection-PcCollegeCard,.KfeCollection-AnswerListCard{display:none!important}',
         '.css-4k0hzb,.MobileAppHeader-link{display:none!important}',
         '.Question-sideColumn>.Sticky{display:none!important}',
-        '.RichContent-actions .Button--blue,.ContentItem-actions .Button--blue{display:none!important}'
       );
     }
 
@@ -3806,7 +3822,7 @@
       );
     }
 
-    rules.push(
+    if (cfg.kgpingbis && cfg.kgpingbis !== 'off') rules.push(
       '.fixed_s{display:none!important}',
       'div.exo_wrapper{display:none!important}',
       '#HMcoupletDivleft,#HMcoupletDivright,#hbidbox,#HMRichBox{display:none!important}',
@@ -3814,7 +3830,7 @@
       'div[id^="cproIframe"],div[id^="cproIframeholder"]{display:none!important}'
     );
 
-    if (!inHost('twitter.com') && !inHost('x.com')) {
+    if (cfg.kgpingbis && cfg.kgpingbis !== 'off' && !inHost('twitter.com') && !inHost('x.com')) {
       rules.push('div.ad-container{display:none!important}');
     }
 
@@ -3873,7 +3889,7 @@
   function ncTagResultUnits() {
     for (const e of NC_SERP_ENGINES) {
       const spec = (IS_MOBILE && e.mobile) ? e.mobile : e;
-      if (!inHost(e.host) || !spec.on()) continue;
+      if (!((e.hosts || [e.host]).some(h => inHost(h))) || !spec.on()) continue;
 
       const root = spec.root ? $(spec.root) : document;
       if (!root) return 0;
@@ -3999,7 +4015,7 @@
       scopes.push(IS_MOBILE ? '#results' : '#content_left');
       if (!IS_MOBILE) GM_addStyle('#container,#wrapper{background:#fff!important}');
     }
-    if (cfg.googlecss && inHost('google.com') && inHref('/search?')) scopes.push('#rso');
+    if (cfg.googlecss && (inHost('google.com') || inHost('google.com.hk')) && inHref('/search?')) scopes.push('#rso');
     if (cfg.bingcss && inHost('bing.com') && inHref('/search?') && inHref('q=')) scopes.push('#b_results');
     if (cfg.so360css && inHost('so.com') && inHref('so.com/s')) scopes.push(IS_MOBILE ? '[class^="g-card res-list"].' + NC_CARD_CLS : '#container');
     if (cfg.yandexcss && inHost('yandex.com') && inHref('/search/') && inHref('text=')) scopes.push('#search-result');
@@ -4665,16 +4681,9 @@
     }
 
     if ((inHref('video.baidu.com') || inHref('v.baidu.com')) && cfg.kgbaidued) {
-      $$('#pcshortchannelTopRight,#__lawnImageContainer').forEach(el => {
-        let p = el; for (let i = 0; i < 3 && p; i++) p = p.parentElement;
-        if (p) p.remove();
-      });
-      $$('[id*="channelColumn"],[id*="ChannelColumn"],[id*="pc"],[id*="PC"]').forEach(el => {
-        if (el.parentElement) el.parentElement.remove();
-      });
-      $$('#searchMoreLong,#psBottomColumn').forEach(el => {
-        if (el.parentElement) el.parentElement.remove();
-      });
+
+      $$('#pcshortchannelTopRight,#__lawnImageContainer,#searchMoreLong,#psBottomColumn').forEach(el => ncHideEl(el));
+      $$('[id*="channelColumn"],[id*="ChannelColumn"]').forEach(el => ncHideEl(el));
     }
   }
 
@@ -4736,7 +4745,7 @@
   }
 
   function processGoogle() {
-    if (!inHost('google.com') || !inHref('/search?')) return;
+    if (!(inHost('google.com') || inHost('google.com.hk')) || !inHref('/search?')) return;
     const cfg = getScriptCfg();
 
     if (!$('#bingconfig_btn')) {
@@ -4859,7 +4868,7 @@
         $$('.title.home-nav').forEach(el => {
           el.href = 'javascript:void(0)';
           el.textContent = '控制面板';
-          el.addEventListener('click', (e) => { e.preventDefault(); openSettings(); });
+          if (!el.dataset.ncPanelBound) { el.dataset.ncPanelBound = '1'; el.addEventListener('click', (e) => { e.preventDefault(); openSettings(); }); }
         });
       }
       $$('li.res-list').forEach(item => {
@@ -4900,7 +4909,7 @@
         $$('li.cell').forEach(li => { const s = $('s', li); if (s && (s.textContent || '').trim() === '广告') li.remove(); });
       }
       if (inHref('ly.so.com')) {
-        $$('.f-list-wrap li').forEach(li => { if ($('i', li)) li.remove(); });
+        $$('.f-list-wrap li').forEach(li => { const t = (li.textContent || ''); if (/广告|推广/.test(t) && $('i', li)) li.remove(); });
       }
       if (inHref('wenda.so.com')) {
         $$('.left-rec-list.js-left-flow-busi,#attention,.mod-detail-normal.pt25.hide.js-mod-flow,article.card,article.card-bor,.busi-article.js-busi-article,.js-relate-list,ul.relate-list,.g-card.recflow-list.js-recflow-list,#js-sd-list').forEach(el => el.remove());
@@ -4952,7 +4961,7 @@
 
     $$('.article-item,.entry-item').forEach(card => {
       if (card.getAttribute('jj-cleaned')) return;
-      const adEl = $('[class*="ad"],[class*="Ad"],[class*="sponsor"],[class*="Sponsor"],[class*="promote"],[class*="Promote"]', card);
+      const adEl = $('[class*="ad-"],[class*="-ad"],[class*="Ad-"],[class*="-Ad"],[class*="sponsor"],[class*="Sponsor"],[class*="promote"],[class*="Promote"]', card);
       const hasLabel = Array.from(card.querySelectorAll('span,a,div')).some(n => {
         const t = (n.textContent || '').trim();
         return t === '广告' || t === '赞助' || t === '推广';
@@ -5021,7 +5030,7 @@
     try {
       if (item.querySelector('.RichContent--collapsed')) return true;
       if (item.querySelector('.ContentItem-expandButton')) return true;
-      return /该回答已折叠|已折叠/.test(item.textContent || '');
+      return Array.from(item.querySelectorAll('div,span,p')).some(n => (n.textContent || '').trim() === '该回答已折叠');
     } catch (e) { return false; }
   }
   function ncZhihuLowQualityShouldHide(item, cfg) {
@@ -6405,6 +6414,8 @@
   }
 
   function processOther() {
+    const _pb = getScriptCfg().kgpingbis;
+    if (!_pb || _pb === 'off') return;
 
     if (inHref('www.jianshu.com/p')) {
 
@@ -6435,21 +6446,23 @@
       } else {
         target = target.replace(/\/?$/, '') + (target.indexOf('?') >= 0 ? '&' : '?') + 'url=' + encodeURIComponent(videoUrl);
       }
-      GM_setValue('gogoxvideodown', videoUrl);
-      window.open(target, '_blank');
+      GM_setValue('gogoxvideodown', JSON.stringify({ url: videoUrl, ts: Date.now() }));
+      window.open(target, '_blank', 'noopener');
     } catch (e) {}
   }
 
   function processVideoDownloader() {
-    const videoUrl = GM_getValue('gogoxvideodown');
-    if (!videoUrl) return;
+    let _vd = GM_getValue('gogoxvideodown');
+    let videoUrl = '';
+    try { const o = JSON.parse(_vd); if (o && o.url && Date.now() - (o.ts || 0) < 5 * 60 * 1000) videoUrl = o.url; } catch (e) {}
+    if (!videoUrl) { if (_vd) GM_deleteValue('gogoxvideodown'); return; }
 
     const cfg = getConfig();
     const defaults = DEFAULT_CONFIG.videoDownload;
     const sites = (cfg.videoDownload && cfg.videoDownload.sites && cfg.videoDownload.sites.length)
       ? cfg.videoDownload.sites : defaults.sites;
 
-    const GENERIC = { input: 'input[type="url"],input[name*="url" i],input[placeholder*="url" i],input', btn: 'button[type="submit"],button' };
+    const GENERIC = { input: 'input[type="url"],input[name*="url" i],input[placeholder*="url" i]', btn: 'button[type="submit"]' };
 
     for (const s of sites) {
       let host = '';
@@ -7642,10 +7655,10 @@
     try { _ncReducedMotion = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches); } catch (e) {}
     var _eyeFade = cfg.baidueyeFade && !_ncReducedMotion;
     const existingOverlay = document.getElementById('nc-eye-overlay');
-    ncEyeRestStop();
 
     const _sunNight = cfg.baidueyeSunAuto && ncEyeSunAutoActive(cfg);
     if (!(cfg.baidueye || (cfg.baidueyeScheduleEnabled && ncEyeWindowActive(cfg)) || _sunNight)) {
+      if (!cfg.baidueyerest) ncEyeRestStop(); else ncEyeRestStart();
       if (existingOverlay) {
 
         if (_eyeFade && !existingOverlay.getAttribute('data-nc-fading')) {
@@ -7689,7 +7702,7 @@
       }
     }
 
-    if (cfg.baidueyerest) ncEyeRestStart();
+    if (cfg.baidueyerest) ncEyeRestStart(); else ncEyeRestStop();
   }
 
   function ncEyeScheduleSync() {
@@ -7708,7 +7721,7 @@
   function ncEyeRestStart() {
     if (_ncRestTimer) return;
     const cfg = getScriptCfg();
-    if (!cfg.baidueye || !cfg.baidueyerest) return;
+    if (!cfg.baidueyerest || !(cfg.baidueye || cfg.baidueyeScheduleEnabled || cfg.baidueyeSunAuto)) return;
     _ncRestTimer = setInterval(function () {
       try {
         zkToast('护眼提醒：远眺 20 英尺（6 米）外的物体 20 秒（20-20-20 法则）', { type: 'ok', dur: 8000 });
@@ -7737,10 +7750,14 @@
     let out = String(text == null ? '' : text);
 
     out = out.replace(/https?:\/\/[^\s"'<>]+/g, function (u) {
+
+      const m = u.match(/^(https?:\/\/[^\s"'<>\u3000-\u303f\uff00-\uffef\u4e00-\u9fff]+)(.*)$/);
+      const core = m ? m[1] : u, tail = m ? m[2] : '';
       try {
-        const url = new URL(u);
-        NC_COPY_TRACK.forEach(function (k) { url.searchParams.delete(k); });
-        return url.toString();
+        const url = new URL(core);
+        let changed = false;
+        NC_COPY_TRACK.forEach(function (k) { if (url.searchParams.has(k)) { url.searchParams.delete(k); changed = true; } });
+        return (changed ? url.toString() : core) + tail;
       } catch (e) { return u; }
     });
 
@@ -7802,7 +7819,8 @@
     var out = [];
     try { $$('video').forEach(function (v) { if (!ncIsOwnUI(v)) out.push(v); }); } catch (e) {}
 
-    if (now - (NC_VIDEO_CACHE.shadowT || 0) >= ((NC_VIDEO_CACHE.shadowList && NC_VIDEO_CACHE.shadowList.length) ? 5000 : 300)) {
+    if (now - (NC_VIDEO_CACHE.shadowT || 0) >= 5000 || (NC_VIDEO_CACHE.shadowDirty && now - (NC_VIDEO_CACHE.shadowT || 0) >= 300)) {
+      NC_VIDEO_CACHE.shadowDirty = false;
       var shadow = [];
       try {
         var all = document.querySelectorAll('*');
@@ -7945,6 +7963,7 @@
     };
     var _visTimer = null;
     var scheduleSync = function () {
+      NC_VIDEO_CACHE.shadowDirty = true;
       if (_visTimer) return;
       _visTimer = setTimeout(function () { _visTimer = null; syncVisible(); }, 400);
     };
@@ -8180,7 +8199,7 @@
     baidueyeLat: { title: '纬度（日出日落）', effect: '日出日落计算用的纬度，十进制。', impl: 'ncEyeSunLatLon() 读取本值（与经度成对），非法或留空则按本机时区估算。', maintain: '只填数字，如 31.23；范围 -90~90，越界按留空处理。', risk: '仅影响自动开关时刻，填错不会导致护眼常开/常关（会退化为时区估算）。' },
     baidueyeLon: { title: '经度（日出日落）', effect: '日出日落计算用的经度，十进制。', impl: '同纬度，与纬度成对被 ncEyeSunLatLon() 读取。', maintain: '只填数字，如 121.47；范围 -180~180，越界按留空处理。', risk: '仅影响自动开关时刻，填错不会导致护眼常开/常关（会退化为时区估算）。' },
     baidueyeFade: { title: '渐变过渡', effect: '护眼开关时色温/透明度 0.6 秒平滑过渡，不刺眼。', impl: 'applyEyeCare() 在蒙版上挂 transition: background .6s ease, opacity .6s ease；新建蒙版从透明淡入，关闭时先淡出 0.65 秒再移除节点。3C：系统开了「减弱动态效果」（prefers-reduced-motion: reduce，Media Queries L5）时自动跳过这段过渡、蒙版立即出现/消失，护眼效果本身不变。', maintain: '只影响过渡动画，不影响护眼效果本身；嫌慢就关掉。', risk: '关闭瞬间仍有 0.65 秒淡出，属正常过渡；系统「减弱动态效果」下过渡自动取消（不再按 0.6 秒执行）。' },
-    baidueyerest: { title: '护眼休息提醒', effect: '开启后每 20 分钟弹一次轻提示，提醒你把视线移到 6 米外约 20 秒（20-20-20 法则）。这是护眼功能里唯一有科学共识的部分：缓解睫状肌紧张，比调色更有效。', impl: 'applyEyeCare() 内起 setInterval（20 分钟）调 zkToast 弹提示；关闭该开关即清掉定时器，不再打扰。', maintain: '若嫌提醒频繁，关掉本项即可；它与「护眼模式」是两条独立线——不开护眼蒙版也能单独用提醒。', risk: '纯提醒，不改变页面渲染；提示为非阻塞 toast，不影响操作。' },
+    baidueyerest: { title: '护眼休息提醒', effect: '开启后每 20 分钟弹一次轻提示，提醒你把视线移到 6 米外约 20 秒（20-20-20 法则）。这是护眼功能里唯一有科学共识的部分：缓解睫状肌紧张，比调色更有效。', impl: 'applyEyeCare() 内起 setInterval（20 分钟）调 zkToast 弹提示；关闭该开关即清掉定时器，不再打扰。', maintain: '若嫌提醒频繁，关掉本项即可；需同时开启护眼模式、时间表或日出日落自动开关之一，提醒才会运行。', risk: '纯提醒，不改变页面渲染；提示为非阻塞 toast，不影响操作。' },
     baidumenu: { title: '快捷入口', effect: '在百度页面右上角显示「⚙️ 控制面板」入口，一键打开设置。', impl: '启动时在 span[name="tj_settingicon"] 旁插入入口链接，点击调用 openSettings()。', maintain: '失效多为百度顶栏 DOM 结构改动，调整 processStartup 中的插入锚点选择器。', risk: '仅入口按钮，关闭不影响任何功能，只是少一个快捷打开面板的方式。' },
     videoSpeed: { title: '视频倍速', effect: '给全站 <video> 设定统一播放倍速，范围 0.1x~16x，1x 位于滑块正中间：左滑调慢（适合慢放学习）、右滑调快（适合刷课赶进度）。右侧「1x」按钮一键回到正常倍速。', impl: '滑块是 0~100 的分段指数刻度：左半 0.1x→1x、右半 1x→16x，两端各自等比，因此 1x 精确落在 50（线性刻度下 0.1x~1x 会被挤成一小段、极难拖准，这也是必须配一个「1x」复位按钮的原因）。拖动时通过 ncVideoSpeedToSpeed() 换算后直接写 video.playbackRate（含穿透 shadow DOM 的播放器），松手才落盘。', maintain: '站点自行改 playbackRate（如播放器记忆倍速）会覆盖脚本值，刷新或再拖动一次即可夺回；若某站点视频完全不响应，检查是否被「暂停名单」跳过。', risk: '极端倍速（>8x）部分站点可能音画不同步或直接拒绝播放；听不清内容时点右侧「1x」按钮即可恢复。' },
     videoSpeedFloat: { title: '视频倍速悬浮球', effect: '自动识别当前页面是否在播放视频：一旦检测到 <video>，就在页面角落显示一个可拖动的小球，点开即可调倍速、切静默播放、一键恢复 1x；没有视频的页面自动隐藏，不打扰浏览。', impl: 'ncInitVideoFloat() 在页面内建 #nc-video-float（独立于设置面板的常驻浮层），位置拖到哪记到哪（独立 GM key nc_videofloat_pos，不写进 allconfig）；页面无 <video> 时整球 display:none，用 MutationObserver 感知懒加载/切换视频源。', maintain: '小球被某些站点全屏播放器盖住时，可把小球拖到画面外区域；若完全找不到，检查本开关是否被关掉（关掉即移除节点）。', risk: '拖到页面边缘会贴边停住（已做边界钳制），不会跑出可视区；纯 UI 浮层，不影响任何净化功能。' },
@@ -8256,7 +8275,7 @@
     shortcutEsc: { title: '关闭面板快捷键', effect: '在控制面板内按 Esc 关闭面板；焦点回到打开面板前的位置。帮助弹层开着时，先按一次 Esc 关帮助，再按一次关面板。', impl: 'openSettings() 在 shadow root 与 document 上注册 keydown 监听，命中 Escape 即调 close()；close() 会清计时器、解绑监听并把焦点还给 _prevFocus。', maintain: 'Esc 不关闭时先看焦点是否在面板内（点过页面空白处会让焦点离开面板）；云备份/确认框等顶层弹窗开着时，Esc 先关它们。', risk: '仅关闭面板，不改任何设置；面板未保存的内容已随改随存，不会丢失。' },
     shortcutTab: { title: '面板内 Tab 焦点循环', effect: 'Tab / Shift+Tab 在面板内循环移动焦点，不会把焦点丢到面板背后的页面上去；打开面板时焦点默认落在关闭按钮上。', impl: 'shadow root 上的 keydown 监听拦截 Tab：焦点在首个可聚焦元素时 Shift+Tab 跳到末尾，在末尾时 Tab 跳回开头；打开后 30ms 把焦点放到 #zk-set-settings-close。', maintain: '焦点循环失效时检查 sr keydown 监听是否被其它脚本拦截；焦点还回逻辑在 close() 里读 _prevFocus。', risk: '纯键盘导航行为，不改设置；仅影响面板打开期间的焦点走向。' },
     haokanPauseAd: { title: '好看视频暂停广告屏蔽', effect: '自动关闭好看视频（haokan.baidu.com）播放时点击暂停弹出的联盟暂停广告（.lianmeng-pause），每次暂停都会即时关掉，避免反复弹出影响观看。', impl: 'initHaokanPauseAd() 在 haokan 域初始化：①注入 CSS 把 .lianmeng-pause 永久 display:none 兜底防闪烁；②MutationObserver 监听该广告容器出现或加上 -show 显示态时，即时点击官方关闭按钮 .mediago-pause-close，并强制移除显示态/隐藏兜底；③监听 <video> 的 pause 事件与 1.2s 自愈轮询双保险，确保每次暂停都关得掉。', maintain: '失效时检查三处选择器：广告容器 .lianmeng-pause、显示态类 -show、关闭按钮 .mediago-pause-close 是否被好看前端改名；逻辑集中在 initHaokanPauseAd()。', risk: '属于针对性屏蔽，关闭后好看视频暂停广告恢复弹出；仅作用于好看视频域名，不影响其他站点与脚本其余功能；CSS 隐藏层仅针对 .lianmeng-pause 广告容器，不会误伤正常播放控件。' },
-    siteScopeList: { title: '① 站点级 · 生效范围', effect: '决定脚本在哪些站点运行，结构是「一个模式 + 一份名单」。全部站点 = 不限制；仅名单内生效 = 只处理名单内的站点，其余站点注入后秒退（近零开销）；名单内不生效 = 名单内站点整站暂停，不注入任何净化/美化/划词/验证码。', impl: '启动早期由 ncSiteScopeGate() 判定：模式为「名单内不生效」且命中名单 → ncMarkEarlyExit() 置早退标记；模式为「仅名单内生效」且不在名单、也不是内置已知站点 → 同样置早退标记，不做任何 DOM/CSS/Observer 工作。油猴 @match 是静态元数据、运行时不可改，故以「注入后早退」实现「域名内」而非真删 @match。', maintain: '名单按「当前域名包含该条目」匹配，填主域名即可覆盖子域（如 baidu.com）。三种添加方式：① 列表手动增删改；② 在上方把模式切为「名单内不生效」再填当前域名（刷新后生效）；③「导入预设敏感站点」补齐银行/支付/政务清单。均需刷新页面后生效。', risk: '选「仅名单内生效」后，不在名单的站点所有功能停用；选「名单内不生效」后，名单内站点广告会恢复。误配时改回「全部站点」即恢复。匹配为子串包含，短域名（如 gov.cn）会覆盖其所有子域。即使被暂停，油猴菜单仍保留「🔍 本页为什么没净化？」入口，页面右下角也会出现「本站已暂停」胶囊，可就地一键解封。' },
+    siteScopeList: { title: '① 站点级 · 生效范围', effect: '决定脚本在哪些站点运行，结构是「一个模式 + 一份名单」。全部站点 = 不限制；仅名单内生效 = 只处理名单内的站点，其余站点注入后秒退（近零开销）；名单内不生效 = 名单内站点整站暂停，不注入任何净化/美化/划词/验证码。', impl: '启动早期由 ncSiteScopeGate() 判定：模式为「名单内不生效」且命中名单 → ncMarkEarlyExit() 置早退标记；模式为「仅名单内生效」且不在名单、也不是内置已知站点 → 同样置早退标记，不做任何 DOM/CSS/Observer 工作。油猴 @match 是静态元数据、运行时不可改，故以「注入后早退」实现「域名内」而非真删 @match。', maintain: '名单按「当前域名包含该条目」匹配，填主域名即可覆盖子域（如 baidu.com）。三种添加方式：① 列表手动增删改；② 在上方把模式切为「名单内不生效」再填当前域名（刷新后生效）；③「导入预设敏感站点」补齐银行/支付/政务清单。均需刷新页面后生效。', risk: '选「仅名单内生效」后，不在名单的站点所有功能停用；选「名单内不生效」后，名单内站点广告会恢复。误配时改回「全部站点」即恢复。匹配为域名后缀（填 gov.cn 会覆盖其所有子域，但不会误伤 notgov.cn）。即使被暂停，油猴菜单仍保留「🔍 本页为什么没净化？」入口，页面右下角也会出现「本站已暂停」胶囊，可就地一键解封。' },
     captchaEnabled: { title: '启用验证码识别', effect: '开启后按「触发方式」自动识别并填充网页验证码（数英/算术/滑动）。默认关闭，按需开启。', impl: 'initCaptcha() 据此闸门初始化；关闭时整模块不加载、零开销。', maintain: '接口失效见各引擎说明；整页不识别先查本开关与油猴是否已启用脚本。', risk: '仅影响验证码自动填写；关闭后需手动输入。属绕过安全校验功能，请仅在合规场景使用。' },
     captchaTrigger: { title: '验证码触发方式', effect: '控制识别模块的常驻程度：手动（点按钮才扫，最省）/ 白名单站点（仅白名单自动）/ 全局常驻（全站扫描，最耗）。', impl: 'initCaptcha() 按此值决定：manual 仅挂浮动按钮、不观察者；whitelist 仅当 HOST 在 captchaWhitelist 时挂观察者+轮询；global 全站常驻观察者+1.5s 轮询。', maintain: '性能敏感者选 manual/whitelist；global 会全页 MutationObserver + 周期轮询，开销最大。', risk: 'global 模式对浏览器性能压力明显，默认 manual；白名单模式需先填「验证码自动启用站点」。' },
     netlog: { title: '外部请求（本次会话）', effect: '在「关于 → 本页体检」里列出本次会话脚本对外发过的所有请求去向：网站图标、百度跳转解析、翻译/词典、验证码识别、云同步/备份、图标本地化，每行给出去向域名、用途、次数、最后时间与对应开关状态。', impl: '各中心调用点发 GM_xmlhttpRequest 前记一行 ncNetLog(url, tag)（01-core 的 _ncNetLog，仅内存、不落盘，上限 40 条）；翻译/词典统一走 gmFetch 一个 choke 点，云同步统一走 ncCloudRequest + 两个 WebDAV 请求函数；renderDiag() 按域名+用途分组渲染。', maintain: '新增外部请求调用点时，须在发请求前补一行 ncNetLog，否则体检页看不到它；verify_netlog.js 会静态核对调用点数。', risk: '只读展示，不新增任何请求；日志只记域名与次数，不含请求内容与账号信息，刷新页面即清空。' },
@@ -8266,7 +8285,7 @@
     captchaAutoFind: { title: '自动查找验证码', effect: '对无手动规则的网站，按属性关键词（code/captcha/yzm/验证码…）自动定位并填充。', impl: '扫描 img/canvas/div 背景图，结合宽高与可见性判定，再向上 4 层找输入框。', maintain: '规则见 HINTS 与 isCodeLike；网站改版漏识别时，用右键手动加规则更稳。', risk: '可能误判带 code 字样的普通图片；频繁误判可关闭或加黑名单。' },
     captchaShowHint: { title: '显示提示条', effect: '顶部提示条展示识别状态（识别中/完成/错误）。', impl: 'topNotice() 统一转发到全局 zkToast（top 变体），按文案自动选 ok/warn/err 配色，并以串行队列逐条播放，避免连续操作时提示互相覆盖。', maintain: '若提示被页面覆盖属 CSS 优先级问题，不影响功能。', risk: '仅视觉提示；关闭后无顶部提示但功能正常。' },
     captchaMathApi: { title: '算术接口地址', effect: '「算术验证码」（如 3+5=? 的图片）识别所需的接口地址。脚本不内置任何服务商，留空则算术图直接跳过、不上传任何内容。', impl: 'recMath() 从 cap().captchaMathApi 取地址，POST JSON：{ image: <base64>, type: "50100", token: <你的 Token> }，成功返回 { msg: "识别成功", data: { data: "答案" } }。未填地址时直接 resolve 空串并提示，不发请求。', maintain: '到 README「第三方服务」章节挑一个兼容上述协议的识别服务（或自建），把完整地址粘进来，再填同一服务给出的 Token。首次调用时管理器会询问「是否允许访问该域名」，选允许即可。', risk: '图片会上传到你填的那台服务器；地址与 Token 属个人凭证，勿外泄。不填 = 该能力关闭，普通验证码仍可由极速/精准引擎处理。' },
-    siteScopeMode: { title: '生效范围模式', effect: '决定脚本在哪些站点运行，三种取值：全部站点（默认，不限制）/ 仅名单内生效（只有名单里的站点跑，其余注入后秒退，近零开销）/ 名单内不生效（名单里的站点整站暂停，适合银行、支付、政务、内网管理页）。', impl: '启动早期由 ncSiteScopeGate() 判定：except 且命中名单 → ncMarkEarlyExit()；only 且不在名单、也不是内置已知站点 → 同样早退。油猴 @match 是静态元数据、运行时改不了，所以用「注入后早退」实现整站停用。', maintain: '改动需刷新页面生效。误伤常用站点时改回「全部站点」即可；也可用每行右侧「仅本站」只影响单个功能，不必整站停。', risk: '选「名单内不生效」后，名单内站点所有功能（含划词、验证码、美化）全部停用；匹配是子串包含，填 gov.cn 这类短域名会覆盖其所有子域。' },
+    siteScopeMode: { title: '生效范围模式', effect: '决定脚本在哪些站点运行，三种取值：全部站点（默认，不限制）/ 仅名单内生效（只有名单里的站点跑，其余注入后秒退，近零开销）/ 名单内不生效（名单里的站点整站暂停，适合银行、支付、政务、内网管理页）。', impl: '启动早期由 ncSiteScopeGate() 判定：except 且命中名单 → ncMarkEarlyExit()；only 且不在名单、也不是内置已知站点 → 同样早退。油猴 @match 是静态元数据、运行时改不了，所以用「注入后早退」实现整站停用。', maintain: '改动需刷新页面生效。误伤常用站点时改回「全部站点」即可；也可用每行右侧「仅本站」只影响单个功能，不必整站停。', risk: '选「名单内不生效」后，名单内站点所有功能（含划词、验证码、美化）全部停用；匹配是域名后缀，填 gov.cn 这类短域名会覆盖其所有子域。' },
     captchaSlide: { title: '滑动验证码', effect: '启用滑动拼图与滑块行为验证码的自动识别与拖拽。', impl: '对带 big/small/move 结构的滑块，识别距离后用原生 MouseEvent 模拟人工拖拽。', maintain: '依赖「精准」引擎的接口地址与识别码（服务自选，见 README 第三方服务章节）；结构识别在 slideSolve / slideBehaviorSolve。', risk: '模拟拖拽有概率失败；部分站点有轨迹风控，失败请手动完成。需开启引擎=精准/自动且填识别码。' },
     captchaPreciseId: { title: '精准引擎识别码', effect: '精准引擎（支持滑块）所需的识别码，由你所选的接口服务方提供（位数见其说明）。', impl: '请求时作为 idCard 字段随「精准接口地址」一同发送。', maintain: '由你填写的精准接口服务方提供；未填则自动/精准模式跳过精准回退。本脚本不内置任何平台地址。', risk: '可向服务器标识你的配额；勿外泄。调试日志中已做掩码处理。' },
     captchaYunmaToken: { title: '算术验证码服务 Token', effect: '算术验证码（如「3+5=?」图片）识别所需的服务 Token —— 服务由你自选（多为按次计费的商业接口），脚本不内置任何服务商。', impl: '识别算术图时向你填写的接口发起请求并携带本 Token。', maintain: 'Token 失效或余额不足时顶部提示；在设置面板重填即可。', risk: '仅算术验证码需要；不填则算术图跳过识别。Token 属个人凭证，勿泄露。' },
@@ -8772,6 +8791,11 @@
         if (t && t.closest && t.closest('.zk-sel-pop, .zk-sel-face')) return;
         closeActive();
       }, true);
+    } catch (e) {}
+
+    try {
+      sr.addEventListener('scroll', function () { closeActive(); }, true);
+      window.addEventListener('resize', function () { closeActive(); });
     } catch (e) {}
     Array.prototype.forEach.call(sels, function (sel) {
 
@@ -9321,12 +9345,12 @@
             const pr = String(p.rgb).split(',').map(function (x) { return +x; });
             const hit = _cur && pr[0]===_cur[0] && pr[1]===_cur[1] && pr[2]===_cur[2];
             return '<button type="button" class="zk-set-preset-chip' + (hit ? ' active' : '') +
-              '" data-rgb="' + p.rgb + '" title="' + (p.name||'') + '" aria-label="' + (p.name||'') +
-              '" style="background:rgb(' + p.rgb + ')"></button>';
+              '" data-rgb="' + escAttr(p.rgb) + '" title="' + escAttr(p.name||'') + '" aria-label="' + escAttr(p.name||'') +
+              '" style="background:rgb(' + escAttr(p.rgb) + ')"></button>';
           }).join('') + '</div>';
         }
         ctrl = '<div class="zk-set-color-wrap">' + _presets +
-          '<div class="zk-set-color"><input type="color" value="' + ncRgbToHex(rgba) + '"><span>' + rgba + '</span></div></div>';
+          '<div class="zk-set-color"><input type="color" value="' + escAttr(ncRgbToHex(rgba)) + '"><span>' + escHtml(rgba) + '</span></div></div>';
       } else if (item.type === 'range') {
 
         var _sv = parseFloat(val); if (isNaN(_sv)) _sv = 1;
@@ -10986,7 +11010,7 @@
           + '</div>'
           + (function () {
 
-              const cs = (cfg && cfg.cloudSync) || {};
+              const cs = (getConfig() && getConfig().cloudSync) || {};
               const nlSwitch = {
                 favicon: cfg.baidulogo ? t('netlog.on') : t('netlog.off'),
                 baiduLink: cfg.baidulianjie ? t('netlog.on') : t('netlog.off'),
@@ -11385,7 +11409,7 @@
       let engines = cfg.selSearchEngines;
       const theme = cfg.selSearchTheme;
       const tr = cfg.selSearchTrans;
-      if (!cfg.selSearchTransLook || typeof cfg.selSearchTransLook !== 'object') cfg.selSearchTransLook = { mode: 'follow', opacity: 1, glass: false };
+      if (!cfg.selSearchTransLook || typeof cfg.selSearchTransLook !== 'object') cfg.selSearchTransLook = { mode: 'follow', opacity: 0, glass: false };
       const look = cfg.selSearchTransLook;
       function persist() { setConfig(getConfig()); }
       let _persistTimer = null;
@@ -11421,7 +11445,7 @@
         const sorted = [...engines].sort((a, b) => (a.order || 0) - (b.order || 0));
         if (!sorted.length) return '<div class="zkss-empty">暂无引擎，点「＋ 添加」或「恢复默认」</div>';
         return sorted.map((e, i, arr) => {
-          return '<div class="zkss-erow" data-id="' + e.id + '">'
+          return '<div class="zkss-erow" data-id="' + escAttr(e.id) + '">'
             + '<div class="zkss-eenable"><div class="zkss-sw ' + (e.enabled ? 'on' : '') + '"><i></i></div></div>'
             + '<div class="zkss-ename"><input class="zkss-n" value="' + escAttr(e.name) + '" placeholder="名称"></div>'
             + '<div class="zkss-eurl"><input class="zkss-u" value="' + escAttr(e.url) + '" placeholder="https://...{keyword}（留空=复制）"></div>'
@@ -11825,7 +11849,7 @@
       let blurTimer = null;
       input.addEventListener('blur', () => {
         if (blurTimer) { clearTimeout(blurTimer); }
-        blurTimer = setTimeout(() => { blurTimer = null; commit(); }, 150);
+        blurTimer = setTimeout(() => { blurTimer = null; if (!finished) commit(); }, 150);
       });
     }
 
@@ -12315,6 +12339,7 @@
 
     try { _syncPauseUI = function () { try { updatePauseUI(); } catch (e) {} }; } catch (e) {}
     function updateStats() {
+      if (document.hidden) return;
       const el = sr.querySelector('#zk-set-stats');
       const dock = sr.querySelector('.zk-ui-dock');
       if (getScriptCfg().adStats === false) {
@@ -12343,7 +12368,7 @@
       const blob = new Blob([JSON.stringify(payload, null, 2)], { type: NC_JSON });
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
-      a.href = url; a.download = 'ad-cleaner-config-v6.json'; a.click();
+      a.href = url; a.download = 'netclean-config.json'; a.click();
       URL.revokeObjectURL(url);
       toast('配置已导出');
     }
@@ -13354,11 +13379,11 @@
     }
     function ssTheme() {
       const c = getConfig().selSearchTheme;
-      return (c && typeof c === 'object') ? c : { mode: 'dark', opacity: 1, glass: false };
+      return (c && typeof c === 'object') ? c : { mode: 'dark', opacity: 0, glass: false };
     }
     function ssTransLook() {
       const c = getConfig().selSearchTransLook;
-      return (c && typeof c === 'object') ? c : { mode: 'follow', opacity: 1, glass: false };
+      return (c && typeof c === 'object') ? c : { mode: 'follow', opacity: 0, glass: false };
     }
 
     function ncApplyTransLook(r) {
@@ -13482,8 +13507,8 @@
     const exec = (e, t) => {
       if (e.action === 'copy') return copy(t);
       const url = e.onlyURL ? normalizeURL(t) : (e.url || '').replace('{keyword}', encodeURIComponent(t));
-      if (!url) return;
-      try { window.open(url, '_blank'); } catch (_) { location.href = url; }
+      if (!url || !/^https?:\/\//i.test(url)) return;
+      try { window.open(url, '_blank', 'noopener,noreferrer'); } catch (_) { location.href = url; }
     };
 
     const SKIP_INPUT_TYPES = /^(?:password|hidden|button|submit|reset|file|image|color|range|checkbox|radio)$/i;
@@ -14107,7 +14132,7 @@
     }
     function renderTranslate(text, from, engine) {
       return TR_HEAD + esc(headWord(text)) + '</span>'
-        + '<span class="sh-tr-speak" data-word="' + esc(text) + '"></span></div>'
+        + '<span class="sh-tr-speak" data-word="' + esc(text) + '">' + ICON_SPK + '</span></div>'
         + '<div class="sh-tr-body"><div class="sh-tr-trans">' + esc(text) + '</div></div>'
         + '<div class="sh-tr-engine">' + esc(engine) + '</div>';
     }
@@ -14187,9 +14212,7 @@
       let html = TR_HEAD + esc(headWord(src)) + '</span>'
         + '<span class="sh-tr-speak" data-word="' + esc(src) + '" data-lang="' + lang + '">' + ICON_SPK + '</span>';
       if (isZh && o.baiduDict && o.baiduDict.pinyin) html += '<span class="sh-tr-pinyin">' + esc(o.baiduDict.pinyin) + '</span>';
-      html += '</div>';
-      if (!isZh && o.dict && o.dict.word) html += '<span class="sh-tr-speak" data-word="' + esc(o.dict.word) + '" data-lang="en-US">' + ICON_SPK + '</span>';
-      html += '<div class="sh-tr-body">';
+      html += '</div><div class="sh-tr-body">';
       html += srcBlock(src);
       if (o.dict && o.dict.phonetics && o.dict.phonetics.length) {
         html += '<div class="sh-tr-phs">';

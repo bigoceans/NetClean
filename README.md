@@ -4,9 +4,9 @@
 > 配置只存本地浏览器，不上传。
 
 ![license](https://img.shields.io/badge/license-MIT-blue.svg)
-![version](https://img.shields.io/badge/version-3.0.1-brightgreen.svg)
+![version](https://img.shields.io/badge/version-3.0.2-brightgreen.svg)
 ![tampermonkey](https://img.shields.io/badge/Tampermonkey-4.19%2B-orange.svg)
-![size](https://img.shields.io/badge/size-~901KB-lightgrey.svg)
+![size](https://img.shields.io/badge/size-~903KB-lightgrey.svg)
 
 ---
 
@@ -386,19 +386,20 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 
 完整版本史（含实现细节）见 [CHANGELOG.md](CHANGELOG.md)。
 
-### v3.0.1（当前版本 · 2026-12-14）
+### v3.0.2（当前版本 · 2026-12-14）
+
+- 修了几处可能误删正常内容的站点规则：百度视频、掘金、知乎、360 旅游的广告判定收窄了，不会再把正常文章/按钮/容器一起藏掉或删掉；google.com.hk 的搜索处理补齐。
+- 护眼休息提醒修好了：开着时间表时提醒不再被每分钟清零，也可以单独开启提醒、不必同时开护眼蒙版。
+- 干净复制不再吞中文：链接后面跟的中文标点和汉字不会被卷进 URL，裸域名也不会被擅自改写。
+- 一批小修：360 首页控制面板入口点不开、老配置透明度迁移、云同步自定义文件名找不到、诊断报告经纬度脱敏、体检页云同步状态显示、导出文件名等。
+
+### v3.0.1（2026-12-14）
 
 - 修了一批藏得深的毛病：精准验证码之前点了就崩、CSS 广告拦截计数一直没数上、YouTube 切视频后旋转按钮失灵、域名判断会把 dropbox 这类站误认成 x.com、划词长文本的原文框样式被一段坏注释吃掉，现在都修好了。
 - 云同步更稳了：主配置同步改为覆盖更新，不再每次同步刷一个新文件（Gist / Dropbox / Google Drive 都一样）；没开加密时，访问令牌和翻译密钥不会再明文传上云，下载也不会把本地密钥冲掉。
 - 几个性能小修：找视频、暗黑扫描、站点图标缓存都调轻了，大页面上更顺；浏览器后退回来（BFCache）定时器也不会再集体失效。
 - 文档对齐：默认值表按真实代码改准，补上 linux.do 社区增强，加密算法写明是 AES-GCM。
 - 脚本又瘦了一圈：约 952KB 降到约 901KB（简繁字库按实际用字裁剪、面板文案去重、图标压缩），功能和外观都没变。
-
-### v3.0.0（2026-12-14）
-
-- 手机上的控制面板换了个样子：类目菜单改成底部悬浮的液态玻璃胶囊条，图标在上、文字在下，手指在胶囊里左右滑就能选类目；简繁切换和明暗切换挪到了顶栏右侧，不用再去底部翻。
-- 修了手机面板的几个毛病：分组标题之前会被裁得只剩一条线，现在完整显示；面板内部能正常上下滑了，不会再把背后的页面带着滚；内容少的类目面板也不再缩水，各个尺寸（直屏、折叠展开）都是统一大小。
-- 脚本明显瘦了：从约 1.2MB 降到约 951KB，功能一个没少，安装和更新都更快。
 
 更早版本见 [CHANGELOG.md](CHANGELOG.md)。
 
@@ -443,5 +444,5 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 ---
 
 **最后更新**：2026-12-14
-**当前版本**：v3.0.1
+**当前版本**：v3.0.2
 **作者**：bigoceans
