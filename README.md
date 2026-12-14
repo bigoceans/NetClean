@@ -4,9 +4,9 @@
 > 配置只存本地浏览器，不上传。
 
 ![license](https://img.shields.io/badge/license-MIT-blue.svg)
-![version](https://img.shields.io/badge/version-2.3.0-brightgreen.svg)
+![version](https://img.shields.io/badge/version-3.0.0-brightgreen.svg)
 ![tampermonkey](https://img.shields.io/badge/Tampermonkey-4.19%2B-orange.svg)
-![size](https://img.shields.io/badge/size-~1184KB-lightgrey.svg)
+![size](https://img.shields.io/badge/size-~951KB-lightgrey.svg)
 
 ---
 
@@ -51,9 +51,9 @@
 |---|---|---|
 | ![](https://raw.githubusercontent.com/bigoceans/NetClean/main/images/theme-follow.png) | ![](https://raw.githubusercontent.com/bigoceans/NetClean/main/images/webdav-help.png) | ![](https://raw.githubusercontent.com/bigoceans/NetClean/main/images/video-tools.png) |
 
-| 划词翻译 · 长文收起 |
-|---|
-| ![](https://raw.githubusercontent.com/bigoceans/NetClean/main/images/sel-trans-longtext.png) |
+| 划词翻译 · 长文收起 | 移动端面板 · 底部胶囊菜单 |
+|---|---|
+| ![](https://raw.githubusercontent.com/bigoceans/NetClean/main/images/sel-trans-longtext.png) | ![](https://raw.githubusercontent.com/bigoceans/NetClean/main/images/panel-mobile.png) |
 
 ---
 
@@ -385,19 +385,17 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 
 完整版本史（含实现细节）见 [CHANGELOG.md](CHANGELOG.md)。
 
-### v2.3.0（当前版本 · 2026-12-14）
+### v3.0.0（当前版本 · 2026-12-14）
+
+- 手机上的控制面板换了个样子：类目菜单改成底部悬浮的液态玻璃胶囊条，图标在上、文字在下，手指在胶囊里左右滑就能选类目；简繁切换和明暗切换挪到了顶栏右侧，不用再去底部翻。
+- 修了手机面板的几个毛病：分组标题之前会被裁得只剩一条线，现在完整显示；面板内部能正常上下滑了，不会再把背后的页面带着滚；内容少的类目面板也不再缩水，各个尺寸（直屏、折叠展开）都是统一大小。
+- 脚本明显瘦了：从约 1.2MB 降到约 951KB，功能一个没少，安装和更新都更快。
+
+### v2.3.0（2026-12-14）
 
 - 手机上搜东西也有卡片式美化了：百度、谷歌、必应、360、Yandex 的移动搜索结果跟电脑版一样排成卡片，间距和圆角按手机屏幕收过，不再是挤成一坨的原样。
 - 手机上开暗黑模式更精细了：百度、谷歌等搜索页按移动版结构单独适配，不再一律整页反色；后台扫描也调轻了，低端机不容易掉帧。
 - 优酷、腾讯视频的手机播放页也纳入净化了，播放页的广告位会一并清掉，跟电脑版一个待遇。
-
-### v2.2.0（2026-12-14）
-
-- 手机上终于有地方开面板了：多了一个可以拖动的小浮钮，点一下就开控制面板，长按可以把它藏起来（百度那个 3 秒就消失的齿轮还在，新浮钮是兜底）。
-- 手机上划词翻译不撑出屏幕了：工具条和翻译卡片会按屏幕宽度收着，拖选区手柄也不会把弹条弄丢。
-- 验证码那个小齿轮在手机上能拖了，以前长按还会不小心把它藏掉，现在藏只能从菜单里点。
-- 微博手机版（m.weibo.cn）现在也清理时间线、过滤关键词了，跟电脑版一样；时间线之前偶尔会把第一条正常内容误藏，现在不会了。
-- 手机上跑「选择器体检」按手机版的选择器计分，微博那项之前是 0 条，现在能正常出数了。
 
 更早版本见 [CHANGELOG.md](CHANGELOG.md)。
 
@@ -442,5 +440,5 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 ---
 
 **最后更新**：2026-12-14
-**当前版本**：v2.3.0
+**当前版本**：v3.0.0
 **作者**：bigoceans

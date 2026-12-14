@@ -9,7 +9,17 @@
 
 ---
 
-### v2.3.0（当前版本 · 2026-12-14）
+### v3.0.0（当前版本 · 2026-12-14）
+
+移动端面板大改 + 构建瘦身：底部悬浮液态玻璃胶囊菜单、面板显示/滚动/尺寸三修、成品剥注释从 1.21MB 降到 951KB。
+
+**🔧 变更**
+- **底部悬浮液态玻璃胶囊菜单（移动端）**：≤640px 时侧栏改为底部悬浮胶囊条（`position:fixed` + 左右 10px + 安全区、68px 高、999 圆角、`--nc-bar` 令牌玻璃底 + `backdrop-filter:blur(24px) saturate(1.7)`），9 个类目图标在上文字在下、胶囊内横向滑动选择，选中项玻璃药丸高亮并自动滚完整。简繁/主题 dock 由 `relocateDock()` 按 `matchMedia('(max-width:640px)')` 搬到顶栏右侧（搜索框与关闭钮之间），宽屏搬回侧栏底部，旋转跨断点跟随。正文底部留胶囊高度、回顶按钮抬到胶囊上方。注意玻璃层在 PANEL_CSS 之后注入且多处 `!important`，移动覆盖需 `#zk-set-settings-box #zk-set-settings-sidebar` 特异度 + `!important` 才压得住。
+- **移动面板显示/滚动/尺寸三修**：① 组标题被裁成一条线——Shadow DOM 继承站点极小 `line-height`，面板根与组标题改显式 `line-height:1.5/1.45`；② 面板内滑不动、滑动滚背后页面——移动宿主原为桌面居中 shrink-to-fit、盒子 100% 被内容撑开且主区/正文缺 `min-height:0`，改宿主显式 `100vw×100dvh` + 主区/正文 `flex:1 1 auto;min-height:0` + 正文 `overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y`；③ 短类目面板缩水——同 ② 根因，修复后各断点尺寸统一（≤640 全视口、641–1024 桌面盒 980×720 上限 96vw/94vh、推荐栏 ≤900 挪页顶）。另修顶栏搜索框 `min-width:0` 防超宽横向偏移。
+- **构建时剥注释**：`build.js` 用 acorn 解析拼接结果，精确切除全部 JS 注释（保留 `==UserScript==` 元数据块）+ 模板字面量 quasi 段内的 CSS `/* */` / HTML `<!-- -->` 注释，再折叠空行、去行尾空白（模板字面量内部不动）。源码注释全保留，成品无注释。体积 1,213,560 → **973,811 字节**（−19.8%）。守卫从此按代码标记定位（函数名/字符串常量），注释断言改查 `src/` 模块原文；已适配 8 个守卫（a6 冻结标记、config 契约、mobile_round2 S6、panel_recommended S5 切片、bili/zhihu 抽取标记、export parseEnd、list_import S10 与 VERSION 正则）。
+- **验证**：`verify_mobile_round1.js` 80/80（含新增 S7 胶囊条 6 项，变异测试按预期失败）；Chromium 440×956 浅/深双主题截图核对胶囊条与 dock 位置；全量回归见发版记录。面板截图 panel-light/dark 刷新（Chromium 渲染，含本站推荐栏），新增 panel-mobile 胶囊菜单截图。
+
+### v2.3.0（2026-12-14）
 
 移动端优化第二轮（P0-2 / P0-4 / P0-5）：移动搜索美化、移动暗黑精修、优酷/腾讯视频移动端补齐。
 

@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         全网净化大师 NetClean — 广告过滤 + 划词搜索 + 搜索美化
 // @namespace    https://github.com/bigoceans
-// @version      2.3.0
+// @version      3.0.0
 // @author       bigoceans
 // @description  全站广告/弹窗屏蔽（百度/Google/Bing/360/知乎/微博/B站/优酷/腾讯视频/微信公号/YouTube 等 21 个站点）+ 搜索结果卡片式美化、关键词网址过滤、干净复制、暗黑护眼模式 + 视频倍速、B站画质解锁、YouTube 旋转/翻转/填充、linux.do 社区增强（楼层号 / 新标签 / 分享）+ 划词搜索（多引擎 + 划词翻译，默认开启）。支持配置导入/导出/WebDAV 同步、零数据外传；详细隐私声明与功能说明见主页 README。
 // @icon64       data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAMAAADDpiTIAAADAFBMVEVHcExbov8VbfI9i/oVbvIUa/Epe/UMX+Vaov9Omv8cev4QZuwaef5sr/89jf5Ml/9Wnv9Vnv9xsv9sr/9hp/9tsP////8Tb/YSbvUTcPcSbfQSbPMPZesPZuwOZOoQZ+0Ra/IQaO4Vdv4Vdf0Qae8OYugRavEkgf8hf/8aev8cfP8eff8XeP8Wd/8RavAUcfgOY+kNYOYohP8Ucvkxiv8Ra/ERafArhv8phf9Omv8VdPwZef8Uc/olgv9nq/9KmP8igP9Lmv8RbPJqrf9co/8QaO9Zov8uiP9hp/9epf8sh/9hpv8gfv9Snv8Uc/tFlf8MX+VGl/8jgP89kf9Unf9VoP8VdPsvif9RnP9Jmf9prP8NYedFlv8ng/8be/9Bkf9ZoP8TcPgce/8Ucvo5j/8SbfNbpP8Ucfk7kP9cov9ur/9Nm/84i/86jf9Dkv9Vn/9mqf81iv8ffv8/kP9jqf9iqP8hd/YQZ+4NYeZepv83jv9lqP8+kv9DlP9lqv82jf9Zof9FlP80jP9Tn/9Kl/9Clf9Unv9Pm/9Jlv9MmP8adfpvsP8mg/9Mmf8kevkZdPhOnP8yiP9Hlv9hpf8mffk9jv9Dk/9Rnf9Xof9Zo/8mgv8TbvQecvEYef8+j/8xh/8gdfMcdfYTcfhxsf8/k/9Il/9fpP9Vof9Omf84jP8xhfxPnf8ZcvU8j/9TnP8hevtsrv8OY+hWnv87jv8jePc1iP0vg/xAkv8vhv9Rm/87jP4pf/pBk/8abe5dpP8Wb/Qvhf8pgv9AlP9jp/8jfv4dd/lYn/9Fk/9bof8kfPwshP8MXuQzif8def1urv8gefkXcfYcb+9zsv8bd/w2if8tgvwPZu0Tb/c5ivwqg/9Sm/9HlP8yhv0mfvsngP0qgfwlf/5Xn/9epP9oqv9Hlf8gfP1BkP8Xd/9nqv9pq/9Ilf8qgPsYa+wshf8ZbO0XautMl/9Klf4ugfoWaeouh/+uz/0VaOqbxP3R5P6/2f6Juf3f7P/3+v/r8/8Sa/Fal/SEBwF6AAAAFnRSTlMAcGQviKwc2JVN5EnIt8DqudPs0erdo6c8AwAALSRJREFUeAHs1c1rU9vXwPEe83tK8kD67h/TiSIWsRSRy1WoF8GM5NaX1su1A5FKiyVNKAUfJa1OOpH26VUsUgnSIE6EmpEDuYNgnbRKqR21/8Fvn5ecvdd+WWef9CQ5Sff3EMj8s/ZaHQ2pM2VZyXS6/3RfX9/Lr04vQfNIt0BfFJ0X+gP0C+kHbX9//x7oIdIn0AjoGdKqvKGhoXJ5YKC3t6cnaVmpzsbY1LkEgT89/1UoYv/z7eG/ujpWLo+NjZFfeWy13EsGIdFswePYp/u/KjL+Mn/SGIyMQ7m3FacgZaX79PAF/1tIQP0tJi73P+P0A3ZPnb445r+qbIiL13ebLmcGelpoCDoRfIn/vPHH/e22Mpnp7h6rs9m2wSWsfgTf+NfmXy5nyFfeKvfGexF0Bukb/9r9MxkyAGQT9MZ2D1hpHfN5JATc6bwqubir/kNo309fnHaRVJs4j46JM01PT2dgPVazrcUSyT6tN18P/z9OmH9ma6s7Ga9TkEpr7vz6+7P8vyT8beFv15NqtrofdvmNf538Sb3xuARWH2qu9g8SJ7110xZ3lj4Nqt/DxDF/TJxteBhTH0OC6ApvoY2t7uaPQAh+4x+t/9bOzs5Gk0cgDH+s/B+2if/GTjO3gHUa4qP8LeOP8cfO36m3OSOQSgc8/Xkkpb8gHuwviDvq95BCiCP8q4qGxPTFUf8N2BWv9W89qcb7J7/G2H+/ef6B/JH7OzOQbDA/d/yNf3P9Sd2NvAMJsP2NfxP8Of4rVzau9CQa9vznbXQZu8JfKe6iMwWLs+o0W73ao0eYONPk5KQHf9EtlPguTf/g+007YeIb6rJZiL/u9O1bY5aA+/wx/Tr7nzH+Mn+7RiwB9/ob/zj6r693130JpGVHHwO/JfrricN4cffWu9V08QVxlf8wCaqjN17pj4Mz7ezs8OZqcb5vybryJ/qP5//F+NfZf3Ott45nwHoZpf954x+5v1PdzkDya3z89xvtv9sy/ptrdToD6ZeyMP8vXm8lofy/fv0SXjyrvv+omqa4p05Tidut+u0KYf6seLmcQfKovTBvPpl4tc1qaz114E/0N8z/F/D/YfxD+m+une1NRO2f6ouhP8b/EOFvc397BLpT0fpbL1vM/9OJ9t/cHFyz6uKPicNCXHzQGRBUR198tUk7Th0TJw3T9MX9LthNg0Rxqr6hKpvNhhGH6oOgNbsIJyBp/FvPP3+YNP4S/pj6Z0X/9WP5k6KagLbyf4b477aX/1o+F8kEaPl/QcQxfyj+48cPiM7kut/3guqfqslevNTfFV8lqcARfj1xqk6D6ig42+joKKa+piwfwQTE3n+y4f66/E33X8sfHXsCjH/N/jvN98/nD485AZbxb77/t9r984cH1rH851/KxGFvEX9MHAbV7/kJF99Rp10EycVd9FU3ir770Q8RHyuXy9OqeH/KPTExgYmj/t+YZOgq/jzo0C13jAlIzQfz19f/vvE/pv9hLpeq1T/RZ/xr9t+IiT+pO1HjAPQfb/0b/1r4o/ef/dlbm39axo+KI/x/COL7UJ12HwTVP31Si3P+w2wQHRP3uuCGi2+x6PbW96vKZ52U4qOjo9/4KPrc3FxN4p477aCrFv9klP5njH/z/HO5o2R4fys+/pON9r/QZv5kAqyw/olbdfPfb0P/iXj7546OEiEHoP+WGOaPvngQBL8Heug3Kcbq8/7PSFR8ddfvI5/KP0jc76odVN9gQsRddCZBHRHX8GfF/Y68esP5J2Pnj/Fz/rvGX/DfHk+G8bduzbeQ/zPjH+R/dHCwben7J/oivPiIuB09+CHFoTpNT5y99UEX3xP31ZkDLyT6C+KIetiLL4rDDpgWuzu1ByBt/NvO/+Bgpkv/ADTK/37U/rut4L/ZFP/tbd0jkPjSJv76/CfDf/sooXsA3mL+mDjskczfE3/48KFSHPF/wInbKcRFfx3wTGZra2sHojMFiVN1ztpvjoSALyws5JFmQUHiXEddmgcgtv4PmuyP8cfff3t7RucIDLw1/i3ofxDsPzMz3h3sn3x7y/g3zz8fib+c3y4Z5J/ixZX+euKMOm0ShFz8kWfPhpV9BIniFH1a0XOSB3/VDaqj4kxLS0ujIKiuBq++ej8IfkjSW/ign1D9M9P4+0TAAKTPG//29ScT0IX7W8a/Bv/R1vEfX0yhA9Cvx6/vf//E+W8i/mtN9x8f79VfAKy4xFzJ/0hfXOb/wEtfnOnFixcXQFA94+eJ70B1Pf/1dUScNOcnff6IOFXPIUHybTaJOOxGwUIG4HQU/veMf3z9Sd2aC6A5/g8a7T9x0vzHl9UrYCBy/8k29B9tbX9kBVi8v5643X15GP+Inwg+LPe/6QTRx7TEq+q0MC9+HT56iT8i7qnn1Z09e3YWpC3uqNN8+kU74fpXe6daAafj6f8R879g/MP637jRHbgA4us/ZPyP7b9XkK+AfuN/IvxJXTL/FKKu8tcXhz0AKcQdde7g211Q5ME/d4PomDjbpUs+/ZIdJz7HNoi0AOLRD7XFaT9JUP0z2yLmzbf3d0oyAGnj3xj/w6b77+1JVkCitf2ngT9c+hPGn/Pf20sIA5A8If7Z1vaficZ/LykMwEBYcX3/kZERPXEbncmnf2EnF3fRM15XJWH+V9h4cKc5eVB8jaQSP3SblbSyslKVf+pUtXbb9hPEHXUa5r8nrdTN+1vGv6X8F4/lv1copLgBSBv/+vnPyv1zkfjXwG/XBf07W9//aqv64/zbka9/r86gC4D5B4iPQHXcXxB30C8g2eq0GsUddRr0x8Adcagu8z9L4sxzTK44Vd+GzbBB9TDif4OW2e5aYAD6jb+m/1p7+C8vgxuQCLX+jX8Qf17kj5v/8jJ7A6yaDz7nHyzOnXrf/wWT5OL74hlEXOV/iQTVMXHMXxQ/66f2Zk69108QRIe3HhOX+au8C0LsDUjX6n+xMf7PjX/k/iXmBnSeEP8l489Gb4AVif8D499S/nun5BdAX3zkgTrIz4PbYRcfqNOuIv5Z0BW/JSHMH4qvCeJQXeq/srLCqx9Q7suXL8+APoMWQZj/XjWJeEEvegMGmugv5zf+dfcvVbqr/gnjf/L8yQSUEt4AWMb/BPoXCn9Z3gCk78vD/DHxj6Sbil6AoD8Gzol7PXYj6JdotYrDWP1r15TipBzN9nYD6jTRP6S4r07T97/rvHtalzcAA5H734zaf6IV/J+2mH+p4vonWts/C/yXjL+2f6mUcAbAalt/jN/4l0rLp5wBSIYVx/z1xaenn8v6fzulvydO1a+QVOKI/201+MJCPo+I2634PQVx6jOiOFUfV/SeJPhri99VJ/gXKoWkMwD9xj/G/tyjj8y/UCmV/u1yBuCT8Y/QH1n4x/cPWPhh3n+lUKqUKrZ/ogX9L7WqP84/Xq/1z/uT7U8+MgEJMgBWKH9MXN8foivFSVnaJb4lECI+h4m7XfMC+tTfFc+RhI3vqc+om5paBEF0KM6ue16c9obkqr/z4sVLaMTe7RQZgKTx9/mvyfnbzr86AHv/IQPQg/EbfwX/AfCfaSl/ewK8EegiA9Cvf/6Nf2j/qVj6u/oldwBGEHEVvyg+NDSkJe6q00T/x35ZbXHaE5IHf9sN8J+D6oqN76jnvJ5Kcra+H4/+WVtc298Tr6qH8L4jPn62jo7ONvW/bfxxf/dvZ0fK+J9If68EOwC1+g8Bf5y/DfwvN8//XdT+pVMdlkJ/GHQT6QVI5q8Gn6DqWdIlRZj/nJ8gPrjAdg3G+a+wcS+epBL/7LYo6cOHD1X5907a4ssFNk4c97/DV8GzOpLx8M8a/3r4B/BX7vzHG4C2979m/GUV/6ejJ+DiC/7B4vKjD/0fg2oSZ289e/HPeUF1ycX3xXOCOFSX+k9NTfHozLkPEJf6v3Gr3vp3gRf/DlZFo2Klq6P3Ytz8l1rBf0r0H289/2KRDEC8/fX5jX8N/mQABtrEfxD4L7Sa/5um+FeK/2sPACZei78oPjGBXHyV/+vXr6vyT5yg+iDNFV+g6meRVkBA//p15cUnqcGr6jTMf9nPE2fQMXG3f7ww/r9I//IVZVUqHavDxr/K32z/u432LxZf8QNg/I/vfyMS/1r5Q/kXix2x93+C+5+Lub+Kf9nnb6p/seOmGl5P3ENngv6sPu+/BBqleeIAnekcCPNHLv7Tnz8vq7PVp/yo/QcSh856//67UpxUoL3jg/7/gGTItBDcfN+9DWD8T6Z/9QQYf03+RZ+/Lfy/exvA+Efj/3uL+bsb4KYGv+hfk7jo/9rPVqdB8cHBQVHcQ4fis7OzK5J+s3PYr1cTxan6Imicxr33qjpN9H/jh4mXSiVEXK1fi/93WEd7+a8Y/3D+8gHA+I1/W/lLByDo/OvxG//4+xdfverQEYePXub/WEgEX6LqoyREfBCq066BoD9Uf1oNEafqNFv9g997EK8uilP1AkklDvsHhInz3P8HKmrEP/9X7gA02n/U+EfuX6zJ/7szAG3n/5vx1zr/5P3bA2D8T7L/qw6lPyIuqivE6dX3ewK6jfkvLCzobXxHnXYdxPkL4lR9nCSIe+h/q/vzzz/fgN6BAsT/y179/tZN3XEc919h9uPJNKRlj4YUMiVITBXsQaVuDJUCGVKrsi5oQWOIaNJ9kLbqVhYk6HYRSeBBG4lb1Ia1NEOCS4NIImgKbalCIJdWa/cDkKIhIdoykrj+cW3u7Gtf28c+Pj62z9c+vtlb2wOexNV9fc451OJLSM8FetHXvyI7GU7gyP8OxP8viP8WEP9xTVG08c3sjw6A2v/JYv2Ps/FflQzRzJBWN6//ScH/4r8cXRL/pOK4R5/iwXfAO0/9zsgHP3jh27f+IVV0UxuBF38HUsC889QnFif4j+D8abyx5ifpEzan/x8bPn4rRcvZ/zE+/H0D2Ez+miKGamrHU/i/zsI/ET9bf28AL28a/3G5KWIz5Ney+aP8b+Vy/Wf0PynEiz9AFrd6BRvRP6m4gz4eLNJ/P5L56NvdH8VvpUsTu3cHwa1m8NEff9KNf8kNe+KT+ceTn0YSNpf/HbIhkpMe7W5/lB8/gK71H4/lb98Cfwvwd7P/ZWHz+O/XmvH8Vob8p03jjxkAFh7rn0Dc7K6ISP7bkVB1svgL7qM/P//447NmtPxWTXn38PAwK3EsvNMSEtn7TSTT+x1fVN5h//AAePffmc5fU8RENbXN4R8cwANd6G/yNxLyWymNzeAfGEBafr79D6liqtRD3e9/WXgg8tDfQ4ie/7f04seRxt12hkL4x1D/eaTZ2S9S8rcnsPp6uNHR0Y78gXaR/iHxS5cuUYq/GVdi/8uB1uwEYP+7CvZ/VBIzJZ1L7T8C6B/LT+vvDqCs/mNkf9nI5i+KhlxG/9O0/p0BdKd/QxEZpCx3sf+a8CQ2RuIE/rD/di/CjX8v+cX39ZTEgr/9DvzVhx754ofUL9kt4Uri/06g03FdxreGSyjIP3z8o/hT+i9qmW9/3zugdas/fgA8+ZP4Cf4/VdnxW6lPpPNf4twfO4Cy+BOOv8yW30ruSn97APdE90pa/zhxT33cLErcacwO4V+M9v9CYe8vispZjP9IRARwovg7MWX3/9LK+y+hC/0Bjr9zCbDwz8LP3t8aQEH+24H8V0GOv3MJTCTn59t/Tug2f1mH8xdFXe4y/zmBRE4vTum/PdhOJBQdEd8ffePPzu622mF1VoXkt1IvhMUvkV58f1uT+F8MRsX9qa8vA81hErrJf14DPf7OJaB1kz86gJL73yvB81tJz3ePPzKAkvs/oeTjL4rKNOWLz79/ewCv4KL3jxQ3O04l3lH3Ivgfc+n3We3olMf138n3DJD86cUvkroaCOsf5R7jbw2gK/znc7r+O0knusN/TkjMz6X/z3K7/jspD3eFf2cAbB78h7BPfZQ/nTj64ns3frvfWw0PD2tG3v6iaDTI4kgbOP/rTnHkV8/4+hQXvbfTpJvA0H9LUf45X/+d5Hz8Y/mz+NsDKIn/vgh/tRh/UVS58P8yi397AOX2vyP3599LeaGE/n7+9gDo/THiEeo7Q+JoWP9FM9v9mJOl7oX6D9udLeD59zIumPZbzVBynHgHnd47+s5n528OAN7/XoL//oz+jSL5rQ6V239S4Ml/HvGfjfcfkov2F0Wt1P6BAfDrjz3+w1LR+lZSmf0nhWhxkv92Qnj/kLjZvJctPuup48XR1KLt7VQsuKfuldH/E7cI7n8HmoyrWhVK7K8ULd9JifBPxF+Mv38AgP5jZP9jafz3cXL+rdTs/meK8fcNoGT+vNz/yAIA/YP8jPzdARDFt2xJeuN76l6W+qLbMaR9SCT/GSeu/J0FoOok8TPEEO9gBPJE/LZ/ZwD/98+aVE5/ZwCl85eK9sYsoJT+9gDy8V/san9rASX0rwp3hUrtHzrxnvr8/HwmcV9DQ6Nc+ouifBFTr1kC/8OfkErrXY1OKJ//kFy0dIIF8O4fGsBD/Ps3inaO7hCGn2//4ACC/NT+Y7n531+0Mqmny+ZfFYLikeiBA281FtEi0jGkFP6m+tDQ61ajo6MzetHIxE5cjBE/jOQH/sz6f7CQ9/tOk7RVEwygBP6jatHE5Jqw/u+z9kcGUAZ/uWjhuCSu/OP4kQGUwV8r2jc+uVT+dW8A2wmh/ij4fgL4rFkUeJR4B93XaKcvitalqRGp3oOEWCfyR0vgXQ8nFOUfzR/t/1SzaFyq9pbI3x0Av/4u/+gOpWhauox/lMe/LsSLR9DH+id68LHiVge8pKJlaVOuhtTvQwppf/auL5K3VzVpH35IOwBO/bWiXemTifw8+eMGwKn/tF40a4ImyuKPGQCn/qNK0ahJUl7M4v9+fv7hAZDY91u54vPpxWdQdQr/AxKMlGHA/F35vsiI/lax/K/akbgjwZ0qnYSS+K8CHVUJaFjiBZ79Xf7QAHj1P6ACOWka0B9Wy+EfGECc/2JB/gehmMRWC+ovL5fCHx1AtP7Y2CLSsZT+1Cf+wAmrg04zTSAlfW5SB/rTylWM97ukSN7BEO5Q0d6hhDL4H5ShjqlSrSpQf1srg79/APz6P21AIcnVKti4jOdL4O8NYCe//ifAjMSJan0C7I/LJfCvCFhyEnhqcXr/g0gjv4R6pkV9rVpdAxuA/vi7ifqPG9nf7cPY4viPHhX49x+RwIgU8xTVFbA/L2fyfzUPf2cAXPv/AQxI1Ez/ugb25/X/FupfofC3B5D2wc/FH/ACEFumf70F9/cl7v2PCmPB6P0T8CcS99fXt0UH8zEs/3rdgPvA735uReJ2yuz9nhmFdyghD38Sf5x/nwzGI0pt/zrgFaPx7h8aQN7+RH7Lv68Jx7PXHsBeuC80efcPDoA7/5EGnI4+Zw9gEu6REZc59z8qMBFn6d+HpsLhOC8A6BugYryjS+X/Xrij9Amc+x+HsxEnbP5KfQLuG/pjfPsjA+DQv08DtJns3ACgb0BWflh//wA48A/y923N4wWoVQDfACnv45/M3zeAtP7ZTjxOva9vaWnQbtSAoznn+FcqlXNwXzHOkNQ/cHO8O/9JEkZ6xiwZ+SkkgWv/wWU4mabnX6k04b4zwZc/yu8NgE//QcC7WfP5VzS478hc+58S4sWx+EO46P37CA36UsBc9DWff21NB/uQ0rbeg3hHZJF+bPYebdn9nQHw6r8FjEWUfP5mgFfNWzz72wPg1b+vAcdy3u9fq52H+9Iyz/7WAPbx6j84CHcuVeT812o1FexTEs/+5gCI/MMEdXrxkZFo8SUrV/y5rf42DDCVVsC/1gL7VHPPnj2x/B987ETiDoX4PhvoFFUCz/4zYChq0B/yCri6h5o/d//AAPjy33gNzKQV8p+CuwL+CeNP5Kf1RwcQyV+M/8YyFIka8oe8AiY49kcGEGAfio7En8B/EGlr0H9DgyI5j/Gf+hzqa40o76ieienZ2E6lGQAb/yB/Bv8NCUhExvibC5ChPsexv28AefuT+G3/DaBL2ZjD+ddqVQPmeyrH/t4AOPTfUGBAzuL9a7VpmO8pHPufEtrwfvowfyLxkSj12Avfadu2bf12A02YAxnlPzUFc+UofPm/jSTw69/fDzIA/Uqk/9RJkEegybG/MwA+/ftBOKYj/c3/XYD4okHNn7+/PQCe/D3+/n4dQEOOPv9WMsAndVbHH8D/bQHPnsK/jxDZf5svv38/AIZSJfpP1RSAAYAd94/IYbyDHRE49gcYgHGF7D819Qb7d0cvyj+e/4gzgCEu/a8zfwL0Vpz/1EqL/Vc59rcHwKn/deaHcTrW3+wc668aHPsfEXIX3/ChB8XtBtr19vY2GUss0/ivrKwy/myzCP+P6PzRAXDmz3oAGo2/tQANfADc+CMD4M2/V2Hq0KDzNwew0GD6YYVjf/8AuPNnOgB9ldrfbFpn+GmVY3/fAOD9tyGh/gNItn+vytC/lcR/ZaXFcAHq950ivB9sR+C+3YyRt9MjbgLH/gwH0Pw6mf/KyudNZh+XsvnH8mfx7wxglEf/XonZGVxL6r+wUGf2dalg/yME/0eETOCpxa/78om3u2q2qx0jAr1RqSX0b7fM6BmQg/63mqH+Xndaufp33hnyv+02lv72ACAOPAP/AZnJ7+9e/4n8F8yusHkGZI792wPI+8K/Tue/axeLAehaNY1/ewALUxqLS0Dm2N8aQJH+AyT/AS37j69eqaT3X7hxbY3BM6Rx7G8OIH//AX+o/y6k5aw/ffNCPYu/uYCFhZaS9V9x9la7B7Hevm4PdFuwbwe7BelILPcjdwf6RuDY//Br2X545Ww9o785gBs3Mk/ga479AwPgy//wTCb+aR9/Sn9zAWYLN7JN4DTH/ugA8vbvJfsfPpz6N9elVr2S+fzb/jduXLv2VUvSU/9bsP5x/Dn5fyMwEN/Y2CCIX/ehx4F79bRrpvvJm9pa3YqZ/7Vr6+u15ZTXQBPG/xYm/v4B8Oe/S03ze8vtw8/W37wDzD6X0yxS5cP/bqy/bwD8+ff0SEl/bEU7X+/E3P+r9ZvrJ7XE94DEs783gPT+28D8fygnOvrS8hVXH8L/q/X19Zs31+vTyS4CjWd/dwBp/f36Qf8BJLz/n9tZ6j9x6/j39CxT/sa6Iq++Ua2a7FVY//YEzGotWdEp/3F7f+HU8f61ncv9m3Yd65deeulXZoj33wPg30I78h0k0/u7vizu77n92O4HTj8SePbveTj+5zVUefn8pIlfde0T+f+PvXppbSS7Ajhen6IWpqfHltxuvRw3CCdgOSAMJhvhhQjOylrYi5Cts8giq+ySCTSEns5GbRh6YSZeNPQkHRIGr5oee6XOaNFoBoZZCDwEhnHaolRPUanSs26pVKrHuVXnVs35ALeEfv97TyD/4fTurhV5sPwXvsfsPw4Aqf/D33oKoGsGELm/EYDuKYALzP6jALD6P3zoZwVE6e9nBaD2HwaA178u8d5HFVqdKPz/cS6qPn6W5OBfRuNvBoDYvy7y/kZSbuj63ymSz58kLvXfmvnP81P2NwLA7F9v8b5HFXVa/h1F9f97nlD0bzbd+L34/4TzzB+Hf/2vfJBR23fw/s9aUqAf8you/z0n/w2bv1sA3vmp+dfrg0B/Oq8JOqy/LmjBfskAt/9PuUiff9/+dZkPOtI1mP+tLgX+GTJu/8UB4PCvKoH/eSOBcxD/MPw8r+D2XxgACv9qtfo6xH/P8+oX4f1D8fP8Z7j9FwWAxb/691D/Ps8LF+H8PxZC/oB/4vZfEAAa/2pVDQmgKSH8f2hrIT8vIfd3DoCG/1Ew/2rYG2jsgZug/p2w9Rkv0Iz/hOSf+j+P03+di9jfK//Ev6qENuC1diD/XksL/+12MH9Xfkh/pwBQ+Vf/EB7BuIeP/fs/C//2GNOh4b+yzH/Vs79DALj8czkJwmG2Bjz69wCef2PkmP23SX+S3/SfDwCbfw5gBxij6f7uvw7w/BujYPefCwCdf+5rEAleO/dz/69h/Pkr7P72APD5A+0AY9re738L6JMSen9bABj9cyKQBq949W9DfVFE708GgNI/dw7FwXe9+b8G++Cn6P2JAHD65+oqGIjuxV8H+5y6a+VH6b/PoffP5QQwEU1f7n+jgX1OnPffmvnP88fgbwkAlb+FP5frgonwg7sl/r27AdzXziH9m003/qD+0wB+hdc/9wtAE+mZ+/2/lABrexyZ/56T/4YH/0kA3vmj98/VRTgUXnT174F+CqX/OuE/DoDG9Qfzr9V+CajC6y7+tzrkl94z4L/GMeBfq8mALNrd4vt/B7hseJkF/2EAKPyrzv4mf63WhryY8sL7fwsZGv9fFvzNAPD71/4FeTP56wX+34MugMFjFvyNABjwr52KoDSfON//L0EzE5nwX+No+B9B+5/+G5KGFx39+6CV8VcW/qn/c2z+tgBg/b3yL/c/PQXdzlrHwb/XAfWXPfu78tP2JwPA63/6Z1AdwcG/J4B+ogvkv7LMfzWUPxEAYv/Tr1RQns68P+wDoL6J3H+b9Cf5F/lbA8DsX6wpoD7ynH8fdMnwClb/fdLfEgBq/2LxLwNQoBubP/QD8A0j/rMAkPsXi8BPgM2/B/8AMOH/O44V/+LPVFCiDukP/AA8ZsV/EgB+f+gnQCT8eyLo4W1m/McBsOBf/Ar0CdA+sfo/0yDPVt8y4z8KgAn/YgP2CWhZ/Hst0KPbZYJ/y4kfif+HXPz+OW/+xeJD0CdA/X7m3wM9WfoorH+z6cYP6W8GwIp/sdgGvaf61L+vgx7couu/5+S/EdD/Q86NH5l/oShBOglT/74Aea5URuO/TvqvzfvbAgjKH41/oQC6qrXLif8PGuS5XQb8J/y2ALD7FwoypJQ+9ofdAAJT/kQAkflXnf1rS/0LfwKlGvvDboArpvytAWDxX8xvjAhIpX058r+E3AAKW/6WAJjwL/xcBcTSh/49yA0gvWXLfxZAUP+jSP0LhRaglmD6w26A1zP/5yz4TwMI6++VP6x/oQjINRi+AP0BYFJL/F354/CfBMCMf+H4j4Abu2P6d+DO025C+a8s818F9x8HwJD/cVGBA1MM/5eQ50Xlv036k/x+/N9xrPkfH9clMDDZfAFksOOkN7j895f5v3v3Acec//Hxb8DEtMt+/xLsNP4Fe/5mAKz5HzdEMDK939fBDlMY9DcCYM+/0QB7tZV+X4E6S2bR/wOORf/G/zQotH4fKibthkV/WwCM+DcKbSi121uoltpM+pMBsOLfaOQFILZOB+ggYeo/z4/YnwggAv8ckH/+byqMW6sFc456EdS/2XTjp+1vDYAl/3y+C3RxgZ6SJ3T895z8NwD9LQHg929Y/PPHIszNhXlJxPj910n/NW/+0wC88+Pwz+drMszdhRj5I8T+dn7CfxIAO/756TyFubwAo75i1n8cAEX/qrN/LbR/Pv+FFrf8aDSdXf9RAPH5e+V38s/nW3HTj6bLsP8wAFb9KxUlbntzFJb973F+/I+Q+VcqQtz6PC+M+Bn1NwLw7++Vn75/pS7H7S+/XeTvyo/F/x7HtH+lcqXG6692AvqvLPNfjcTfFgBz/pXKdbwBvKDvv036k/xh/ckAGPSvnLXi9O+i8d9f5m/nH/kTATDpf3amxOevMO9vDYBBf4P/7KwkxuUvsu9vCYBZ/1JJiMdfSID/LACG/UslOQ5/OQn+0wCY9i+VpOj9pUT4TwJg3L9UUqP2V4f+8/yM+Y8DoOKfi9C/VNKi9dcC+Tebbvxx+I8CSIB/qRRtABT895z8Nyj7DwPA6N/w61/6LkX+66T/WnB/IwA3fpb8v9v80X+Of87fxm8EgNk/78t/M7ICEuR/n4P0rzr710D8K4S/nd/0j6qAJPmTAdD198ofxH9zPD/6+/QnAmDfP4oCkuVvDcCZny1/+gWY/AnytwQQ7vpj8d/c1Gjyawv8Xfkx+88CSIp/JqPS81eD+a8s81+NzX8aQHL8MxmJlr9E3X+b9Cf5afhPAkiSfyYj0/GXsfjvL/O38y/2HweQLP9MRqThLybHf8o/DoAJ/zPv/lQKSKb/MIDk+Wey4AUk1N8MIIH+RgEKrL+SUH8jgET6ZzIl0AIS63+fS6h/JpvtalD82u9N/3n+BPjbAgjsn8Pnn81+qsL4q++D+DebbvxY/B9xyfXPZl/JEP7yBbz/npP/Rgz+RABx+Tco+WezGTG8v1iO13+d9F+D9bcGkDx/Y5Sw/soWVn87/5z/PQ/+lgBi9s9T8c/uvB6E4R+cJ9x/FoBf/6qzfw3Ev0L42/l9+BvzXgruL10l3X8aALC/V/4g/u78dv9s9ls5qL/weeL9JwEk13/HGDGYv7iVfP9RAEfJ9t/ZaQfxbw/5E+4/DMAvP3P+OzvXA7/8g+tF/q78rPmbAaTAf2fnRvLnLz0N6L+yzH8Vlb8RQCr8Dw+/Efz4Cx/T998m/Un+qPwfcSnxN0b07q9sofHfX+Zv5/fn/5JLjf/hYcurfytJ/vdd/ScBIPM/o+F/cPC15Gn960n2f0T6jwNIh//BwbeCh/X/eZr8RwGw75/15H9wcKJ4Wv/p8X/ApcP/YDK7n6lu/OqLlPmbAaTKf3f3wmUNCBdj/3n+hPobAfj2zzHtb4zi/vwH8G823fgx+z/g0ue/u3vtuAbUazr+e07+G0j8xwFE599A4H9y0nFYA0Infv910n+Nvv8ogLT5n5wczq0BpYzZ384/538voP8wgMj983H7n5yUnxBrQD3fSo//S4u/GcBy/6qzfw3Ev0L42/lp+Zf/cyPP/OWnKfOf8JsBhPb3yh/E350/hL8xb8SJv/gmtf4PuCT52/kP7fxW/3J5qzsw+QfdrfT6DwNIjf8J4V8u//rKWAPy1ZQ/hf5GAO781P3/z14d4zaOZAEYfiiySLTEAywMw7BhSVhHMiEoMhpoGFDWEBg5EdCJA11BZ1gseg8gOPENHG80MTHAHGGSieYAnQ5NS5aqSFWRVBWrinzvCt//3jPpv17//PXrp8hfyN8F/zH02j+b6Rn+FzL/a+v9jwJAf43+c9af5TfpfwgA/c37L2T+PP/5/p8BoH8X/K9q+6/AuP8L+uvyv5f5r1a7ANC/r/4fAbjlf4v+6vzzADrmvyz3n6F/if97AL30nx78i/w98s8CEPr/G/15/+1WxO+a/wrQX6X/Y5n/xGJ/LgC1/j/QX+A/Yv1vzPhvAP1t8+f5C/6XCv2ZALT436G/Sf83if8GfuP8v5X7f1fi/8D48/zor8V/LPLfwN+1/KvyN/EX86O/Fv8NDBz15/mfeH70r+If7gPonP8z579m/F/RP/dfhRD995O/5/5C/m76v1+ACP0r+V/I/K9d9M8CoF/RX63/nPVn+e3yj2MKPvob8V/I/Hl+Lf6pD/5X9HfS/0qBfxz7QNr0f0F/Xf73Mv9VmX9K4Av698t/c+Qfx0PwrPa/RX+t/lkAgdP+y3L/GfpX848DgP933n968C/y99s/AYConB/93/m3In73/eMwC4CifzP/xzL/iVP+Kc0C8JX4/0B/gf+I9b+xxD+O/SwAgv7m/Hn+gv+lVv+UZAF46vzv0N+k/1td/zj2sgDgT97/uxL/B8af50d/Lf5jmT/DH8fv/hB9O2/9m/iL+dG/Jf8wD8C33p/nf+L50b+Rf+rnARDn/Z85/zXj/4r+5f5xTPIAvB76C/l7458EeQAwQH/W/0Lmf90J/zj88AeK/k3956w/y2+7f0p3ARD01+u/kPnz/K34JwnZBeChv+X+V1r8U28XAAx0+L+gvy7/e5n/qop/Eu79gaJ/N/03Iv+UfgZArPC/Rf82/ZOEfAYQOOG/LPefoX8z/zT4DACizvhPD/5FfvQ/8k8OHyD7Aej/r+1WxN89//TwAbIfgP5i/8cy/4nL/kly9AF2P6Cq/w/0F/iPWP8bW/3DY//8B6C/Xn+ev+B/2aZ/cvwB8h9Q0/8O/U36v53rnzIfAICe5f/A+PP86K/FfyzzjwX+CWX94Us1/ib+Yn70b8//wJ+kQy4AGFjiz/M/8fzor8A/CXl/8B3xf+b814z/K/pX8k/9QgBeZ/2F/P30T5KgEADQfvpfyPyvO+if0qI/DNFf7D9n/Vl+p/yTZFgSAETor8B/IfPn+U34h2X+QNDfBv8r/f4JKQ0ABo39X9Bfl/+9zH9V37/8AOxPAPq76b+p7J+eOAAfJ6Ad/1v0N+d/6gDkJ8AS/2W5/wz9z/c/fQCyE+CU//TgX+RH/1P+pw9AdgJ64r/divi77S86AAAR+uf8Bf9JZ/xFB4A5AQw/+pf6j1j/Gwf806EwAKDor8Kf5y/4X5ryp2J/8Mr879DfpP+bQn/ZAQDwZf4PjD/Pj/5a/Mcy/7iivy/zBxjs+Zv4i/nRvz3/Uv40lPsDac+f53/i+dFfrX9KKgQA1Br/Z85/zfi/on9df1rFH4K/3PUX8vfePw0qBQCkq/4XMv/rbvtXegAfT6Dv/nPWn+V31Z9W9YdggP5V/Bcyf57fqH/VB5A/AfRvxf+qTf/KD+B9/NP+L+ivy/9e5r86w9+v4w8Qob/F/pv6/mE9f/B+V+Z/i/7m/VOvZgBAWvNflvvP0F+hP6nrD+Bb5T89+Bf50V/m79f3B6Dd8N9uRfz98KdN/AGi7vs/lvlPuuYfNvMHb4D+B/8R63/jkH/QMAAYon8Ff56/4H9p1j8dNvUHIOjfsv+ben/S3D8r4Nif50d/Lf5jmX/cnj+Af9pfzI/+7fkL+FP/PP9dAQr8ef4nnh/9rfTPC2jD/5nzXzP+r+hvyj8rwFJ/IT/6K/PPC3DP/0Lmf43+1QvotP+c9Wf50T8fgv4LmT/Pb9yfqPNnCkD/Zv5XLvsDDAfor9T/Xua/Oss/HKr1B/Ai9Dfiv2nkH6j2z4ZW8L9Ffxv8qQb+bPzz/Zfl/jP0V+nv6/EHIO34Tw/+RX70l/oTXf4AXmS3/3Yr4u+Hf+jp88/Gd9f/scx/0jV/bed/P+Q/PfAfsf437vhrPP/7CWiP/Xn+gv+lUX8a6PffHQH0P9//TbV/C+u/PwLor8Z/LPOPq/u3tP67IzBAfzP+p/jD1tZ/N77An+d/4vnRX7W/3zJ/Nh5t7P/M+a8Z/1f0r+tPvfb9syFRa/5C/r77h0Mj/HkCAyv8L2T+1x32b/358wk45T9n/Vl+F/0N8xcT6IT/QubP85vyt4A/TyBCfzG/Hn9L+N9nSNG/4vqX+q8a+NOhaXVmAn+A/mf7b6r6h35gWrw4hKJ/O/6WLf9hAhId+S/L/Wfof5Z/SCxcfraBOv7Tg3+RH/15f2q3/r4BOmjBf7sV8XfQP3RCfzdeFoFJ/8cy/4m7/hm+Z9q0QQR+9D/7/Ues/411/qHvIP5xBTT6w0l/nr/gf6nZP9v7Fuz/Ka8OagAAYRiKHsggWeffB04miS+BUy/7Fl6TWtpLDCGqMrtH+t8vfzoUwEuew3/0PjTW9zhEZgAAAABJRU5ErkJggg==
@@ -65,43 +65,33 @@
 (function() {
   'use strict';
 
-  /* 源码在 src/（13 模块，build.js 拼合，清单见 src/README.md）。
-   *  约定：MutationObserver 经 ncObserve；setInterval 经 ncInterval；
-   *  处理器注册经 registerHandler（重复注册幂等）。 */
   const HOST = location.hostname;
-  // 注意：HREF 必须是函数而不是 const —— 百度/360/部分搜索站会用 SPA 拦截搜索表单 submit，
-  // URL 通过 history.pushState 变化但页面不刷新（脚本不重新注入）。
-  // 若锁成 const，Baidu SPA 跳转后 processBaidu/processBaiduResults 等所有 inHref 判定都会读到启动时的 URL，
-  // 导致「#kw 里输入关键词 → 回车 → 进入 /s?wd=... 搜索结果页后脚本整体失效」的恶性 bug（B-划词-02）。
+
   const HREF = () => location.href;
   const IS_MOBILE = /(phone|pad|pod|iPhone|iPod|ios|iPad|Android|Mobile|BlackBerry|IEMobile|MQQBrowser|JUC|Fennec|wOSBrowser|BrowserNG|WebOS|Symbian|Windows Phone)/i.test(navigator.userAgent);
-  const VERSION = '2.3.0';
-  // 第三方服务文档入口：脚本自身**不内置任何第三方站点**（解析站 / OCR 接口等），
-  //   可用清单与填写方法统一写在 README「第三方服务」章节；面板里只放一个跳文档的按钮。
+  const VERSION = '3.0.0';
+
   const NC_DOC = {
     readme: 'https://github.com/bigoceans/netclean/blob/main/README.md',
     thirdParty: 'https://github.com/bigoceans/netclean/blob/main/README.md#third-party',
     greasy: 'https://greasyfork.org/scripts/594888'
   };
-  // 面板里「手头没有合适站点？看文档」的统一按钮（走 sr 上的事件委托，重建面板也不会失效）
+
   const NC_DOC_BTN = '<button type="button" class="zk-doc-btn" data-doc="thirdParty">'
     + '手头没有合适的站点？查看可用清单 →</button>';
-  // 免责声明指纹：仅当「条款正文」发生实质变化时才会改变，用于判断是否需要重新征询用户同意。
-  // 修改免责声明文案时请同步更新此值（改一个字符即可）。
+
   const LEGAL_HASH = '2026-09-terms-v1';
-  const NC_Z_TOP = 0x7FFFFFFF;   // 统一最高层级 z-index（替代散落的 NC_Z_TOP）
-  // 瘦身共享常量（移动端第一轮）：高频重复字面量抽一处，改一处即全改。
+  const NC_Z_TOP = 0x7FFFFFFF;
+
   const NC_JSON = 'application/json';
   const NC_CFG_PATH = '/netclean/netclean-config-v6.json';
-  // 「跟随时间」主题判定（三处重复实现收敛于此）：6:00 前与 18:00 后为深色。
+
   function ncThemeByTime() { const h = new Date().getHours(); return (h < 6 || h >= 18) ? 'dark' : 'light'; }
-  // 调试日志开关：默认关闭，避免污染控制台。开启方式：URL 加 ?ncdebug，或在油猴里 GM_setValue('nc_debug', 1)
+
   window.__NC_DEBUG = /[?&]ncdebug/.test(location.search) || (typeof GM_getValue === 'function' && GM_getValue('nc_debug') === 1);
   function dbg() { if (!window.__NC_DEBUG) return; try { console.log.apply(console, arguments); } catch (e) {} }
-  // 隐私请求可视化（第 6 阶段）：本次会话外部请求日志，仅内存、不落盘、不含请求内容。
-  //   每个中心调用点在发 GM_xmlhttpRequest 前记一行 ncNetLog(url, tag)；面板「关于 → 本页体检」
-  //   里按去向域名 + 用途分组展示次数与最后时间。不新增任何请求；日志上限 40 条，超了丢最旧的。
-  const _ncNetLog = []; // { host, tag, n, last }
+
+  const _ncNetLog = [];
   function ncNetLog(url, tag) {
     try {
       let host = '';
@@ -116,20 +106,16 @@
       if (_ncNetLog.length > 40) _ncNetLog.shift();
     } catch (e) {}
   }
-  // A2：内容屏蔽总开关判定助手。开关关闭 → 全部不拦；开启 → 全部站点生效。
-  //   v1.1.0 合并：原「生效站点」多选控件已整体删除 —— 站点级范围统一由
-  //   「名单管理 → ① 站点级 · 生效范围」接管（一个模式 + 一份名单）；若只想让个别站点例外，
-  //   用本行右侧的「仅本站」按钮逐站跳过即可，不必再维护第二套站点集合。
+
   function ncContentBlock(cfg) {
     return !!(cfg && cfg.contentBlock);
   }
-  // 3A：数字配置宽容读取 —— 面板文本框落盘的是字符串，非法/空值回退默认值，永不抛错
+
   function ncToNum(v, dflt) {
     var n = parseFloat(v);
     return (isFinite(n) ? n : dflt);
   }
-  // 3A：关键词/正则清单解析 —— 换行 / 分号 / 逗号分隔；形如 /…/ 或 /…/i 的条目视为正则，
-  //   无效正则退化为纯文本匹配（永不抛错、不让一条坏规则拖垮整组过滤）
+
   function ncParseKwList(raw) {
     var out = [];
     String(raw || '').split(/[\n;,，；]+/).forEach(function (seg) {
@@ -137,7 +123,7 @@
       if (!t) return;
       var m = /^\/(.+)\/([i]*)$/.exec(t);
       if (m) {
-        try { out.push({ re: new RegExp(m[1], m[2] || '') }); return; } catch (e) { /* 退化为纯文本 */ }
+        try { out.push({ re: new RegExp(m[1], m[2] || '') }); return; } catch (e) {  }
       }
       out.push({ kw: t });
     });
@@ -153,32 +139,12 @@
     return false;
   }
 
-  /* ================================================================
-   *  0.0a 统一定时器管理器（收口全部 setInterval / setTimeout）
-   * ----------------------------------------------------------------
-   *  ⚠ 位置要求：本块必须**早于任何定时器调用**执行。原因见下 ③ 的 shadow 手法 ——
-   *    `const setTimeout = ncTimeout` 会让整个作用域内的 setTimeout 都指向本模块，
-   *    在它执行之前调用会直接踩 TDZ（ReferenceError: Cannot access 'setTimeout'
-   *    before initialization）。文件里存在**顶层立即执行**的 setTimeout，
-   *    所以本块整体前置到脚本最上方，而不是跟在功能代码中间（v1.0.9 之前它在 3c 段）。
-   *  设计要点：
-   *   ① 在脚本作用域内 shadow 原生 setInterval / clearInterval / setTimeout /
-   *      clearTimeout，使全部定时器自动经此收口，无需逐处改动 60+ 个调用点；
-   *   ② 页面卸载(pagehide) 统一清理 —— 含 bfcache 场景：页面被缓存再恢复时，
-   *      陈旧的一次性定时器不会突然触发（此前只有 setInterval 被清理，行为不对称）；
-   *   ③ 同 id 重复注册自动去重（先清旧再建新）；
-   *   ④ 集中可观测（_ncTimers / _ncTimeouts 分别持有全部句柄）。
-   *  行为保持：两者均透传原生实现，回调与延时语义不变。
-   *  ⚠ 配置落盘（writeConfig 的 400ms 防抖）也走 ncTimeout，但页面隐藏时
-   *    「阶段 6c」的 _flushBeforeHide 会直接调 flushConfig() 强制落盘，
-   *    故 pagehide 清掉该定时器不会丢配置（已核对 _flushConfigNow 自身也会先清句柄再写盘）。
-   * ================================================================ */
   const _nativeSetInterval = window.setInterval.bind(window);
   const _nativeClearInterval = window.clearInterval.bind(window);
   const _nativeSetTimeout = window.setTimeout.bind(window);
   const _nativeClearTimeout = window.clearTimeout.bind(window);
-  const _ncTimers = new Map();   // 周期定时器：key(可选 id) 或 handle -> handle
-  const _ncTimeouts = new Map(); // 一次性定时器：同上
+  const _ncTimers = new Map();
+  const _ncTimeouts = new Map();
 
   function ncInterval(fn, ms, id) {
     if (id != null) {
@@ -193,7 +159,7 @@
     try { _nativeClearInterval(h); } catch (e) {}
     for (const k of _ncTimers.keys()) { if (_ncTimers.get(k) === h) { _ncTimers.delete(k); break; } }
   }
-  // 按 id 取消周期定时器（P0：护眼时间表关闭时用此取消常驻轮询）。
+
   function ncClearIntervalById(id) {
     if (id == null) return;
     const h = _ncTimers.get(id);
@@ -204,8 +170,7 @@
       const old = _ncTimeouts.get(id);
       if (old != null) { try { _nativeClearTimeout(old); } catch (e) {} _ncTimeouts.delete(id); }
     }
-    // 包一层：自然触发后自我注销，否则一次性定时器会把 _ncTimeouts 撑到无界增长
-    // （页面里 toast / 提示复位这类短定时器调用非常频繁）。
+
     let h;
     const wrapped = function () {
       _ncTimeouts.delete(id != null ? id : h);
@@ -225,30 +190,19 @@
     _ncTimeouts.forEach(function (h) { try { _nativeClearTimeout(h); } catch (e) {} });
     _ncTimeouts.clear();
   });
-  // 作用域内 shadow：此后所有定时器调用均经管理器收口
+
   const setInterval = ncInterval;
   const clearInterval = ncClearInterval;
   const setTimeout = ncTimeout;
   const clearTimeout = ncClearTimeout;
   const PROCESSED = 'data-adc-v6';
   const DARK_CLASS = 'adc-dark-mode';
-  // 已知站点（@match 命中域名），用于「仅白名单域名启用」模式下保留这些站点的处理
+
   const KNOWN_DOMAINS = ['baidu.com','google.com','google.com.hk','bing.com','so.com','zhihu.com','douban.com','weibo.com','twitter.com','x.com','youtube.com','bilibili.com','csdn.net','mp.weixin.qq.com','weixin.qq.com','youku.com','v.qq.com','52pojie.cn','haokan.baidu.com'];
   function inKnownDomain() {
     return KNOWN_DOMAINS.some(d => HOST === d || HOST.endsWith('.' + d) || HOST.indexOf(d) !== -1);
   }
 
-  /* ================================================================
-   *  0.1 统一 HTML 转义（全脚本唯一实现，勿再在局部定义同名函数）
-   * ----------------------------------------------------------------
-   *  历史遗留：各面板曾各自实现 3 份 escHtml / 3 份 escAttr，且覆盖率不一致
-   *  （云同步那份 escHtml 不转引号）。同名不同行为，一旦被用在 HTML 属性上下文
-   *  就会造成属性注入（值里的 " 能闭合属性、塞进新属性）。现收敛为唯一实现。
-   *    * escHtml    —— 文本 + 属性通用，覆盖 & < > " ' 五个字符
-   *                    （属性场景必须转引号，所以这一份直接全覆盖，不需要区分调用场景）；
-   *    * escAttr    —— escHtml 的语义化别名，便于调用点自解释，行为完全一致；
-   *    * escapeHtml —— 模板字符串（`${}`）场景的别名，兼容既有调用点写法。
-   * ================================================================ */
   function escHtml(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   }
@@ -256,74 +210,40 @@
   const escapeHtml = escHtml;
 
   let BLOCKING_PAUSED = false;
-  /* ================================================================
-   *  0.0b  广告拦截统计（数据层）
-   * ================================================================
-   *  三个层次，互不干扰：
-   *
-   *  1) STATS —— 会话级计数器（刷新即清零），供角标与面板实时显示。
-   *     * skippedAds  本次访问累计拦截总数（唯一权威口径）
-   *     * byKind      按「拦截来源」拆分，供「关于」页扇形图使用。
-   *                   取值见 NC_STAT_KINDS，写入口唯一：ncBumpStats()
-   *
-   *  2) 持久化总数 —— totalBlocked / siteBlocked[HOST]，跨会话累计。
-   *
-   *  3) 按天序列 —— ncStatsDaily['YYYY-MM-DD'] = { n, k:{kind:n} }，
-   *     供「关于」页折线图使用。只保留最近 NC_STATS_KEEP_DAYS 天。
-   *
-   *  ⚠ 历史坑（v1.1.0 修正）：旧版 countBlockedAds() 里同一批 added 被同时加进
-   *    「会话总数」与「样式层计数器」两个字段 → 重复计数；另一个「DOM 层计数器」
-   *    全脚本只被「吾爱破解签到」写过一次，与「DOM 层拦截」的语义完全错位。
-   *    （旧字段名不再在此注释中复写：回归套件断言它们「任何位置都不出现」，
-   *     注释里写出来会让断言永久假失败。）
-   *    现改为「全部计数点只调 ncBumpStats(n, kind)」，由它统一分发到
-   *    STATS / 总数 / 按天序列三处，杜绝再次错位。
-   * ================================================================ */
+
   const STATS = { skippedAds: 0, byKind: {} };
-  // 拦截来源维度（key 进存储，改动需同步 90 天序列的账）
+
   const NC_STAT_KINDS = [
-    { k: 'net',    label: '网络请求' },   // fetch / XHR Hook 拦下的广告请求
-    { k: 'css',    label: '样式规则' },   // 内置 CSS 选择器命中的广告元素
-    { k: 'video',  label: '视频贴片' },   // YouTube / 优酷 / 腾讯 / 好看 贴片跳过
-    { k: 'script', label: '脚本注入' }    // 站点处理器主动移除的元素
+    { k: 'net',    label: '网络请求' },
+    { k: 'css',    label: '样式规则' },
+    { k: 'video',  label: '视频贴片' },
+    { k: 'script', label: '脚本注入' }
   ];
   const NC_STAT_KIND_LABEL = {};
   NC_STAT_KINDS.forEach(function (o) { NC_STAT_KIND_LABEL[o.k] = o.label; });
-  /* ---- 「关于」页数据看板的两个模块级状态（必须放在这里，不能放进 openSettings）----
-   *   ⚠ 踩坑记录：这两个常量原先写在「关于」页那块 CSS/模板附近，而那段代码位于
-   *     openSettings() 函数体内部（花括号深度 51 层）。`let` 在声明语句执行前处于
-   *     TDZ，而声明语句所在的那层函数体在面板渲染时并不会先跑一遍 —— 于是
-   *     buildAboutDash() 读取它必然抛
-   *     "Cannot access '_zkDashRange' before initialization"，整个面板打不开。
-   *     教训：跨函数共享的模块级状态，一律声明在 IIFE 顶层（本段即顶层）。
-   */
-  let _zkDashRange = 7;   // 趋势图天数（7 / 30 / 90），面板生命周期内记忆
-  const ZK_DASH_COLORS = ['#1677ff', '#69b1ff', '#91caff', '#bae0ff'];   // 扇形图四维配色
+
+  let _zkDashRange = 7;
+  const ZK_DASH_COLORS = ['#1677ff', '#69b1ff', '#91caff', '#bae0ff'];
   const BLOCKED_SELECTORS = new Set();
   const COUNTED_ADS = new WeakSet();
   const TOTAL_ADS_KEY = 'adc_total_blocked_ads_v2';
   const SITE_ADS_KEY = 'adc_site_blocked_ads_v2';
-  // 按天聚合序列（独立 key，与上面两个扁平计数互不影响；两个老 key 保持原格式不动）
+
   const NC_STATS_DAILY_KEY = 'adc_stats_daily_v1';
   const NC_STATS_KEEP_DAYS = 90;
-  // 每条广告的节省时间估算系数（单位：秒）
-  //   口径来源：注意力残留（attention residue）研究里「被打断后重新聚焦」的
-  //   中位恢复成本约 3.7 秒；结合「发现→移动→点击→关闭→转回」的实际操作链，
-  //   业界常引用 2~4 秒区间。取 3.5 秒为默认值（偏保守，不夸大）。
-  //   面板中一律标注为「估算值」，避免被当作精确测量。
+
   const NC_SEC_PER_AD = 3.5;
   let totalBlocked = 0;
   try { totalBlocked = parseInt(GM_getValue(TOTAL_ADS_KEY, '0'), 10) || 0; } catch(e) { totalBlocked = 0; }
   let siteBlocked = {};
   try { siteBlocked = JSON.parse(GM_getValue(SITE_ADS_KEY, '{}')) || {}; } catch(e) { siteBlocked = {}; }
 
-  // ---- 按天序列：加载 + 90 天滚动裁剪 ----
   function ncTodayKey(d) {
     const t = d || new Date();
     const p = n => (n < 10 ? '0' + n : '' + n);
     return t.getFullYear() + '-' + p(t.getMonth() + 1) + '-' + p(t.getDate());
   }
-  // 把某一天从「今天」往回推 n 天（用日历加减，避免夏令时/月末误差）
+
   function ncDayOffsetKey(offset) {
     const t = new Date();
     t.setDate(t.getDate() + offset);
@@ -335,15 +255,12 @@
     if (raw && typeof raw === 'object' && !Array.isArray(raw)) ncStatsDaily = raw;
   } catch (e) { ncStatsDaily = {}; }
   let _statsDirty = false;
-  // 裁掉 NC_STATS_KEEP_DAYS 之前的日期键（含脏数据防御：非对象/数字非法一律丢弃）
-  //   ⚠ 不能只做 `day < minKey` 的字典序比较：形如 'not-a-date' / 'zzz' 的脏键在字典序上
-  //     可能大于 minKey，会永久滞留在序列里并被 ncStatsSeries 之外的遍历带进看板。
-  //     所以先用「YYYY-MM-DD 且能还原成同一字符串」校验键本身。
+
   const NC_DAY_RE = /^\d{4}-\d{2}-\d{2}$/;
   function ncValidDayKey(day) {
     if (!NC_DAY_RE.test(day)) return false;
     const t = new Date(day + 'T00:00:00');
-    return !isNaN(t.getTime()) && ncTodayKey(t) === day;   // 排除 2026-02-31 这类不存在的日期
+    return !isNaN(t.getTime()) && ncTodayKey(t) === day;
   }
   function ncPruneStatsDaily() {
     const minKey = ncDayOffsetKey(-(NC_STATS_KEEP_DAYS - 1));
@@ -357,7 +274,7 @@
     });
     return changed;
   }
-  // 首次加载即在内存里裁一次；确有改动才落盘（避免每次启动都白写一遍）
+
   if (ncPruneStatsDaily()) { try { GM_setValue(NC_STATS_DAILY_KEY, JSON.stringify(ncStatsDaily)); } catch (e) {} }
 
   function persistTotalStats() {
@@ -369,12 +286,6 @@
     }
   }
 
-  /* 唯一计数入口。所有拦截点都必须走这里，不要再各自去碰 STATS / totalBlocked。
-   *   n     —— 本次新增条数（<=0 直接忽略）
-   *   kind  —— 拦截来源，取值见 NC_STAT_KINDS；非法值归入 'script'
-   *   说明：按天序列只在「有新数据」时标脏，由调用方决定何时 persistTotalStats()，
-   *        这样同一轮里多次累加只落一次盘。
-   */
   function ncBumpStats(n, kind) {
     n = parseInt(n, 10);
     if (!(n > 0)) return;
@@ -388,17 +299,16 @@
     rec.n += n;
     if (!rec.k || typeof rec.k !== 'object') rec.k = {};
     rec.k[kind] = (rec.k[kind] || 0) + n;
-    // 跨天时补裁一次（当天已是最新，minKey 必然前进一天时才会裁掉首日）
+
     ncPruneStatsDaily();
     _statsDirty = true;
   }
 
-  // 节省时间估算（秒）—— 纯展示换算，不落盘
   function ncSavedSeconds(ads) {
     const n = (ads == null) ? STATS.skippedAds : ads;
     return Math.max(0, Number(n) || 0) * NC_SEC_PER_AD;
   }
-  // 人类可读时长：「3 小时 12 分」/「45 秒」
+
   function ncFmtDuration(sec) {
     sec = Math.max(0, Math.round(Number(sec) || 0));
     if (sec < 60) return sec + ' 秒';
@@ -408,7 +318,7 @@
     if (h < 24) return h + ' 小时 ' + (m % 60) + ' 分';
     return Math.floor(h / 24) + ' 天 ' + (h % 24) + ' 小时';
   }
-  // 近 N 天序列（按日期升序），缺失日期补 0 —— 折线图需要连续刻度
+
   function ncStatsSeries(days) {
     const out = [];
     const n = Math.max(1, parseInt(days, 10) || 7);
@@ -419,8 +329,7 @@
     }
     return out;
   }
-  // 全局维度汇总（扇形图数据源）：合并「按天序列」+「本次会话尚未落盘的部分」，
-  //   保证刚拦截完打开面板就能看到，而不是等下次启动。
+
   function ncStatsKindTotals() {
     const out = {};
     NC_STAT_KINDS.forEach(function (o) { out[o.k] = 0; });
@@ -432,12 +341,11 @@
         out[kk] += Number(k[kk]) || 0;
       });
     });
-    // 会话内新增的维度数据已同步写进 ncStatsDaily（ncBumpStats 里同一路径），
-    // 因此这里不需要再并一次 STATS.byKind，否则会重复计数。
+
     return out;
   }
   function registerBlockedSelectors(cssText) {
-    // 解析 CSS 规则中的选择器，用于后续轻量扫描计数
+
     cssText.split('}').forEach(rule => {
       const idx = rule.indexOf('{');
       if (idx < 0) return;
@@ -458,9 +366,7 @@
     if (now - _lastCountTime < 1500) return;
     _lastCountTime = now;
     let added = 0;
-    // 合并查询：BLOCKED_SELECTORS 可达数百条，逐个全文档查询在重站点上可感知卡顿。
-    // 分批 join（每批 30 条）合并为一次 querySelectorAll；某批含非法选择器时整体会抛错，
-    // 此时回退到该批内逐个查询，保证不因一个坏选择器丢掉整批。
+
     const BATCH = 30;
     for (let i = 0; i < BLOCKED_SELECTORS.length; i += BATCH) {
       const batch = BLOCKED_SELECTORS.slice(i, i + BATCH);
@@ -493,7 +399,6 @@
     }
   }
 
-  // 划词搜索：默认搜索引擎清单（移植自划词搜索助手 Pro，{keyword} 自动替换为选中文字）
   const DEFAULT_SEL_ENGINES = [
     { id: 'open',  name: '打开网站',   icon: 'link',        url: '',                                                        enabled: true, order: 1,  onlyURL: true },
     { id: 'copy',  name: '复制',       icon: 'copy',        url: '',                                                        enabled: true, order: 2,  action: 'copy' },
@@ -508,7 +413,6 @@
     { id: 'xhs',   name: '小红书',     icon: 'xiaohongshu', url: 'https://www.xiaohongshu.com/search_result?keyword={keyword}', enabled: true, order: 11 }
   ];
 
-  // 划词搜索：图标 / 引擎渲染辅助（设置页预览与运行时共用同一套逻辑）
   const SS_ICONS = {
     link:        '<svg viewBox="0 0 24 24"><path fill="currentColor" d="M10.6 13.4a1 1 0 0 1 0-1.4l3-3a3 3 0 1 1 4.2 4.2l-1.5 1.5a1 1 0 1 1-1.4-1.4l1.5-1.5a1 1 0 0 0-1.4-1.4l-3 3a1 1 0 0 1-1.4 0Zm2.8-2.8a1 1 0 0 1 0 1.4l-3 3a3 3 0 0 0 4.2 4.2l1.5-1.5a1 1 0 1 1 1.4 1.4l-1.5 1.5a5 5 0 1 1-7.1-7.1l3-3a1 1 0 0 1 1.4 0Z"/></svg>',
     copy:        '<svg viewBox="0 0 24 24"><path fill="currentColor" d="M16 1H4v2h12V1Zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2Zm0 16H8V7h11v14Z"/></svg>',
@@ -548,7 +452,7 @@
     if (/^https?:\/\//i.test(val) || /^data:image\//i.test(val)) return '<img src="' + val.replace(/"/g, '&quot;') + '" style="width:22px;height:22px;border-radius:6px;object-fit:cover"/>';
     return SS_ICONS.copy;
   }
-  /* —— 图标本地化：用脚本特权 GM_xhr 抓取任意图片（绕过 CORS），缩放为 32px PNG 并内联为 data URI —— */
+
   function localizeIcon(url) {
     return new Promise(resolve => {
       if (!url || !/^https?:\/\//i.test(url)) { resolve({ ok: false, reason: '不是图片网址' }); return; }
@@ -591,8 +495,7 @@
       });
     });
   }
-  // 脚本启用站点黑名单（敏感站点排除）预设：命中这些域名的站点，开启黑名单后脚本整体暂停。
-  // 覆盖银行/支付/政府/邮箱/本地内网等敏感场景；匹配按 HOST.includes(条目)（填主域名覆盖子域）。
+
   const SCRIPT_BLACKLIST_PRESET = [
     'icbc.com.cn', 'ccb.com', 'abchina.com', 'boc.cn', 'bankcomm.com', 'cmbchina.com',
     'citicbank.com', 'cib.com.cn', 'spdb.com.cn', 'pingan.com', 'cmbc.com.cn', 'cebbank.com', 'hxb.com.cn',
@@ -604,9 +507,9 @@
 
   const DEFAULT_CONFIG = {
     baidu: {
-      // —— 搜索引擎结果美化（默认开启，安装即可感知）——
+
       baiducss: true, googlecss: true, bingcss: true, yandexcss: true, so360css: true,
-      // —— 其余功能默认关闭，由用户按需开启（性能 / 隐私优先）——
+
       kgbaidued: false, baidulogo: false, baidulianjie: false,
       baiduhot: false, baidueye: false,
       baidumenu: false,
@@ -621,131 +524,105 @@
       ytpRotate: false,
       haokanPauseAd: false,
       kgzhihued: false,
-      // 3A（2.0.0）：知乎低质量回答过滤 —— 短回答 + 低赞（与）/ 已折叠（且低赞）才隐藏，
-      //   白名单作者/关键词永不隐藏；默认关
+
       zhihuLowQuality: false, zhihuLQMinLen: 30, zhihuLQMinUpvotes: 5, zhihuLQHideFolded: false, zhihuLQWhitelist: '',
       kgbilied: false, kgbiliLogin: false, kgbiliQuality: false,
-      // 3A（2.0.0）：B站弹幕过滤 —— 关键词/正则（换行或分号分隔），默认关
+
       biliDanmaku: false, biliDanmakuKeywords: '',
-      // 2.0.4：B站系列融合（未登录评论 / 防自动暂停 / 首页刷新免登录 / 直播最高画质 / 移动端优化，默认关）
+
       biliComments: false, biliNoPause: false, biliHomeRefresh: false, biliLiveQuality: false, biliMobile: false,
       kgweiboed: false, kgweibomv: false,
-      // 3A（2.0.0）：微博时间线清理 —— 推广/广告 + 重复推荐，默认关
+
       weiboTimeline: false, weiboTimelineHidePromo: false, weiboTimelineHideDup: false,
       kgpingbis: 'known', kgpingbiiframe: false, contentBlock: true,
       darkMode: false, cleanCopy: false, autoUnfold: false, linkBypass: false,
       ldNewTab: false, ldFloor: false, ldQuickShare: false, videoSpeed: '1',
-      // v1.1.0：视频倍速悬浮球 —— 开启后自动识别当前页是否在播放视频，有 <video> 才在角落显示可拖动小球，
-      //   点击展开「倍速 / 静默播放 / 恢复 1x」。位置用独立 GM key（nc_videofloat_pos）记忆，不污染 allconfig。
+
       videoSpeedFloat: false,
-      // 3A（2.0.0）：视频增强 —— 画中画 / 循环播放 / 截图 / 音量记忆（跨页），默认全关
+
       videoPip: false, videoLoop: false, videoShot: false, videoVolMemory: false,
-      // 暗黑模式按站点让行：darkSkipHosts 里的域名「交给网站自己的深色模式」；
-      // darkForceHosts 里的域名「无视站点自带深色，强制用脚本统一暗色」
-      // 站点级覆盖（B2 v1.1.0）：把暗黑「按站点让行/强制接管」泛化为通用 siteOverrides 表，覆盖所有功能键
+
       siteOverrides: {},
-      // B3（v1.1.0）：用户自定义选择器规则 —— 内置选择器因站点改版失效时的自救通道
+
       customSelectors: '',
-      // 界面语言：zh-CN（默认简体）/ zh-TW（繁體，由简中转）
+
       uiLang: 'zh-CN',
-      // 控制面板明暗主题：light（默认，浅色商务玻璃）/ dark（夜间深色玻璃）
-      //   纯 UI 偏好，但与 uiLang 同级放在配置里，便于云同步在多设备间保持一致。
+
       uiTheme: 'light',
-      // 切换主题时「划词搜索条要不要跟着变」的提示：用户勾过「不再提示」后置 true
+
       uiThemeAskOff: false,
       shortcutPanel: false, shortcutPause: false, shortcutYtp: false,
       baidueyecolor: 'rgba(204,232,207,1)',
-      // 护眼强度（soft 柔和 / standard 标准 / strong 增强）→ 控制全局护眼蒙版 applyEyeCare() 的 alpha 深度
+
       baidueyestrength: 'standard',
-      // 20-20-20 休息提醒（行为护眼，比单纯色温柔和更有效）：护眼模式开启后每 20 分钟 toast 提醒远眺
+
       baidueyerest: true, baidueyeScheduleEnabled: false, baidueyeScheduleOn: '07:00', baidueyeScheduleOff: '22:00',
-      // 3A（2.0.0）：护眼日出日落自动开关 —— 按经纬度算日出日落（夜间自动开），
-      //   经纬度留空时按本机时区估算；渐变过渡 —— 开关时色温/透明度平滑过渡 0.6s；默认全关
+
       baidueyeSunAuto: false, baidueyeLat: '', baidueyeLon: '', baidueyeFade: false,
       csdnAd: false, csdnLink: false, csdnExpand: false, csdnClean: false, xhsclean: false, juejinclean: false, sfclean: false,
-      // —— 性能优化 ——
+
       adStats: true,
-      // 站点级生效范围（v1.1.0 合并）：all = 全部站点 / only = 仅名单内生效 / except = 名单内不生效。
-      //   吸收了原先两道方向相反的站点级闸（「仅白名单域名启用」与「启用暂停名单」，各自还带一份名单），
-      //   名单统一为顶层的 siteScopeList：原先两套机制 + 两份名单，合并为「一个模式 + 一份名单」。
+
       siteScopeMode: 'all',
-      // 右下角拦截计数常驻角标（默认关闭：避免遮挡页面内容，用户可在「性能与高级 → 统计与显示」开启）
+
       adBadge: false,
-      // —— 验证码（可选模块，默认关闭）——
+
       captchaEnabled: false, captchaEngine: 'auto', captchaTrigger: 'manual',
       captchaAutoFind: true, captchaShowHint: true, captchaSlide: true,
       captchaPreciseId: '',
-      // 算术验证码（如 3+5=?）的识别接口地址：**脚本不内置任何服务商**，留空则算术图跳过识别。
+
       captchaMathApi: '',
       captchaYunmaToken: '',
-      // 云码平台的「开发者标识」（developer_tag）：用于把识别调用归属到你的云码账号。留空则请求不带该字段，
-      // 由云码平台自行归属。本脚本不内置任何开发者标识。
+
       captchaYunmaDev: '',
-      // 识别接口地址：默认留空 = 不发起任何外部请求。本脚本不内置任何第三方打码平台地址，
-      // 需你自行在下方粘贴信任的接口（自建，或用社区 / 商业服务，清单见 README 第三方服务章节）；
-      //   留空时「极速/精准」引擎直接跳过，不会上传任何图片。
+
       captchaApiFast: '', captchaApiPrecise: '',
-      // —— 划词搜索（默认开启，选中文字弹条多引擎搜索 + 划词翻译）——
+
       selectionSearch: true, selSearchShowTranslate: true, selSearchAlwaysShowOpenLink: false
     },
-    // ⚠ 站点级名单（siteScopeList）刻意**不再预填**敏感站点：
-    //   若仍预填，用户只想停掉当前网站也会把整份预设名单一并激活（预设里全是银行/政务站）。
-    //   预设站点改由面板「导入预设敏感站点」按钮按需补齐，不再默认躺在名单里。
+
     pingbiurl: [], pingbikw: [],
-    // ① 站点级名单：「仅名单内生效」与「名单内不生效」两个模式共用这一份（v1.1.0 合并前是两份名单）
+
     siteScopeList: [],
-    // 验证码：自动启用站点白名单（captchaTrigger=whitelist 时生效）
+
     captchaWhitelist: [],
-    // 验证码：识别黑名单（URL 含其中字符串则跳过）
+
     captchaBlacklist: [],
-    // 划词搜索：引擎表 / 外观主题 / 翻译配置（独立于 baidu.* 的复杂对象）
+
     selSearchEngines: JSON.parse(JSON.stringify(DEFAULT_SEL_ENGINES)),
-    // opacity 在 v1.5.1+ 表示「透明度」（0 = 完全不透明，1 = 完全透明）；老配置由 schema 1→2 迁移翻转
+
     selSearchTheme: { mode: 'dark', opacity: 0, glass: false },
-    // 翻译面板的独立外观：mode='follow' 时跟随划词工具栏（默认），也可单独指定深浅 + 透明度 + 毛玻璃。
-    //   落到 CSS 上是 --tr-* 变量；'follow' 时不写这些变量，#sh-trans 自动回落到 --sh-*。
+
     selSearchTransLook: { mode: 'follow', opacity: 0, glass: false },
     selSearchTrans: { engine: 'iciba', auto: false, target: 'zh', deeplKey: '', baiduId: '', baiduKey: '', customUrl: '', customKey: '', proxyUrl: '', forceAutoTarget: true, autoSave: true },
-    // 云端同步：支持 WebDAV（坚果云/Nextcloud/OwnCloud 等）
+
     cloudSync: {
       enabled: false,
-      type: 'webdav',  // 云备份/同步 provider 类型：webdav | gist | dropbox | onedrive | gdrive | yandex
-      // WebDAV 通用字段（坚果云/Nextcloud/OwnCloud）
+      type: 'webdav',
+
       server: '', username: '', password: '', path: NC_CFG_PATH, protect: false,
-      // GitHub Gist：只需 PAT（Personal Access Token）
+
       gistToken: '', gistDescription: 'NetClean config backup',
-      // OAuth 网盘：用户需自行在浏览器完成 OAuth 后，把 Access Token 粘贴进来
+
       oauthToken: '', oauthFolder: '/netclean-backups',
       lastSync: 0
     },
-    // 视频下载：可配置下载站点（用户自建/自选）。点击播放器「下载」按钮直接跳转并预填链接
-    // ⚠ 刻意**不内置任何第三方解析站**：解析站是用户自选服务（可能收费、带广告、在境外），
-    //   写进源码就等于脚本在「推荐 / 导流」。可用清单与填写方法只放在 README「第三方服务」章节。
+
     videoDownload: { active: '', sites: [] },
-    // 配置修改时间戳（用于云同步冲突解决：本地较新时优先保留本地）
+
     modifiedAt: 0,
-    // B4（v1.1.0）：配置 schema 语义化版本（与 CONFIG_SCHEMA_VERSION 对齐）
+
     configVersion: 2
   };
 
-  // v1.2.0 起移除 `CONFIG_TIME = 1770000000`：B4 引入 configVersion + MIGRATIONS 链后，
-  //   它唯一的使用点（启动时写入旧 allconfigtime 键）已随迁移链排空一并删除。
   const FAVICON_API = 'https://favicon.yandex.net/favicon/v2/';
 
-  // favicon 两级缓存（P0 性能）：同一域名只请求一次。
-  //   内存 Map（本页）+ GM 存储（跨页）。正缓存 TTL 7 天，失败域名负缓存 1 小时；
-  //   同域并发请求只发一次，其余 img 进 _ncFaviconInflight 等 dataURL 回填。
-  //   ⚠ 配置命名空间陷阱：getScriptCfg() === getConfig().baidu，数组列表
-  //     siteScopeList / pingbiurl / pingbikw / captchaWhitelist / captchaBlacklist 在 root 层；
-  //     缓存必须走独立 GM key（nc_favicon_cache_v1），绝不写进 allconfig / baidu 层，
-  //     否则会污染用户配置、触发云同步 diff 与配置守卫。
-  //   GM 层最多 200 条，按 ts 淘汰最旧；32px 图标的 dataURL 单条仅数 KB。
   const NC_FAVICON_CACHE_KEY = 'nc_favicon_cache_v1';
   const NC_FAVICON_TTL = 7 * 24 * 3600 * 1000;
   const NC_FAVICON_NEG_TTL = 3600 * 1000;
   const NC_FAVICON_CACHE_MAX = 200;
-  const _ncFaviconMem = new Map(); // domain -> { url: dataURL, ts } | { neg: true, ts }
-  const _ncFaviconInflight = new Map(); // domain -> [ { img, wrap } ]（同域并发等候）
+  const _ncFaviconMem = new Map();
+  const _ncFaviconInflight = new Map();
   function _ncFaviconCacheLoad() {
     try {
       const raw = (typeof GM_getValue === 'function') ? GM_getValue(NC_FAVICON_CACHE_KEY, null) : null;
@@ -799,13 +676,12 @@
     });
   }
 
-  // 安全的 favicon 插入：inline-flex 容器，按当前字体大小缩放，与标题中线对齐
   function insertFavicon(parentNode, domain) {
     if (!parentNode || parentNode.querySelector('.adc-favicon-el')) return;
-    // 图标绝对定位：不占用标题行内空间，避免 inline-flex 改变基线/行高导致标题与摘要重叠
+
     const cs = getComputedStyle(parentNode);
     if (cs.position === 'static') parentNode.style.position = 'relative';
-    // 在原 padding-left 基础上留出 1.4em 的图标空间，避免图标压住标题
+
     const basePL = parseFloat(cs.paddingLeft) || 0;
     parentNode.style.paddingLeft = (basePL / parseFloat(cs.fontSize || 16) + 1.4) + 'em';
     const wrap = document.createElement('span');
@@ -820,11 +696,7 @@
     img.style.cssText =
       'width:100%!important;height:100%!important;object-fit:contain!important;' +
       'border-radius:2px!important;display:block!important';
-    // 走 GM_xmlhttpRequest 拉取二进制：<img src> 属页面级请求，不受 @connect 保护，
-    // 且会被站点 CSP（img-src）拦截（GitHub 等严格站点必失败）。GM 请求在沙箱层，
-    // 不受页面 CSP 限制。yandex.net 已在 @connect 白名单内。
-    // P0 两级缓存（见上 _ncFaviconCacheGet）：命中直接用 dataURL，零请求；
-    // 同域并发只发一次，其余 img 进 _ncFaviconInflight 等 dataURL 回填。
+
     const cached = _ncFaviconCacheGet(domain);
     if (cached) {
       if (cached.neg) { wrap.style.display = 'none'; }
@@ -846,8 +718,7 @@
                 const objUrl = URL.createObjectURL(r.response);
                 img.onload = function () { try { URL.revokeObjectURL(objUrl); } catch (e) {} };
                 img.src = objUrl;
-                // blob 转 dataURL 存缓存（FileReader 异步，不阻塞本次渲染）；
-                // 同域等候的 img 一并回填 dataURL。
+
                 try {
                   if (typeof Blob !== 'undefined' && r.response instanceof Blob) {
                     const fr = new FileReader();
@@ -879,24 +750,7 @@
     return wrap;
   }
 
-  /* ================================================================
-   *  0.1 配置管理
-   * ================================================================ */
-  // 配置读写带内存缓存：GM_getValue 每次都要跨油猴沙箱边界，热路径（划词 mouseup、each idle tick）频繁调用
-  // 全量读取会拖慢交互；写配置时失效缓存即可，所有写入均经 setConfig，安全。
   let _configCache = undefined;
-  // 深合并：用 over 覆盖 base，对象逐层合并、数组与基本类型直接覆盖；用于把存储/云端配置与默认配置对齐，避免缺字段变 undefined
-  /* ================================================================
-   *  验证码识别：第三方识别接口（可选，默认不启用）
-   *  - 为什么需要服务端：验证码识别依赖图像模型，纯本地算法无法完成自动填入，
-   *    因此本模块提供「填入推荐」引导，由用户主动决定是否使用第三方公益接口。
-   *  - 合规设计：脚本不内置任何第三方打码平台地址，默认留空、不自动发起任何请求。
-   *    识别接口需你自行粘贴（自建或第三方服务，清单见 README），地址仅在你填写并启用后才会被使用，使用时会明确提示数据流向。
-   *  - 无障碍价值：对视障等有需要的用户，验证码自动识别是重要的辅助能力。
-   *  - 注意：极速接口为 http 明文，介意者可只用精准接口或自行搭建服务。
-   * ================================================================ */
-  // 识别接口地址完全由用户自填：本脚本不内置任何第三方打码平台地址（避免向未知服务器上传验证码图片）。
-  // 下方「如何获取」按钮只跳文档说明，不会自动写入任何地址。
 
   function deepMerge(base, over) {
     if (over === undefined || over === null) return JSON.parse(JSON.stringify(base));
@@ -919,20 +773,6 @@
     return out;
   }
 
-  /* ================================================================
-   *  引擎条目结构校验 / 导入配置归一化
-   * ----------------------------------------------------------------
-   *  为什么需要：deepMerge 对数组是「整体覆盖」语义（见 deepMerge 第 2 行），
-   *  因此从文件导入或从云端恢复的配置，其 selSearchEngines 数组**不经过任何结构校验**。
-   *  一旦来源 JSON 里该字段是字符串数组、或元素缺 id/name，后续 ssRenderIcon(e.icon)、
-   *  引擎列表渲染就会拿到异常输入（表现为列表空白或整块报错）。
-   *
-   *  早期这个 sanitizeEngine 函数写在 initSelectionSearch() 内部（局部作用域），
-   *  但导入路径在模块外，够不到它 —— 于是它从未被调用过（长期死代码）。
-   *  现提到顶层，由 ncNormalizeImportedConfig() 在「导入 / 云端恢复」的合并点统一调用。
-   * ================================================================ */
-  // ⚠ 只要求 id（面板新增引擎时 id 必填、name 允许留空，供「加一行再慢慢填」的用法），
-  //   若在此强制 name 非空，用户刚添加还没命名的引擎会在导入/恢复后被静默删掉。
   function sanitizeEngine(e) {
     if (!e || typeof e !== 'object') return null;
     if (e.id == null || String(e.id) === '') return null;
@@ -947,9 +787,7 @@
     if (e.action) o.action = String(e.action);
     return o;
   }
-  // 归一化「外部来源」的配置（文件导入 / 云端恢复）：目前只需处理引擎清单，
-  // 其余字段要么是原始类型、要么是 string[]（名单类），deepMerge 的覆盖语义已足够。
-  // 注意：全部条目都不合法时结果为 []，而 ssEngines() 对空数组会自动回落默认引擎，故安全。
+
   function ncNormalizeImportedConfig(cfg) {
     try {
       if (cfg && Array.isArray(cfg.selSearchEngines)) {
@@ -962,14 +800,6 @@
     return cfg;
   }
 
-  // 配置损坏自愈（第 7 阶段）：allconfig 是 GM 存值，磁盘/同步异常可能把它写成
-  //   截断 JSON 字符串、非对象、或 baidu 不是对象 —— 旧代码直接把这类值交给 deepMerge，
-  //   deepMerge 对非对象原样返回，于是 getConfig() 返回字符串/残缺对象，后续
-  //   cfg.baidu.xxx 全线 TypeError，脚本启动即炸，且用户在面板里改什么都救不回来。
-  //   现：① raw 是字符串时先 JSON.parse 一次（兼容老版本存字符串的格式）；
-  //   ② 仍无效时按新到旧试 configHistory 的 8 份快照（独立 key，一般未被污染）；
-  //   ③ 全失败才回默认值；恢复成功或首次空仓时把好配置写回 allconfig，
-  //   避免下次启动再走恢复路径。损坏的原值不另存——快照里已有最近 8 版。
   function _ncCfgValid(c) {
     return !!(c && typeof c === 'object' && !Array.isArray(c)
       && c.baidu && typeof c.baidu === 'object' && !Array.isArray(c.baidu));
@@ -998,35 +828,24 @@
     }
     if (!cfg) cfg = JSON.parse(JSON.stringify(DEFAULT_CONFIG));
     _configCache = cfg;
-    // 记录「已知落盘版本」基线：首次改动落盘时，用它作为历史快照的第一版
+
     try { _configPersistedSnapshot = JSON.stringify(cfg); } catch (e) { _configPersistedSnapshot = ''; }
     if (!raw || recovered || rawWasString) { try { GM_setValue('allconfig', cfg); } catch (e) {} }
     return cfg;
   }
-  // 配置落盘：内存缓存立即更新（所有读都走 _configCache，即时正确），
-  // 但 GM_setValue 全量序列化合并到 400ms 防抖窗口，避免拖开关/拖滑块/连续输入时
-  // 频繁跨沙箱写盘造成主线程卡顿（划词引擎那一处早已用局部 persistLater 防抖，这里是全局统一）。
-  // 关键写操作（重置/导入/恢复顺序）与页面隐藏时调用 flushConfig() 立即落盘，防止丢失最近改动。
-  // 配置历史（环形快照）：记录「上一次已落盘」的配置，供面板「配置历史 / 回滚」使用。
-  //   * 只存 8 份，超出丢弃最旧；每份带时间戳，便于用户辨认。
-  //   * 快照存在独立 key（configHistory）里，与 allconfig 分开，避免互相污染。
-  //   * 仅记录「实质变更」：与最新快照完全相同（JSON 相等）时跳过，避免拖滑块刷屏。
-  //   ⚠ 关键：设置面板大量使用「const cfg = getConfig(); cfg.x = v; setConfig(cfg)」的原地改模式，
-  //     此时 _configCache 与 cfg 是同一对象、且已被改过 —— 若在 writeConfig 里读 _configCache 作快照，
-  //     拿到的永远是「改后」的值（等于没存历史）。因此这里维护一份**上次落盘时的序列化副本**
-  //     _configPersistedSnapshot，只在真正落盘（_flushConfigNow）后更新，作为可靠的「上一版」来源。
+
   const CONFIG_HISTORY_MAX = 8;
-  let _configPersistedSnapshot = '';   // 上次落盘后的 JSON 字符串
+  let _configPersistedSnapshot = '';
   function _pushConfigHistory(prevSnapshot, label) {
     try {
       if (!prevSnapshot || typeof prevSnapshot !== 'string') return;
       const prevArr = GM_getValue('configHistory', []);
       const list = Array.isArray(prevArr) ? prevArr : [];
-      if (list.length && list[0] && list[0].data === prevSnapshot) return; // 与最新快照相同，去重
+      if (list.length && list[0] && list[0].data === prevSnapshot) return;
       list.unshift({ at: Date.now(), label: label || '', data: prevSnapshot });
       GM_setValue('configHistory', list.slice(0, CONFIG_HISTORY_MAX));
     } catch (e) {
-      // 关键路径：写历史失败会让「配置历史 / 回滚」静默失效，至少留一条可诊断线索
+
       dbg('[NetClean] 配置历史写入失败（回滚功能将不可用）', e);
     }
   }
@@ -1034,7 +853,7 @@
     try { const a = GM_getValue('configHistory', []); return Array.isArray(a) ? a : []; } catch (e) { return []; }
   }
   function clearConfigHistory() { try { GM_setValue('configHistory', []); } catch (e) {} }
-  // 回滚到指定历史快照：当前配置会先被压入历史（可再回滚回来），再整体替换。
+
   function rollbackConfigTo(at) {
     const list = getConfigHistory();
     const hit = list.filter(h => h && h.at === at)[0];
@@ -1042,7 +861,7 @@
     let parsed = null;
     try { parsed = JSON.parse(hit.data); } catch (e) { return { ok: false, msg: '历史快照已损坏' }; }
     if (!parsed || typeof parsed !== 'object' || !parsed.baidu) return { ok: false, msg: '历史快照格式不正确' };
-    // 先把「当前已落盘版本」压入历史，保证回滚可逆（用户可再滚回来）
+
     try { if (_configPersistedSnapshot) _pushConfigHistory(_configPersistedSnapshot, '回滚前自动备份'); } catch (e) {}
     const restored = deepMerge(DEFAULT_CONFIG, parsed);
     _configCache = restored;
@@ -1053,13 +872,12 @@
 
   let _writeTimer = null;
   function _flushConfigNow() {
-    // 监听已前置：页面可能在 getConfig() 首次执行前就隐藏，此时 _configCache 还是 undefined，
-    // 直接 stringify 会把 allconfig 写成空值、清掉用户配置。必须挡掉。
+
     if (!_configCache || typeof _configCache !== 'object') return;
     if (_writeTimer) { clearTimeout(_writeTimer); _writeTimer = null; }
     try {
       const serialized = JSON.stringify(_configCache);
-      // 落盘前把「上一版（上次落盘的值）」存入历史；首次落盘无上一版则跳过
+
       if (_configPersistedSnapshot && _configPersistedSnapshot !== serialized) {
         _pushConfigHistory(_configPersistedSnapshot, '');
       }
@@ -1068,13 +886,11 @@
     } catch (e) { console.error('[NetClean] 配置落盘失败（用户改动可能丢失）', e); }
   }
   function flushConfig() { _flushConfigNow(); }
-  // 尽早挂载落盘监听：不依赖启动阶段 6c（早退/暂停站点时也能保住用户在面板里的改动）。
-  // pagehide + visibilitychange + beforeunload 三重兜底；flushConfig 幂等且很轻。
+
   try {
     const _flushOnHide = function () {
       try {
-        // 面板是 Shadow DOM：从 host 逐层取真正聚焦的输入框。关标签页不会先 blur/change，
-        // 而不少自定义控件只在 change 时把值写回 cfg —— 这里补发一次，否则落盘的还是旧值。
+
         let ae = document.activeElement;
         while (ae && ae.shadowRoot && ae.shadowRoot.activeElement) ae = ae.shadowRoot.activeElement;
         if (ae && /^(INPUT|TEXTAREA|SELECT)$/.test(ae.tagName)) {
@@ -1082,7 +898,7 @@
         }
       } catch (e) {}
       try { flushConfig(); } catch (e) {}
-      // 云端：本地比上次上传新时尽力推一次（可能被卸载中断；下一次启动会补传）
+
       try {
         const c = getConfig();
         const cs = c && c.cloudSync;
@@ -1095,8 +911,7 @@
     window.addEventListener('beforeunload', _flushOnHide);
     document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') _flushOnHide(); });
   } catch (e) {}
-  // 跨标签页同步：另一个标签页写入 allconfig 时，更新本页缓存与「已落盘基线」，
-  // 避免本页隐藏/刷新时拿旧缓存回写，把另一个标签刚改的配置覆盖掉。
+
   try {
     if (typeof GM_addValueChangeListener === 'function') {
       GM_addValueChangeListener('allconfig', function (name, oldValue, newValue, remote) {
@@ -1114,12 +929,10 @@
     _writeTimer = setTimeout(_flushConfigNow, 400);
     if (!skipSync) scheduleCloudSyncUp();
   }
-  // 当前打开面板的 shadowRoot（回读要用；面板关闭置 null）
+
   let _panelSr = null;
   let _panelSyncTimer = null;
-  /** 把配置值刷回面板控件。keys 为空 = 全部。
-   *  - 只改 DOM 属性，**不派发 input/change**，因此不会又写回配置（云同步 / 跟随主题都安全）
-   *  - 正在编辑的控件（document.activeElement）跳过，避免打断输入 */
+
   function ncSyncPanelFromCfg(keys) {
     const sr = _panelSr;
     if (!sr) return;
@@ -1151,7 +964,7 @@
         if (wrap && typeof wrap._ncSync === 'function') { try { wrap._ncSync(); } catch (e) {} }
         return;
       }
-      // 文本类：只处理非 color（color 存的是 rgba，写进 hex 输入框会坏）
+
       const inp = row.querySelector('input[type=text],input[type=number],input:not([type])');
       if (inp && inp !== ae) {
         const want = String(v == null ? '' : v);
@@ -1159,67 +972,35 @@
       }
     });
   }
-  // 合并短时间内的多次写入，避免批量改配置时反复整面板回读
+
   function ncSchedulePanelSync() {
     if (!_panelSr || _panelSyncTimer) return;
     _panelSyncTimer = setTimeout(function () { _panelSyncTimer = null; try { ncSyncPanelFromCfg(); } catch (e) {} }, 120);
   }
-  // 透明度口径：配置里存的是 alpha（1 = 完全不透明，历史语义，不可改——老数据就这个格式）；
-  // 界面上显示的是「透明度 = (1 - alpha) * 100%」，越高越透明。两条换算只在这里定义，别处不许自己算。
+
   function ncAlphaToTrans(a) { const v = (a == null ? 0 : Number(a)); return Math.max(0, Math.min(100, Math.round(v * 100))); }
   function ncTransToAlpha(t) { const v = Number(t); return Math.max(0, Math.min(1, (isFinite(v) ? v : 0) / 100)); }
   function setConfig(cfg, skipSync) {
     cfg.modifiedAt = Date.now();
     writeConfig(cfg, skipSync);
-    // 程序化写配置后，让已打开的面板把控件值回读一遍（跟随主题 / 云同步 / 历史回滚都走这里）
+
     try { ncSchedulePanelSync(); } catch (e) {}
   }
-  // 取脚本配置：返回 getConfig().baidu 命名空间下的全部用户开关与偏好。
-  //   * 历史命名：脚本早期只面向百度搜索结果页，所有配置都挂在 getConfig().baidu 子对象下；
-  //   * 现状：经多年迭代，脚本已发展为「全站净化大师」通用方案，但 `cfg.baidu` 这个 key 已通过
-  //     GM_setValue 持久化在用户硬盘里，**绝不能改名**（改了就丢用户全部配置）。
-  //   * 故采用「保留配置 key + 改内部命名」的双轨：配置 key 保持 `baidu` 不变，业务统一走 getScriptCfg()。
+
   function getScriptCfg() { return getConfig().baidu; }
 
-  /* ================================================================
-   *  0.0c 界面语言（i18n）：简体中文（默认） / 繁體中文
-   *
-   *  设计约束（务必遵守，否则字典必然腐烂）：
-   *   1. 只翻译「UI 短文案」层：油猴菜单、设置面板骨架、轻提示、通用按钮。
-   *      功能说明长文（HELP 五段式 effect/impl/maintain/risk，约 1 万中文字）
-   *      保持中文 —— 翻译成本远高于收益，且改一次功能要同步三份长文，必漏。
-   *   2. 繁体**不建第三份字典**：以简中为唯一基准，zh-TW 由运行时简→繁
-   *      字形映射转换（且作用于整棵子树，未进字典的文案也跟着转）。
-   *      避免「改一句文案要改三处」的必然漏改。
-   *   3. 未收录的 key 回退中文（t 找不到条目时返回 key 并 dbg 告警），
-   *      可以渐进式补齐 —— 绝不出现空白或鬼画符。
-   *
-   *  用法：t('panel.title')；插值 t('toast.updated', { ver: '1.0.0' })
-   *  注：界面语言只保留简 / 繁；新增文案只写 zh-CN，繁中运行时自动转。
-   *  ================================================================ */
-  // P0 懒加载：I18N 字典（~30KB 对象字面量）只在首次取文案时构建。
-  //   ⚠ 阶段 0 菜单注册会调 t()，常规页面仍在启动期触发一次；但早退/未同意条款
-  //   等不走到 t() 的路径不再白白建表。字面量行保持原样，getI18N() 即取即建。
   let _I18N = null;
   function getI18N() {
     if (_I18N) return _I18N;
   _I18N = {
-    // ── 油猴菜单文案 ──
-    //  ① 图标必须带变体选择符 U+FE0F：`⚙`(U+2699) / `⏸`(U+23F8) / `▶`(U+25B6) 默认是**文本呈现**，
-    //     不加 VS16 会被当西文符号渲染（⚙→○、⏸→II、▶→▷），在菜单里极难辨认。
-    //     `🚫🚿🌙🔍` 属 emoji 区块，本身即 emoji 呈现，无需 VS16。
-    //  ② 「暂停」类菜单名随状态变化（未暂停→显示暂停动作，已暂停→显示恢复动作），
-    //     由 ncUpdateMenuLabels() 在状态变更时刷新，避免"看不出当前状态、预判不了点下去的结果"。
+
     'menu.panel':          { 'zh-CN': '⚙️ 打开控制面板' },
     'menu.rescue':         { 'zh-CN': '🔍 本页为什么没净化？' },
     'menu.feedbackCopy':   { 'zh-CN': '🐞 复制诊断报告' },
-    // 全局暂停（影响所有网站）
+
     'menu.pauseOn':        { 'zh-CN': '⏸️ 暂停全部网站净化' },
     'menu.pauseOff':       { 'zh-CN': '▶️ 恢复全部网站净化' },
-    // 菜单精简（6 → 4）：「只暂停当前网站」与「暗黑模式归属」已收进面板，
-    //   前者见「名单管理 → ① 站点级 · 生效范围」，后者是暗黑模式行右侧的「仅本站」；
-    //   菜单只留面板外真正需要快速触达的项。对应 key 与切换函数已随注册一并删除。
-    // 移动端常驻浮钮（移动端第一轮 P0-1）：点击开面板，长按开隐藏菜单
+
     'floatEntry.title':    { 'zh-CN': '控制面板｜拖动调整位置｜长按隐藏（刷新恢复）' },
     'floatEntry.hidden':   { 'zh-CN': '移动端浮钮已隐藏，刷新页面后恢复' },
     'panel.title':         { 'zh-CN': '⚙️ 控制面板' },
@@ -1231,7 +1012,7 @@
     'panel.allOn':         { 'zh-CN': '全部开启' },
     'panel.helpTip':       { 'zh-CN': '功能说明' },
     'panel.langTip':       { 'zh-CN': '切换面板与提示文字的语言（油猴菜单项需刷新页面后生效）' },
-    /* 左栏底部「语言 / 明暗」双联开关 + 划词条跟随询问（只写 zh-CN，繁体自动 s2t） */
+
     'ui.lang':             { 'zh-CN': '语言' },
     'ui.theme':            { 'zh-CN': '主题' },
     'ui.themeTip':         { 'zh-CN': '切换控制面板配色：白天 ⇄ 夜间' },
@@ -1239,7 +1020,7 @@
     'ui.themeLight':       { 'zh-CN': '白天' },
     'ui.themeDark':        { 'zh-CN': '夜间' },
     'ui.themeAuto':        { 'zh-CN': '跟随系统' },
-    /* 3B（2.0.0）：面板键盘提示 + 使用条款确认 */
+
     'panel.closeTip':      { 'zh-CN': '关闭面板（Esc）' },
     'panel.toTop':         { 'zh-CN': '回到顶部' },
     'panel.kbdHint':       { 'zh-CN': 'Tab 在面板内移动焦点 · Esc 关闭面板 · Ctrl+Shift+A 打开面板' },
@@ -1252,7 +1033,7 @@
     'ui.followNever':      { 'zh-CN': '不再提示（以后自动跟随控制面板）' },
     'ui.followNo':         { 'zh-CN': '保持原样' },
     'ui.followYes':        { 'zh-CN': '一起跟随' },
-    /* 划词翻译长文本：原文 / 译文分块 + 展开收起（只写 zh-CN，繁体自动 s2t） */
+
     'sel.srcLabel':        { 'zh-CN': '原文' },
     'sel.expandSrc':      { 'zh-CN': '展开原文' },
     'sel.collapseSrc':    { 'zh-CN': '收起原文' },
@@ -1271,7 +1052,7 @@
     'diag.selMiss':         { 'zh-CN': '0 个（可能失效）' },
     'diag.selCopy':         { 'zh-CN': '复制诊断信息' },
     'diag.selCopied':       { 'zh-CN': '诊断信息已复制' },
-    // 隐私请求可视化（第 6 阶段）：面板「关于 → 本页体检」里的外部请求卡片
+
     'netlog.title':         { 'zh-CN': '外部请求（本次会话）' },
     'netlog.empty':         { 'zh-CN': '本次会话尚未对外发过请求' },
     'netlog.note':          { 'zh-CN': '仅记录本次会话、不落盘；只记去向域名与次数，不含请求内容。' },
@@ -1333,7 +1114,7 @@
     'item.t.baidueyeScheduleEnabled': { 'zh-CN': '护眼时间表' },
     'item.t.baidueyeScheduleOn': { 'zh-CN': '开始时间' },
     'item.t.baidueyeScheduleOff': { 'zh-CN': '结束时间' },
-    // 3A（2.0.0）新功能标题
+
     'item.t.baidueyeSunAuto': { 'zh-CN': '日出日落自动开关' },
     'item.t.baidueyeLat': { 'zh-CN': '纬度（日出日落）' },
     'item.t.baidueyeLon': { 'zh-CN': '经度（日出日落）' },
@@ -1395,7 +1176,7 @@
     'item.t.selSearchShowTranslate': { 'zh-CN': '显示翻译按钮' },
     'item.t.selSearchTransAuto': { 'zh-CN': '自动翻译' },
     'item.t.selSearchAlwaysShowOpenLink': { 'zh-CN': '打开链接按钮常驻' },
-    // ① 站点级生效范围（v1.1.0 合并）：一个三态模式取代原先两个方向相反的站点级开关
+
     'item.t.siteScopeMode': { 'zh-CN': '生效范围' },
     'item.t.darkMode': { 'zh-CN': '暗黑模式' },
     'item.t.cleanCopy': { 'zh-CN': '干净复制' },
@@ -1428,7 +1209,7 @@
     'item.d.baidueyeScheduleEnabled': { 'zh-CN': '按起止时间自动开关护眼模式（如 07:00–22:00 日间开、夜间关），开启后时间表接管手动开关' },
     'item.d.baidueyeScheduleOn': { 'zh-CN': '护眼模式自动开启时间（HH:MM，24 小时制）' },
     'item.d.baidueyeScheduleOff': { 'zh-CN': '护眼模式自动关闭时间（HH:MM，24 小时制）' },
-    // 3A（2.0.0）新功能描述
+
     'item.d.baidueyeSunAuto': { 'zh-CN': '按日出日落自动开关护眼模式：日落后自动开、日出后自动关；经纬度留空时按本机时区估算' },
     'item.d.baidueyeLat': { 'zh-CN': '纬度（-90 ~ 90，如 31.23）；留空则按本机时区估算日出日落' },
     'item.d.baidueyeLon': { 'zh-CN': '经度（-180 ~ 180，如 121.47）；留空则按本机时区估算日出日落' },
@@ -1447,7 +1228,7 @@
     'item.d.videoLoop': { 'zh-CN': '全站视频循环播放（新加载的视频也自动循环）' },
     'item.d.videoShot': { 'zh-CN': '页面有视频时在角落显示「截图」按钮，点按把当前帧存为 PNG' },
     'item.d.videoVolMemory': { 'zh-CN': '跨页记住上次音量：打开新页面视频时自动恢复上次音量' },
-    // 3A：视频增强浮动条文案
+
     'videoEnh.pip': { 'zh-CN': '画中画' },
     'videoEnh.shot': { 'zh-CN': '截图' },
     'videoEnh.shotOk': { 'zh-CN': '截图已下载' },
@@ -1514,10 +1295,7 @@
     'ph.输入域名': { 'zh-CN': '输入域名' },
     'ph.如_baidu_com': { 'zh-CN': '如 baidu.com' },
     'ph.如_icbc_com_cn': { 'zh-CN': '如 icbc.com.cn' },
-    // ── 「名单管理」名单的标题 / 说明 / 占位符（按 3 个作用层级分组，标题自带层级前缀）──
-    //   ① 站点级：决定「整站跑不跑脚本」  ② 验证码级：只在验证码模块内生效  ③ 内容级：只删搜索结果条目
-    //   v1.1.0 合并：① 由「暂停名单」+「仅在名单内网站运行」两份（语义相反）收敛为「一个模式 + 一份名单」；
-    //   ③ 由两张卡片合并为一张（总开关 + 网址名单 + 关键词名单），标题/说明随之改写。
+
     'ls.title.siteScope': { 'zh-CN': '① 站点级 · 生效范围' },
     'ls.desc.siteScope': { 'zh-CN': '决定脚本在哪些站点运行：上方选模式，下方填名单。名单匹配规则为「当前域名包含该条目」（填 baidu.com 即覆盖其全部子域），填主域名即可。也可点油猴菜单「🚫 只暂停当前网站」一键增减本站，无需手输域名。' },
     'ls.ph.siteScope': { 'zh-CN': '如 icbc.com.cn（填主域名即可）' },
@@ -1668,24 +1446,13 @@
   };
     return _I18N;
   }
-  // 简→繁字形映射（两串等长，逐位对应）。字表由 OpenCC（cn→tw）离线生成，覆盖 2741 个
-  //   有繁体形的字；未收字（繁简同形，如「明暗」「不再提示」）保持原样。
-  //   ⚠ 单字无法消歧的（干/乾/幹、复/復/複、签/簽/籤…）靠下面的 S2T_WORDS 词级先替换。
-  // P0 懒加载：三行字面量原为顶层 const，解析即驻留；现收进 getS2TData()，
-  //   首次简繁转换（s2t/t2s）时才取用；T2S 反向索引亦懒建（见 getT2SMap）。
-  //   ⚠ 三行字面量保持原样不动：verify_i18n / verify_i18n_tw_coverage 直接按
-  //   字面量提取字表做等长/覆盖率断言，改格式会断守卫。
+
   let _s2tData = null;
   function getS2TData() {
     if (_s2tData) return _s2tData;
   const S2T_FROM = '㐷㐹㐽㑇㑈㑔㑩㓥㓰㔉㖊㖞㘎㚯㛀㛣㛤㟆㟥㡎㤘㤽㥪㧏㧐㧑㧟㧰㨫㭎㭏㭤㭴㱩㱮㲿㳔㳕㳠㳡㳽㴋㶉㶶㶽㺍㻅䀥䁖䂵䃅䅉䅟䇲䉤䌶䌷䌸䌹䌺䌻䌼䌽䌾䌿䍀䍁䍠䎬䏝䓓䓕䓖䓨䗖䙌䙓䜣䜤䜧䜩䝙䞍䞐䟢䥺䥽䥾䦂䦃䦅䦆䦶䦷䩄䯄䯅䲝䲟䲠䲡䲢䲣䴓䴔䴕䴖䴗䴘䴙䶮万与丑专业丛东丝丢两严丧个丰临为丽举么义乌乐乔习乡书买乱争于亏云亘亚产亩亲亵亸亿仅仆从仑仓仪们价众优伙会伛伞伟传伡伣伤伥伦伧伪伫体余佣佥侠侣侥侦侧侨侩侪侬侭俣俦俨俩俪俫俭债倾偬偻偾偿傤傥傧储傩僞儿兑兖党兰关兴兹养兽冁内冈册写军农冯冲决况冻净凄准凉减凑凛几凤凫凭凯凶击凿刍划刘则刚创删别刬刭刹刽刾刿剀剂剐剑剥剧劝办务劢动励劲劳势勋勚匀匦匮区医华协单卖占卢卤卧卫却卺厂厅历厉压厌厍厐厕厘厢厣厦厨厩厮县叁参叆叇双发变叙叠台叶号叹叽吁后吓吕吗吨听启吴呐呒呓呕呖呗员呙呛呜咏咙咛咝咤咨咸响哑哒哓哔哕哗哙哜哝哟唛唝唠唡唢唤啓啧啬啭啮啯啰啴啸喫喷喽喾嗫嗳嘘嘤嘱噜嚣团园囱围囵国图圆圣圹场坏块坚坛坜坝坞坟坠垄垅垆垒垦垩垫垭垯垱垲垴埘埙埚堑堕塆墙壮声壳壶壸处备复够头夸夹夺奁奂奋奖奥妆妇妈妩妪妫姗姹娄娅娆娇娈娱娲娴婳婴婵婶媪媭嫒嫔嫱嫺嬀嬷孙学孪宁宝实宠审宪宫宽宾寝对寻导寿将尔尘尝尧尴尸尽层屃屉届属屡屦屿岁岂岖岗岘岚岛岩岭岳岽岿峃峄峡峣峤峥峦峯崂崃崄崭嵘嵚嵝巅巩巯币帅师帏帐帘帜带帧帮帱帻帼幂干并幺广庄庆庐庑库应庙庞废庼廪开异弃弑张弥弪弯弹强归当录彟彦彨彻征径徕忆忏忧忾怀态怂怃怄怅怆怜总怼怿恋恒恳恶恸恹恺恻恼恽悦悫悬悭悮悯惊惧惨惩惫惬惭惮惯愠愤愦愿慑慭懑懒懔戆戋戏戗战戬戯户扑执扩扪扫扬扰抚抛抟抠抡抢护报担拟拢拣拥拦拧拨择挂挚挛挜挝挞挟挠挡挢挣挤挥挦捝捞损捡换捣据掳掴掷掸掺掼揽揾揿搀搁搂搄搅携摄摅摆摇摈摊撄撑撵撷撸撺擜擞攒敌敚敛敩数斋斓斗斩断无旧时旷旸昙昵昼昽显晋晒晓晔晕晖暂暧术朴机杀杂权杠条来杨杩杰极构枞枢枣枥枧枨枪枫枭柜柠柽栀栅标栈栉栊栋栌栎栏树栖样栾桠桡桢档桤桥桦桧桨桩桪梦梼梾梿检棁棂棱椁椝椟椠椢椤椫椭椮楼榄榅榇榈榉榝槚槛槟槠樑横樯樱橥橱橹橼檐檩欢欤欧歼殁殇残殒殓殚殡殴毁毂毕毙毡毵氇气氢氩氲汇汉污汤汹沄沟没沣沤沥沦沧沨沩沪泄泞泪泶泷泸泺泻泼泽泾洁洒洼浃浅浆浇浈浉浊测浍济浏浐浑浒浓浔浕涂涌涚涛涝涞涟涠涡涢涣涤润涧涨涩淀渊渌渍渎渐渑渔渖渗温游湾湿溁溃溅溆溇滗滚滞滟滠满滢滤滥滦滨滩滪潆潇潋潍潙潜潨潴澛澜濑濒灏灭灯灵灾灿炀炉炖炜炝点炼炽烁烂烃烛烟烦烧烨烩烫烬热焕焖焘煴熏爱爲爷牀牍牦牵牺犊状犷犸犹狈狝狞独狭狮狯狰狱狲猃猎猕猡猪猫猬献獭玑玙玚玛玮环现玱玺珐珑珰珲琎琏琐琼瑶瑷瑸璎瓒瓮瓯电画畅畴疖疗疟疠疡疬疭疮疯疱疴痈痉痒痖痨痪痫痹瘅瘆瘗瘘瘪瘫瘾瘿癞癡癣癫皁皑皱皲盏盐监盖盗盘眍眦眬着睁睐睑睾瞆瞒瞩矫矶矾矿砀码砖砗砚砜砺砻砾础硁硕硖硗硙硚确硵碍碛碜碱礼祃祎祕祢祯祷祸禀禄禅离秃秆种积称秽秾稆税稣稳穑穞穷窃窍窎窑窜窝窥窦窭竈竖竞笃笋笔笕笺笼笾筑筚筛筜筝筹筼签筿简箓箦箧箨箩箪箫篑篓篮篯篱簖籁籴类籼粜粝粤粪粮糁糇糉糍紧絷緼縆繮纔纟纠纡红纣纤纥约级纨纩纪纫纬纭纮纯纰纱纲纳纴纵纶纷纸纹纺纻纼纽纾线绀绁绂练组绅细织终绉绊绋绌绍绎经绐绑绒结绔绕绖绗绘给绚绛络绝绞统绠绡绢绣绤绥绦继绨绩绪绫绬续绮绯绰绱绲绳维绵绶绷绸绹绺绻综绽绾绿缀缁缂缃缄缅缆缇缈缉缊缋缌缍缎缏缐缑缒缓缔缕编缗缘缙缚缛缜缝缞缟缠缡缢缣缤缥缦缧缨缩缪缫缬缭缮缯缰缱缲缳缴缵罂网罗罚罢罴羁羟羡羣翘翙翚耢耧耸耻聂聋职聍联聩聪肃肠肤肮肴肾肿胀胁胆胜胧胨胪胫胶脉脍脏脐脑脓脔脚脣脱脶脸腊腌腘腭腻腼腽腾膑膻臜舆舣舰舱舻艰艳艺节芈芗芜芦苁苇苈苋苌苍苎苏苧苹范茎茏茑茔茕茧荆荐荙荚荛荜荝荞荟荠荡荣荤荥荦荧荨荩荪荫荬荭荮药莅莱莲莳莴莶获莸莹莺莼萚萝萤营萦萧萨葱蒀蒇蒉蒋蒌蒏蓝蓟蓠蓣蓥蓦蔂蔘蔷蔹蔺蔼蔿蕰蕲蕴薮藓藴蘖虏虑虚虫虬虮虱虽虾虿蚀蚁蚂蚃蚕蚝蚬蛊蛎蛏蛮蛰蛱蛲蛳蛴蜕蜗蜡蝇蝈蝉蝎蝼蝾螀螨蟏衅衆衔补衬衮袄袅袆袜袭袯装裆裈裏裢裣裤裥褛褴襕覈见观觃规觅视觇览觉觊觋觌觍觎觏觐觑觞触觯訚詟誉誊讠计订讣认讥讦讧讨让讪讫讬训议讯记讱讲讳讴讵讶讷许讹论讻讼讽设访诀证诂诃评诅识诇诈诉诊诋诌词诎诏诐译诒诓诔试诖诗诘诙诚诛诜话诞诟诠诡询诣诤该详诧诨诩诪诫诬语诮误诰诱诲诳说诵诶请诸诹诺读诼诽课诿谀谁谂调谄谅谆谇谈谉谊谋谌谍谎谏谐谑谒谓谔谕谖谗谘谙谚谛谜谝谞谟谠谡谢谣谤谥谦谧谨谩谪谫谬谭谮谯谰谱谲谳谴谵谶豮贝贞负贠贡财责贤败账货质贩贪贫贬购贮贯贰贱贲贳贴贵贶贷贸费贺贻贼贽贾贿赀赁赂赃资赅赆赇赈赉赊赋赌赍赎赏赐赑赒赓赔赕赖赗赘赙赚赛赜赝赞赟赠赡赢赣赪赵赶趋趱趸跃跄跖跞践跶跷跸跹跻踊踌踪踬踯蹑蹒蹰蹿躏躜躯輼车轧轨轩轪轫转轭轮软轰轱轲轳轴轵轶轷轸轹轺轻轼载轾轿辀辁辂较辄辅辆辇辈辉辊辋辌辍辎辏辐辑辒输辔辕辖辗辘辙辚辞辟辩辫边辽达迁过迈运还这进远违连迟迩迳迹适选逊递逦逻遗遥邓邝邬邮邹邺邻郁郏郐郑郓郦郧郸酂酝酦酱酽酾酿醖采释里鉢鉴銮錾鍼钅钆钇针钉钊钋钌钍钎钏钐钑钒钓钔钕钖钗钘钙钚钛钜钝钞钟钠钡钢钣钤钥钦钧钨钩钪钫钬钭钮钯钰钱钲钳钴钵钶钷钸钹钺钻钼钽钾钿铀铁铂铃铄铅铆铇铈铉铊铋铌铍铎铏铐铑铒铓铔铕铖铗铘铙铚铛铜铝铞铟铠铡铢铣铤铥铦铧铨铩铪铫铬铭铮铯铰铱铲铳铴铵银铷铸铹铺铻铼铽链铿销锁锂锃锄锅锆锇锈锉锊锋锌锍锎锏锐锑锒锓锔锕锖锗锘错锚锛锜锝锞锟锠锡锢锣锤锥锦锧锨锩锪锫锬锭键锯锰锱锲锳锴锵锶锷锸锹锺锻锼锽锾锿镀镁镂镃镄镅镆镇镈镉镊镋镌镍镎镏镐镑镒镓镔镕镖镗镘镙镚镛镜镝镞镟镠镡镢镣镤镥镦镧镨镩镪镫镬镭镮镯镰镱镲镳镴镵镶长门闩闪闫闬闭问闯闰闱闲闳间闵闶闷闸闹闺闻闼闽闾闿阀阁阂阃阄阅阆阇阈阉阊阋阌阍阎阏阐阑阒阓阔阕阖阗阘阙阚阛队阳阴阵阶际陆陇陈陉陕陦陧陨险随隐隶隽难雇雏雠雳雾霁霉霡霭靓靔静靥鞑鞒鞯鞲韦韧韨韩韪韫韬韵页顶顷顸项顺须顼顽顾顿颀颁颂颃预颅领颇颈颉颊颋颌颍颎颏颐频颒颓颔颕颖颗题颙颚颛颜额颞颟颠颡颢颣颤颥颦颧风飏飐飑飒飓飔飕飖飗飘飙飚飞飨餍饣饤饥饦饧饨饩饪饫饬饭饮饯饰饱饲饳饴饵饶饷饸饹饺饻饼饽饾饿馀馁馂馃馄馅馆馇馈馉馊馋馌馍馎馏馐馑馒馓馔馕马驭驮驯驰驱驲驳驴驵驶驷驸驹驺驻驼驽驾驿骀骁骂骃骄骅骆骇骈骉骊骋验骍骎骏骐骑骒骓骔骕骖骗骘骙骚骛骜骝骞骟骠骡骢骣骤骥骦骧髅髋髌鬓鬶魇魉鮎鱼鱽鱾鱿鲀鲁鲂鲃鲄鲅鲆鲇鲈鲉鲊鲋鲌鲍鲎鲏鲐鲑鲒鲓鲔鲕鲖鲗鲘鲙鲚鲛鲜鲝鲞鲟鲠鲡鲢鲣鲤鲥鲦鲧鲨鲩鲪鲫鲬鲭鲮鲯鲰鲱鲲鲳鲴鲵鲶鲷鲸鲹鲺鲻鲼鲽鲾鲿鳀鳁鳂鳃鳄鳅鳆鳇鳈鳉鳊鳋鳌鳍鳎鳏鳐鳑鳒鳓鳔鳕鳖鳗鳘鳙鳚鳛鳜鳝鳞鳟鳠鳡鳢鳣鳤鸟鸠鸡鸢鸣鸤鸥鸦鸧鸨鸩鸪鸫鸬鸭鸮鸯鸰鸱鸲鸳鸴鸵鸶鸷鸸鸹鸺鸻鸼鸽鸾鸿鹀鹁鹂鹃鹄鹅鹆鹇鹈鹉鹊鹋鹌鹍鹎鹏鹐鹑鹒鹓鹔鹕鹖鹗鹘鹙鹚鹛鹜鹝鹞鹟鹠鹡鹢鹣鹤鹥鹦鹧鹨鹩鹪鹫鹬鹭鹮鹯鹰鹱鹲鹳鹴鹾麦麪麸麹麺麽黄黉黡黩黪黾鼋鼌鼍鼹齐齑齶齿龀龁龂龃龄龅龆龇龈龉龊龋龌龙龚龛龟鿎鿏鿒鿔';
   const S2T_TO   = '傌㑶偑㑳倲㑯儸劏劃劚噚喎㘚㜄媰㜏孋㠏嵾幓㥮懤慺掆㩳撝擓擽㩜棡椲樢樫殰殨瀇濧灡澾濄瀰潚鸂燶煱獱璯䁻瞜碽磾稏穇筴籔䊷紬縳絅䋙䋚綐綵䋻䋹繿繸䍦䎱膞薵薳藭罃螮䙡襬訢鿁䜀讌貙䝼賰躎釾鏺䥱䥇鐯鐥钁䦛䦟靦騧䯀䱽鮣鰆鰌鰧䱷鳾鵁鴷鶄鶪鷉鸊龑萬與醜專業叢東絲丟兩嚴喪個豐臨為麗舉麼義烏樂喬習鄉書買亂爭於虧雲亙亞產畝親褻嚲億僅僕從侖倉儀們價眾優夥會傴傘偉傳俥俔傷倀倫傖偽佇體餘傭僉俠侶僥偵側僑儈儕儂儘俁儔儼倆儷倈儉債傾傯僂僨償儎儻儐儲儺偽兒兌兗黨蘭關興茲養獸囅內岡冊寫軍農馮衝決況凍淨悽準涼減湊凜幾鳳鳧憑凱兇擊鑿芻劃劉則剛創刪別剗剄剎劊㓨劌剴劑剮劍剝劇勸辦務勱動勵勁勞勢勳勩勻匭匱區醫華協單賣佔盧滷臥衛卻巹廠廳歷厲壓厭厙龎廁釐廂厴廈廚廄廝縣叄參靉靆雙發變敘疊臺葉號嘆嘰籲後嚇呂嗎噸聽啟吳吶嘸囈嘔嚦唄員咼嗆嗚詠嚨嚀噝吒諮鹹響啞噠嘵嗶噦譁噲嚌噥喲嘜嗊嘮啢嗩喚啟嘖嗇囀齧嘓囉嘽嘯吃噴嘍嚳囁噯噓嚶囑嚕囂團園囪圍圇國圖圓聖壙場壞塊堅壇壢壩塢墳墜壟壠壚壘墾堊墊埡墶壋塏堖塒壎堝塹墮壪牆壯聲殼壺壼處備復夠頭誇夾奪奩奐奮獎奧妝婦媽嫵嫗媯姍奼婁婭嬈嬌孌娛媧嫻嫿嬰嬋嬸媼嬃嬡嬪嬙嫻媯嬤孫學孿寧寶實寵審憲宮寬賓寢對尋導壽將爾塵嘗堯尷屍盡層屓屜屆屬屢屨嶼歲豈嶇崗峴嵐島巖嶺嶽崬巋嶨嶧峽嶢嶠崢巒峰嶗崍嶮嶄嶸嶔嶁巔鞏巰幣帥師幃帳簾幟帶幀幫幬幘幗冪幹並么廣莊慶廬廡庫應廟龐廢廎廩開異棄弒張彌弳彎彈強歸當錄彠彥彲徹徵徑徠憶懺憂愾懷態慫憮慪悵愴憐總懟懌戀恆懇惡慟懨愷惻惱惲悅愨懸慳悞憫驚懼慘懲憊愜慚憚慣慍憤憒願懾憖懣懶懍戇戔戲戧戰戩戱戶撲執擴捫掃揚擾撫拋摶摳掄搶護報擔擬攏揀擁攔擰撥擇掛摯攣掗撾撻挾撓擋撟掙擠揮撏挩撈損撿換搗據擄摑擲撣摻摜攬搵撳攙擱摟揯攪攜攝攄擺搖擯攤攖撐攆擷擼攛㩵擻攢敵敓斂斆數齋斕鬥斬斷無舊時曠暘曇暱晝曨顯晉曬曉曄暈暉暫曖術樸機殺雜權槓條來楊榪傑極構樅樞棗櫪梘棖槍楓梟櫃檸檉梔柵標棧櫛櫳棟櫨櫟欄樹棲樣欒椏橈楨檔榿橋樺檜槳樁樳夢檮棶槤檢梲欞稜槨槼櫝槧槶欏樿橢槮樓欖榲櫬櫚櫸樧檟檻檳櫧梁橫檣櫻櫫櫥櫓櫞簷檁歡歟歐殲歿殤殘殞殮殫殯毆毀轂畢斃氈毿氌氣氫氬氳匯漢汙湯洶澐溝沒灃漚瀝淪滄渢溈滬洩濘淚澩瀧瀘濼瀉潑澤涇潔灑窪浹淺漿澆湞溮濁測澮濟瀏滻渾滸濃潯濜塗湧涗濤澇淶漣潿渦溳渙滌潤澗漲澀澱淵淥漬瀆漸澠漁瀋滲溫遊灣溼濚潰濺漵漊潷滾滯灩灄滿瀅濾濫灤濱灘澦瀠瀟瀲濰溈潛潀瀦瀂瀾瀨瀕灝滅燈靈災燦煬爐燉煒熗點煉熾爍爛烴燭煙煩燒燁燴燙燼熱煥燜燾熅燻愛為爺床牘犛牽犧犢狀獷獁猶狽獮獰獨狹獅獪猙獄猻獫獵獼玀豬貓蝟獻獺璣璵瑒瑪瑋環現瑲璽琺瓏璫琿璡璉瑣瓊瑤璦璸瓔瓚甕甌電畫暢疇癤療瘧癘瘍癧瘲瘡瘋皰痾癰痙癢瘂癆瘓癇痺癉瘮瘞瘻癟癱癮癭癩痴癬癲皂皚皺皸盞鹽監蓋盜盤瞘眥矓著睜睞瞼睪瞶瞞矚矯磯礬礦碭碼磚硨硯碸礪礱礫礎硜碩硤磽磑礄確磠礙磧磣鹼禮禡禕秘禰禎禱禍稟祿禪離禿稈種積稱穢穠穭稅穌穩穡穭窮竊竅窵窯竄窩窺竇窶灶豎競篤筍筆筧箋籠籩築篳篩簹箏籌篔籤篠簡籙簀篋籜籮簞簫簣簍籃籛籬籪籟糴類秈糶糲粵糞糧糝餱粽餈緊縶縕緪韁才糹糾紆紅紂纖紇約級紈纊紀紉緯紜紘純紕紗綱納紝縱綸紛紙紋紡紵紖紐紓線紺紲紱練組紳細織終縐絆紼絀紹繹經紿綁絨結絝繞絰絎繪給絢絳絡絕絞統綆綃絹繡綌綏絛繼綈績緒綾緓續綺緋綽鞝緄繩維綿綬繃綢綯綹綣綜綻綰綠綴緇緙緗緘緬纜緹緲緝縕繢緦綞緞緶線緱縋緩締縷編緡緣縉縛縟縝縫縗縞纏縭縊縑繽縹縵縲纓縮繆繅纈繚繕繒韁繾繰繯繳纘罌網羅罰罷羆羈羥羨群翹翽翬耮耬聳恥聶聾職聹聯聵聰肅腸膚骯餚腎腫脹脅膽勝朧腖臚脛膠脈膾髒臍腦膿臠腳唇脫腡臉臘醃膕顎膩靦膃騰臏羶臢輿艤艦艙艫艱豔藝節羋薌蕪蘆蓯葦藶莧萇蒼苧蘇薴蘋範莖蘢蔦塋煢繭荊薦薘莢蕘蓽萴蕎薈薺蕩榮葷滎犖熒蕁藎蓀蔭蕒葒葤藥蒞萊蓮蒔萵薟獲蕕瑩鶯蓴蘀蘿螢營縈蕭薩蔥蒕蕆蕢蔣蔞醟藍薊蘺蕷鎣驀虆參薔蘞藺藹蒍薀蘄蘊藪蘚蘊櫱虜慮虛蟲虯蟣蝨雖蝦蠆蝕蟻螞蠁蠶蠔蜆蠱蠣蟶蠻蟄蛺蟯螄蠐蛻蝸蠟蠅蟈蟬蠍螻蠑螿蟎蠨釁眾銜補襯袞襖嫋褘襪襲襏裝襠褌裡褳襝褲襉褸襤襴核見觀覎規覓視覘覽覺覬覡覿覥覦覯覲覷觴觸觶誾讋譽謄訁計訂訃認譏訐訌討讓訕訖託訓議訊記訒講諱謳詎訝訥許訛論訩訟諷設訪訣證詁訶評詛識詗詐訴診詆謅詞詘詔詖譯詒誆誄試詿詩詰詼誠誅詵話誕詬詮詭詢詣諍該詳詫諢詡譸誡誣語誚誤誥誘誨誑說誦誒請諸諏諾讀諑誹課諉諛誰諗調諂諒諄誶談讅誼謀諶諜謊諫諧謔謁謂諤諭諼讒諮諳諺諦謎諞諝謨讜謖謝謠謗諡謙謐謹謾謫譾謬譚譖譙讕譜譎讞譴譫讖豶貝貞負貟貢財責賢敗賬貨質販貪貧貶購貯貫貳賤賁貰貼貴貺貸貿費賀貽賊贄賈賄貲賃賂贓資賅贐賕賑賚賒賦賭齎贖賞賜贔賙賡賠賧賴賵贅賻賺賽賾贗贊贇贈贍贏贛赬趙趕趨趲躉躍蹌蹠躒踐躂蹺蹕躚躋踴躊蹤躓躑躡蹣躕躥躪躦軀轀車軋軌軒軑軔轉軛輪軟轟軲軻轤軸軹軼軤軫轢軺輕軾載輊轎輈輇輅較輒輔輛輦輩輝輥輞輬輟輜輳輻輯轀輸轡轅轄輾轆轍轔辭闢辯辮邊遼達遷過邁運還這進遠違連遲邇逕跡適選遜遞邐邏遺遙鄧鄺鄔郵鄒鄴鄰鬱郟鄶鄭鄆酈鄖鄲酇醞醱醬釅釃釀醞採釋裡缽鑑鑾鏨針釒釓釔針釘釗釙釕釷釺釧釤鈒釩釣鍆釹鍚釵鈃鈣鈈鈦鉅鈍鈔鍾鈉鋇鋼鈑鈐鑰欽鈞鎢鉤鈧鈁鈥鈄鈕鈀鈺錢鉦鉗鈷缽鈳鉕鈽鈸鉞鑽鉬鉭鉀鈿鈾鐵鉑鈴鑠鉛鉚鉋鈰鉉鉈鉍鈮鈹鐸鉶銬銠鉺鋩錏銪鋮鋏鋣鐃銍鐺銅鋁銱銦鎧鍘銖銑鋌銩銛鏵銓鎩鉿銚鉻銘錚銫鉸銥鏟銃鐋銨銀銣鑄鐒鋪鋙錸鋱鏈鏗銷鎖鋰鋥鋤鍋鋯鋨鏽銼鋝鋒鋅鋶鐦鐧銳銻鋃鋟鋦錒錆鍺鍩錯錨錛錡鍀錁錕錩錫錮鑼錘錐錦鑕鍁錈鍃錇錟錠鍵鋸錳錙鍥鍈鍇鏘鍶鍔鍤鍬鍾鍛鎪鍠鍰鎄鍍鎂鏤鎡鐨鎇鏌鎮鎛鎘鑷钂鐫鎳鎿鎦鎬鎊鎰鎵鑌鎔鏢鏜鏝鏍鏰鏞鏡鏑鏃鏇鏐鐔钁鐐鏷鑥鐓鑭鐠鑹鏹鐙鑊鐳鐶鐲鐮鐿鑔鑣鑞鑱鑲長門閂閃閆閈閉問闖閏闈閒閎間閔閌悶閘鬧閨聞闥閩閭闓閥閣閡閫鬮閱閬闍閾閹閶鬩閿閽閻閼闡闌闃闠闊闋闔闐闒闕闞闤隊陽陰陣階際陸隴陳陘陝隯隉隕險隨隱隸雋難僱雛讎靂霧霽黴霢靄靚靝靜靨韃鞽韉韝韋韌韍韓韙韞韜韻頁頂頃頇項順須頊頑顧頓頎頒頌頏預顱領頗頸頡頰頲頜潁熲頦頤頻頮頹頷頴穎顆題顒顎顓顏額顳顢顛顙顥纇顫顬顰顴風颺颭颮颯颶颸颼颻飀飄飆飈飛饗饜飠飣飢飥餳飩餼飪飫飭飯飲餞飾飽飼飿飴餌饒餉餄餎餃餏餅餑餖餓餘餒餕餜餛餡館餷饋餶餿饞饁饃餺餾饈饉饅饊饌饢馬馭馱馴馳驅馹駁驢駔駛駟駙駒騶駐駝駑駕驛駘驍罵駰驕驊駱駭駢驫驪騁驗騂駸駿騏騎騍騅騌驌驂騙騭騤騷騖驁騮騫騸驃騾驄驏驟驥驦驤髏髖髕鬢鬹魘魎鯰魚魛魢魷魨魯魴䰾魺鮁鮃鯰鱸鮋鮓鮒鮊鮑鱟鮍鮐鮭鮚鮳鮪鮞鮦鰂鮜鱠鱭鮫鮮鮺鯗鱘鯁鱺鰱鰹鯉鰣鰷鯀鯊鯇鮶鯽鯒鯖鯪鯕鯫鯡鯤鯧鯝鯢鯰鯛鯨鰺鯴鯔鱝鰈鰏鱨鯷鰮鰃鰓鱷鰍鰒鰉鰁鱂鯿鰠鰲鰭鰨鰥鰩鰟鰜鰳鰾鱈鱉鰻鰵鱅䲁鰼鱖鱔鱗鱒鱯鱤鱧鱣䲘鳥鳩雞鳶鳴鳲鷗鴉鶬鴇鴆鴣鶇鸕鴨鴞鴦鴒鴟鴝鴛鷽鴕鷥鷙鴯鴰鵂鴴鵃鴿鸞鴻鵐鵓鸝鵑鵠鵝鵒鷳鵜鵡鵲鶓鵪鵾鵯鵬鵮鶉鶊鵷鷫鶘鶡鶚鶻鶖鷀鶥鶩鷊鷂鶲鶹鶺鷁鶼鶴鷖鸚鷓鷚鷯鷦鷲鷸鷺䴉鸇鷹鸌鸏鸛鸘鹺麥麵麩麴麵麼黃黌黶黷黲黽黿鼂鼉鼴齊齏顎齒齔齕齗齟齡齙齠齜齦齬齪齲齷龍龔龕龜䃮䥑鿓鎶';
-  // 词级特例（简繁用词不同，非单纯字形）：先于字映射处理
-  // 词级例外（先于单字映射执行）：这些词里的字单看会转错，必须整词指定。
-  //   复：复制→複製 / 重复→重複 / 复选→複選，但 恢复→恢復（单字映射即正确，不列）
-  //   干：干净→乾淨，但 干扰→干擾（单字即正确）
-  //   签：标签→標籤 由单字给对，签名→簽名 必须整词
-  //   其余是台港用词差异（软/硬件、鼠标、内存）
+
   const S2T_WORDS = [['复制', '複製'], ['重复', '重複'], ['复选', '複選'], ['回复', '回覆'], ['复杂', '複雜'], ['干净', '乾淨'], ['签名', '簽名'], ['软件', '軟體'], ['硬件', '硬體'], ['鼠标', '滑鼠'], ['内存', '記憶體'], ['视频', '視頻']];
     _s2tData = { FROM: S2T_FROM, TO: S2T_TO, WORDS: S2T_WORDS };
     return _s2tData;
@@ -1702,10 +1469,7 @@
     }
     return r;
   }
-  // 繁→简反向映射：字形表反向建索引（每个繁体字对应唯一简体，反向是确定的）。
-  //   用途：语言切换时「原地换字」把已在繁中的面板改回简体，避免整块重建造成卡顿。
-  // P0 懒加载：原顶层 IIFE 每页加载都跑 2741 次循环建表；现首次 t2s() 时建一次并缓存。
-  //   词级反向（旧 T2S_WORDS 的职责）直接由 S2T_WORDS 现场倒置，12 条，开销可忽略。
+
   let _t2sMap = null;
   function getT2SMap() {
     if (_t2sMap) return _t2sMap;
@@ -1728,21 +1492,19 @@
     for (let i = 0; i < out.length; i++) r += (map[out[i]] || out[i]);
     return r;
   }
-  // 动态写入中文时的转繁通道：tTree() 只在面板构架完成时扫一遍，
-  //   之后才渲染的片段（底部统计、看板切天数重绘等）必须自己过一遍，否则繁中下会残留简体。
+
   function twText(s) {
     const raw = String(s == null ? '' : s);
     try { return uiLang() === 'zh-TW' ? s2t(raw) : raw; } catch (e) { return raw; }
   }
-  // 当前界面语言（非法值一律回退 zh-CN）
+
   function uiLang() {
     try {
       const v = getScriptCfg().uiLang;
       return v === 'zh-TW' ? v : 'zh-CN';
     } catch (e) { return 'zh-CN'; }
   }
-  // 控制面板明暗主题：light（默认，手动）/ dark（手动）/ auto（跟随系统，手动切一次后以手动为准）
-  //   默认仍为手动 light，不改旧行为；auto 时按 prefers-color-scheme 实时解析（非法值一律回退 light）
+
   function uiTheme() {
     try {
       const v = getScriptCfg().uiTheme;
@@ -1750,40 +1512,30 @@
       return v === 'dark' ? 'dark' : 'light';
     } catch (e) { return 'light'; }
   }
-  // 面板主题的原始档位（light / dark / auto），供跟随监听与标题显示判断（切换按钮已改为两态，不再经过 auto）
+
   function uiThemeMode() {
     try { const v = getScriptCfg().uiTheme; return (v === 'dark' || v === 'auto') ? v : 'light'; } catch (e) { return 'light'; }
   }
-  // 取文案：优先当前语言 → 简中；zh-TW 缺失键时由简中自动 s2t 转繁；{var} 插值
-  //   设计要点：字典条目通常只写 zh-CN（避免「改一句文案要改三处」的必然漏改）。
-  //   - zh-TW：条目没显式 'zh-TW' 键 → 把 zh-CN 通过 s2t 转繁（运行时字形映射）
-  //   这样新增 UI 文案只写 zh-CN 一份，繁体自动跟随。
+
   function t(key, vars) {
     const e = getI18N()[key];
     if (!e) { dbg('[NetClean] i18n 未收录的 key：' + key); return key; }
     const cur = uiLang();
     let s = e[cur] != null ? e[cur] : e['zh-CN'];
     if (s == null) s = '';
-    // 繁体模式且回退到简中（无显式 zh-TW 值）→ 自动 s2t 转繁
+
     if (cur === 'zh-TW' && e['zh-TW'] == null) s = s2t(s);
     if (vars) s = s.replace(/\{(\w+)\}/g, function (m, k) { return vars[k] != null ? vars[k] : m; });
     return s;
   }
-  // 【i18n 修复】带 fallback 的翻译取值：字典未收录该 key 时，返回 fallback（原值）而非 key 字符串。
-  //   这是给「面板 data 里的裸简中字符串（item.t / item.d / ls.title / placeholder / cat.label / sec.title）」
-  //   做兜底用的 —— item.t 等是数据对象里的简中，不是 I18N 字典 key；
-  //   用 t(key) 直接查会因「未收录返回 key 自身」而把整个 label 显示成 'item.t.xxx' 之类的 key 字符串
-  //   （致命 bug：fallback `||` 永远走不到，因为 key 字符串 truthy）。
-  //   所以统一用 tp(key, fallback)：收录则取翻译值（为空也兜底），未收录直接返回 fallback。
+
   function tp(key, fb) {
     const e = getI18N()[key];
     if (!e) return fb;
     const s = t(key);
     return (s == null || s === '') ? fb : s;
   }
-  // 繁体模式：把一棵子树里的可见文本整体转繁（覆盖未进字典的文案，如菜单项标题/说明）
-  //   ⚠ 必须跳过「用户自己的数据」：屏蔽名单里的关键词、导入框里的原文 —— 那是用户的输入，
-  //     字形被改掉会让人以为名单被篡改（虽不写回配置，但显示成另一个词一样是错）。
+
   const NC_S2T_SKIP_SEL = '.zk-set-list-val,.zk-set-import-ta,.zk-fb-out,.zk-set-list-edit';
   function tTree(root) {
     if (uiLang() !== 'zh-TW' || !root) return;
@@ -1794,13 +1546,13 @@
     for (const node of nodes) {
       const p = node.parentElement;
       if (!p || SKIP[p.tagName]) continue;
-      if (p.closest && p.closest(NC_S2T_SKIP_SEL)) continue;   // 用户数据不转
+      if (p.closest && p.closest(NC_S2T_SKIP_SEL)) continue;
       const v = node.nodeValue;
       if (!v || !v.trim()) continue;
       const c = s2t(v);
       if (c !== v) node.nodeValue = c;
     }
-    // 属性里也会显示文字：placeholder / title / aria-label
+
     root.querySelectorAll('[placeholder],[title],[aria-label]').forEach(el => {
       ['placeholder', 'title', 'aria-label'].forEach(a => {
         const v = el.getAttribute(a);
@@ -1809,17 +1561,10 @@
     });
   }
 
-  /* ================================================================
-   *  0.1a WebDAV 云端同步（坚果云 / Nextcloud / OwnCloud 等）
-   *  - 使用 GM_xmlhttpRequest 绕过 CORS，支持 http basic auth
-   *  - 配置可选 AES-GCM 真加密后上传（PBKDF2 派生，WebCrypto 原生，不引库），密钥即用户填写的 WebDAV 密码；
-   *    老 XOR（enc:）只读兼容，解出后下次上传静默升级为 enc2:
-   *  ================================================================ */
-  // 网络请求失败文案（3 处共用：WebDAV 与云盘请求 onerror 无状态时提示同一排查方向）
   const NC_NO_RESP = '（服务器无响应：常见于油猴跨域授权被拒——若为自定义域名请在油猴弹窗/设置中允许；或网络不通、地址有误）';
-  // 云盘下载失败前缀（11 处共用），只作标识符引用。
+
   const NC_DL_FAIL = '下载失败 HTTP ';
-  // 老 XOR 只留解密（xorDecrypt）：旧 enc: 备份能解出；写侧已删，不再产生新 XOR 密文。
+
   function xorDecrypt(cipher, key) {
     if (!cipher || !key) return cipher;
     if (!String(cipher).startsWith('enc:')) return cipher;
@@ -1832,9 +1577,7 @@
     }
     try { return decodeURIComponent(escape(out)); } catch(e) { return out; }
   }
-  // 真加密：AES-GCM + PBKDF2（浏览器原生 WebCrypto，不引库）。
-  //   格式 enc2:<base64(salt16 || iv12 || 密文+tag)>；密钥 = PBKDF2(同步密码, salt, 10 万次, SHA-256) → AES-256-GCM。
-  //   老 enc:（XOR）只读不写：能解出，下次上传静默升级为 enc2:；新加密不可用时拒绝上传，绝不明文/回落 XOR。
+
   function ncB64FromBytes(bytes) { let s = ''; for (let i = 0; i < bytes.length; i++) s += String.fromCharCode(bytes[i]); return btoa(s); }
   function ncB64ToBytes(str) { const s = atob(str); const out = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) out[i] = s.charCodeAt(i); return out; }
   function ncCryptoSubtle() { try { const c = (typeof crypto !== 'undefined') ? crypto : null; return (c && c.subtle) || null; } catch (e) { return null; } }
@@ -1867,12 +1610,12 @@
       catch (e) { throw new Error('解密失败：密码不对或数据被改动'); }
       return new TextDecoder().decode(pt);
     }
-    return xorDecrypt(s, key); // 老 enc:（XOR）只读兼容
+    return xorDecrypt(s, key);
   }
   function webdavAuthHeader(user, pass) {
     try { return 'Basic ' + btoa(unescape(encodeURIComponent(user + ':' + pass))); } catch(e) { return 'Basic ' + btoa(user + ':' + pass); }
   }
-  // 规范服务器地址：补 https、去多余斜杠；path 做分段 URL 编码（保留中文文件名等）
+
   function webdavBaseUrl(server, path) {
     let s = (server || '').trim().replace(/[\\]+/g, '/');
     if (!s) return '';
@@ -1880,14 +1623,14 @@
     if (s.endsWith('/')) s = s.slice(0, -1);
     let p = (path || '').trim().replace(/[\\]+/g, '/');
     if (p.startsWith('/')) p = p.slice(1);
-    // 对每一段做编码，避免中文/空格/特殊字符导致 404；先尝试解码以兼容用户已填的百分号编码（避免二次编码 %2520）
+
     const seg = p.split('/').map(function(x){
       let d = x; try { d = decodeURIComponent(x); } catch(e) {}
       try { return encodeURIComponent(d); } catch(e) { return x; }
     });
     return s + '/' + seg.join('/');
   }
-  // 把响应里 XML 错误信息精炼成可读文字
+
   function webdavErrText(r) {
     let t = (r && (r.responseText || r.response)) || '';
     const m = t.match(/<s:message>([\s\S]*?)<\/s:message>/i) || t.match(/<message>([\s\S]*?)<\/message>/i);
@@ -1895,12 +1638,7 @@
     if (t.length > 160) t = t.slice(0, 160) + '…';
     return t;
   }
-  // 3C：WebDAV 乐观并发（RFC 7232 ETag + If-Match；机制参考 @fiduswriter/dav 与
-  //   Super-Productivity webdav-api.ts 的做法：读时记 ETag，写时 If-Match 回传，服务器以 412
-  //   拒绝已被别人改过的版本——只借鉴标准机制，未复制其代码）。
-  //   只认强 ETag（"..."）；弱标签 W/"..." 与带 -gzip/-br/-deflate 后缀的标签不可驱动条件写
-  //   （服务器按裸标签比对，带后缀回传必 412），一律退化为无条件 PUT（旧行为）。
-  //   ETag 按「路径」记：不同文件各记各的，绝不把 A 文件的标签发到 B 文件的 PUT 上。
+
   let _ncWebdavEtag = { path: '', tag: '' };
   function ncWebdavStrongEtag(h) {
     if (!h) return '';
@@ -1934,8 +1672,7 @@
         responseType: opts.responseType || 'text',
         timeout: opts.timeout || 15000,
         onload: r => resolve(r),
-        /* 【v1.0.5】onerror 无 HTTP 状态 = 请求没到服务器（TM 跨域拦截 / 断网 / 域名错），
-           与「服务器回了错误码」（有 status）区分开，提示不同的排查方向 */
+
         onerror: r => reject(Object.assign(new Error('网络请求失败'
           + (r && r.status ? ' HTTP ' + r.status : NC_NO_RESP)),
           { resp: r })),
@@ -1943,47 +1680,33 @@
       });
     });
   }
-  // 逐级创建远程父目录（MKCOL）。path 形如 /a/b/c.json → 创建 /a/b
-  // 已确认存在的目录缓存在会话内：否则每次上传都要重复发 N 次 MKCOL（N=目录层级），
-  // 白增网络往返，坚果云这类服务还可能因频繁请求触发限流。
+
   const _ensuredDirs = new Set();
   async function webdavEnsureDirs(path) {
     const dirs = (path || '').replace(/^\//, '').split('/');
-    dirs.pop(); // 去掉文件名
+    dirs.pop();
     let acc = '';
     for (let i = 0; i < dirs.length; i++) {
       acc += '/' + dirs[i];
       if (_ensuredDirs.has(acc)) continue;
       try {
         const r = await webdavRequest({ method: 'MKCOL', path: acc });
-        // 201=已创建 405=已存在 409=父不存在（逐级建理论上不会发生）
+
         if (r.status === 201 || r.status === 405 || r.status === 409) _ensuredDirs.add(acc);
-        // 其他状态不致命，继续尝试，最终 PUT 会暴露真实错误
-      } catch(e) { /* 忽略单级失败，最终 PUT 会暴露真实错误 */ }
+
+      } catch(e) {  }
     }
   }
-  /* ================================================================
-   *  云同步失败可见化 + 失败状态持久化
-   *
-   *  背景：自动同步（配置变更后防抖上传 / 启动时自动下载）此前完全静默——
-   *  令牌过期后长期失败用户毫不知情，误以为配置已备份，换设备才发现云端是旧版。
-   *
-   *  设计约束：
-   *   1. 节流：同类失败 5 分钟内只弹一次 toast，避免配置频繁变更（每次 writeConfig
-   *      都会触发 scheduleCloudSyncUp）时连环弹窗淹没用户；
-   *   2. 计数：连续失败次数仅存内存（不必持久化），成功一次即清零；
-   *   3. 持久化：失败详情写入 cfg.cloudSync.lastSyncError / lastSyncOk，
-   *      供设置面板「上次同步」状态区展示。
-   * ================================================================ */
-  const _CLOUD_FAIL_NOTIFY_INTERVAL = 5 * 60 * 1000; // 同类失败提示节流窗口：5 分钟
-  let _cloudAutoFailCount = 0;       // 自动同步连续失败次数（内存态）
-  let _cloudLastFailNotifyAt = 0;    // 上次失败 toast 的时间戳（节流用）
-  let _cloudLastFailHandledAt = 0;   // 上次已记账（写盘+计数）的失败时间戳，去重同一失败
-  // 自动同步失败统一处理：计数 + 写盘 + 节流提示。manual=true 表示用户手动点击（不节流、不计数）
+
+  const _CLOUD_FAIL_NOTIFY_INTERVAL = 5 * 60 * 1000;
+  let _cloudAutoFailCount = 0;
+  let _cloudLastFailNotifyAt = 0;
+  let _cloudLastFailHandledAt = 0;
+
   function _handleCloudSyncFailure(stage, msg, manual) {
     const text = String(msg == null ? '' : msg).slice(0, 80);
     if (!manual) {
-      // 启动自动下载失败后会紧接着触发上传，两次失败同属一轮：1.2 秒内只记一次账
+
       const now = Date.now();
       if (now - _cloudLastFailHandledAt > 1200) {
         _cloudLastFailHandledAt = now;
@@ -1993,7 +1716,7 @@
           if (!cfg.cloudSync) cfg.cloudSync = {};
           cfg.cloudSync.lastSyncError = text;
           cfg.cloudSync.lastSyncOk = false;
-          writeConfig(cfg, true); // skipSync：避免写盘又触发 scheduleCloudSyncUp 递归
+          writeConfig(cfg, true);
         } catch (e) { dbg('[NetClean] 云同步失败状态落盘失败（下一轮仍会重试）', e); }
       }
     }
@@ -2001,7 +1724,7 @@
       const tag = manual ? '' : '（自动同步）';
       const tries = _cloudAutoFailCount > 1 ? '，已连续失败 ' + _cloudAutoFailCount + ' 次' : '';
       console.warn('[NetClean] 云同步' + (stage === 'down' ? '下载' : '上传') + '失败' + tag + '：' + text);
-      // 自动路径节流；手动路径不节流（用户显式操作，必须立即给反馈）
+
       const now2 = Date.now();
       if (manual || now2 - _cloudLastFailNotifyAt > _CLOUD_FAIL_NOTIFY_INTERVAL) {
         _cloudLastFailNotifyAt = now2;
@@ -2009,7 +1732,7 @@
       }
     } catch (e) { dbg('[NetClean] 云同步失败提示发送失败', e); }
   }
-  // 自动同步成功：清零失败计数并清除持久化的错误状态
+
   function _clearCloudSyncFailure() {
     _cloudAutoFailCount = 0;
     try {
@@ -2017,11 +1740,11 @@
       if (cfg.cloudSync && (cfg.cloudSync.lastSyncError || cfg.cloudSync.lastSyncOk === false)) {
         cfg.cloudSync.lastSyncError = '';
         cfg.cloudSync.lastSyncOk = true;
-        writeConfig(cfg, true); // skipSync：避免上传成功后回写又触发一次上传
+        writeConfig(cfg, true);
       }
     } catch (e) { dbg('[NetClean] 云同步成功状态落盘失败', e); }
   }
-  // 下载失败统一出口：记账 + 节流提示，再原样返回 { ok:false, msg } 供调用方使用
+
   function _cloudSyncDownFail(force, msg) {
     _handleCloudSyncFailure('down', msg, force === true);
     return { ok: false, msg: msg };
@@ -2075,7 +1798,7 @@
       if (!cs.oauthToken) return { ok: false, msg: '访问令牌未填写' };
     }
     try {
-      // 先列出，找到主配置文件名对应项
+
       const mainName = (cs.path || NC_CFG_PATH).split('/').pop() || 'netclean-config-v6.json';
       let content = '';
       if (cs.type === 'webdav') {
@@ -2084,7 +1807,7 @@
         if (r.status === 401) return _cloudSyncDownFail(force, 'HTTP 401：账号或密码错误（坚果云需用「应用密码」而非登录密码）');
         if (r.status < 200 || r.status >= 300) return _cloudSyncDownFail(force, NC_DL_FAIL + r.status);
         content = ncReadResp(r);
-        // 3C：记下本次下载的 ETag（连同路径），供下次上传作 If-Match 条件；服务器不给 ETag 时留空，上传退化为无条件 PUT。
+
         try {
           const _downTag = ncWebdavStrongEtag(ncRespHeader(r, 'ETag'));
           if (_downTag) _ncWebdavEtag = { path: (cs.path || NC_CFG_PATH), tag: _downTag };
@@ -2108,22 +1831,19 @@
       catch(pe) { return _cloudSyncDownFail(force, '云端配置解析失败：' + (cs.password ? '解密后不是合法 JSON，通常是同步密码与备份时不一致' : '云端内容不是合法 JSON') + '（' + pe.message + '）'); }
       if (!cloudCfg || typeof cloudCfg !== 'object') return _cloudSyncDownFail(force, '云端配置格式异常');
       const localCfg = getConfig();
-      // ===== 自动下载的覆盖保护（仅自动路径；force=true 是用户手动点击，显式意图，无条件执行）=====
-      // 启动时自动下载若无条件覆盖本地，会把用户刚在本机改完的配置冲回云端旧版（换设备/多端场景高发）。
-      // 策略：自动路径下若本地 modifiedAt 不早于云端，则跳过本次覆盖，把胜负交给已有的「本地上传」路径。
+
       if (!force) {
         const localT = Number(localCfg.modifiedAt) || 0;
         const cloudT = Number(cloudCfg.modifiedAt) || 0;
-        // 本地没有时间戳（老配置 / 刚迁移）时无法判断谁更新——宁可保留本地，交给用户手动「从云端下载」。
+
         if (!localT) {
           try { dbg('[NetClean] 自动同步：本地配置缺少 modifiedAt，跳过自动下载以保护本地。'); } catch(e) {}
           return { ok: true, msg: '本地配置缺少时间戳，已跳过自动下载' };
         }
-        // 只有云端明显更新才自动覆盖；本地不早于云端一律跳过，避免把刚改的本地冲回旧云端。
+
         if (!cloudT || localT >= cloudT) {
           try { dbg('[NetClean] 自动同步：本地不早于云端（本地 ' + new Date(localT).toLocaleString() + ' / 云端 ' + (cloudT ? new Date(cloudT).toLocaleString() : '无') + '），跳过自动下载。'); } catch(e) {}
-          // 本地较新但云端落后（例如上次改完立刻关标签页，上传被中断）：
-          // 下一次启动时补传，让云端追上本地，而不是一直停在旧版。
+
           try { scheduleCloudSyncUp(); } catch (e) {}
           return { ok: true, msg: '本地配置不早于云端，已跳过自动下载' };
         }
@@ -2133,8 +1853,7 @@
       const merged = ncParseImported(downed).cfg;
       if (!cloudCfg.ui && localCfg.ui) merged.ui = JSON.parse(JSON.stringify(localCfg.ui));
       merged.cloudSync.lastSync = Date.now();
-      // modifiedAt 取两者较大值：若直接沿用云端时间戳，本地时钟快于云端（或云端配置由旧设备上传）
-      // 时，下一次比较会得出「本地更旧」的错误结论，导致刚下载的配置又被云端旧版覆盖（反复横跳）。
+
       const _localT2 = Number(localCfg.modifiedAt) || 0;
       const _cloudT2 = Number(cloudCfg.modifiedAt) || 0;
       merged.modifiedAt = Math.max(_localT2, _cloudT2, Date.now());
@@ -2148,19 +1867,16 @@
       return _cloudSyncDownFail(force, e.message + (t ? '：' + t : ''));
     }
   }
-  // ===== 云备份文件管理（WebDAV：列出/创建/导入/删除/下载）=====
+
   function webdavDirOfPath(p) {
     let s = (p || '').trim().replace(/[\\]+/g, '/').replace(/^\//, '');
     const parts = s.split('/'); parts.pop();
     return parts.length ? '/' + parts.join('/') + '/' : '/';
   }
-  // 以绝对 URL 直接发请求：PROPFIND 响应里的 href 一般是带 host 的绝对 URL，
-  // 但不少服务器（坚果云/Nextcloud）返回的是「绝对路径」如 /dav/netclean/xxx.json（不含 host），
-  // 若直接当 url 发给 GM_xmlhttpRequest 会以当前页面域名为基准 → DELETE/GET 打到贴吧等域名 → 405。
-  // 因此这里对「相对/绝对路径」自动补上 server 的 origin（scheme://host）。
+
   function webdavResolveUrl(url, server) {
     if (!url) return url;
-    if (/^https?:\/\//i.test(url)) return url; // 已是绝对 URL
+    if (/^https?:\/\//i.test(url)) return url;
     let base = (server || '').trim().replace(/[\\]+/g, '/');
     if (!/^https?:\/\//i.test(base)) base = 'https://' + base;
     let origin;
@@ -2186,8 +1902,7 @@
         responseType: opts.responseType || 'text',
         timeout: opts.timeout || 15000,
         onload: r => resolve(r),
-        /* 【v1.0.5】onerror 无 HTTP 状态 = 请求没到服务器（TM 跨域拦截 / 断网 / 域名错），
-           与「服务器回了错误码」（有 status）区分开，提示不同的排查方向 */
+
         onerror: r => reject(Object.assign(new Error('网络请求失败'
           + (r && r.status ? ' HTTP ' + r.status : NC_NO_RESP)),
           { resp: r })),
@@ -2195,15 +1910,12 @@
       });
     });
   }
-  // 解析 WebDAV PROPFIND multistatus 响应，跳过目录/集合
-  // 关键：真实 WebDAV（坚果云/Nextcloud 等）返回带 DAV: 命名空间前缀的 <d:response>，
-  // getElementsByTagName('response') 用 qualified name 匹配不到；必须用命名空间感知的
-  // getElementsByTagNameNS('*', 'response')（匹配任意命名空间 + 无前缀），否则解析出 0 个文件。
+
   function _nse(elem, name) {
     try {
       const n = elem.getElementsByTagNameNS('*', name);
       if (n && n.length) return n;
-    } catch (e) { /* 某些环境不支持 NS 查询，回退 */ }
+    } catch (e) {  }
     return elem.getElementsByTagName(name);
   }
   function parsePropfindResponse(xmlText) {
@@ -2215,7 +1927,7 @@
     const responses = _nse(doc, 'response');
     for (let i = 0; i < responses.length; i++) {
       const r = responses[i];
-      // 跳过目录/集合（collection 元素可能是 d:collection 或无前缀）
+
       if (_nse(r, 'collection').length) continue;
       const hrefNode = _nse(r, 'href')[0];
       if (!hrefNode) continue;
@@ -2242,8 +1954,7 @@
     }
     const wrap = document.createElement('div');
     wrap.id = 'zk-bk-mgr';
-    // 关键：定位/遮罩/居中样式直接内联，不依赖注入的 <style>，
-    // 防止页面 CSP / 脚本清除 style 后 modal 变成普通 div 掉进文档流不可见。
+
     wrap.style.cssText = 'position:fixed;top:0;left:0;right:0;bottom:0;z-index:2147483647;background:rgba(15,23,42,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;';
     const provName = (provider.label || '云备份').split('（')[0];
     const box = document.createElement('div');
@@ -2251,7 +1962,7 @@
     box.setAttribute('role', 'dialog');
     box.setAttribute('aria-modal', 'true');
     box.setAttribute('aria-label', '管理云备份');
-    // 3B · 液态玻璃：面层走 --nc-pop 同值（rgba .66）+ blur 28；body 级拿不到令牌用字面量，夜间由 NC_UI_DARK_CSS 覆盖。
+
     box.style.cssText = 'background:rgba(255,255,255,.66);backdrop-filter:blur(28px) saturate(1.7);-webkit-backdrop-filter:blur(28px) saturate(1.7);border:1px solid rgba(255,255,255,.55);border-radius:16px;width:680px;max-width:94vw;max-height:86vh;display:flex;flex-direction:column;box-shadow:0 20px 60px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.55);overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;color:#1f2937;';
     box.innerHTML = '<div class="zk-bk-mgr-head"><h3>📋 管理 ' + escHtml(provName) + ' 备份</h3><button class="zk-bk-mgr-close" title="关闭">×</button></div>'
       + '<div class="zk-bk-mgr-body"><div class="zk-bk-mgr-status">正在加载云端文件列表…</div></div>'
@@ -2259,13 +1970,10 @@
     wrap.appendChild(box);
     document.body.appendChild(wrap);
     dbg('[openCloudBackupManager] mounted #zk-bk-mgr:', !!document.getElementById('zk-bk-mgr'), '| parent:', wrap.parentElement && wrap.parentElement.tagName);
-    // 3B · 先同步 html.nc-ui-dark（云备份也可能在从未打开过面板时弹出），再挂 Esc。
-    //   Esc：确认框弹在上面时先让它处理（zk-dlg 存在时放行），避免两层一起关。
+
     try { ncSyncUiDarkClass(); } catch (e) {}
     const closeMgr = () => { document.removeEventListener('keydown', onBkEsc, true); wrap.remove(); };
-    // 3B · Esc 关闭（确认框弹在上面时先让它处理：zk-dlg 存在时放行）。
-    //   关掉后立即截断事件 —— 否则同一按键还会走到 bootCore 全局 Esc（6b），
-    //   6b 发现云备份已关、没弹窗了，就会把底下的设置面板也关掉。
+
     const onBkEsc = (e) => { if (e && e.key === 'Escape' && !document.getElementById('zk-dlg')) { e.stopImmediatePropagation(); closeMgr(); } };
     document.addEventListener('keydown', onBkEsc, true);
     wrap.querySelector('.zk-bk-mgr-close').onclick = closeMgr;
@@ -2315,9 +2023,7 @@
         +   '<button class="zk-bk-mgr-btn zk-bk-mgr-refresh">🔄 刷新列表</button>'
         +   '<button class="zk-bk-mgr-btn zk-bk-create">➕ 立即备份当前配置</button>'
         + '</div></div>';
-      // 为每个 item 绑定数据对象（避免靠 data-id 反查）
-      // 统一包装：禁用 + 文案切换 + 异常兜底。reload() 会重建列表 DOM，
-      //   原按钮可能已脱离文档，故恢复语句整体 try 包住（失败无害）。
+
       function wrapBtn(btn, busyText, restoreText, fn) {
         if (!btn) return;
         btn.onclick = async () => {
@@ -2363,13 +2069,10 @@
     }
     reload().catch(e => { console.error('[openCloudBackupManager] reload rejected:', e && e.stack || e); setStatus('加载失败：' + (e && e.message || e), 'err'); });
   }
-  // 公开入口：把 openCloudBackupManager 暴露为带同步反馈 + 错误显式化的封装
-  // - 立即同步 toast，避免用户看不到反馈
-  // - catch 后 alert 弹窗 + console.error，避免错误被静默吞掉
-  // - 1.5s 后仍未挂载 modal 视为失败，给出明确诊断
+
   function openCloudBackupManagerUi() {
-    // 立即反馈（同步、不依赖 await）
-    try { zkToast(t('toast.opening'), { dur: 1500 }); } catch (e) { /* toast 不存在也不影响 */ }
+
+    try { zkToast(t('toast.opening'), { dur: 1500 }); } catch (e) {  }
     let done = false;
     setTimeout(() => {
       if (!done && !document.getElementById('zk-bk-mgr')) {
@@ -2389,11 +2092,11 @@
       }
     })();
   }
-  // 云备份管理弹窗样式（注入到 document.head 一次）
+
   const BK_MGR_CSS = ''
     + '.zk-bk-mgr{position:fixed;inset:0;background:rgba(15,23,42,.55);z-index:2147483647;display:flex;align-items:center;justify-content:center;animation:zkBkFade .2s ease}'
     + '@keyframes zkBkFade{from{opacity:0}to{opacity:1}}'
-    // 3B · 玻璃化：盒子底色/blur 走内联（--nc-pop 同值），这里只留结构；内层全部走半透明，不再用实心白底。
+
     + '.zk-bk-mgr-box{border-radius:16px;width:680px;max-width:94vw;max-height:86vh;display:flex;flex-direction:column;overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;color:#1f2937}'
     + '.zk-bk-mgr-head{padding:16px 20px;border-bottom:1px solid rgba(15,23,42,.08);display:flex;align-items:center;gap:10px}'
     + '.zk-bk-mgr-head h3{margin:0;font-size:16px;flex:1}'
@@ -2412,18 +2115,9 @@
     + '.zk-bk-mgr-btn.danger:hover{background:#ef4444;border-color:#ef4444;color:#fff}'
     + '.zk-bk-mgr-status{padding:20px;text-align:center;color:#64748b;font-size:13px}'
     + '.zk-bk-mgr-foot{padding:10px 20px;border-top:1px solid rgba(15,23,42,.08);background:rgba(255,255,255,.14);font-size:11px;color:#94a3b8;line-height:1.6}'
-    // 3B · 窄屏：条目与操作按钮可换行，不再被 680px 固定宽度顶出视口。
+
     + '@media (max-width:560px){.zk-bk-mgr-head{padding:14px 16px}.zk-bk-mgr-body{padding:10px 14px}.zk-bk-mgr-foot{padding:10px 14px}.zk-bk-mgr-item{padding:10px}.zk-bk-mgr-ops{width:100%}}';
 
-  // ================================================================
-  //  云备份 Provider 架构（v1.0.0）
-  //  目标：像油猴一样让用户可选多种云端备份途径。
-  //  现实约束：纯 userscript 无法像浏览器扩展那样托管 OAuth client_id，
-  //  因此 WebDAV/Gist 可完全自助；Dropbox/OneDrive/GoogleDrive/Yandex 需
-  //  用户自行获取 Access Token 后粘贴使用。
-  // ================================================================
-  // 云盘 provider 共用请求/下载（瘦身：5 份 _request 与 6 份 blob 下载原样重复，
-  //   仅 Authorization 头不同；语义与旧实现逐字一致：onerror 无状态与有状态分流、超时 20s）。
   function ncCloudRequest(token, opts, auth) {
     return new Promise((resolve, reject) => {
       const headers = Object.assign({}, auth || {}, opts.headers || {});
@@ -2489,9 +2183,7 @@
           const dir = webdavDirOfPath(cs.path);
           const fullPath = (dir === '/' ? '/' : dir) + filename;
           await webdavEnsureDirs(fullPath);
-          // 3C：同路径下载时记过 ETag → 本次 PUT 带 If-Match；服务器回 412 说明云端已被另一台
-          //   设备改过，拒绝静默覆盖，提示用户先下载合并。无 ETag（首次上传 / 服务器不给）时
-          //   不带条件头，走旧的无条件 PUT；Gist 等其他 provider 不走 WebDAV，不受影响。
+
           const hdrs = {};
           if (_ncWebdavEtag.path === fullPath && _ncWebdavEtag.tag) hdrs['If-Match'] = _ncWebdavEtag.tag;
           const r = await webdavRequest({ method: 'PUT', path: fullPath, data: body, contentType: 'text/plain; charset=utf-8', headers: hdrs });
@@ -2640,7 +2332,7 @@
         const cs = cfg.cloudSync || {};
         if (!cs.oauthToken) return { ok: false, msg: '请填写 Dropbox 访问令牌' };
         try {
-          // 先尝试上传，若文件夹不存在会返回 409 path_not_found
+
           const r = await this._request(cs.oauthToken, {
             url: 'https://content.dropboxapi.com/2/files/upload',
             method: 'POST',
@@ -2648,7 +2340,7 @@
             data: body
           });
           if (r.status === 409) {
-            // 创建文件夹后重试
+
             await this._request(cs.oauthToken, { url: 'https://api.dropboxapi.com/2/files/create_folder_v2', method: 'POST', json: true, data: JSON.stringify({ path: this._folder(cfg), autorename: false }) });
             const r2 = await this._request(cs.oauthToken, {
               url: 'https://content.dropboxapi.com/2/files/upload',
@@ -2780,12 +2472,12 @@
       async _ensureFolder(cfg) {
         const cs = cfg.cloudSync || {};
         const name = (cs.oauthFolder || '/netclean-backups').replace(/^\//, '');
-        // 查询同名文件夹
+
         const q = "mimeType='application/vnd.google-apps.folder' and name='" + name + "' and trashed=false";
         const r = await this._request(cs.oauthToken, { url: 'https://www.googleapis.com/drive/v3/files?q=' + encodeURIComponent(q) + '&spaces=drive', method: 'GET' });
         const data = ncSafeJsonParse(r.responseText || '{}');
         if (data.files && data.files.length) return data.files[0].id;
-        // 创建文件夹
+
         const cr = await this._request(cs.oauthToken, { url: 'https://www.googleapis.com/drive/v3/files', method: 'POST', headers: { 'Content-Type': NC_JSON }, data: JSON.stringify({ name, mimeType: 'application/vnd.google-apps.folder' }) });
         const c = ncSafeJsonParse(cr.responseText || '{}');
         return c.id;
@@ -2939,7 +2631,6 @@
   };
   function getCloudProvider(type) { return CLOUD_PROVIDERS[type] || CLOUD_PROVIDERS.webdav; }
 
-  // 统一的云备份操作入口（按当前 provider 分发）
   async function cloudBackupList() {
     const cfg = getConfig();
     const p = getCloudProvider((cfg.cloudSync || {}).type);
@@ -2993,34 +2684,31 @@
   async function cloudBackupDelete(item) { return getCloudProvider((getConfig().cloudSync || {}).type).deleteItem(getConfig(), item); }
   async function cloudBackupDownload(item, filename) { return getCloudProvider((getConfig().cloudSync || {}).type).downloadItem(getConfig(), item, filename); }
 
-
   let _cloudSyncTimer = null;
   function scheduleCloudSyncUp() {
     const cs = getConfig().cloudSync || {};
     if (!cs.enabled) return;
     clearTimeout(_cloudSyncTimer);
-    // 失败处理（计数 / 持久化 / 节流提示）已在 cloudSyncUp 内部完成，此处 await + catch 兜底，
-    // 避免静默丢弃 Promise 造成 unhandledRejection。
+
     _cloudSyncTimer = setTimeout(async () => {
       try { await cloudSyncUp(true); } catch (e) { _handleCloudSyncFailure('up', (e && e.message) || e, false); }
     }, 3000);
   }
-  // 启动时若开启自动同步，延迟拉取一次云端配置。
-  // 注意：force=false 为自动路径，cloudSyncDown 内部已对「本地较新」做覆盖保护，不会冲掉本机新改动。
+
   setTimeout(async () => {
     const cs = getConfig().cloudSync || {};
     if (!cs.enabled) return;
     try { await cloudSyncDown(false); } catch (e) { _handleCloudSyncFailure('down', (e && e.message) || e, false); }
   }, 8000);
   function cfgPingbiurl() { return getConfig().pingbiurl || []; }
-  // 站点级「生效范围」名单（v1.1.0：原「暂停名单」与「仅在名单内网站运行」两份**反向**名单合并为一份）
+
   function cfgSiteScopeList() { var l = getConfig().siteScopeList; return Array.isArray(l) ? l : []; }
-  // 站点级生效范围模式：all = 全部站点 / only = 仅名单内生效 / except = 名单内不生效
+
   function ncSiteScopeMode() {
     var m = getScriptCfg().siteScopeMode;
     return (m === 'only' || m === 'except') ? m : 'all';
   }
-  // 当前站点是否命中 siteScopeList（单向 HOST.includes(条目)，与启动闸 / 油猴菜单口径完全一致）
+
   function ncSiteScopeHit() {
     var list = cfgSiteScopeList();
     if (!list.length) return '';
@@ -3033,19 +2721,14 @@
     return '';
   }
   function cfgPingbikw() { return getConfig().pingbikw || []; }
-  // 关键词命中 / 网址命中：把各站点处理器里重复的过滤循环收敛为一个判断
+
   function _kwHit(text) { const kws = cfgPingbikw(); for (let i = 0; i < kws.length; i++) if (text && String(text).includes(kws[i])) return true; return false; }
   function _urlHit(url) { if (!url) return false; const bls = cfgPingbiurl(); for (let i = 0; i < bls.length; i++) if (String(url).includes(bls[i])) return true; return false; }
 
-  // v1.2.0 收敛：下面两段逻辑原先在云同步各 provider 里逐字节重复，现统一为一个 helper。
-  // ① 响应体提取：XHR 结果可能挂在 responseText，也可能只有 response（非文本响应）。
-  //    表达式与原先 6 处副本逐字节一致 —— 这是一次纯提取，不改任何行为。
   function ncReadResp(r) {
     return String(r.responseText == null ? (r.response == null ? '' : r.response) : r.responseText);
   }
-  // ② 安全 JSON 解析：接口返回非 JSON 时（HTML 错误页 / 网关拦截 / 授权失效页），
-  //    原写法直接抛 SyntaxError，上层只能报一句含混的「失败」；这里改为抛出可读错误。
-  //    传入第 2 参时改为回退该默认值（用于「拿不到也不要紧」的场合）。
+
   function ncSafeJsonParse(text, fallback) {
     try {
       return JSON.parse(text);
@@ -3055,33 +2738,19 @@
     }
   }
 
-  // 非破坏性隐藏：直接 remove() 会删掉站点框架（如 CSDN 的 Vue）仍在虚拟 DOM 中引用的节点，
-  //   后续 patch 可能把子节点 append 到已失效/文本节点上，抛 HierarchyRequestError 并中断渲染（白屏）。
-  //   广告/浮层一律用 display:none!important 隐藏，保留节点本身与框架的引用关系。
   function ncHideEl(el) {
     if (!el || !el.style || typeof el.style.setProperty !== 'function') return;
-    // 已经是隐藏态就不要再写一次：processCSDN 每轮都会调用，重复写 style 会触发
-    // 不必要的样式计算/重排，可能把正在展开的顶部搜索栏「顶」回去。
+
     try {
       if (el.style.display === 'none' && typeof el.style.getPropertyPriority === 'function' && el.style.getPropertyPriority('display') === 'important') return;
     } catch (e) {}
     try { el.style.setProperty('display', 'none', 'important'); } catch (e) {}
   }
 
-  /* ================================================================
-   *  问题反馈：错误环 + 本地诊断报告（零上传，绝不自动发送）
-   *  - 报告只在本机生成文本，用户检查后自行复制/下载，再贴到反馈渠道；
-   *  - 配置快照只取布尔/枚举，密码 / Token / 密钥 / 名单内容一律脱敏；
-   *  - URL 默认去掉 query/hash，避免把登录参数等带出去。
-   * ================================================================ */
   const NC_ERR_LOG = [];
   const NC_CSDN_DIAG = { runs: 0, ads: 0, iframes: 0, overlays: 0, clean: 0, lastAt: 0 };
   const NC_PASSIVE_DIAG = { runs: 0, imgs: 0, fixed: 0, iframes: 0, skipped: 0, lastAt: 0 };
-  // 排查用：URL hash 里带 nc_skip=css,obs,net,video,sel,copy 时跳过对应路径。
-  //   例：.../155642283#nc_skip=css        → 不注入任何站点 CSS
-  //       .../155642283#nc_skip=obs        → 不启动 MutationObserver / 站点处理器
-  //       .../155642283#nc_skip=css,obs    → 只保留面板 / 菜单等核心
-  //   仅用于定位白屏；不影响正常使用（不带参数时全部照常）。
+
   const NC_SKIP_PARTS = (function () {
     try {
       const m = String(location.hash || '').match(/nc_skip=([^&]+)/);
@@ -3089,10 +2758,7 @@
     } catch (e) { return []; }
   })();
   function ncSkip(part) { return NC_SKIP_PARTS.indexOf(part) >= 0; }
-  // 反馈渠道（国内可直连、均不公开邮箱）。留空则按钮提示「未配置」，此时用「复制」把报告发到任意渠道。
-  //   · Gitee Issues：已填入作者仓库；换账号只改下面的 URL
-  //   · 匿名表单：腾讯问卷 / 问卷星（已填入；普通用户无需账号、无需邮箱）
-  //   · GitHub / GreasyFork 仅作海外用户备选
+
   const NC_FEEDBACK = {
     gitee: 'https://gitee.com/bigoceana/NetClean/issues/new',
     form: 'https://wj.qq.com/s2/28353691/cmee/',
@@ -3114,18 +2780,16 @@
     } catch (e) {}
   }
 
-  // 启动即挂钩：捕获站点/本脚本的错误与警告（跨域脚本浏览器可能只给 "Script error."）
   try {
     window.addEventListener('error', function (e) {
-      if (e && e.target && e.target !== window) return; // 资源加载错误不记
+      if (e && e.target && e.target !== window) return;
       ncErrPush('error', e && e.message, e && e.filename, e && e.lineno, e && e.error && e.error.stack);
     }, true);
     window.addEventListener('unhandledrejection', function (e) {
       const r = e && e.reason;
       ncErrPush('rejection', r && (r.message || r), '', 0, r && r.stack);
     });
-    // 只在错误环里留「能定位」的前 3 个参数、每个最多 300 字：
-    // 直接 join(arguments) 遇到超大字符串/对象时会先拼出整段再 slice，白白占内存。
+
     function ncErrArgs(args) {
       try {
         const parts = [];
@@ -3144,15 +2808,13 @@
     console.warn = function () { try { ncErrPush('console.warn', ncErrArgs(arguments)); } catch (e) {} return _ncCW.apply(console, arguments); };
   } catch (e) {}
 
-  // 配置快照：只收原始值；敏感键脱敏；名单只报条数（不泄露用户内容）
   function ncSafeCfgSnapshot(cfg) {
     const out = {};
     const b = (cfg && cfg.baidu) || {};
     Object.keys(b).forEach(function (k) {
       const v = b[k];
-      if (v && typeof v === 'object') return; // siteOverrides / catOrder 等结构不展开
-      // 敏感键：password / token / key / secret，以及验证码精确识别 ID、云码 Dev、
-      // 自建验证码 API 地址（captchaApiFast / captchaApiPrecise）——都不能进公开报告。
+      if (v && typeof v === 'object') return;
+
       if (/pass|token|key|secret|pwd|credential|preciseid|yunmadev|^captchaapi/i.test(k)) {
         out[k] = v ? '***' : '';
         return;
@@ -3165,14 +2827,14 @@
       engine: tr.engine, auto: tr.auto, target: tr.target,
       deeplKey: tr.deeplKey ? '***' : '', baiduId: tr.baiduId ? '***' : '', baiduKey: tr.baiduKey ? '***' : '',
       customKey: tr.customKey ? '***' : '',
-      // 自建翻译 / 代理地址本身可能暴露私有域名或内嵌凭证，整段脱敏，只保留“是否配置”
+
       customUrl: tr.customUrl ? '***' : '',
       proxyUrl: tr.proxyUrl ? '***' : ''
     };
     const cs = (cfg && cfg.cloudSync) || {};
     out.cloudSync = {
       enabled: cs.enabled, type: cs.type,
-      server: cs.server ? '***' : '', // 自建 WebDAV 域名也可能暴露私有信息
+      server: cs.server ? '***' : '',
       path: cs.path,
       username: cs.username ? '***' : '', password: cs.password ? '***' : '',
       gistToken: cs.gistToken ? '***' : '', oauthToken: cs.oauthToken ? '***' : ''
@@ -3187,7 +2849,7 @@
     opts = opts || {};
     let cfg = {};
     try { cfg = getConfig() || {}; } catch (e) {}
-    // 精简版：给腾讯问卷「诊断报告」题用（≤1200 字，避免 URL 预填超长）
+
     if (opts.compact) {
       const ua = navigator.userAgent;
       const browser = /Edg\//.test(ua) ? 'Edge' : (/Firefox\//.test(ua) ? 'Firefox' : (/Chrome\//.test(ua) ? 'Chrome' : (/Safari\//.test(ua) ? 'Safari' : 'Other')));
@@ -3246,7 +2908,7 @@
     L.push('- scrollHeight: ' + ((document.documentElement && document.documentElement.scrollHeight) || -1));
     const app = document.querySelector('#app');
     L.push('- #app: ' + (app ? ('children=' + app.children.length + ', text=' + ((app.innerText || '').length)) : '不存在'));
-    // 正文容器存在性 / 计算样式：区分「CSS 隐藏」还是「JS 已删除」
+
     const _cv = document.querySelector('#content_views');
     const _blog = document.querySelector('.blog-content-box');
     L.push('- 正文容器: ' + (_cv ? ('#content_views display=' + getComputedStyle(_cv).display + ' text=' + ((_cv.innerText || '').length)) : '不存在')
@@ -3279,7 +2941,6 @@
     return L.join('\n');
   }
 
-  // 腾讯问卷短字段预填：只填能短表达的题（Q4~Q9）；Q1 类型 / Q2 描述 / Q3 必现 / Q11 登录 / Q13 隐私确认 由用户选。
   function ncBuildFormUrl() {
     const base = NC_FEEDBACK.form;
     if (!base) return '';
@@ -3330,7 +2991,6 @@
     } catch (e) { return false; }
   }
 
-  // 一键反馈：gitee = 完整报告 + 打开 Gitee；form = 精简报告 + 打开问卷（短字段预填）
   function ncOpenFeedback(channel, desc) {
     if (channel === 'gitee') {
       const r = ncBuildDiagnostics({ desc: desc || '（未填写描述）', fullUrl: false, includeCfg: true, includeErr: true });
@@ -3357,7 +3017,6 @@
     } catch (e) {}
   }
 
-  // 把「问题反馈」面板接到 About 页：生成/复制/下载报告 + 截图粘贴预览 + 渠道跳转
   function ncWireFeedback(root) {
     if (!root) return;
     const q = (s) => root.querySelector(s);
@@ -3411,7 +3070,7 @@
       try { if (typeof zkToast === 'function') zkToast('精简报告已复制；问卷里粘贴到「诊断报告」，截图上传到「截图」题', { type: 'ok', dur: 3200 }); } catch (e) {}
     };
     const bGh = q('#zk-fb-github'); if (bGh) bGh.onclick = function () { openExt(NC_FEEDBACK.github, 'GitHub Issues'); };
-    // 截图：粘贴 / 文件选择 → 预览 + 下载（脚本无法读取屏幕，必须用户手动截图）
+
     const shot = q('#zk-fb-shot'), img = q('#zk-fb-shot-img');
     let shotUrl = '';
     function showShot(file) {
@@ -3437,11 +3096,6 @@
     }
   }
 
-  // 划词工具条 / 翻译卡水平夹取：两者都以 transform: translateX(-50%) 居中，
-  //   当选中文字或网址贴近视口左右边缘时，中心点不被约束会让半个浮层溢出屏幕
-  //   （左侧最开头的按钮直接看不见）。这里按浮层实际宽度把中心点夹到
-  //   [half+margin, viewportWidth-half-margin]，保证整条浮层完整可见。
-  //   barW<=0（未布局 / 无宽度）时原样返回，保持旧行为；浮层比视口还宽时居中。
   function ncClampBarX(centerX, barW, viewportW, margin) {
     const m = (margin == null ? 8 : margin);
     const vw = viewportW > 0 ? viewportW : 0;
@@ -3453,19 +3107,10 @@
     return Math.max(minCx, Math.min(maxCx, centerX));
   }
 
-  // B4（v1.1.0）：配置 schema 语义化版本 + 迁移链。
-  //   旧机制是「一个硬编码时间戳 CONFIG_TIME 与 allconfigtime 比大小」，每次结构调整都要手写
-  //   一次性迁移，且迁移代码没人清理会一直滞留（v1.0.8 的迁移提示活到 v1.0.9 才被删掉）。
-  //   现改为 configVersion + MIGRATIONS 数组：启动时按 from→to 顺序执行到最新；
-  //   每条带 deprecateAt，声明「这条迁移从哪个版本起可以删」，到期由 verify_b4_config_migrations.js
-  //   的回归断言强制清理。注意：modifiedAt 仍专用于云同步冲突解决，不与本机制混用。
   const CONFIG_SCHEMA_VERSION = 2;
-  // v1.2.0：唯一的历史迁移（from 0 → to 1）已在本版到期并排空 —— 它真正有价值的动作
-  //   （删掉老配置里的废弃字段 baiduAutoNext）已降级为启动时的无条件幂等清理，见下方 IIFE。
-  //   迁移链现在是空的，但机制完整保留：以后任何结构变更只需往这里追加一条
-  //   { from, to, deprecateAt, fn }，到期由 verify_b4_config_migrations.js 的 S6 强制清理。
+
   const MIGRATIONS = [];
-  // schema 1 → 2：opacity 语义从「不透明度(alpha)」改为「透明度」。只翻转一次（版本盖到 2 后不再命中）
+
   MIGRATIONS.push({
     from: 1, to: 2,
     fn: function (cfg) {
@@ -3480,7 +3125,7 @@
   });
   function ncRunMigrations(cfg) {
     if (!cfg || typeof cfg !== 'object') return cfg;
-    // 没有版本号 = 最老的一批配置（v1.0.x 之前），按 schema 1 处理才能命中迁移
+
     let v = (typeof cfg.configVersion === 'number') ? cfg.configVersion : 1;
     let ran = 0;
     for (let i = 0; i < MIGRATIONS.length; i++) {
@@ -3488,30 +3133,15 @@
       if (m.from !== v) continue;
       try { cfg = m.fn(cfg) || cfg; v = m.to; cfg.configVersion = v; ran++; } catch (e) { break; }
     }
-    // 迁移链排空（或老配置根本没有版本号）时，直接把版本号盖到当前 schema 版本。
-    //   否则 configVersion 会永远停在 0：每次启动都白跑一遍「从 0 找迁移」，且再也升不上来。
+
     if (v < CONFIG_SCHEMA_VERSION) { v = CONFIG_SCHEMA_VERSION; ran++; }
     cfg.configVersion = v;
     if (ran) { try { setConfig(cfg); } catch (e) {} }
     return cfg;
   }
-  /* ================================================================
-   *  配置格式契约（跨版本兼容）
-   *
-   *  这些承诺写进 README「配置格式与兼容」，改动它们等于破坏用户数据：
-   *   1. 配置**按 key 存储**，与面板分组/顺序无关 —— 调整 UI 布局不会动任何已有数据。
-   *   2. 只增不改：新增键随便加；**永不重命名、永不删除**既有键。要取代某个键就同时保留它并兼容读取。
-   *   3. 未知键必须原样保留：新版导出的文件导进旧版，旧版不认识也要留着，
-   *      否则「新 → 旧 → 再导出」一趟就把新字段吃掉了（deepMerge 对 over 独有键原样保留，正是靠这条）。
-   *   4. 结构变更（层级/类型变化）必须 +1 schema 版本，并在 MIGRATIONS 里补一条迁移；
-   *      纯新增字段不动 schema。
-   *   5. 导入与云同步走同一个解析入口 ncParseImported()，避免两套口径。
-   * ================================================================ */
+
   const NC_EXPORT_APP = 'NetClean';
-  // 3C：导出完整性校验（FNV-1a 32 位，Fowler–Noll–Vo 公有领域算法，无依赖、无第三方代码）。
-  //   导出时对配置体算校验和写进 _nc.check；导入时重算比对，不一致即警告（文件在传输/保存中
-  //   损坏或被手改过），但不拦截导入——校验和只是「发现损坏」，不是签名，防不住有意篡改。
-  //   ncStableStringify：与 JSON.stringify 同语义，但对象键递归排序，使校验和与文件键序无关。
+
   function ncStableStringify(v) {
     if (v === null || typeof v !== 'object') return JSON.stringify(v);
     if (Array.isArray(v)) return '[' + v.map(function (x) { var s = ncStableStringify(x); return s === undefined ? 'null' : s; }).join(',') + ']';
@@ -3529,7 +3159,7 @@
     for (var i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; }
     return ('0000000' + h.toString(16)).slice(-8);
   }
-  // 稳定序列化：顶层 key 排序，导出文件 diff 时不会因键序变化整篇飘红
+
   function ncBuildExportPayload(cfg) {
     const body = {};
     Object.keys(cfg || {}).sort().forEach(function (k) { body[k] = cfg[k]; });
@@ -3537,11 +3167,7 @@
     Object.keys(body).forEach(function (k) { out[k] = body[k]; });
     return out;
   }
-  /**
-   * 解析任意来源的配置（文件 / 云端 / 剪贴板）。
-   * 返回 { cfg, meta, warnings, unknownKeys }，调用方负责 setConfig 与提示。
-   * 抛错只用于「根本不是配置文件」，其余降级为 warnings。
-   */
+
   function ncParseImported(raw) {
     const warnings = [];
     if (!raw || typeof raw !== 'object' || Array.isArray(raw)) throw new Error('文件内容不是 JSON 对象');
@@ -3554,11 +3180,11 @@
     if (!body.baidu || typeof body.baidu !== 'object') {
       throw new Error('缺少 baidu 配置段，可能不是 NetClean 的配置文件');
     }
-    const fromSchema = (meta && typeof meta.schema === 'number') ? meta.schema : 1;   // 老文件没有信封 → 视为 schema 1
+    const fromSchema = (meta && typeof meta.schema === 'number') ? meta.schema : 1;
     if (meta && meta.app && meta.app !== NC_EXPORT_APP) {
       warnings.push('文件来自「' + String(meta.app).slice(0, 24) + '」，仍按 NetClean 格式尝试导入');
     }
-    // 3C：有校验和的新文件先验完整性；无 check 的老文件直接跳过（向后兼容，不警告）。
+
     if (meta && typeof meta.check === 'string') {
       if (ncPayloadChecksum(ncStableStringify(body)) !== meta.check) {
         warnings.push('文件完整性校验失败（校验和不一致）：文件可能在传输/保存中损坏或被改动过，导入后请核对关键开关');
@@ -3570,9 +3196,9 @@
       warnings.push('配置来自旧版本（schema ' + fromSchema + '），已按迁移链升级到 ' + CONFIG_SCHEMA_VERSION);
     }
     const merged = ncNormalizeImportedConfig(deepMerge(JSON.parse(JSON.stringify(DEFAULT_CONFIG)), body));
-    // 迁移链兜底：老配置可能没有 configVersion，统一盖到当前版本
+
     merged.configVersion = CONFIG_SCHEMA_VERSION;
-    // 未知键：DEFAULT_CONFIG 里没有的，保留下来（不删），只做提示
+
     const unknownKeys = Object.keys(body).filter(function (k) { return !(k in DEFAULT_CONFIG); });
     const unknownInBaidu = (body.baidu && typeof body.baidu === 'object')
       ? Object.keys(body.baidu).filter(function (k) { return !(k in (DEFAULT_CONFIG.baidu || {})); })
@@ -3583,47 +3209,26 @@
     return { cfg: merged, meta: meta, warnings: warnings, unknownKeys: unknownKeys.concat(unknownInBaidu) };
   }
 
-  // 调试模式下暴露配置契约（仅 ?ncdebug 或 GM nc_debug=1 时挂载；守卫用它做端到端验证，生产默认不暴露）
   if (window.__NC_DEBUG) { try { window.__ncCfgApi = { build: ncBuildExportPayload, parse: ncParseImported }; } catch (e) {} }
-  // 配置版本迁移（启动执行）
+
   (function() {
     try {
       var raw = null;
       try { raw = GM_getValue('allconfig', null); } catch (e) {}
       if (typeof raw === 'string') { try { raw = JSON.parse(raw); } catch (e) { raw = null; } }
-      if (raw == null) { return; }   // 全新用户：没有历史配置，无需迁移
-      // 关键：版本取**用户实际存储**的值。getConfig() 会用 DEFAULT_CONFIG 深合并，
-      //   合并后一律带上默认 configVersion，会把「老配置需要迁移」这件事直接抹平。
+      if (raw == null) { return; }
+
       var rawV = (raw && typeof raw === 'object' && typeof raw.configVersion === 'number') ? raw.configVersion : 0;
       var c0 = getConfig();
       c0.configVersion = rawV;
       ncRunMigrations(c0);
-      // 历史死字段清理（幂等）：原 v1.0.8 迁移的 deprecateAt 已在 v1.2.0 到期、迁移链随之排空，
-      //   而它真正有价值的动作只有一个 —— 删掉老用户配置里再无代码读取的 baiduAutoNext。
-      //   降级为无条件幂等清理，避免该字段在升级用户的配置里永久驻留。
+
       if (c0 && c0.baidu && ('baiduAutoNext' in c0.baidu)) { delete c0.baidu.baiduAutoNext; try { setConfig(c0); } catch (e) {} }
     } catch (e) {}
   })();
 
-  // 说明：原 0.6b 的「暂停名单合并迁移」已在 v1.1.0 随站点级范围合并一并删除 ——
-  //   它要搬的两个字段本身都不再存在，再留一份「把数据搬进已删字段」的迁移，只会在下次启动
-  //   凭空造出两个死键（配置里多出没人读的字段）。历史结构变更统一由上方 MIGRATIONS 链负责。
+  let NC_EARLY_EXIT = null;
 
-  /* ================================================================
-   *  0.8 启动早退「🔍 本页为什么没净化？」急救入口
-   *  —— 必须注册在下面的启动早退闸之前 ——
-   *  背景：站点级生效范围这道闸也在设置面板
-   *        定义之前直接 return，而「控制面板」菜单注册在阶段 6（最末）。
-   *        于是当前站点一旦命中任一名单，油猴菜单里根本没有面板入口 ——
-   *        用户把自己常用的站点加进名单后就再也进不去设置，形成死锁。
-   *  约束：本入口只可依赖本文件靠前部分（getConfig / setConfig / getScriptCfg /
-   *        flushConfig / GM_* / zkToast / dbg）。绝不可触碰 HELP、groups、
-   *        toast、openSettings —— 它们是闸之后才初始化的 const / 局部函数，
-   *        早退场景下调用会直接 TDZ 崩溃。
-   * ================================================================ */
-  let NC_EARLY_EXIT = null;   // { gate, list, title, hint } —— null 表示脚本完整启动
-
-  // 查询当前站点命中了名单里的哪一条（用于急救面板展示证据）
   function ncMatchOf(listKey) {
     const arr = getConfig()[listKey] || [];
     for (let i = 0; i < arr.length; i++) { if (arr[i] && HOST.includes(arr[i])) return String(arr[i]); }
@@ -3654,9 +3259,6 @@
     return b;
   }
 
-  // 早退闸的解封配方（v1.1.0 合并后只剩「站点级 · 生效范围」一道，解封方向由当前模式决定）
-  //   only   → 本站被排除在外，解封动作是「把本站加进名单」
-  //   except → 本站命中名单，解封动作是「把本站移出名单」
   function ncGateFixFor() {
     const isOnly = ncSiteScopeMode() === 'only';
     return {
@@ -3669,7 +3271,6 @@
     };
   }
 
-  // 急救面板：只做「解封」这一件事，纯 DOM 自绘、零依赖
   function ncOpenRescue() {
     const info = NC_EARLY_EXIT;
     if (!info) { ncOpenStatus(); return; }
@@ -3747,7 +3348,6 @@
     dbg('[NetClean] 已打开启动早退急救面板：' + info.gate);
   }
 
-  // 脚本正常启动时的「状态 / 诊断」卡片（同一个菜单项，两种用途）
   function ncOpenStatus() {
     const old = document.getElementById('nc-rescue-box'); if (old) old.remove();
     const cfg = getConfig(), scriptCfg = cfg.baidu || {};
@@ -3787,7 +3387,6 @@
     (document.body || document.documentElement).appendChild(box);
   }
 
-  // 「本站已暂停」提示胶囊：8 秒后收成小圆点，点击可开急救面板，× 关闭
   function ncShowPausedBadge() {
     ncWhenDomReady(function () {
       try {
@@ -3813,11 +3412,6 @@
     });
   }
 
-  // 拦截计数常驻角标（默认关闭，配置项 adBadge）
-  //   * 右下角一枚小盾牌 + 本次会话拦截数，点击展开明细（本次 / 累计 / 当前站点）。
-  //   * 首次拦截时弹一次 toast 告知入口，帮助用户发现该功能；之后静默。
-  //   * 与「本站已暂停」胶囊（#nc-paused-badge）同为右下角：暂停站点根本不 bootCore，
-  //     两者不会同页共存，但仍做 id 互斥保护。
   let _adBadgeEl = null, _adBadgeFirstToastDone = false, _adBadgeRafPending = false;
   function ncUpdateAdBadge() {
     try {
@@ -3839,21 +3433,21 @@
       }
       const n = STATS.skippedAds;
       _adBadgeEl.innerHTML = '<span style="font-size:13px">\u{1F6E1}</span><span>' + (n > 9999 ? '9999+' : n) + '</span>';
-      // 首次出现拦截数字时做一次「发现性」提示（每个页面生命周期一次）
+
       if (n > 0 && !_adBadgeFirstToastDone) {
         _adBadgeFirstToastDone = true;
         try { zkToast('已拦截 ' + n + ' 个广告 · 右下角可查看明细', { type: 'ok', dur: 3200 }); } catch (e) {}
       }
     } catch (e) {}
   }
-  // 高频累加点调用：用 rAF 合并，避免连续累加触发多次 DOM 写入
+
   function ncScheduleAdBadge() {
     if (_adBadgeRafPending) return;
     _adBadgeRafPending = true;
     const run = function () { _adBadgeRafPending = false; ncUpdateAdBadge(); };
     try { requestAnimationFrame(run); } catch (e) { run(); }
   }
-  // 点击角标展开的明细面板
+
   function ncShowAdBadgeDetail() {
     try {
       const old = document.getElementById('nc-ad-badge-detail'); if (old) old.remove();
@@ -3887,38 +3481,16 @@
     } catch (e) {}
   }
 
-  // 面板内的暂停按钮态同步钩子：面板打开时被赋值为其内部 updatePauseUI，关闭后置空。
-  // 让模块级的 ncTogglePauseGlobal 能在快捷键/菜单触发时反向刷新已打开的面板按钮。
-  // ⚠ 必须声明在三道早退闸之前：早退页面（白名单/黑名单/仅白名单域名命中）虽会 return 跳过大部分初始化，
-  //   但用户仍可能在此类站点点油猴菜单打开设置面板 —— 若声明在闸后，let 处于永久 TDZ，
-  //   面板内 `_syncPauseUI = ...` 赋值会抛 ReferenceError，导致面板「关闭」按钮绑定被中断、关不掉面板。
   let _syncPauseUI = null;
-  // 面板主题跟随钩子：面板打开时被赋值为 dock 内的 syncThemeUi，关闭后置空；
-  //   prefers-color-scheme 的 change 监听（只绑一次）经它把系统切换推给已打开的面板。
-  //   声明位置与 _syncPauseUI 同理：必须在早退闸之前，避免 TDZ。
+
   let _ncPanelThemeSync = null;
   let _ncThemeMediaBound = false;
-  // 划词外观面板的刷新钩子：buildSelSearchUI 里赋值，控制面板「一起跟随」写入后调用。
-  //   ⚠ 必须声明在 openSettings 之外：wireUiDock 是个 IIFE，声明在它内部会变成另一个变量，
-  //     buildSelSearchUI 赋值后外面永远读到 null（踩过一次）。
+
   let _refreshSelLookUI = null;
 
-  /* ================================================================
-   * 状态化油猴菜单（菜单名随状态刷新）
-   * ----------------------------------------------------------------
-   * 背景：「暂停 / 恢复全网净化」这类**动作对**命名有两个毛病——
-   *   ① 用户看不出当前处于什么状态（截图上那条到底是"已暂停"还是"未暂停"？）；
-   *   ② 两条「暂停 / 恢复 …」前 8 字完全相同、差异词在末尾，是典型的最小差异对，
-   *      偏偏两者风险不同（一个影响全部网站），容易点错。
-   * 做法：菜单名只显示**下一步动作**（未暂停→「暂停全部网站净化」，已暂停→「恢复全部网站净化」），
-   *   状态一变就刷新文案，于是菜单同时充当状态指示器。
-   *
-   * ⚠ 必须声明在三道早退闸之前：阶段 0 注册菜单时要读这些绑定，
-   *   若声明在闸门之后，早退页面会因 TDZ 直接抛 ReferenceError。
-   * ================================================================ */
-  const _ncMenuIds = {};    // slot → Tampermonkey 返回的菜单项 id
-  const _ncMenuReg = {};    // slot → 是否已注册过（防止拿不到 id 的 manager 上重复注册出双份菜单）
-  // 是否支持 GM_registerMenuCommand 的 options.id（原地更新文案、不改变菜单顺序）——Tampermonkey 5.0+
+  const _ncMenuIds = {};
+  const _ncMenuReg = {};
+
   const _NC_MENU_INPLACE = (() => {
     try {
       const h = String((typeof GM_info !== 'undefined' && GM_info.scriptHandler) || '');
@@ -3927,10 +3499,6 @@
     } catch (e) { return false; }
   })();
 
-  // 注册 / 更新一个菜单项。
-  //   优先 options.id 原地改名（不改变菜单顺序 —— 阶段 0 的排序设计依赖顺序稳定）；
-  //   退而求其次「注销 + 重新注册」（会排到末尾，但文案至少是新的）；
-  //   两者都不支持时保持首次注册的文案，**绝不重复注册**。
   function ncMenuUpsert(slot, label, fn) {
     try {
       if (typeof GM_registerMenuCommand !== 'function') return;
@@ -3951,57 +3519,24 @@
   }
 
   function ncMenuLabelPauseGlobal() { return BLOCKING_PAUSED ? t('menu.pauseOff') : t('menu.pauseOn'); }
-  // 只刷新「已经注册过」的项：早退页面（暂停名单 / 仅在名单内网站运行）走不到阶段 6，
-  // 若在这里无脑创建，会让这些页面凭空多出一项本来不该有的菜单。
+
   function ncRefreshMenuSlot(slot, label, fn) {
     if (!_ncMenuReg[slot]) return;
     ncMenuUpsert(slot, label, fn);
   }
-  // 状态变更后调用：刷新状态化菜单的文案（只剩全局暂停这一条是状态化的；
-  // 「只暂停当前网站」与「暗黑归属」已收进面板，见阶段 0 注释）。
+
   function ncUpdateMenuLabels() {
     try { ncRefreshMenuSlot('pauseToggle', ncMenuLabelPauseGlobal(), ncTogglePauseGlobal); } catch (e) {}
   }
 
-  // 阶段 0：菜单先落地
-  // ── 注册顺序说明（Tampermonkey 菜单按注册时间自上而下排列，无法运行时重排）──
-  //   只留 4 项，高频优先：① 控制面板（配置入口）② 暂停/恢复（最高频临时操作）③ 急救诊断（早退时唯一出路）。
-  //   砍掉的两项与替代入口：
-  //     ·「只暂停当前网站」—— 它是改配置（刷新后才生效），不是真·快捷操作；替代入口在面板「名单管理 → ① 站点级 · 生效范围」
-  //       （模式切为「名单内不生效」并填当前域名）；反向解封走「本站已暂停」胶囊 / 急救面板，一键即可。
-  //     ·「暗黑模式归属」—— 低频，且面板里已有同款：暗黑模式行右侧「仅本站」就是同一套三态覆盖（自动/让行/强制）。
-  //   之所以把「控制面板/暂停」也放在早退检查之前注册：菜单排序由注册时机决定，
-  //   若只在 bootCore 里注册就会排在「急救」之后（实测用户找不到常用的面板入口）。
-  //   早退场景下这两项依然可用：面板会显示「本站已暂停」状态并给出恢复引导，
-  //   暂停项在未运行时切换无副作用——不会造成误操作。
   try { ncMenuUpsert('panel', t('menu.panel'), () => openSettings()); } catch (e) { console.error('[NetClean] 阶段 0 面板菜单注册失败', e); }
   try { ncMenuUpsert('pauseToggle', ncMenuLabelPauseGlobal(), ncTogglePauseGlobal); } catch (e) { console.error('[NetClean] 阶段 0 暂停菜单注册失败', e); }
   try { ncMenuUpsert('rescue', t('menu.rescue'), ncOpenRescue); } catch (e) { console.error('[NetClean] 阶段 0 急救菜单注册失败', e); }
-  // 面板打不开时的兜底：直接从油猴菜单复制诊断报告（不依赖任何 UI）
+
   try { ncMenuUpsert('feedbackCopy', t('menu.feedbackCopy'), ncCopyDiagnostics); } catch (e) { console.error('[NetClean] 阶段 0 诊断菜单注册失败', e); }
 
-  // ⚠ 启动早退闸统一走 `NC_EARLY_EXIT_HIT` 标记，**不能直接 return**：
-  //   本 IIFE 在闸门之后还有大量顶层 const/let（onDomReady / setInterval / HELP / groups 等，L2618~L6094）。
-  //   顶层 return 会跳过这些初始化，使其处于**永久 TDZ**；而 openSettings / maybeShowOnboarding 是
-  //   函数声明会被提升、依然可被油猴菜单调用 —— 一旦它们读取这些绑定就抛
-  //   `ReferenceError: Cannot access 'HELP' before initialization`，
-  //   表现为「早退站点（命中站点级生效范围名单）点菜单打不开设置面板」。
-  //   故这里只置标记 + 提示，把真正的早退检查推迟到所有顶层声明执行完毕之后（见文件末尾 NC_EARLY_EXIT_HIT 分支）。
   let NC_EARLY_EXIT_HIT = false;
 
-  // 站点级「生效范围」闸门（v1.1.0 合并：三道方向各异的闸 → 一个模式 + 一份名单）
-  // ── 合并前的乱象 ──
-  //   「暂停名单」（命中即整站暂停）+ 它自己的总开关 + 「仅在名单内网站运行」（只在名单内启用），
-  //   三份配置两份名单，语义互相打架，用户不知道该往哪填。
-  // ── 合并后 ──
-  //   siteScopeMode 三态 + siteScopeList 一份名单：
-  //     all    → 全部站点都跑（默认，等价于原两个开关都关）
-  //     only   → 仅名单内 + 内置已知站点跑，其余注入后秒退（原「仅在名单内网站运行」语义）
-  //     except → 名单内整站暂停（原暂停名单语义）
-  // ── 为什么合并 ──
-  //   ①「暂停这份名单」与「只跑这份名单」是同一个问题的正反两面，一份名单 + 一个模式就够；
-  //   ② 命中即「完全不介入」而非「部分停用」：对银行 / 支付 / 政务这类站点，半启用（继续改 DOM、
-  //      继续跑自动化）反而会带来不可预期的风险，故不做「仅停用自动化」的折中档。
   function ncSiteScopeGate() {
     const mode = ncSiteScopeMode();
     if (mode === 'all') return null;
@@ -4021,19 +3556,12 @@
     NC_EARLY_EXIT_HIT = true;
   })();
 
-  // 全局暂停：白名单后不初始化任何功能
   function isPaused() { return BLOCKING_PAUSED; }
 
-  // 全局暂停开关（供快捷键、油猴菜单、设置面板共用）。
-  // ── 统一说明（BLOCKING_PAUSED 是内存态变量，刷新页面即恢复，不写盘）──
-  //   onlyToast=true  → 面板内点击：只弹轻提示，不弹顶部胶囊（面板自带按钮态，重复弹胶囊反而吵）
-  //   onlyToast=false → 快捷键/菜单触发：面板未打开，必须有可见反馈，弹顶部胶囊
-  // 无论哪条路径，暂停态都会挂一个持久角标 #zk-pause-indicator（不再 2.5s 后消失），
-  // 因为"我以为广告拦着呢、其实早被我自己暂停了"是用户最常踩的坑，必须一直可见。
   function ncTogglePauseGlobal(onlyToast) {
     BLOCKING_PAUSED = !BLOCKING_PAUSED;
     try {
-      // 顶部状态胶囊：常驻显示当前是否暂停；恢复时 3s 后自动淡出（恢复是不需要提醒的状态）
+
       const old = document.getElementById('zk-pause-indicator');
       if (old) old.remove();
       const div = document.createElement('div');
@@ -4042,7 +3570,7 @@
       div.textContent = BLOCKING_PAUSED
         ? '⏸️ 全网净化已暂停（点此恢复）'
         : ('▶️ 全网净化已恢复 · 已拦截 ' + STATS.skippedAds + ' 个广告');
-      // 暂停态可点击恢复（持久，不自动消失）；恢复态 3s 后淡出
+
       if (BLOCKING_PAUSED) {
         div.style.cursor = 'pointer';
         div.title = '点击恢复全网净化';
@@ -4052,25 +3580,23 @@
       }
       (document.body || document.documentElement).appendChild(div);
     } catch (e) {}
-    // 面板若开着，同步按钮态（此前面板内点暂停会与胶囊不同步）
+
     try { if (typeof _syncPauseUI === 'function') _syncPauseUI(); } catch (e) {}
-    // 油猴菜单同步改名：未暂停→「⏸️ 暂停全部网站净化」，已暂停→「▶️ 恢复全部网站净化」。
-    // 菜单在开始菜单里是关着的，改名后用户下次打开看到的就是当前可执行的动作，兼作状态指示器。
+
     try { ncUpdateMenuLabels(); } catch (e) {}
-    // 面板内触发时补一条轻提示，避免"点了没反应"的错觉
+
     if (onlyToast) {
       try { notify(BLOCKING_PAUSED ? '⏸️ 全网净化已暂停（刷新页面自动恢复）' : '▶️ 全网净化已恢复', BLOCKING_PAUSED ? 'warn' : 'ok'); } catch (e) {}
     }
     return BLOCKING_PAUSED;
   }
 
-  // 全局键盘快捷键 Ctrl+Shift+A
   document.addEventListener('keydown', function(e) {
     if (e.ctrlKey && e.shiftKey && e.key === 'A' && getScriptCfg().shortcutPanel) {
       e.preventDefault();
       openSettings();
     }
-    // Ctrl+Shift+P 暂停/恢复
+
     if (e.ctrlKey && e.shiftKey && e.key === 'P' && getScriptCfg().shortcutPause) {
       e.preventDefault();
       ncTogglePauseGlobal();
@@ -4078,46 +3604,34 @@
     }
   });
 
-  // DOM 工具
   const $ = (sel, ctx) => (ctx || document).querySelector(sel);
   const $$ = (sel, ctx) => Array.from((ctx || document).querySelectorAll(sel));
 
-  /* ----------------------------------------------------------------
-   * 搜索结果卡片统一标识（百度 / Google / Bing 三端同款）
-   * 三家 DOM 结构各异且常年改版，统一给「单条结果」打上 .nc-result-card，
-   * 美化 CSS 与关键词过滤都只认这个类：
-   *   · 美化：三端共用同一份卡片样式 → 视觉完全一致
-   *   · 过滤：只要标题还在就能继续工作 → 改版自愈
-   * 警告：任何情况下都不要对结果容器无差别 remove()，历史 bug 曾因此整页清空。
-   * ---------------------------------------------------------------- */
   const NC_CARD_CLS = 'nc-result-card';
   const NC_SERP_ENGINES = [
     { host: 'baidu.com',  root: '#content_left', unit: '#content_left > div',
       on: () => /(\/s\?|&wd=|\?wd=|&word=)/.test(HREF()) && !inHref('&rtt='),
-      // 移动端（P0-2）：m.baidu.com/s 结果在 #results 里，单条是 .c-result / .result-op
-      //   （.c-result.result 已在 processBaidu 移动分支用过，见 08-sites.js）；
-      //   #content_left 只在桌面存在。
+
       mobile: { root: '#results', unit: '#results > .c-result, #results > .result-op',
         on: () => /(\/s\?|&wd=|\?wd=|&word=)/.test(HREF()) && !inHref('&rtt=') } },
     { host: 'bing.com',   root: '#b_results',    unit: '#b_results > li.b_algo',
       on: () => inHref('/search?') && inHref('q='),
-      // 移动端 Bing 同样用 #b_results > li.b_algo（移动版结构与桌面同构）。
+
       mobile: { root: '#b_results', unit: '#b_results > li.b_algo',
         on: () => inHref('/search?') && inHref('q=') } },
     { host: 'google.com', root: '#rso',          unit: null, title: 'h3',
       on: () => inHref('/search?'),
-      // 移动端 Google 结果同样在 #rso 里，单条仍从 h3 向上收敛（ncDetectUnits）。
+
       mobile: { root: '#rso', unit: null, title: 'h3',
         on: () => inHref('/search?') } },
     { host: 'yandex.com', root: '#search-result', unit: '.serp-item',
       on: () => inHref('/search/') && inHref('text='),
-      // 移动端 Yandex（m.yandex.com）与桌面同构，暂用同一套选择器；未真机核对。
+
       mobile: { root: '#search-result', unit: '.serp-item',
         on: () => inHref('/search/') && inHref('text=') } },
     { host: 'so.com',     root: '#container',     unit: 'li.res-list',
       on: () => inHref('so.com/s'),
-      // 移动端 360（m.so.com/s）：结果是 [class^="g-card res-list"] 的 div
-      //   （process360 移动分支已用过该选择器）；无稳定根容器，root 为空时按 document 查。
+
       mobile: { root: null, unit: '[class^="g-card res-list"]',
         on: () => inHref('so.com/s') } }
   ];
@@ -4128,22 +3642,16 @@
   function inHost(h) { return HOST.includes(h); }
   function inHref(h) { return HREF().includes(h); }
 
-  // 统一轻提示（替代分散的 notify / 设置面板 toast，安东蓝配色）
   function zkToast(msg, opts) {
     opts = opts || {};
-    // 【i18n】仅繁体模式：所有 toast 文案（不管调用方有没有 t() 包装）统一转繁。
-    //   这样未进字典的提示（如「已开启「xx」全部选项」「设置已保存，刷新后生效」）
-    //   在繁体模式下也自动跟着转。简体模式不触发 s2t，直接返回原值。
+
     if (uiLang() === 'zh-TW' && typeof msg === 'string') msg = s2t(msg);
     const type = opts.type || 'ok';
-    // actionBtn：可选撤销操作。设置后 toast 可点击、持续时间自动延长到 5s（给用户反应时间）。
+
     const action = opts.action;
     const dur = opts.dur || (action ? 5000 : 2600);
     const top = !!opts.top;
-    // 容器 id：顶部提示（top:true，验证码模块用）走独立 id，**不与底部轻提示共用单例**。
-    //   原因：原实现全局只有一个 #zk-toast，后弹的会 remove 掉前一条。验证码的「手动加规则」
-    //   等指引类提示时长可达 20s，期间用户若触发「本站暂停」等 notify()，会直接把指引顶掉。
-    //   分离容器后两条互不干扰（各自仍保持「同容器内后到覆盖前条」的单例语义）。
+
     const elId = opts.elId || (top ? 'zk-toast-top' : 'zk-toast');
     let killTimer = null;
     try {
@@ -4203,28 +3711,8 @@
     } catch (e) {}
   }
 
-  // 全局轻提示（供各站点处理器反馈状态，转发到统一 zkToast）
   function notify(msg, type) { zkToast(msg, { type: type || 'ok', dur: 2600 }); }
 
-  /* ----------------------------------------------------------------
-   * 主题化对话框（替代浏览器原生 confirm/alert）
-   * 目标：所有危险/确认/结果提示都用脚本自身的安东蓝 UI 风格，
-   *   取代浏览器原生 confirm/alert 的「裸白底 + 系统字体 + 阻塞页面」。
-   *   zkConfirm(message, opts)  → Promise<boolean>  确定 true / 取消 false
-   *   zkAlert(message, opts)     → Promise<void>
-   *
-   * 关闭策略（用户要求 v1.0.x："引起用户重视"）：
-   *   - opts.dismissable === false 时：不绑定 Esc 键，不绑定点遮罩外部点击。
-   *     关闭只能通过「确定」「取消」两个按钮触发。
-   *   - opts.dismissable === true  时：仍允许 Esc 键与点遮罩外部关闭（体验向 alert 看齐）。
-   *   - 默认：zkConfirm 永远 dismissable:false（确认/删除必须按按钮）；
-   *          zkAlert 在 danger:true 时 dismissable:false（删除失败必须按按钮），
-   *          普通成功提示仍 dismissable:true（Esc 一键收）。
-   *
-   * 实现注意：
-   *   - 样式全部内联（吸取教训：不依赖注入 <style>，防止被 CSP/页面脚本清除）
-   *   - 挂在 document.body，z-index 用 NC_Z_TOP 最高层
-   * ---------------------------------------------------------------- */
   function zkDialog(opts) {
     return new Promise(function (resolve) {
       opts = opts || {};
@@ -4234,13 +3722,10 @@
       const cancelText = opts.cancelText || '取消';
       const showCancel = !!opts.showCancel;
       const danger = !!opts.danger;
-      // 默认关闭策略：危险/确认必须按按钮；普通提示仍允许 Esc + 点遮罩外部关闭。
-      // 调用方可显式 opts.dismissable=true/false 覆盖默认。
+
       const dismissable = opts.dismissable === undefined ? !danger : !!opts.dismissable;
       const accent = danger ? '#ef4444' : '#1677ff';
-      // 3B · 液态玻璃：遮罩带轻微 blur，卡片走 --nc-pop 同值（rgba .66）+ blur 28；
-      //   body 级拿不到 --nc-* 令牌，故用字面量；夜间由 NC_UI_DARK_CSS 的 html.nc-ui-dark 规则覆盖。
-      //   先同步 html.nc-ui-dark（确认框也可能在从未打开过面板时弹出，此时类名尚未挂过）。
+
       try { ncSyncUiDarkClass(); } catch (e) {}
       const old = document.getElementById('zk-dlg'); if (old) old.remove();
       const dlg = document.createElement('div');
@@ -4266,11 +3751,11 @@
         + '</div>';
       dlg.appendChild(box);
       (document.body || document.documentElement).appendChild(dlg);
-      // 必须先定义再绑定（cleanup 闭包引用 onEsc）
+
       function onEsc(e) { if (e && e.key === 'Escape') { close(showCancel ? false : true); } }
       function cleanup() { document.removeEventListener('keydown', onEsc); }
       function close(v) { cleanup(); try { dlg.remove(); } catch (e) {} resolve(v); }
-      // 只有 dismissable=true 时才允许「Esc」「点遮罩外部」关闭，否则这两个事件直接不绑定 → 弹窗只能按按钮关。
+
       if (dismissable) {
         document.addEventListener('keydown', onEsc);
         dlg.addEventListener('click', function (e) { if (e.target === dlg) close(showCancel ? false : true); });
@@ -4282,45 +3767,27 @@
       try { (okEl || cancelEl).focus(); } catch (e) {}
     });
   }
-  /** 确认框：默认 dismissable:false，确认/删除必须按按钮才能关闭 */
+
   function zkConfirm(message, opts) {
     const o = Object.assign({}, opts, { message: message, showCancel: true });
     if (o.dismissable === undefined) o.dismissable = false;
     return zkDialog(o);
   }
-  /** 提示框：危险结果默认 dismissable:false，普通通知 dismissable:true（Esc 一键收） */
+
   function zkAlert(message, opts) {
     const o = Object.assign({}, opts, { message: message, showCancel: false, okText: (opts && opts.okText) || '知道了' });
     if (o.dismissable === undefined) o.dismissable = !o.danger;
     return zkDialog(o);
   }
 
-
-  /* ================================================================
-   *  0.2 系统暗黑模式检测
-   * ================================================================ */
   const prefersDark = window.matchMedia('(prefers-color-scheme: dark)');
 
-  /* ================================================================
-   *  1. CSS 规则注入（文档加载前注入，最高性能）
-   * ================================================================ */
   function injectCSS() {
     if (ncSkip('css')) return;
     if (isPaused()) return;
     const cfg = getScriptCfg();
     const rules = [];
 
-    /* ── 域名作用域守卫（性能整改）──────────────────────────────
-     * 历史问题：本函数过去只按「配置开关」拼接 CSS，完全不判断当前域名。
-     * 于是在 youtube.com 看视频时，百度贴吧/文库/经验/图片、知乎、B站、
-     * CSDN 等上百条与当前页无关的选择器仍被 GM_addStyle 全量注入，
-     * 浏览器每次样式计算都要拿这些规则遍历整个 DOM 做匹配——纯浪费。
-     *
-     * 现在站点专属块一律加域名守卫，只注入与当前站点相关的规则。
-     * 注意：通用块（广告网络 / 通用悬浮 / 暗黑）必须保持全站生效，
-     * 因为百度联盟 pos.baidu.com、Google adsbygoogle 等会寄生在任意第三方小站。
-     * 行为保持：在各自目标站点上，注入的规则与整改前逐字符一致。
-     */
     const on = {
       baidu:  inHost('baidu.com'),
       google: inHost('google.com') || inHost('google.com.hk'),
@@ -4336,7 +3803,6 @@
       sf:     inHost('segmentfault.com')
     };
 
-    // === 通用广告网络（2026 更新） ===
     rules.push(
       '.adsbygoogle,[id*="google_ads"],[data-google-query-id],[data-ad-status],script[src*="adsbygoogle.js"],script[src*="g.doubleclick.net"]{display:none!important}',
       'script[src*="pos.baidu.com"],iframe[src*="pos.baidu.com"]{display:none!important}',
@@ -4344,11 +3810,9 @@
       'div[class*="wwads-cn"],div[data-type="GoogleRender"],div[data-adblockkey]{display:none!important}',
       'div[id*="google_ads_iframe"],ins.adsbygoogle{display:none!important;width:0!important;height:0!important;overflow:hidden!important}',
       'div[data-testid="ad"]{display:none!important}'
-      // 注意：X/Twitter 的普通视频播放器内部也使用 data-testid="placementTracking"，
-      // 全局隐藏会连正常推文视频一起抹掉；推广推文已在 processTwitter 中按文本识别处理。
+
     );
 
-    // === 百度搜索（2026 更新） ===
     if (cfg.kgbaidued && on.baidu) {
       rules.push(
         '[cmatchid],.ec-pc_mat_c_banner__cc_banner_background_b{display:none!important}',
@@ -4360,10 +3824,9 @@
         '.c-gap-top-small[class*="ad"]{display:none!important}'
       );
     }
-    // 百度热搜榜使用 html class 控制，支持设置面板实时切换
+
     if (on.baidu) rules.push('html.adc-hide-baiduhot .hot-news-wrapper,html.adc-hide-baiduhot #s-hotsearch-wrapper,html.adc-hide-baiduhot .s-hotsearch-wrapper,html.adc-hide-baiduhot .hotsearch-box,html.adc-hide-baiduhot [class*="hotsearch"],html.adc-hide-baiduhot #con-ar,html.adc-hide-baiduhot #searchTag,html.adc-hide-baiduhot .guide-info-new,html.adc-hide-baiduhot .select-search-ai-guide,html.adc-hide-baiduhot .FYB_RD,html.adc-hide-baiduhot #content_right .cr-content{display:none!important}');
 
-    // === 百度知道 ===
     if (cfg.kgbaidued && on.baidu) {
       rules.push(
         '.shop-entrance,.activity-entry,.task-list-button,.bannerdown,.aside.fixheight,.wgt-bottom-ask,.leftup,.wgt-iknow-special-business{display:none!important}',
@@ -4375,7 +3838,6 @@
       );
     }
 
-    // === 百度百科 ===
     if (cfg.kgbaidued && on.baidu) {
       rules.push(
         '.yitiao-container,.configModuleBanner,.topA,.right-ad,.bottom-recommend-wrapper,.lemmaWgt-promotion-vbaike,.lemmaWgt-promotion-slide,#side_box_unionAd,#navbarAdNew,.userbar_mall{display:none!important}',
@@ -4383,7 +3845,6 @@
       );
     }
 
-    // === 百度文库 ===
     if (cfg.kgbaidued && on.baidu) {
       rules.push(
         '.banner-ad,.ad-box,#banurl,.vip-card,.zsj-topbar,.lastcell-dialog,.zsj-toppos,.fc-result-container{display:none!important}',
@@ -4396,13 +3857,11 @@
       );
     }
 
-    // === 百度图片 ===
     if (cfg.kgbaidued && on.baidu) {
       rules.push('li.newfcImgli,#pnlBeforeContent,.fcImgli{display:none!important}');
       rules.push('.text-link-ads,.rsresult-card,#adCard{display:none!important}');
     }
 
-    // === 百度视频 ===
     if (cfg.kgbaidued && on.baidu) {
       rules.push(
         '#PCallpagesidebar1,#PCallpagesidebar2,.bdvideo-adver-carousel,.section-ad,.full-collunm-ad,.top-ad-cont,.side-content{display:none!important}',
@@ -4412,7 +3871,6 @@
       );
     }
 
-    // === 百度经验 ===
     if (cfg.kgbaidued && on.baidu) {
       rules.push(
         '#fresh-share-exp-e,.wgt-income-money,.aside-pro-container,#bottom-ads-container,.magzine-list{display:none!important}',
@@ -4420,7 +3878,6 @@
       );
     }
 
-    // === 百度贴吧 ===
     if (cfg.kgbaidued && on.baidu) {
       rules.push(
         '.bus-top-activity-wrap,.plat_recom_carousel,.activity_head,#branding_ads{display:none!important}',
@@ -4431,7 +3888,6 @@
       );
     }
 
-    // === Google 搜索（2026 更新） ===
     if (cfg.kggoogleed && on.google) {
       rules.push(
         '#taw,#bottomads,div[id*="google_ads"],div[data-google-query-id]{display:none!important}',
@@ -4440,21 +3896,19 @@
         '.mnr-c.xpd.O9g5cc.uUPGi{display:none!important}'
       );
     }
-    // Google AI Overview hiding
+
     if (cfg.googleAI === true && on.google) {
       rules.push('div[data-testid="ai-overview"],.hdzaWe,.cUnQKe{display:none!important}');
     }
 
-    // === Bing 搜索 ===
     if (cfg.kgbinged && on.bing) {
       rules.push('.b_ad,.b_bingoad,.b_adTop,.adsLine{display:none!important}');
     }
-    // Bing AI / Copilot 侧边栏隐藏
+
     if (cfg.bingAI === true && on.bing) {
       rules.push('#b_sydConvCont,#b_sydResults,.b_sydConv,.cib-serp-main,.b_deep{display:none!important}');
     }
 
-    // === 360 搜索 ===
     if (cfg.kg360ed && on.so) {
       rules.push(
         'ul[class*="mh-list g-list mh-sdk-sad"],div[class*="open-screen__ad"],#__lawnImageContainer{display:none!important}',
@@ -4469,7 +3923,6 @@
       );
     }
 
-    // === 知乎（2026 更新） ===
     if (cfg.kgzhihued && on.zhihu) {
       rules.push(
         '.Pc-card.Card,.Pc-word,.Pc-feedAd,.Banner-adsense,a.MBannerAd,a.MHotFeedAd,.Card.RelatedReadings{display:none!important}',
@@ -4480,7 +3933,6 @@
       );
     }
 
-    // === B站（2026 更新） ===
     if (cfg.kgbilied && on.bili) {
       rules.push(
         '.flip-view.p-relative.over-hidden.w-100{display:none!important}',
@@ -4493,7 +3945,6 @@
       );
     }
 
-    // === B站未登录评论（2.0.4，自绘容器样式；颜色用页面继承 + 半透明分隔线，浅深主题都可读）===
     if (cfg.biliComments && on.bili) {
       rules.push(
         '.nc-bili-comments{margin:16px 0;font-size:14px;line-height:1.6}',
@@ -4519,7 +3970,6 @@
       );
     }
 
-    // === B站移动端优化（2.0.4，轻量清理：登录催促 / 下载 App 横幅藏掉，倍速按钮恢复；不重建页面）===
     if (cfg.biliMobile && on.bili) {
       rules.push(
         '.m-nav-openapp,.fixed-openapp,.openapp-dialog,.caution-dialog,.gsl-callapp-dom,m-open-app.m-video-main-launchapp,.stat-openApp,.reserve-float-btn,.m-navbar .face{display:none!important}',
@@ -4528,7 +3978,6 @@
       );
     }
 
-    // === 豆瓣 ===
     if (cfg.kgdoubaned && on.douban) {
       rules.push(
         'div[ad-status="appended"]{display:none!important}',
@@ -4536,11 +3985,6 @@
       );
     }
 
-    // === CSDN（2026 更新） ===
-    // ⚠ 只隐藏「明确的广告位 / 登录弹窗」。不要碰 .readall_box / .hide-article-box /
-    //   .recommend-box / .article-info-box / .recommend-right —— 它们在部分 CSDN 模板里
-    //   可能是正文的祖先容器；display:none 会把整篇文章一起隐藏。
-    //   长文「阅读全文」页尤其明显：.readall_box 一旦被隐藏，正文直接消失（整页空白）。
     if (cfg.csdnAd && on.csdn) {
       rules.push(
         '.wwads-cn.wwads-vertical,.ad_fullWidth,#kp_box_blog_up,#kp_box_www_swiper{display:none!important}',
@@ -4551,14 +3995,12 @@
       );
     }
 
-    // === Yandex 搜索广告 ===
     if (cfg.kgyandexed && on.yandex) {
       rules.push(
         '.serp-item__ad,[class*="advert"],[data-fast-wzrd]{display:none!important}'
       );
     }
 
-    // === 小红书（页面广告清理） ===
     if (cfg.xhsclean && on.xhs) {
       rules.push(
         '.login-popup-container,.login-container,.sign-container,.login-mask{display:none!important}',
@@ -4567,7 +4009,6 @@
       );
     }
 
-    // === 掘金（广告清理） ===
     if (cfg.juejinclean && on.juejin) {
       rules.push(
         '.login-mask,.login-dialog,.auth-modal{display:none!important}',
@@ -4576,7 +4017,6 @@
       );
     }
 
-    // === 思否 SegmentFault（广告清理） ===
     if (cfg.sfclean && on.sf) {
       rules.push(
         '.login-dialog,.login-mask{display:none!important}',
@@ -4584,7 +4024,6 @@
       );
     }
 
-    // === 通用悬浮广告 ===
     rules.push(
       '.fixed_s{display:none!important}',
       'div.exo_wrapper{display:none!important}',
@@ -4592,25 +4031,11 @@
       '#fix_bottom_dom,#HMCOVER_ID1{display:none!important}',
       'div[id^="cproIframe"],div[id^="cproIframeholder"]{display:none!important}'
     );
-    // ⚠ 2026-10-27 用户反馈：原先这里还有一条
-    //   div[class*="-ad-"],div[class*="_ad_"]:not(...){display:none!important}
-    //   它会把 CSDN 正文外层 div.main_father.has-ad-slots（class 含 "-ad-"）整块隐藏，
-    //   长文页直接白屏；且不受任何开关控制（关掉全部 CSDN 设置也照样白）。
-    //   这类「class 含 -ad-」的宽泛匹配必须删掉——广告位交给站点专属选择器。
-    //   以下仅保留明确的 div.ad-container；X/Twitter 由 processTwitter 单独处理。
+
     if (!inHost('twitter.com') && !inHost('x.com')) {
       rules.push('div.ad-container{display:none!important}');
     }
 
-    // === 3C：原生 :has() 关系规则（W3C Selectors Level 4；Chrome 105+ / Safari 15.4+ / Firefox 121+）===
-    //   旧做法只能藏广告节点本身，残留的外层卡片留一个空白洞；:has() 让浏览器在样式层直接按
-    //   「子节点特征」隐藏父容器，零 JS 遍历、无 MutationObserver 回调。
-    //   做法来源：uBlock Origin 程序化过滤的 :has() 思路（github.com/gorhill/uBlock，GPLv3，
-    //   仅借鉴思路、未复制代码）；但 uBO 的 :has-text() 是非标准过程式算子、需自带 JS 引擎，
-    //   本脚本不移植那部分——此处只用原生 :has() + 属性选择器（标准 CSS，样式引擎直接求值）。
-    //   守卫：CSS.supports('selector(...)')，不支持的浏览器整段跳过，老规则照常生效。
-    //   规则只认「联盟广告容器特征」（pos.baidu.com / adsbygoogle / googleads），命中面窄，
-    //   不会误伤正常内容容器。
     try {
       const _hasOK = typeof CSS !== 'undefined' && CSS.supports && CSS.supports('selector(div:has(> a))');
       if (_hasOK) {
@@ -4626,22 +4051,19 @@
       }
     } catch (e) {}
 
-    // === 搜索结果 CSS 美化（各引擎独立开关，按需注入） ===
     injectSearchBeautifyCSS();
 
-    // === 暗黑模式全局CSS ===
     if (cfg.darkMode) {
       injectDarkModeCSS();
     }
 
-    // B3（v1.1.0）：追加用户自定义选择器规则（内置选择器失效时的自救通道）
     try {
       const _usr = ncParseSelectorRules(ncGetSelectorRules());
       for (var _ui = 0; _ui < _usr.length; _ui++) rules.push(_usr[_ui]);
     } catch (e) {}
     if (rules.length) {
       const allRules = rules.join('');
-      // 可观测性：暴露本次实际注入的规则条数，便于沙箱 / 控制台核查「按域名裁剪」是否生效
+
       window.__NC_CSS_RULES = rules.length;
       dbg('[NetClean] CSS 注入', rules.length, '条规则 @', HOST);
       GM_addStyle(allRules);
@@ -4649,15 +4071,6 @@
     }
   }
 
-  /* ================================================================
-   *  搜索结果美化：百度 / Google / Bing 三端共用同一套卡片样式
-   *  ---------------------------------------------------------------
-   *  实现要点：先用 ncTagResultUnits() 给「单条结果」打上 .nc-result-card，
-   *  再用「引擎根容器 + 卡片类」限定作用域注入同一份 CSS。
-   *  好处：① 三端视觉 100% 一致；② Google 改版后只要标题还在就能继续工作。
-   * ================================================================ */
-
-  // 启发式：从标题向上收敛到「只包住这一个标题」的最大容器，即单条结果
   function ncDetectUnits(root, titleSel) {
     const titles = Array.from(root.querySelectorAll(titleSel));
     const units = [];
@@ -4665,44 +4078,33 @@
       let el = t, guard = 0;
       while (el && el !== root && el.parentElement && el.parentElement !== root && guard++ < 12) {
         const p = el.parentElement;
-        // 父级含多个标题 ⇒ 它已是「结果列表容器」，再往上就套错层了
+
         if (p.querySelectorAll(titleSel).length > 1) break;
         el = p;
       }
       if (el && el !== root && units.indexOf(el) === -1) units.push(el);
     }
-    // 去掉互相嵌套的（只留最外层，避免双层描边）
+
     return units.filter(el => !units.some(o => o !== el && o.contains(el)));
   }
 
-  // 给当前搜索引擎的结果卡片打标，返回本次标记数量
-  //   移动端（P0-2）：此前遇 IS_MOBILE 直接 return 0，移动搜索页无卡片美化；
-  //   现在按各引擎的 mobile 规格打标（根容器与桌面不同，如 m.baidu 用 #results）。
   function ncTagResultUnits() {
     for (const e of NC_SERP_ENGINES) {
       const spec = (IS_MOBILE && e.mobile) ? e.mobile : e;
       if (!inHost(e.host) || !spec.on()) continue;
-      // mobile.root 为空（如 360 移动端无稳定根容器）时按 document 查。
+
       const root = spec.root ? $(spec.root) : document;
       if (!root) return 0;
-      // 每轮先清标记：换页 / 增量加载后不会残留脏卡片
+
       root.querySelectorAll('.' + NC_CARD_CLS).forEach(el => el.classList.remove(NC_CARD_CLS));
-      // 注意：unit 选择器带根容器 id（如 '#content_left > div'），必须在 document 上查。
-      // 元素级 querySelectorAll 要求选择器最左侧匹配 root 的「后代」，
-      // root 自身不算自己的后代 —— 写成 $$(e.unit, root) 会恒返回 0（历史 bug）。
+
       const units = spec.unit ? $$(spec.unit) : ncDetectUnits(root, spec.title);
       let n = 0;
       for (const u of units) {
         const tag = u.tagName;
         if (tag === 'SCRIPT' || tag === 'STYLE' || tag === 'NOSCRIPT') continue;
         if (!(u.textContent || '').trim()) continue;
-        // 【B-美化-01 百度热搜 AI 卡文字被裁】百度新版「聚合卡」：一层 c-group-wrapper 包着
-        //   多条 result-op（AI 热搜 rel_baikan_index / 延展热点 rel_omnipotent / 百科聚合 rel_entity）。
-        //   整包打成一张大卡后，卡片级 padding:20px 22px + contain:paint 会在百度自有排版
-        //   （cosd-markdown / cos-line-clamp 固定高度）外面再收一层内容盒 → 标题/摘要右侧
-        //   截断、摘要第三行被裁一半。普通 result-op 卡从未出现此问题 → 跳过 wrapper，
-        //   把打标转移到子 .result-op，让它们各自成卡（与普通卡同等对待）。结构再变时
-        //   （子选择器命不中）回退为原样打卡，宁可样式臃肿也不漏美化。
+
         if (u.classList.contains('c-group-wrapper') || u.classList.contains('c-group')) {
           const subs = u.querySelectorAll(':scope > .result-op');
           if (subs.length) {
@@ -4724,7 +4126,6 @@
     return 0;
   }
 
-  // 三端共用的一份卡片样式（入参为逗号分隔的选择器组）
   function ncCardCss(base) {
     const list = base.split(',').map(s => s.trim()).filter(Boolean);
     const j = (suffix) => list.map(s => s + suffix).join(',');
@@ -4767,11 +4168,7 @@
       ${j(':focus-within')}{outline:2px solid rgba(52,118,210,.3)!important;outline-offset:3px!important}
       ${j(':focus-within::after')}{transform:scaleX(1)!important;opacity:.65!important}
       ${j(':active')}{transform:translateY(-1px) scale(.995)!important}
-      /* 标题：三端统一字号 / 字重 / 行高 / 配色
-         【B-美化-01】 :not() 排除百度新版 COSC 组件标题（cosc-title / pc-title 等带
-         cosc-/cosd-/cos-/pc-/marklang/rbk- 类名前缀）——这些模板自带字号/行高与
-         固定高度 + line-clamp 排版，外来强制 18px/1.5 + margin 会把标题挤出裁剪区；
-         对 Google/Bing/Yandex/360 无影响（它们的 h2/h3 不带这些类名） */
+      
       ${j(' h3:not([class*="cosc-"]):not([class*="cosd-"]):not([class*="cos-"]):not([class*="pc-"]):not([class*="marklang"]):not([class*="rbk-"])')},${j(' h2:not([class*="cosc-"]):not([class*="cosd-"]):not([class*="cos-"]):not([class*="pc-"]):not([class*="marklang"]):not([class*="rbk-"])')},${j(' .t')}{
         font-size:18px!important;
         font-weight:600!important;
@@ -4785,27 +4182,23 @@
       }
       ${j(' h3 a:visited')},${j(' h2 a:visited')},${j(' .t a:visited')}{color:#681da8!important}
       ${j(' h3 a:hover')},${j(' h2 a:hover')},${j(' .t a:hover')}{color:#3476d2!important;text-decoration:underline!important}
-      /* 摘要：三端统一字号 / 行高 / 灰度（同样排除百度 COSC 新组件，理由同上：
-         marklang-paragraph（AI 摘要）等自有排版被强制 14px/1.8 后会与容器定高冲突） */
+      
       ${j(' p:not([class*="cosc-"]):not([class*="cosd-"]):not([class*="cos-"]):not([class*="pc-"]):not([class*="marklang"]):not([class*="rbk-"])')},${j(' .c-abstract')},${j(' .b_caption')},${j(' .VwiC3b')},${j(' .yDYNvb')}{
         font-size:14px!important;
         line-height:1.8!important;
         color:#4d5156!important
       }
-      /* 元信息（来源 / 时间 / 网址） */
+      
       ${j(' cite')},${j(' .c-color-gray')},${j(' .c-showurl')},${j(' [class*="source"]')}{
         color:#70757a!important;
         font-size:12px!important;
         font-style:normal!important
       }
-      /* 缩略图统一圆角 */
+      
       ${j(' img')}{border-radius:10px!important}
     `;
   }
 
-  // 移动端卡片收紧（P0-2）：只覆盖与桌面不同的三项（内边距 / 外边距 / 圆角）+ 禁 hover 上浮。
-  //   桌面卡片 padding 20px 22px 在 360px 屏上太挤；触屏无 hover，桌面 :hover 上浮在点按后会粘住。
-  //   入参为逗号分隔的卡片选择器组（与 ncCardCss 的 base 同源）。
   function ncMobileCardCss(base) {
     return `
       ${base}{
@@ -4817,10 +4210,6 @@
     `;
   }
 
-  // 搜索结果美化 CSS（各引擎独立开关，但共用同一套卡片样式）
-  //   移动端（P0-2）：此前遇 IS_MOBILE 直接早退，移动搜索页无卡片美化；
-  //   现在按移动根容器注入（百度 #results、Google #rso、Bing #b_results、360 移动卡片自身、Yandex #search-result），
-  //   再叠加一层移动收紧样式。
   function injectSearchBeautifyCSS() {
     const cfg = getScriptCfg();
     const scopes = [];
@@ -4833,25 +4222,14 @@
     if (cfg.so360css && inHost('so.com') && inHref('so.com/s')) scopes.push(IS_MOBILE ? '[class^="g-card res-list"].' + NC_CARD_CLS : '#container');
     if (cfg.yandexcss && inHost('yandex.com') && inHref('/search/') && inHref('text=')) scopes.push('#search-result');
     if (!scopes.length) return;
-    // 按引擎根容器限定作用域，三端共用同一份卡片样式 → 视觉完全一致；
-    //   已含 .nc-result-card 的 scope（如 360 移动端）不再重复拼接。
+
     const cardSel = scopes.map(s => s.indexOf(NC_CARD_CLS) >= 0 ? s : s + ' .' + NC_CARD_CLS).join(', ');
     GM_addStyle(ncCardCss(cardSel));
     if (IS_MOBILE) GM_addStyle(ncMobileCardCss(cardSel));
   }
 
-  // 暗黑模式注入（两级策略）
-  //   ① 精修站点（百度 / Google / Bing）：选择器级重配色，卡片质感最好
-  //   ② 其余站点：整页 CSS filter 反色（invert + hue-rotate）
-  //      渲染层像素级反转 → 背景与文字颜色自动对调，无需逐站适配；
-  //      图片/视频/脚本自身 UI 再二次反转还原
-  // 运行时「残留亮块」自适应扫描：静态选择器无法覆盖站点运行时生成的未知容器（打不完的地鼠），
-  // 这里反其道而行——不猜是谁画的，直接遍历 DOM 找「体积够大 + 背景接近纯白」的块，打标后统一压暗。
-  // 体积下限与透明度下限用于避开图标/小按钮；跳过脚本自身 UI，避免把设置面板也一并压暗。
   const NC_FORCED_DARK = 'nc-forced-dark';
-  // 【v1.0.7】扫描完成标记按「规则版本」取值：旧版用 '1'，标记后元素会被永久跳过，
-  // 导致脚本更新（规则变严）后，旧元素无法被重新评估/撤销「误打的压暗标记」。
-  // 改成版本串后，规则变更只需递增此值，全量元素即自动复检一次。
+
   const NC_SCAN_FLAG = 'ncScanDone';
   const NC_SCAN_VER = 'v7';
   const _ncStandDownNotified = {};
@@ -4861,13 +4239,9 @@
     try {
       const htmlEl = document.documentElement;
       if (!htmlEl || !htmlEl.classList.contains(DARK_CLASS)) return;
-      /* 【v1.0.5 P2 清理】原此处有一行死分支 `ncIsFineDarkSite() && !contains(DARK_CLASS) return`——
-         上一行已确认 DARK_CLASS 存在，本条件恒 false，从未生效。
-         语义澄清：精修站点（百度/Google/Bing）【有意】也跑本扫描——扫描只标记
-         近白背景（lum≥235）的漏网容器，精修 CSS 压暗过的暗底不会被二次打标，无双暗化风险 */
+
       const list = document.body ? document.body.querySelectorAll('*') : [];
-      // 移动端降采样（P0-4）：无限滚动的移动页会反复触发重扫，4000 元素 × getComputedStyle +
-      //   getBoundingClientRect 的同步循环在低端机上卡顿；移动端上限降到 1200（桌面仍 4000）。
+
       const max = Math.min(list.length, IS_MOBILE ? 1200 : 4000);
       for (let i = 0; i < max; i++) {
         const el = list[i];
@@ -4877,27 +4251,19 @@
         const tag = el.tagName.toLowerCase();
         if (tag === 'script' || tag === 'style' || tag === 'svg' || tag === 'img' ||
             tag === 'video' || tag === 'canvas' || tag === 'iframe' || tag === 'br' || tag === 'hr') continue;
-        // 表单控件与其容器不参与压暗：输入框/文本域保持浅色才好输入（白底深字是正确观感）
+
         if (tag === 'input' || tag === 'textarea' || tag === 'select' || tag === 'button' ||
             tag === 'option' || tag === 'label') continue;
         if (el.isContentEditable) continue;
-        // 输入区整体让行：搜索框/聊天输入框这类「白底深字」是正确观感，不该被压暗
-        // 注意：只跳过真正承担输入职责的容器（form + id/input 命名的输入条自身），
-        // 不要再用 [class*="chat"] 整个 class 含 chat 的模块都会跳过——
-        // 百度首页中央 .chat-input-background_3edHa 就是反例（白底容器需要被压暗，
-        // 否则用户看到的还是"中间一个白盒"）。
-        // 【P2 收窄】原 [id*="input"]/[id*="Input"] 是「容器级」跳过：任何 id 含 input 的外层
-        // 大白块都会被整块放过（百度首页「中间还是白盒」的根因）。改为只跳过输入元素自身。
-        // 注：input/textarea 已在函数开头的 tag 判断中跳过，此处再判一次是为了覆盖
-        // 非 input 标签但承担输入职责的元素（role="textbox"）。
+
         if (el.closest && el.closest('form,textarea#chat-textarea')) continue;
         if (!ncIsFineDarkSite() && el.closest && el.closest('[id$="input"],[id$="Input"],[id*="input-"],[id*="input_"],[id*="-input"],[id*="-Input"]')) continue;
         if ((el.tagName || '').toLowerCase() === 'input' ||
             (el.tagName || '').toLowerCase() === 'textarea' ||
             el.getAttribute('role') === 'textbox') continue;
-        // 先清掉旧标记：脚本更新后规则变严，之前误打的标记要能被撤销
+
         if (el.classList.contains(NC_FORCED_DARK)) el.classList.remove(NC_FORCED_DARK);
-        // 跳过脚本自身 UI（设置面板 / toast / 弹窗 / 护眼蒙版 / 划词条）
+
         const idAttr = el.id || '';
         if (idAttr && /^(zk-|nc-|sh-|adc-)/.test(idAttr)) continue;
         if (el.closest && el.closest('#zk-set-cleaner-settings,#zk-toast,#zk-toast-top,#zk-dlg,#nc-modal,#nc-eye-overlay,#sh-bar,#adc-onboard,#sh-trans')) continue;
@@ -4908,11 +4274,11 @@
         if (!m) continue;
         const p = m[1].split(',').map(Number);
         const alpha = p.length > 3 ? p[3] : 1;
-        if (alpha < 0.5) continue;                       // 半透明/透明背景不处理
+        if (alpha < 0.5) continue;
         const lum = 0.2126 * p[0] + 0.7152 * p[1] + 0.0722 * p[2];
-        if (lum < 235) continue;                          // 只命中「接近纯白」的块
+        if (lum < 235) continue;
         const r = el.getBoundingClientRect();
-        if (r.width * r.height < 4000) continue;          // 小图标/小按钮不处理
+        if (r.width * r.height < 4000) continue;
         el.classList.add(NC_FORCED_DARK);
       }
     } catch (e) {}
@@ -4920,8 +4286,7 @@
   function ncScheduleForceScan(delay) {
     try {
       if (_ncForceScanTimer) clearTimeout(_ncForceScanTimer);
-      // 移动端降采样（P0-4）：重扫间隔提到 800ms（桌面仍 400ms），与 ncForceDarkScan 的
-      //   1200 元素上限配合，降低无限滚动移动页的反复重扫成本。
+
       const d = Math.max(delay || 400, IS_MOBILE ? 800 : 400);
       _ncForceScanTimer = setTimeout(() => { _ncForceScanTimer = null; ncForceDarkScan(); }, d);
     } catch (e) {}
@@ -4930,9 +4295,9 @@
     try {
       if (_ncForceObserverInited || !window.MutationObserver || !document.body) return;
       _ncForceObserverInited = true;
-      // 复用统一 MutationObserver 管理器（按 target 合并，与其他模块共享同一 observer）
+
       ncObserve(document.body, function (muts) {
-        // 仅「新增了元素节点」才值得重扫：纯文本/属性改动不会引入新的白色块
+
         if (!muts.some(m => m.addedNodes && m.addedNodes.length)) return;
         ncScheduleForceScan(400);
       }, { childList: true, subtree: true });
@@ -4940,8 +4305,6 @@
     } catch (e) {}
   }
 
-  // 【瘦身】精修暗黑的卡片选择器组在 :is() 里出现 3 次（常态 / :hover / :focus-within），
-  //   抽成常量只留一处原文；插值后注入的 CSS 语义逐字节等价（:is() 内空白不敏感）。
   const NC_DK_CARD_SEL = '#wrapper #content_left>.c-container,#wrapper #content_left>.result-op,'
     + '#wrapper #content_left>.result,#wrapper #content_left>.c-result,'
     + '#wrapper #content_left>div[tpl],#wrapper #content_left>div[srcid],'
@@ -4953,13 +4316,8 @@
   function injectDarkModeCSS() {
     if (!prefersDark.matches && !getScriptCfg().darkMode) return;
 
-    // 3C：color-scheme: dark（CSS Color Adjustment Module L1，W3C 标准属性；Chrome 81+ / Safari 15.4+ / Firefox 89+）。
-    //   旧做法只改页面作者样式，原生控件（下拉框 / 日期选择器 / 滚动条）仍亮白刺眼；声明 color-scheme
-    //   后浏览器把这些 UA 控件也画成深色。只作用于已挂 adc-dark-mode 的页面，不改任何开关默认行为；
-    //   不支持的浏览器直接忽略该声明。
     GM_addStyle('html.adc-dark-mode{color-scheme:dark!important}');
 
-    /* ---- ① 精修站点：原有选择器级方案 + 文字对比度修复 ---- */
     if (ncIsFineDarkSite()) {
       GM_addStyle(`
       html.adc-dark-mode,html.adc-dark-mode body{background:#1a1a2e!important;color:#e0e0e0!important}
@@ -4987,79 +4345,69 @@
       html.adc-dark-mode a{color:#7eb8ff!important}
       html.adc-dark-mode a:visited{color:#b388ff!important}
       html.adc-dark-mode input{background:#16213e!important;color:#e0e0e0!important;border-color:#333!important}
-      /* 运行时自适应扫描兜底：任何"体积够大 + 接近纯白"的未知容器都会被打上此标记并统一压暗 */
+      
       html.adc-dark-mode .nc-forced-dark{background-color:#1a1a2e!important}
       html.adc-dark-mode .nc-forced-dark :not(a):not(a *):not(svg):not(svg *):not(img):not(script):not(style){color:#ccc!important}
       html.adc-dark-mode .nc-forced-dark :is(a,a *){color:#7eb8ff!important}
-      /* 卡内正文统一浅色：站点自带深灰/红色描述文字在暗底上不可读 */
+      
       html.adc-dark-mode #wrapper #content_left :not(a):not(a *):not(script):not(style):not(svg):not(svg *):not(img){color:#ccc!important}
-      /* 关键词高亮由站点红色改为暖橙，暗底可读且保留强调语义 */
+      
       html.adc-dark-mode #wrapper #content_left em{color:#ffb454!important;font-style:normal}
-      /* 右侧栏 / 热搜面板 / 头部搜索区补暗色 */
+      
       html.adc-dark-mode :is(#content_right,.cr-content,.s-hotsearch-wrapper,#con-ceiling-wrapper,#head,.s_form,#form,.s_tab,#s_tab){
         background:#16213e!important;color:#ccc!important;border-color:rgba(255,255,255,.06)!important
       }
       html.adc-dark-mode :is(#content_right,.cr-content,.s-hotsearch-wrapper,#con-ceiling-wrapper) :not(a):not(a *):not(svg):not(svg *):not(img){color:#ccc!important}
-      /* 页面级结构容器压暗（百度 body/#wrapper_wrapper 自带白底，卡片间露白即来源于此） */
+      
       html.adc-dark-mode :is(#wrapper,#wrapper_wrapper,#container){background:transparent!important}
       html.adc-dark-mode :is(#content_left,#content_right,#con-ar,#s_wrap,#page,#rs_new,#help,.se_common_footer,#foot,.s-bottom){
         background:#1a1a2e!important
       }
-      /* 链接颜色加强压制：百度自带规则（#wrapper #content_left h3 a 等）两级 id + !important，
-         单层 html.adc-dark-mode a 压不住，此处用同等特异性 + 后置注入反压 */
+      
       html.adc-dark-mode #wrapper_wrapper :is(#content_left,#content_right,#con-ar,#rs_new,#page) :is(a,a *):not(em):not(em *){
         color:#7eb8ff!important
       }
       html.adc-dark-mode #wrapper_wrapper :is(#content_left,#content_right,#con-ar,#rs_new,#page) :is(a,a *):not(em):not(em *):visited{
         color:#b388ff!important
       }
-      /* 链接内关键词高亮保持暖橙（后置覆盖链接蓝） */
+      
       html.adc-dark-mode #wrapper_wrapper #content_left a em{color:#ffb454!important}
-      /* 划词工具条 / 翻译面板不再跟站点暗黑走：它们的 --sh-* 变量由
-         ncApplySelThemeToHost() 直接写在 #sh-bar / #sh-trans 宿主自身上，只跟面板里
-         「划词工具栏主题」设置走；此处不再用 !important 把变量翻成暗色 token
-         （旧行为：百度开全局暗黑时工具条被强制变暗，哪怕面板设的是浅色）。 */
-      /* 百度首页：顶部导航条 / 热榜卡片 / 底部栏（#head 双 id 链提高特异性） */
+      
+      
       html.adc-dark-mode #head :is(#s-top-bar,#s-top-left,#s-hotsearch-wrapper,#hotsearch-content-wrapper,.s-hotsearch-title,.s-hotsearch-content,.hotsearch-item,#lm-new,#bottom_layer,#head_wrapper,.s-center-box,.s-top-nav){
         background:#16213e!important;color:#ccc!important
       }
       html.adc-dark-mode #head :is(#s-hotsearch-wrapper,#hotsearch-content-wrapper,#lm-new) :is(a,a *):not(svg *):not(em):not(em *){
         color:#7eb8ff!important
       }
-      /* 百度首页（baidu.com/）特殊结构：中央 chat 输入区 + 热搜框自带白底
-         - 稳定 id：#main-wrapper(ai-input) / #input-root / #chat-input-main / #chat-submit-button
-         - hash class（可能变）：.chat-input-background_3edHa / .san-card / .chat-input-wrapper / .right-tools-wrapper
-         - .s-hotsearch-content 整个 ul 是 #fff
-         - #s_kw_wrap / #s_btn_wr / .s_btn 是经典搜索框
-         这部分不能用 runtime scan 兜底（chat 容器之前被 [class*="chat"] 排除），所以直接精修；
-         id 选择器特异性高，能压过百度内联/普通规则；hash class 作第二层共存（百度前端改版也不受影响） */
+      
       html.adc-dark-mode :is(#main-wrapper,#input-root,#chat-input-main,.san-card,.chat-input-background_3edHa,.chat-input-wrapper,.chat-input-container,.right-tools-wrapper){
         background:#16213e!important;color:#e0e0e0!important;border-color:rgba(255,255,255,.08)!important
       }
-      /* 聊天输入框内的文本域保持可输入、文字浅色（textarea 本体不压暗，只改文字/占位色） */
+      
       html.adc-dark-mode :is(#main-wrapper,#chat-input-main) textarea{background:transparent!important;color:#e0e0e0!important}
       html.adc-dark-mode :is(#main-wrapper,#chat-input-main) textarea::placeholder{color:#6b7280!important}
-      /* 输入区内的链接文字（文心助手跳转等）浅蓝 */
+      
       html.adc-dark-mode :is(#main-wrapper,#input-root,#chat-input-main,.san-card) :is(a,a *):not(svg *):not(em):not(em *){color:#7eb8ff!important}
-      /* 提交按钮"百度一下"：白底蓝字 → 暗底浅蓝 */
+      
       html.adc-dark-mode #chat-submit-button{background:#1a1a2e!important;color:#7eb8ff!important;border-color:rgba(126,184,255,.5)!important}
       html.adc-dark-mode #chat-submit-button:hover{background:#16213e!important;color:#a8caff!important}
-      /* 经典搜索框：#s_kw_wrap/.s_ipt_wr 输入条 + #s_btn_wr/.s_btn 提交按钮（备用入口） */
+      
       html.adc-dark-mode :is(#s_kw_wrap,.s_ipt_wr,#s_btn_wr,.s_btn){
         background:#16213e!important;color:#e0e0e0!important;border-color:rgba(255,255,255,.08)!important
       }
       html.adc-dark-mode :is(#s_kw_wrap,.s_ipt_wr) input{background:transparent!important;color:#e0e0e0!important}
-      /* 热搜 ul/li：内容是 #fff */
+      
       html.adc-dark-mode :is(.s-hotsearch-content,.s-hotsearch-wrapper,#s-hotsearch-wrapper,.s-menu-container,#hotsearch-content-wrapper){
         background:#16213e!important;color:#e0e0e0!important;border-color:rgba(255,255,255,.08)!important
       }
       html.adc-dark-mode :is(.s-hotsearch-content,#hotsearch-content-wrapper) :is(a,a *):not(svg *){color:#e0e0e0!important}
       html.adc-dark-mode :is(.s-hotsearch-content,#hotsearch-content-wrapper) :is(a,a *):hover{color:#7eb8ff!important}
-      /* 热搜标红徽章（热/新）在暗底上保持可辨 */
+      
       html.adc-dark-mode .c-text-hot,html.adc-dark-mode .c-text-new{color:#ffb454!important}
-      /* 文心助手胶囊按钮：白底蓝字 → 暗底浅蓝 */
+      
       html.adc-dark-mode .guide-bub_2c8ND{background:rgba(78,110,242,.15)!important;color:#a8caff!important;border-color:rgba(126,184,255,.25)!important}
-      /* 谷歌：补齐未被美化的裸 MjjYud 卡片与 .g 块；正文浅灰、链接用 Google 官方暗色蓝 #8ab4f8 */
+      
       html.adc-dark-mode :is(#rso,#search) :is(.MjjYud,.g){
         background:#16213e!important;color:#ccc!important;
         border-color:rgba(255,255,255,.06)!important;
@@ -5069,10 +4417,7 @@
       html.adc-dark-mode :is(#search,#rso) :is(a,a *):not(svg *){color:#8ab4f8!important}
       html.adc-dark-mode :is(#search,#rso) :is(a,a *):not(svg *):visited{color:#c58af9!important}
       `);
-      /* ---- 移动端精修（P0-4）：桌面选择器（#content_left 等）在移动 DOM 上命不中，
-         移动搜索页此前只剩自适应扫描兜底。Google/Bing 移动端仍用 #rso / #b_results，
-         上面的桌面规则已覆盖；这里只补百度移动端（#results）与移动卡片。
-         移动选择器未真机核对（见审计 §9），以捞海手机实测为准。 */
+
       if (IS_MOBILE) {
         GM_addStyle(`
         html.adc-dark-mode #results{background:#1a1a2e!important}
@@ -5088,43 +4433,22 @@
       return;
     }
 
-    /* ---- ② 通用兜底：整页 filter 反色，全站生效 ----
-       定位：最后兜底。百度/Google/Bing 等已精修的站点走 ① 的选择器重配色，
-       只有未精修的站点才落到这里；精修优先，反色不覆盖精修。
-       降级说明（prefers-reduced-motion / 低端设备）：
-       - 反色是静态滤镜、本身不含动画，故 prefers-reduced-motion 不会改变它；
-         但全页 filter 会强制合成层重绘，大页面/低端设备滚动时可能掉帧。
-       - 降级路径：卡顿先关「暗黑模式」的通用反色（只留精修站点暗色），
-         或改用护眼蒙版（multiply 暖色层，成本低于整页 invert）。
-       - 移动端残留（P0-4）：filter 会让 position:fixed 相对 html 定位，非精修站点的
-         移动吸顶栏/底栏仍会随页滚动——CSS 层面无解，只能关暗黑或等该站精修；
-         精修站点（百度/Google/Bing）不走反色，不受影响。
-       - 不改精修站点配色：本块只负责兜底，精修规则见上。 */
     GM_addStyle(`
       html.adc-dark-mode{filter:invert(1) hue-rotate(180deg)!important;background:#fff!important}
-      /* 媒体内容二次反转，避免照片/视频变负片 */
+      
       html.adc-dark-mode :is(img,video,picture,canvas,iframe,embed,object,[style*="background-image"]){filter:invert(1) hue-rotate(180deg)}
-      /* SVG 图标本身多为单色线条，二次反转会反成亮色错位。
-         注意：带 background-image 的 svg 已被上一行的通用属性选择器覆盖，此处不再重复；
-         这里只补「以 .svg 为图片源」的 img（含 ?v= 等 query 后缀，故用 *= 而非 $=）。 */
+      
       html.adc-dark-mode img[src*=".svg"]{filter:invert(1) hue-rotate(180deg)}
-      /* 脚本自身 UI 二次反转，保持安东蓝原色 */
+      
       html.adc-dark-mode :is(#zk-set-cleaner-settings,#zk-set-help-backdrop,#zk-set-help-pop,#zk-bk-mgr,#zk-dlg,#nc-modal,#zk-toast,#zk-toast-top,#zk-pause-indicator,#nc-paused-badge,#nc-ad-badge,#nc-ad-badge-detail,#nc-rescue-box,#sh-bar,#sh-trans,.sh-toast,#adc-onboard){filter:invert(1) hue-rotate(180deg)}
-      /* filter 会让 position:fixed 相对 html 定位（吸顶元素随页滚动）；
-         护眼蒙版改为 absolute + 撑满 body 文档高度，保证仍覆盖整页 */
+      
       html.adc-dark-mode body{position:relative!important}
       html.adc-dark-mode #nc-eye-overlay{position:absolute!important;height:100%!important;filter:invert(1) hue-rotate(180deg)}
     `);
   }
 
-  /* ================================================================
-   *  2. fetch/XHR 拦截层（网络级广告拦截）
-   *  从源头阻止广告请求，节省带宽
-   * ================================================================ */
   function initRequestInterceptor() {
-    // CSDN 有反广告拦截：一旦检测到 kunpeng 广告请求被拦截，会隐藏正文 / 弹「关闭广告拦截」。
-    // 本站只做视觉隐藏（csdnAd），不做网络级拦截，避免触发反制导致整页空白。
-    // ⚠ 这是「不受任何开关控制」的路径：即使把面板开关全关，拦截仍会执行——必须在这里单独让行。
+
     if (ncSkip('net') || inHost('csdn.net')) return;
     const cfg = getScriptCfg();
     const adDomains = [
@@ -5152,7 +4476,6 @@
       try { ncScheduleAdBadge(); } catch (e) {}
     }
 
-    // Hook fetch
     const origFetch = window.fetch;
     window.fetch = function(input, init) {
       const url = typeof input === 'string' ? input : (input && input.url ? input.url : '');
@@ -5163,7 +4486,6 @@
       return origFetch.apply(this, arguments);
     };
 
-    // Hook XMLHttpRequest
     const origOpen = XMLHttpRequest.prototype.open;
     XMLHttpRequest.prototype.open = function(method, url) {
       if (!isPaused() && isAdRequest(url)) {
@@ -5182,15 +4504,12 @@
     };
   }
 
-  /* ================================================================
-   *  3. MutationObserver 引擎 + IntersectionObserver
-   * ================================================================ */
   const handlerRegistry = { _all: [] };
   let _activeHandlersCache = null;
   function registerHandler(fn, hosts) {
     _activeHandlersCache = null;
     if (!hosts || !hosts.length) {
-      // 幂等：避免同一处理器被重复压入 _all（根治 processBaidu 类重复注册）
+
       if (!handlerRegistry._all.includes(fn)) handlerRegistry._all.push(fn);
       return;
     }
@@ -5217,8 +4536,7 @@
       idle(() => {
         scheduleProcess._pending = false;
         if (isPaused()) return;
-        // 【重要】异常必须留痕：此前 catch 完全静默，导致「链式 forEach 抛 TypeError」
-        // 这类错误长期无人察觉。开 __NC_DEBUG 后可在控制台看到，同时也挂到全局便于排查。
+
         getActiveHandlers().forEach(fn => {
           try { fn(); }
           catch (e) { window.__NC_LAST_ERR = e; dbg('[NetClean] handler 异常', (fn && fn.name) || fn, e); }
@@ -5229,8 +4547,7 @@
       (window.requestAnimationFrame || (fn => setTimeout(fn, 16)))(() => {
         scheduleProcess._pending = false;
         if (isPaused()) return;
-        // 【重要】异常必须留痕：此前 catch 完全静默，导致「链式 forEach 抛 TypeError」
-        // 这类错误长期无人察觉。开 __NC_DEBUG 后可在控制台看到，同时也挂到全局便于排查。
+
         getActiveHandlers().forEach(fn => {
           try { fn(); }
           catch (e) { window.__NC_LAST_ERR = e; dbg('[NetClean] handler 异常', (fn && fn.name) || fn, e); }
@@ -5240,9 +4557,6 @@
     }
   }
 
-  // P0：只处理新增节点，且跳过 script/style/svg 子树。
-  //   动态注入的 <script>、样式块、SVG sprite 里不可能含广告节点，
-  //   不值得为此重跑整套 handlers；文本节点新增也不触发（无元素可处理）。
   const _NC_OBS_SKIP_TAGS = { SCRIPT: 1, STYLE: 1, SVG: 1 };
   function _ncMutHasUsefulAdded(muts) {
     for (let i = 0; i < muts.length; i++) {
@@ -5264,13 +4578,13 @@
     let debounceTimer;
     function waitForBody() {
       if (document.body) {
-        // 主 DOM 监听：复用统一管理器（与 processYouku / processTencentVideo / 验证码识别共享同一 body observer）
+
         ncObserve(document.body, function (mutations) {
           if (!_ncMutHasUsefulAdded(mutations)) return;
           clearTimeout(debounceTimer);
           debounceTimer = setTimeout(scheduleProcess, 120);
         }, { childList: true, subtree: true });
-        // 切回前台时补跑一次，避免后台期间累积的 DOM 变动被跳过
+
         document.addEventListener('visibilitychange', () => { if (!document.hidden) scheduleProcess(); });
         scheduleProcess();
       } else {
@@ -5280,13 +4594,6 @@
     waitForBody();
   }
 
-  /* ================================================================
-   *  3b. 统一 MutationObserver 管理器（ncObserve）
-   *  - 相同 target 仅创建一个底层 Observer，回调以 Set 聚合，避免 Observer 无界累积；
-   *  - 内置 document.hidden 跳过（后台标签页不再无谓扫描 DOM）；
-   *  - 不同调用方对同 target 传入不同 options 时自动合并（childList/subtree/attributes/characterData + attributeFilter 取并集）；
-   *  - 按引用计数拆除：仅当某 target 的最后一个回调移除时才 disconnect，互不误伤。
-   * ================================================================ */
   const _ncObsMap = (typeof WeakMap !== 'undefined') ? new WeakMap() : null;
   function _mergeObsOptions(a, b) {
     const o = {
@@ -5307,7 +4614,7 @@
   function ncObserve(target, cb, opts) {
     if (!target || typeof cb !== 'function') return function () {};
     if (!_ncObsMap) {
-      // 极老旧环境兜底：直接裸建一个独立 Observer（放弃合并能力，但保证功能可用）
+
       let o = null;
       try { o = new MutationObserver(cb); o.observe(target, opts || { childList: true, subtree: true }); } catch (e) {}
       return function () { try { if (o) o.disconnect(); } catch (e) {} };
@@ -5317,14 +4624,14 @@
       const options = opts || { childList: true, subtree: true };
       const cbs = new Set();
       const observer = new MutationObserver(function (muts) {
-        if (document.hidden) return; // 后台标签页跳过，切回前台后由各自逻辑/visibilitychange 补跑
+        if (document.hidden) return;
         cbs.forEach(function (fn) { try { fn(muts); } catch (e) {} });
       });
       try { observer.observe(target, options); } catch (e) { return function () {}; }
       entry = { observer: observer, cbs: cbs, options: options };
       _ncObsMap.set(target, entry);
     } else if (opts) {
-      // 复用已有 Observer：合并 options（如 video 倍速仅 childList，好看暂停广告额外需要 attributes:class）
+
       const merged = _mergeObsOptions(entry.options, opts);
       if (JSON.stringify(merged) !== JSON.stringify(entry.options)) {
         entry.options = merged;
@@ -5343,12 +4650,10 @@
     };
   }
 
-  // 播放前贴片广告跳过（优酷 / 腾讯视频共用）：点击跳过按钮 + 隐藏 VIP 浮层。
-  // 仅在 body 上挂一个 MutationObserver，复用上方统一管理器；逻辑与原内联实现一致，仅选择器不同。
   function ncVideoPrerollAdSkip(skipSel, vipSel) {
     let _prerollT;
     ncObserve(document.body, function (muts) {
-      if (!_ncMutHasUsefulAdded(muts)) return;   // 仅新增节点时处理，避免每个 mutation 全文档空扫
+      if (!_ncMutHasUsefulAdded(muts)) return;
       clearTimeout(_prerollT);
       _prerollT = setTimeout(() => {
         $$(skipSel).forEach(btn => { btn.click(); ncBumpStats(1, 'video'); });
@@ -5357,20 +4662,8 @@
     }, { childList: true, subtree: true });
   }
 
-  /* 3c. 统一定时器管理器 —— v1.0.10 起整体上移到文件顶部「0.0a」段。
-   *     原因：本版把 setTimeout 也纳入收口，而 shadow 手法要求「先执行 shadow 再调用」，
-   *     文件里存在顶层立即执行的 setTimeout，故管理器必须前置。 */
-
-  /* ================================================================
-   *  4. 通用广告过滤
-   * ================================================================ */
-  // P0：被动扫描每帧预算 —— 三个全页循环（iframe / 大图 / 固定层）在无限滚动页
-  //   上一次可攒出上千节点，同步全扫会掉帧；每帧最多处理 NC_PASSIVE_BUDGET（200）
-  //   个节点，超了留到下一帧（rAF）。小页面一帧内跑完，行为与原来一致。
-  //   新一次扫描到达时旧队列未跑完的部分直接丢弃（新列表已包含最新 DOM）。
-  //   逐节点判定逻辑原样搬自 passiveAdBlock（含 CSDN 内容守卫），只换执行方式。
   const NC_PASSIVE_BUDGET = 200;
-  let _passiveQueue = null; // { iframes, imgs, fixed, i1, i2, i3, ctx }
+  let _passiveQueue = null;
   function _ncPassiveHideIframe(iframe) {
     const src = iframe.src;
     if (!src) return;
@@ -5383,9 +4676,7 @@
     }
   }
   function _ncPassiveCheckImg(img, ctx) {
-    // 大图/通栏广告：跳过视频播放器 / 正文容器内的图片，避免误删视频封面或文章配图。
-    // ⚠ 一律 ncHideEl 隐藏，不 remove：删掉站点框架（Vue/React）仍引用的节点会导致
-    //   虚拟 DOM 失配，下一次 patch 可能把整块内容渲染掉（CSDN 长文白屏的同类机制）。
+
     if (!img.offsetParent || img.getAttribute(PROCESSED)) return;
     if (img.closest && img.closest('video,[role="video"],.html5-video-player,.bpx-player-video-wrap,article,#content_views,.article_content,.blog-content-box,main')) return;
     const rect = img.getBoundingClientRect();
@@ -5395,11 +4686,7 @@
     }
   }
   function _ncPassiveCheckFixed(el) {
-    // 浮动固定层广告：跳过含 <video> 的播放器容器；未布局完成（面积 0）时不误删，避免 X 视频全屏被误杀。
-    // ⚠ 内容守卫（2026-10-27 用户反馈：CSDN 长文先显示后瞬间空白）：
-    //   固定层里可能包着整篇文章（如 CSDN 的 has-simple-ad-background-skin 背景皮）。
-    //   只要它有实质文本 / 含正文容器 / 面积超过视口 30%，就一律跳过——
-    //   宁可漏掉一个广告，也不能把正文容器隐藏/删除。
+
     if (el.getAttribute(PROCESSED)) return;
     el.setAttribute(PROCESSED, '1');
     const cs = getComputedStyle(el);
@@ -5411,9 +4698,9 @@
     if (!imgs.length) return;
     const img = imgs[0];
     const elArea = el.offsetWidth * el.offsetHeight;
-    if (elArea === 0) return; // 尚未布局，跳过，避免误杀合法固定层
-    if (elArea > window.innerWidth * window.innerHeight * 0.3) { NC_PASSIVE_DIAG.skipped++; return; } // 整页背景皮 / 大容器，不碰
-    if (el.innerText && el.innerText.trim().length > 80) { NC_PASSIVE_DIAG.skipped++; return; }       // 有实质文本，可能是正文容器
+    if (elArea === 0) return;
+    if (elArea > window.innerWidth * window.innerHeight * 0.3) { NC_PASSIVE_DIAG.skipped++; return; }
+    if (el.innerText && el.innerText.trim().length > 80) { NC_PASSIVE_DIAG.skipped++; return; }
     if (el.querySelector && el.querySelector('#content_views,.article_content,.blog-content-box,main,article')) { NC_PASSIVE_DIAG.skipped++; return; }
     const imgArea = img.offsetWidth * img.offsetHeight;
     if (imgArea >= elArea * 0.8 || !el.textContent.trim()) {
@@ -5453,21 +4740,20 @@
   let _passiveLoginChecked = false, _passiveLoginAllow = true;
   let _passiveAt = 0;
   function passiveAdBlock() {
-    // 通用扫描会遍历全页 img / fixed 层：400ms 节流，避免 mutation 风暴下重复扫描。
+
     const _now = Date.now();
     if (_now - _passiveAt < 400) return;
     _passiveAt = _now;
     const cfg = getScriptCfg();
-    // A3：kgpingbis 三态归一（兼容旧版布尔存储与测试 fixture）。off/假值=关闭；all=全站；其余=仅已知站点
+
     if ((!cfg.kgpingbis || cfg.kgpingbis === 'off') && !cfg.kgpingbiiframe) return;
-    // 作用域：known（默认）仅已知站点；all 才全站扫描（更重）
+
     if (cfg.kgpingbis !== 'all' && !inKnownDomain()) return;
 
     let allow = true;
     const loginHosts = ['suning.com', 'vip.com', 'jd.com', 'taobao.com', 'mall.com', 'tmall.com'];
     if (loginHosts.some(h => inHost(h))) allow = false;
 
-    // 登录输入框检测只需做一次：页面加载后登录状态通常不会动态翻转
     if (allow && !_passiveLoginChecked) {
       _passiveLoginChecked = true;
       const inputs = $$('input:visible, [type="password"], [type="email"]');
@@ -5481,7 +4767,6 @@
     }
     if (!_passiveLoginAllow) return;
 
-    // P0：三处扫描先取列表、再按每帧预算分片处理（见 _ncPassiveEnqueue）。
     let _iframes = [], _imgs = [], _fixed = [];
     let _ctx = null;
     if (cfg.kgpingbiiframe && allow) _iframes = $$('iframe');
@@ -5497,43 +4782,29 @@
     if (_iframes.length || _imgs.length || _fixed.length) _ncPassiveEnqueue(_iframes, _imgs, _fixed, _ctx);
   }
 
-  /* ================================================================
-   *  5. 站点模块
-   * ================================================================ */
-
-  // --- 百度搜索（2026 全面重构） ---
   function processBaidu() {
     if (!inHost('baidu.com')) return;
     const cfg = getScriptCfg();
     updateBaiduHotClass();
 
-    // 首页广告
-    // 【修复】原先只调用 $$() 取数组却没做任何处理，等于空转，开关根本不生效
     if (cfg.kgbaidued && (/^(https:\/\/www\.baidu\.com\/?(\?.*)?)$/.test(HREF()) || inHref('www.baidu.com/?'))) {
       $$('.san-card[tpl="feed-ad"],.s-news-wrapper .s-news-item[data-lnnc]').forEach(el => el.remove());
     }
 
-    // 结果卡片打标：美化 CSS 与关键词过滤共用（PC 端搜索结果页）
     ncTagResultUnits();
 
-    // 百家号
     if (inHref('baijiahao.baidu.com/s') && cfg.baiduhot) {
       $$('[class^="index-module_topList"]').forEach(el => el.remove());
     }
 
-    // 百度搜索 PC
     if (inHref('www.baidu.com/s') && !inHref('&rtt=')) {
-      // 小程序类广告由广告过滤开关控制（热搜榜由 baiduhot CSS class 单独控制）
+
       if (cfg.kgbaidued) {
         $$('.c-result[srcid="xcx_multi"]').forEach(el => el.remove());
       }
 
-      // 移除右侧登录提示等浮层（保留热搜栏，由 baiduhot 单独控制）
       $$('.hint_right_middle').forEach(el => el.remove());
 
-      // 广告结果
-      // 【重要】百度新布局下普通结果同样使用 .c-container，绝不能无差别 remove()，
-      // 否则整列结果会被清空（历史恶性 bug）。必须先判定「广告 / 推广」标记再删。
       if (cfg.kgbaidued) {
         $$('#content_left .c-container,.c-result-content').forEach(el => {
           if (el.getAttribute('nc-ad-checked')) return;
@@ -5545,17 +4816,11 @@
         });
       }
 
-      // 护眼模式：已由 bootCore 阶段 3 的 applyEyeCare() 全屏蒙版全局接管（全站生效 + 覆盖全面 + 视觉柔和 + 20-20-20 休息提醒），
-      //   这里不再给白名单元素逐个刷 background-color（旧实现只在百度结果页生效、且漏掉白底子元素导致绿底+白卡片割裂）。
-
-      // 搜索结果项处理
       processBaiduResults(cfg);
     }
 
-    // 百度搜索移动端
     if (inHref('.baidu.com/s') && !inHref('&rtt=') && IS_MOBILE) {
-      // 【修复】原写法每轮都会新建一个浮动按钮（旧按钮只被隐藏、从不移除），
-      // 且 $$('.zxbcopenxcd') 是空转语句。改为存在即跳过，彻底根治按钮累积。
+
       if (cfg.baidumenu && !$('.zxbcopenxcd')) {
         const btn = document.createElement('div');
         btn.className = 'zxbcopenxcd';
@@ -5565,9 +4830,6 @@
         btn.addEventListener('click', () => openSettings());
         setTimeout(() => { if (btn) btn.style.display = 'none'; }, 3000);
       }
-
-      // 护眼模式（移动端）：同样由 applyEyeCare() 全局蒙版接管，不再逐元素刷背景色
-      //   （旧实现选择器列表 #page-bd article,... 同样存在白底子元素漏掉、割裂问题，且仅限百度结果页）。
 
       $$('.c-result-content,.result.c-container.new-pmd .c-result-content').forEach(el => {
         if (el.getAttribute('nc-filtered')) return;
@@ -5600,24 +4862,20 @@
       });
     }
 
-    // 百度图片
     if (inHref('baidu.com/sf/vsearch?pd=image_content') && cfg.kgbaidued) {
       $$('[class^="sfc-image-content-waterfall-item"]').forEach(el => {
         if ($('.sfc-image-content-img-toolbar-ad-text', el) || $('.commodity-row-item', el)) el.remove();
       });
     }
 
-    // 百度地图
     if (inHref('map.baidu.com/search')) {
       $$('.damoce-search-item.damoce-search-item-nopoi').forEach(el => el.remove());
     }
 
-    // 百度经验
     if (inHref('jingyan.baidu.com/search')) {
       $$('.ec_ad').forEach(el => { const p = el.parentElement; el.remove(); if (p) p.remove(); });
     }
 
-    // 百度视频
     if ((inHref('video.baidu.com') || inHref('v.baidu.com')) && cfg.kgbaidued) {
       $$('#pcshortchannelTopRight,#__lawnImageContainer').forEach(el => {
         let p = el; for (let i = 0; i < 3 && p; i++) p = p.parentElement;
@@ -5641,7 +4899,6 @@
       if (!h3link) return;
       let url = h3link.href;
 
-      // 检测广告标签
       const spans = $$('span', item);
       for (const s of spans) {
         if (/^(广告|推广|商业推广)$/.test(s.textContent)) {
@@ -5649,13 +4906,11 @@
         }
       }
 
-      // 关键词过滤
       if (ncContentBlock(cfg)) {
         const text = (h3link.textContent || '') + ($('.c-abstract', item)?.textContent || '');
         if (_kwHit(text)) { item.remove(); return; }
       }
 
-      // 解析百度跳转链接 + favicon + 网址过滤
       if (url && url.includes('baidu.com/link?')) {
         if (!url.includes('eqid')) url += '&wd=&eqid=';
         try { ncNetLog(url, 'baiduLink'); } catch (e) {}
@@ -5682,7 +4937,6 @@
         });
       }
 
-      // 非跳转链接 favicon
       if (cfg.baidulogo && url && !url.includes('baidu.com/link?')) {
         try {
           const domain = new URL(url).hostname;
@@ -5693,12 +4947,10 @@
     });
   }
 
-  // --- Google 搜索（2026 增强） ---
   function processGoogle() {
     if (!inHost('google.com') || !inHref('/search?')) return;
     const cfg = getScriptCfg();
 
-    // 控制面板按钮
     if (!$('#bingconfig_btn')) {
       const hdtb = $('#hdtb-tls');
       if (hdtb) {
@@ -5713,13 +4965,10 @@
       }
     }
 
-    // 隐藏 AI Overview
-    // 【修复】原先只调用 $$() 取数组却没做任何处理，等于空转，开关根本不生效
     if (cfg.googleAI === true) {
       $$('div[data-testid="ai-overview"],.hdzaWe,.cUnQKe').forEach(el => el.remove());
     }
 
-    // 结果卡片打标：美化 CSS 与下面的关键词过滤共用，Google 改版后仍能自愈
     ncTagResultUnits();
 
     if (!ncContentBlock(cfg)) return;
@@ -5752,7 +5001,6 @@
     });
   }
 
-  // --- Bing 搜索 ---
   function processBing() {
     if (!inHost('bing.com') || !inHref('/search?') || !inHref('q=')) return;
     const cfg = getScriptCfg();
@@ -5778,17 +5026,14 @@
       });
     }
 
-    // 隐藏 Bing AI / Copilot
-    // 【修复】原先只调用 $$() 取数组却没做任何处理，等于空转，开关根本不生效
     if (cfg.bingAI === true) {
       $$('#b_sydConvCont,#b_sydResults,.b_sydConv,.cib-serp-main,.b_deep').forEach(el => el.remove());
     }
 
-    // 结果卡片打标（美化 CSS 与下面的关键词过滤共用）
     ncTagResultUnits();
 
     if (ncContentBlock(cfg)) {
-      // 【修复】原写法先 remove() 掉全部 li.b_algo（整页结果清空），再对 undefined 链式 forEach 抛异常
+
       $$('#b_results .' + NC_CARD_CLS).forEach(item => {
         if (item.getAttribute(PROCESSED)) return;
         item.setAttribute(PROCESSED, '1');
@@ -5804,12 +5049,10 @@
     }
   }
 
-  // --- 360 搜索 ---
   function process360() {
     if (!inHost('so.com')) return;
     const cfg = getScriptCfg();
 
-    // 结果卡片打标：美化 CSS 依赖 .nc-result-card（修复：此前漏调，导致 360 结果页无卡片美化）
     ncTagResultUnits();
 
     if (HREF() === 'https://www.so.com/' || HREF() === 'https://www.so.com' || inHref('www.so.com/?')) {
@@ -5865,7 +5108,7 @@
       if (inHref('news.so.com')) $$('li[data-from="ad"]').forEach(el => el.remove());
       if (inHref('tv.360kan.com')) $$('li>div[data-so-mod="list-ad"],li>div[data-so-c="list-ad"]').forEach(el => el.remove());
       if (inHref('image.so.com')) {
-        // 【修复】原写法先删光所有 li.cell，再对 undefined 链式 forEach
+
         $$('li.cell').forEach(li => { const s = $('s', li); if (s && (s.textContent || '').trim() === '广告') li.remove(); });
       }
       if (inHref('ly.so.com')) {
@@ -5880,15 +5123,13 @@
     }
   }
 
-  // --- Yandex 搜索（2026-09 新增：美化 + 去广告）---
   function processYandex() {
     if (!inHost('yandex.com')) return;
     const cfg = getScriptCfg();
-    // 结果卡片打标：美化 CSS 依赖 .nc-result-card（修复：此前漏调，导致 Yandex 结果页无卡片美化）
-    // 须在「去广告」开关（kgyandexed）之前执行，使美化独立于去广告生效
+
     ncTagResultUnits();
     if (!cfg.kgyandexed) return;
-    // 隐藏赞助/广告结果条目：Yandex 推广位自带专属容器（.serp-item__ad）或广告类标记
+
     $$('.serp-item').forEach(item => {
       if (item.getAttribute('yandex-ad-done')) return;
       if ($('.serp-item__ad', item) || $('[class*="advert"]', item) || $('[data-fast-wzrd]', item)) {
@@ -5899,14 +5140,13 @@
     });
   }
 
-  // --- 小红书（2026-09 新增：页面广告清理）---
   function processXHS() {
     if (!inHost('xiaohongshu.com')) return;
     const cfg = getScriptCfg();
     if (!cfg.xhsclean) return;
-    // 登录墙 / 开屏（CSS 已隐藏，这里兜底 remove 已插入的 DOM，避免 SPA 残留）
+
     $$('.login-popup-container,.login-container,.sign-container,.login-mask').forEach(el => el.remove());
-    // 信息流推广卡片：含赞助/广告标记的笔记
+
     $$('section.note-item').forEach(card => {
       if (card.getAttribute('xhs-cleaned')) return;
       if ($('.ad-badge,[class*="sponsor"],[class*="Sponsor"],[class*="promote"],[class*="Promote"]', card)) {
@@ -5916,13 +5156,12 @@
     });
   }
 
-  // --- 掘金（2026-09 新增：广告清理）---
   function processJuejin() {
     if (!inHost('juejin.cn')) return;
     const cfg = getScriptCfg();
     if (!cfg.juejinclean) return;
     $$('.login-mask,.login-dialog,.auth-modal').forEach(el => el.remove());
-    // 信息流 / 列表中的推广文章卡片：带广告类或「广告/赞助」专属标记
+
     $$('.article-item,.entry-item').forEach(card => {
       if (card.getAttribute('jj-cleaned')) return;
       const adEl = $('[class*="ad"],[class*="Ad"],[class*="sponsor"],[class*="Sponsor"],[class*="promote"],[class*="Promote"]', card);
@@ -5937,7 +5176,6 @@
     });
   }
 
-  // --- 思否 SegmentFault（2026-09 新增：广告清理）---
   function processSegmentfault() {
     if (!inHost('segmentfault.com')) return;
     const cfg = getScriptCfg();
@@ -5946,10 +5184,6 @@
     $$('.sf-hl-ad,.article__ad,.ad-box,[class*="sf-ads"],[class*="sfAds"],.aside__ad').forEach(el => el.remove());
   }
 
-  // ── 3A（2.0.0）B站弹幕过滤 ──────────────────────────────────────────
-  //   仅处理 DOM 渲染的弹幕行（.bpx-player-dm / .danmaku-item）；B站播放器
-  //   大部分弹幕画在 canvas 上，逐条 DOM 过滤够不着 —— HELP 里已诚实说明，
-  //   Canvas 弹幕请配合 B站自带「弹幕屏蔽词」。开关默认关。
   function ncBiliDanmakuShouldHide(text, cfg) {
     if (!cfg || !cfg.biliDanmaku) return false;
     return ncKwListHit(text, ncParseKwList(cfg.biliDanmakuKeywords));
@@ -5982,10 +5216,6 @@
     return n;
   }
 
-  // ── 3A（2.0.0）知乎低质量回答过滤 ───────────────────────────────────
-  //   保守规则（不误删正常回答）：同时满足「短（正文 < 最短字数）且低赞（赞同 < 最少赞同）」
-  //   才隐藏；或「已被知乎折叠且低赞」且折叠子开关开启时隐藏。白名单（作者名 / 关键词）
-  //   命中的回答永不隐藏。隐藏是 display:none（非 remove），顶部恢复条可一键恢复。
   function ncZhihuUpvotes(item) {
     try {
       var btn = item.querySelector('.VoteButton--up') || item.querySelector('[aria-label*="赞同"]');
@@ -6012,7 +5242,7 @@
       var author = (item.querySelector('.AuthorInfo-name') || {}).textContent || '';
       var inner = item.querySelector('.RichContent-inner');
       var text = (inner ? inner.textContent : (item.textContent || '')) || '';
-      // 白名单：作者名或正文命中任一条即保留（白名单条目按 ncParseKwList 解析，支持正则）
+
       if (ncKwListHit(author + '\n' + text, ncParseKwList(cfg.zhihuLQWhitelist))) return false;
       var len = text.replace(/\s+/g, '').length;
       var up = ncZhihuUpvotes(item);
@@ -6077,10 +5307,6 @@
     return n;
   }
 
-  // ── 3A（2.0.0）微博时间线清理 ───────────────────────────────────────
-  //   推广判定只认「推广/广告/热推」徽章叶节点或广告容器，不按正文关键词误杀；
-  //   去重按正文归一化（去空白后前 120 字）判同文，首条保留、后续隐藏。隐藏均为
-  //   display:none（非 remove），关闭开关即恢复。开关默认关。
   var NC_WEIBO_SEEN = new Set();
   function ncWeiboNormText(t) {
     return String(t || '').replace(/\s+/g, '').slice(0, 120);
@@ -6097,10 +5323,7 @@
       return false;
     } catch (e) { return false; }
   }
-  // 桌面 / 移动共用同一套清理逻辑，只换条目与正文选择器：
-  //   桌面 .vue-recycle-scroller__item-view + .wbpro-feed-content，
-  //   移动 .card + .weibo-text（m.weibo.cn 的 Vue 列表卡片；本机出口被新浪访客系统墙挡住、
-  //   且移动页是客户端渲染，无法在本地核对真实 DOM，移动选择器待捞海真机核对）。
+
   function ncWeiboTimelinePass(root, itemSel, contentSel) {
     var cfg = getScriptCfg();
     if (!cfg.weiboTimeline) return 0;
@@ -6108,9 +5331,7 @@
     try {
       (root || document).querySelectorAll(itemSel).forEach(function (item) {
         if (item.getAttribute('data-nc-wb-hidden')) return;
-        // 已处理过（首条正文的键已记入去重集合）：重复跑直接跳过，否则首条会被
-        // 自己当成「重复」误藏。根因是启动时 processWeibo 会跑两次（阶段 4 分派 +
-        // startObserver 初始 scheduleProcess），移动端第一轮端到端实跑时暴露。
+
         if (item.getAttribute('data-nc-wb-seen')) return;
         var hide = false;
         if (cfg.weiboTimelineHidePromo && ncWeiboIsPromo(item)) hide = true;
@@ -6145,7 +5366,7 @@
         el.style.display = '';
         n++;
       });
-      // 去重集合已清空，「已处理」标记同步清掉，否则下次 apply 会跳过这些条目。
+
       (root || document).querySelectorAll('[data-nc-wb-seen]').forEach(function (el) {
         el.removeAttribute('data-nc-wb-seen');
       });
@@ -6154,8 +5375,6 @@
     return n;
   }
 
-  // --- 知乎收起保护：自动展开只点一次，用户亲手收起的不再顶回 ---
-  //   根因：processZhihu 曾对展开按钮无条件连点，碰上 observer 重跑会把用户刚点的「收起」顶回去。
   const ZHIHU_EXPANDED = new WeakSet();
   const ZHIHU_USER_COLLAPSED = new WeakSet();
   function zhihuAnswerRoot(el) {
@@ -6165,8 +5384,7 @@
   function zhihuHookUserCollapse() {
     if (document._ncZhihuCollapseHook) return;
     document._ncZhihuCollapseHook = true;
-    // 捕获阶段先于按钮自身的 toggle：点「收起」时按钮已带 data-zop-retract-question，
-    // 点「展开」时还没带上，所以只会记下用户真正的收起动作。
+
     document.addEventListener('click', function (e) {
       const btn = e.target && e.target.closest ? e.target.closest('[data-zop-retract-question]') : null;
       if (!btn) return;
@@ -6181,12 +5399,11 @@
     const root = zhihuAnswerRoot(btn) || btn;
     if (ZHIHU_USER_COLLAPSED.has(root) || ZHIHU_EXPANDED.has(root)) return false;
     try { btn.click(); } catch (err) { return false; }
-    // 点完再记账：点击抛错时不标记，下次重跑还能重试。
+
     ZHIHU_EXPANDED.add(root);
     return true;
   }
 
-  // --- 知乎（2026 增强） ---
   function processZhihu() {
     if (!inHost('zhihu.com')) return;
     const cfg = getScriptCfg();
@@ -6196,33 +5413,26 @@
       if (linkP) { location.replace(linkP.textContent.trim()); return; }
     }
 
-    // 3A：低质量回答过滤（独立于 kgzhihued，不必先开广告过滤）
     if (cfg.zhihuLowQuality) ncApplyZhihuLowQuality();
 
     if (!cfg.kgzhihued) return;
 
     zhihuHookUserCollapse();
 
-    // 移除登录弹窗
-    // 【修复】原写法先 remove() 再取关闭按钮，弹窗被直接删掉（易触发 React 状态错乱）
     $$('.signFlowModal-container,.Modal-wrapper').forEach(el => {
       const closeBtn = $('.Button.Modal-closeButton.Button--plain', el) || $('.Modal-closeButton', el);
       if (closeBtn) closeBtn.click();
       else el.remove();
     });
 
-    // 移除"打开App"按钮
     $$('.MobileAppHeader-link,.OpenInAppButton,.app-download-btn').forEach(el => el.remove());
 
-    // 移除"立即登录/注册"
-    // 【修复】原写法无差别删除了页面上所有蓝色主按钮（登录/关注/提交全部消失）
     $$('.Button.Button--primary.Button--blue').forEach(btn => {
       if (/立即登录|注册/.test(btn.textContent || '')) {
         if (btn.parentElement) btn.parentElement.style.display = 'none';
       }
     });
 
-    // 盐选内容标记
     if (ncContentBlock(cfg)) {
       $$('.KfeCollection-PcCollegeCard,.KfeCollection-AnswerListCard').forEach(el => {
         el.style.opacity = '0.3';
@@ -6230,17 +5440,14 @@
       });
     }
 
-    // 登录页重定向
     if (inHref('zhihu.com/signin?')) {
       location.replace('https://www.zhihu.com/explore');
     }
 
-    // 自动展开回答（只点一次：文案过滤 + 每回答记账，用户收起的不再顶回）
     if (inHref('zhihu.com/question')) {
       $$('.Button.ContentItem-expandButton').forEach(zhihuExpandOnce);
     }
 
-    // 关键词过滤（问题页 + 搜索页）
     if (ncContentBlock(cfg)) {
       if (inHref('zhihu.com/question')) {
         $$('.List-item').forEach(item => {
@@ -6261,45 +5468,35 @@
     }
   }
 
-  // --- B站（2026 重大更新） ---
   function processBilibili() {
     if (!inHost('bilibili.com')) return;
     const cfg = getScriptCfg();
 
-    // 页面世界 hook：不在此处装（见 installBilibiliPageHooks，须在 boot 阶段 2
-    //   document-start 时注入页面世界；等 observer 空闲回调再装，播放器多半已请求完 playurl）
-
-    // 登录弹窗处理
     if (cfg.kgbiliLogin) {
       $$('.bili-mini-login,.login-tip,.bili-header__login-panel,.login-popup').forEach(el => {
         el.style.display = 'none';
       });
-      // 移除登录遮罩
+
       const loginMask = $('.bpx-player-video-wrap .bpx-player-login-mask');
       if (loginMask) loginMask.remove();
-      // 移除"请登录后观看"提示
+
       $$('.bpx-player-login-tip,.bpx-player-ending-login').forEach(el => el.remove());
     }
 
-    // 3A：弹幕过滤（独立于 kgbilied；仅视频/番剧播放页，observer 重跑即覆盖新弹幕行）
     if (cfg.biliDanmaku && (inHref('bilibili.com/video/') || inHref('bilibili.com/bangumi/'))) {
       ncApplyBiliDanmakuFilter(document);
     }
 
-    // 2.0.4：B站系列融合 —— 未登录评论（视频页），独立于 kgbilied
     if (cfg.biliComments) ncBiliInitComments();
 
     if (!cfg.kgbilied) return;
 
-    // 隐藏看板娘
-    // 【修复】只做隐藏，不做删除（原写法连按钮一起删，看板娘无法再被唤起）
     $$('.minimize-btn.pointer.bg-contain').forEach(btn => {
       btn.style.display = 'none';
       const haruna = $('.haruna-ctnr.none-select');
       if (haruna) haruna.style.display = 'none';
     });
 
-    // 推广卡片（2026 新选择器）
     $$('.bili-video-card').forEach(card => {
       const link = $('a', card);
       if (link && (link.href.includes('cm.bilibili.com/cm/api/fees') || link.href.includes('cm.bilibili.com'))) {
@@ -6308,24 +5505,19 @@
       if (card.querySelector('.bili-video-card__info--ad')) card.style.display = 'none';
     });
 
-    // 小火箭广告
     $$('.vcd-ad-container,.video-page-special-card,.ad-report.video-card-ad-small').forEach(el => {
       el.remove();
     });
 
-    // 首页运营卡片
     $$('.floor-single-card[data-loc-id],.banner-card').forEach(el => el.remove());
 
-    // 直播广告
     $$('.bili-live-card__info--ad,.pop-live-small-mode').forEach(el => el.remove());
 
-    // 视频播放页右侧广告
     if (inHref('bilibili.com/video/')) {
       $$('#right-bottom-banner,.video-page-special-card,.ad-con').forEach(el => el.remove());
       $$('.bpx-player-ending-activity').forEach(el => { el.style.display = 'none'; });
     }
 
-    // 搜索结果 + 评论过滤
     if (inHref('search.bilibili.com/') && ncContentBlock(cfg)) {
       $$('.video-list-item > .bili-video-card').forEach(card => {
         const text = card.textContent || '';
@@ -6341,15 +5533,12 @@
     }
   }
 
-  // --- B站未登录评论（2.0.4） ---
-  //   未登录时 B站不渲染评论区；本模块用免登录 view 接口取 aid，再经页面世界 WBI 签名桥
-  //   调 x/v2/reply/wbi/main 自绘评论区（只读）。失败只留一行提示；登录后不启动。
   var ncBiliCommentsState = { bvid: '', loaded: false, sort: 2, nextOffset: '', loading: false, done: false, aid: 0 };
   function ncBiliCurrentBvid() {
     var m = location.pathname.match(/\/video\/(BV[0-9A-Za-z]+)/);
     return m ? m[1] : '';
   }
-  // 经页面世界签名桥给参数做 WBI 签名（MD5 + mixin key 只在页面世界里，内容世界不复制）
+
   function ncBiliWbiSign(params) {
     return new Promise(function (resolve, reject) {
       var id = 'nc' + Date.now() + Math.floor(Math.random() * 1e6);
@@ -6365,7 +5554,7 @@
       setTimeout(function () { finish(reject, new Error('sign timeout')); }, 8000);
     });
   }
-  // 带 WBI 签名的评论接口请求
+
   function ncBiliApi(path, params) {
     return ncBiliWbiSign(params).then(function (qs) {
       return fetch('https://api.bilibili.com' + path + '?' + qs, { credentials: 'include' });
@@ -6520,17 +5709,6 @@
       .catch(function () { var s3 = box.querySelector('.nc-bili-cmt-status'); if (s3) s3.textContent = '视频信息获取失败'; });
   }
 
-  // B站未登录画质解锁（2026-12-13 重写，修 GreasyFork yfei 2026-12-13 反馈「B站画质解锁无效」）
-  //   旧版三处失效：① @inject-into content 下 hook 的是 content 世界的 XHR，页面播放器
-  //   （页面世界里独立的 fetch/XHR）根本走不到；② URL 仍匹配已下线的 /x/player/v2，
-  //   现接口是 /x/player/wbi/v2（WBI 签名）；③ 从不碰真正出流的 playurl，且装得太晚
-  //   （observer 空闲回调，播放器多半已请求完）。新版在 boot 阶段 2（document-start）
-  //   把自包含脚本注入页面世界，同时 hook fetch + XHR：playurl 按 qn=80 + try_look=1
-  //   重新 WBI 签名请求并归一化响应，player/wbi/v2 改写画质字段，并吞掉 SSR 的低画质
-  //   __playinfo__。页面世界与 content 世界隔离，注入脚本只能用页面原生 API（无 GM_*、无 dbg）。
-  // B站页面世界 hook 集合（2.0.4：画质解锁 + 防自动暂停 + 首页刷新免登录 + 直播最高画质 + WBI 签名桥）
-  //   flags 由 boot 阶段 2b 传入；各分支自查登录态：画质/防暂停/首页刷新/签名桥只在未登录时生效，
-  //   直播分支只在已登录时生效。注入体是自包含字符串：里面不用反引号 / ${}。
   function installBilibiliPageHooks() {
     if (installBilibiliPageHooks._done) return;
     installBilibiliPageHooks._done = true;
@@ -6915,13 +6093,11 @@
     } catch (e) { dbg('[NetClean] B站页面 hook 注入失败', e); }
   }
 
-  // --- 豆瓣 ---
   function processDouban() {
     if (!inHost('douban.com')) return;
     const cfg = getScriptCfg();
     if (!cfg.kgdoubaned) return;
 
-    // 登录墙绕过：豆瓣现在不登录也能看大部分内容，但会弹登录窗
     $$('.login-pop,.TalionNav-static,.account-login').forEach(el => {
       el.style.display = 'none';
       const mask = $('.mask,.ui-dialog-mask');
@@ -6954,14 +6130,10 @@
     }
   }
 
-  // --- 微博 ---
   function processWeibo() {
     if (!inHost('weibo.com') && !inHost('weibo.cn')) return;
     const cfg = getScriptCfg();
-    // 移动端 m.weibo.cn：时间线清理 + 关键词过滤（移动 DOM 以 .card 卡片为主）。
-    //   关键词命中用 display:none + data-nc-wb-hidden（与时间线清理同一标记，关开关即恢复），
-    //   不直接 remove() —— 移动列表同样是 Vue 渲染，删节点易致虚拟 DOM 错位（CSDN 白屏同款教训）。
-    //   视频下载按钮本轮不做：移动播放器结构与桌面不同，待真机核对后再接。
+
     if (inHost('weibo.cn')) {
       if (cfg.weiboTimeline) ncApplyWeiboMobileTimeline();
       if (ncContentBlock(cfg)) {
@@ -6976,7 +6148,7 @@
       }
       return;
     }
-    // 3A：时间线清理（独立于内容屏蔽总开关与微博视频下载开关）
+
     if (cfg.weiboTimeline) ncApplyWeiboTimeline();
     if (!ncContentBlock(cfg) && !cfg.kgweibomv) return;
 
@@ -7011,9 +6183,7 @@
         if (optBox) {
           const div = document.createElement('div');
           div.className = 'woo-box-flex woo-box-alignCenter Detail_opt_2w8oi';
-          // 下载链接用 DOM 赋值而非 innerHTML 拼接：tech.src 是页面视频元素的 src，
-          // 属于「页面数据」而非我方常量，不做转义就拼进 HTML 等于把页面数据当代码执行。
-          // 用 a.href 赋值则由浏览器按 URL 语义处理，天然免疫属性注入。
+
           div.innerHTML = '<i class="star-font star-font--retweet"></i>';
           const dlLink = document.createElement('a');
           dlLink.className = 'star-f12';
@@ -7027,14 +6197,12 @@
     }
   }
 
-  // --- YouTube（2026 增强） ---
   function processYoutube() {
     if (!inHost('youtube.com')) return;
     const cfg = getScriptCfg();
 
     if (cfg.kgyoued) {
-      // 智能广告跳过：只在检测到广告时才加速轮询，离开 YouTube 自动清理
-      // 用静态标志保证定时器只创建一次（YouTube 是 SPA，processYoutube 会被反复调用，否则定时器无界累积）
+
       if (!processYoutube._skipStarted) {
         processYoutube._skipStarted = true;
         let skipTimer = null;
@@ -7046,7 +6214,7 @@
           if (skipBtn) { skipBtn.click(); ncBumpStats(1, 'video'); return true; }
           const overlayClose = document.querySelector('.ytp-ad-overlay-close-button');
           if (overlayClose) { overlayClose.click(); ncBumpStats(1, 'video'); return true; }
-          // 检测是否有广告正在播放
+
           const hasAd = document.querySelector('.ytp-ad-player-overlay,.ytp-ad-image-overlay');
           if (hasAd && !fastPoll) {
             fastPoll = true;
@@ -7057,7 +6225,7 @@
             clearInterval(skipTimer);
             skipTimer = setInterval(trySkip, 1500);
           }
-          // 加速广告播放
+
           const adVideo = document.querySelector('.video-stream.html5-main-video[src*="googlevideo.com"]');
           if (adVideo && document.querySelector('.ytp-ad-player-overlay')) {
             adVideo.playbackRate = 16;
@@ -7067,20 +6235,15 @@
         skipTimer = setInterval(trySkip, 500);
         trySkip();
 
-        // 页面卸载时清理定时器，避免 SPA / 跨域跳转后残留轮询
         const stopSkip = () => { if (skipTimer) { clearInterval(skipTimer); skipTimer = null; } };
         window.addEventListener('pagehide', stopSkip, { once: true });
       }
 
-      // 移除广告元素（幂等，每次调用都做）
       $$('#player-ads,#sparkles-container,#masthead-ad,ytd-compact-promoted-item-renderer,ytd-video-masthead-ad-v3-renderer,ytd-display-ad-renderer').forEach(el => el.remove());
     }
 
-    // 视频下载按钮已迁移到 initYoutubeRotate 的工具栏（YouTube 新版 #info-contents 已不存在）
-
-    // 搜索结果/推荐过滤
     if (ncContentBlock(cfg)) {
-      // 【修复】原写法把首页/搜索页所有视频卡片全部 remove()，YouTube 直接白屏
+
       $$('ytd-rich-item-renderer,ytd-video-renderer,ytd-compact-video-renderer').forEach(item => {
         if (item.getAttribute('yt-filtered')) return;
         item.setAttribute('yt-filtered', '1');
@@ -7096,7 +6259,6 @@
     }
   }
 
-  // --- Twitter/X ---
   function processTwitter() {
     if (!inHost('twitter.com') && !inHost('x.com')) return;
     const cfg = getScriptCfg();
@@ -7105,7 +6267,6 @@
       if (article.getAttribute('d-twitter')) return;
       article.setAttribute('d-twitter', '1');
 
-      // 推广推文
       if (cfg.kgtwied) {
         const spans = $$('span', article);
         for (const s of spans) {
@@ -7115,7 +6276,6 @@
         }
       }
 
-      // 视频下载
       if (cfg.kgtwimv) {
         const videos = $$('video', article);
         if (videos.length && !article.getAttribute('d-vurl')) {
@@ -7144,11 +6304,6 @@
     });
   }
 
-  // --- CSDN（2026 增强） ---
-  // CSDN 展开：每个按钮只点一次（data-nc-opened），且用户正在输入时绝不程序化点击。
-  //   - 参考 AutoUnfold：给按钮打 opened 标记，避免每轮 processCSDN 重复 click 抢焦点；
-  //     顶部搜索栏会因焦点被抢而「展开后又自动收回」。
-  //   - .btn_mod 是部分「关注博主阅读全文」模板的展开按钮；.hide-preCode-bt 是代码块展开。
   function ncCsdnClickOnce(el) {
     if (!el || el.getAttribute('data-nc-opened') === '1') return;
     el.setAttribute('data-nc-opened', '1');
@@ -7173,7 +6328,7 @@
   let _csdnExpandAt = 0;
   let _csdnLastRun = 0;
   function ncCsdnExpandNow() {
-    if (ncUserTyping()) return; // 用户在输入 / 搜索栏聚焦：不要抢焦点
+    if (ncUserTyping()) return;
     $$('.hide-preCode-bt,.btn_mod,.btn_comment_readmore,.hide-article-box .btn-readmore,.readall_box .btn-readmore').forEach(ncCsdnClickOnce);
     $$('#article_content,.article_content,.blog-content-box').forEach(el => {
       if (el.style.overflow !== 'auto') el.style.overflow = 'auto';
@@ -7184,19 +6339,14 @@
 
   function processCSDN() {
     if (!inHost('csdn.net')) return;
-    // 整函数节流：mutation 风暴下一篇文章可触发 170+ 次，每个子功能都全文档查询会浪费 CPU。
+
     const _now = Date.now();
     if (_now - _csdnLastRun < 200) return;
     _csdnLastRun = _now;
     const cfg = getScriptCfg();
 
     if (cfg.csdnAd === true) {
-      // 【CSDN 白屏修复】原先 remove() 会破坏 CSDN Vue 的虚拟 DOM 引用 → patch 抛
-      //   HierarchyRequestError（appendChild on text node）→ 首页信息流渲染中断、整页空白。
-      //   改为非破坏性隐藏；并移除语义模糊的 .template-box（它可能是首页/文章的信息流模板，
-      //   删掉就是整块空白），只保留明确的广告位。
-      //   ⚠ 同样不要碰 .readall_box / .hide-article-box：长文「阅读全文」模板里它们可能是
-      //   正文的祖先容器，隐藏/删除都会让整篇文章消失（整页空白）。
+
       const _adEls = $$('.wwads-cn.wwads-vertical,.ad_fullWidth,#kp_box_blog_up,#kp_box_www_swiper,#blogExtensionBox,.recommend-ad-box,.csdn-toolbar-ad,.csdn-ads');
       const _ifrEls = $$('iframe[src*="kunpeng-sc.csdn"]');
       const _ovlEls = $$('.passport-login-container,.weixin-shadowbox.wap-shadowbox');
@@ -7207,17 +6357,14 @@
       _ovlEls.forEach(ncHideEl);
     }
 
-    // 展开全文 + 代码块
     if (cfg.csdnExpand === true) {
-      // processCSDN 在 mutation 上非常高频（实测一页 170+ 次）：400ms 节流，
-      // 避免每轮都全文档查 5 组展开选择器；真正的展开由 opened 标记 + 延迟重试兜底。
+
       const now = Date.now();
       if (now - _csdnExpandAt > 400) {
         _csdnExpandAt = now;
         ncCsdnExpandNow();
       }
-      // SPA / 相关推荐进入新文章：按钮可能晚于本次 processCSDN 出现，URL 变化后补几次。
-      // 每个 URL 只排一次；opened 标记保证每个按钮只点一次，不会反复抢焦点。
+
       if (_csdnExpandUrl !== location.href) {
         _csdnExpandUrl = location.href;
         _csdnExpandAt = 0;
@@ -7225,27 +6372,24 @@
       }
     }
 
-    // CSDN 外链重定向
     if (cfg.csdnLink === true && inHref('link.csdn.net/?target=')) {
       const loadBtn = $('a.loading-btn');
       if (loadBtn) location.replace(loadBtn.href);
     }
 
-    // 纯净阅读模式
     if (cfg.csdnClean === true && inHref('blog.csdn.net')) {
       const _cleanEls = $$('.blog_container_aside,.aside-box,.recommend-box,.first-recommend-box,.template-box,.csdn-side-toolbar');
       NC_CSDN_DIAG.clean = _cleanEls.length;
       _cleanEls.forEach(ncHideEl);
       const main = $('#mainBox, main, .blog-content-box');
       if (main) {
-        // 只在值不同时写，避免 processCSDN 每轮重复触发布局
+
         if (main.style.margin !== '0 auto') main.style.margin = '0 auto';
         if (main.style.maxWidth !== '860px') main.style.maxWidth = '860px';
         if (main.style.float !== 'none') main.style.float = 'none';
       }
     }
 
-    // 解除复制限制（只在首次绑定一次，避免 processCSDN 被反复调用时 copy 监听无界累积）
     if (!processCSDN._copyBound) {
       processCSDN._copyBound = true;
       document.addEventListener('copy', function(e) {
@@ -7258,24 +6402,22 @@
     });
   }
 
-  // --- 微信公号 ---
   function processWeixin() {
     if (!inHost('mp.weixin.qq.com')) return;
     const cfg = getScriptCfg();
     if (!cfg.kgweixined) return;
 
-    // 文章底部广告
     $$('.reward_area,.reward_qrcode_area,.js_promotion_area,.promotion_area').forEach(el => el.remove());
-    // 悬浮广告条
+
     $$('#js_pc_qr_code,.qr_code_pc_outer,.qr_code_pc_inner').forEach(el => el.remove());
-    // 文中插入广告
+
     $$('mp-common-profile,.ad_space,.ad_container,.insert_ad,.js_ad').forEach(el => el.remove());
-    // rich_media_area_extra 可能是「相关文章」也可能是正文尾部信息，需按内容判定后再删
+
     $$('.rich_media_area_extra').forEach(el => {
       const links = $$('a', el);
       if (links.length > 0 && !el.querySelector('.rich_media_meta_list')) el.remove();
     });
-    // 关键词过滤
+
     if (ncContentBlock(cfg)) {
       $$('.rich_media_content p,.rich_media_content section').forEach(el => {
         const text = (el.textContent || '').replace(/\s+/g, '');
@@ -7284,58 +6426,46 @@
     }
   }
 
-  // --- 优酷 ---
   function processYouku() {
     if (!inHost('youku.com')) return;
     const cfg = getScriptCfg();
     if (!cfg.kgyoued) return;
 
-    // 视频播放前广告（Observer 只在首次创建并 observe 一次，避免 processYouku 被反复调用时 Observer 无界累积）
     if (!processYouku._adObserverStarted) {
       processYouku._adObserverStarted = true;
-      // 复用统一 MutationObserver 管理器：与 startObserver / 腾讯视频 / 验证码识别共享同一 body observer
+
       ncVideoPrerollAdSkip('.ykf-ad-skip-btn,.ad-skip-btn,.ad-skip', '.vip-ad,.skp-layer,.ad-left-bottom,.ad-tips');
     }
 
-    // 首页广告
     $$('.yk-pc-main-topfocus,.advert,.slide-ad,.banner_pic,.box_hot,.ad-banner').forEach(el => el.remove());
-    // 搜索结果广告
+
     $$('li[data-spm="ad"]').forEach(el => el.remove());
-    // 播放页推荐广告（P0-5）：桌面 v.youku.com/v_show/ 之外，移动端是
-    //   m.youku.com/video?id=… 与 m.youku.com/m/play?vid=…，一并覆盖。
-    //   .yk-ad 为移动端广告容器（未真机核对，见审计 §9）。
+
     if (inHref('/v_show/') || inHref('m.youku.com/video') || inHref('/m/play')) {
       $$('.ad-box,.sidebar-ad,#sideTool,.yk-pc-main-ad,.yk-ad').forEach(el => el.remove());
     }
   }
 
-  // --- 腾讯视频 ---
   function processTencentVideo() {
     if (!inHost('v.qq.com')) return;
     const cfg = getScriptCfg();
     if (!cfg.kgyoued) return;
 
-    // 播放前广告跳过（Observer 只在首次创建并 observe 一次，避免 processTencentVideo 被反复调用时 Observer 无界累积）
     if (!processTencentVideo._adObserverStarted) {
       processTencentVideo._adObserverStarted = true;
-      // 复用统一 MutationObserver 管理器：与 startObserver / 优酷 / 验证码识别共享同一 body observer
+
       ncVideoPrerollAdSkip('.txp_ad_skip,.txp_btn_skip,.ad-tips-skip,.txp_ad_skip_info,.skip-ad', '.ad-tips,.ad-tips-wrap,.video-ad-container,.txp_ad_overlay');
     }
 
-    // 首页/频道页广告
     $$('.ad_item,.ad_banner,.slide_ad,.recommend_ad,.index_advertising,.mod_advertising,.ad_side').forEach(el => el.remove());
-    // 搜索页广告
+
     $$('li[data-from="ad"]').forEach(el => el.remove());
-    // 播放页广告（P0-5）：桌面 v.qq.com/x/cover|page 之外，移动端是
-    //   m.v.qq.com/play.html?cid=…&vid=…（inHost('v.qq.com') 本就命中 m.v.qq.com，
-    //   因 HOST.includes 子串匹配）；路径放宽为 /x/cover|page|play.html，两站通用。
-    //   .video-ad 为移动端广告容器（未真机核对，见审计 §9）。
+
     if (inHref('/x/cover/') || inHref('/x/page/') || inHref('/play.html')) {
       $$('.video_ad,.ad_detail,.player_float_ad,.recommend_ad_area,.ad_feedback,.video-ad').forEach(el => el.remove());
     }
   }
-  // ── 通用自动展开（参考 AutoUnfold，只做「展开」不删除正文） ──
-  //   站点表集中维护；新增站点只加一行。CSDN 仍由 csdnExpand 负责，避免重复点击。
+
   const AUTO_UNFOLD_SITES = [
     { host: 'jianshu.com', hide: ['.collapse-tips'], height: ['.collapse-free-content'], overflow: ['body'] },
     { host: 'zhihu.com', zhihuCss: true },
@@ -7366,7 +6496,6 @@
     }));
   }
 
-  // ── 外链直达（link.* 中转页 → 目标网址） ──
   function ncDecodeRedirect(u) {
     try {
       const url = new URL(u);
@@ -7386,11 +6515,10 @@
     }
   }
 
-  // ── linux.do（Discourse）增强：只读 DOM，不额外发请求 ──
   let _ldLastRun = 0;
   function processLinuxDo() {
     if (!inHost('linux.do')) return;
-    // 列表/帖子页 mutation 很密：300ms 节流，避免每轮都全量遍历 30 行 / 全部楼层。
+
     const _now = Date.now();
     if (_now - _ldLastRun < 300) return;
     _ldLastRun = _now;
@@ -7402,8 +6530,7 @@
         if (a.target !== '_blank') a.target = '_blank';
         if (!/noopener/.test(a.rel || '')) a.rel = (a.rel ? a.rel + ' ' : '') + 'noopener';
       });
-      // Discourse 的 Ember link-to 会拦截 click，只加 target 不一定生效：
-      // 在 document 捕获阶段拦下话题标题点击，直接开新标签，避免被 SPA 路由吃掉。
+
       if (!document._ncLdTabBound) {
         document._ncLdTabBound = true;
         document.addEventListener('click', function (e) {
@@ -7420,7 +6547,6 @@
       }
     }
 
-    // 帖子内楼层号：只在 /t/ 帖子页，按 article[id^="post_"] 的 data-post-number 显示
     if (cfg.ldFloor) {
       $$('article[id^="post_"], .topic-post').forEach(function (post) {
         if (post.querySelector('.nc-ld-floor')) return;
@@ -7475,20 +6601,17 @@
   }
 
   function processOther() {
-    // 简书
+
     if (inHref('www.jianshu.com/p')) {
-      // 【修复】只清「尺寸较小的 fixed 浮窗」（App 引导/关注条），大浮层不动
+
       $$('[style*="position: fixed"][style*="width"][style*="height"]').forEach(el => {
         if (el.offsetWidth < 400 && el.offsetHeight < 600) el.remove();
       });
     }
-    // 当当
+
     if (inHref('dang.com')) $$('.fixed_s').forEach(el => el.remove());
   }
 
-  // --- 视频下载：打开用户配置的下载站并预填链接 ---
-  // 模板中的 {url} 会被替换为编码后的视频链接；若模板不含 {url} 则仅打开站点首页，
-  // 由下方 processVideoDownloader 在站点页面自动填入输入框并点击解析。
   function openVideoDownloader(videoUrl) {
     try {
       const cfg = getConfig();
@@ -7498,7 +6621,7 @@
       const activeKey = vd.active || (sites[0] && sites[0].key) || defaults.active;
       let site = sites.find(s => s.key === activeKey) || sites[0];
       if (!site || !(site.tpl || site.url)) {
-        // 没有配置站点：只提示，不擅自打开任何第三方页面
+
         try { zkToast('还没添加下载站点：到「视频下载」里填一个解析站，或点该页「可用站点清单」看文档', { type: 'warn' }); } catch (e) {}
         return;
       }
@@ -7513,7 +6636,6 @@
     } catch (e) {}
   }
 
-  // --- 第三方视频下载站 自动填充（跳转后自动填链接 + 点解析）---
   function processVideoDownloader() {
     const videoUrl = GM_getValue('gogoxvideodown');
     if (!videoUrl) return;
@@ -7523,7 +6645,6 @@
     const sites = (cfg.videoDownload && cfg.videoDownload.sites && cfg.videoDownload.sites.length)
       ? cfg.videoDownload.sites : defaults.sites;
 
-    // 只用通用选择器自动填充：不按具体第三方域名做适配（避免源码里出现站点名单）
     const GENERIC = { input: 'input[type="url"],input[name*="url" i],input[placeholder*="url" i],input', btn: 'button[type="submit"],button' };
 
     for (const s of sites) {
@@ -7548,22 +6669,19 @@
     }
   }
 
-  // --- 吾爱破解论坛自动签到（集成自 X.I.U 精简版）---
   function process52pojie() {
     if (!inHost('www.52pojie.cn')) return;
-    if (process52pojie._started) return;   // 每页仅启动一次，避免 MutationObserver 重复创建定时器
+    if (process52pojie._started) return;
     process52pojie._started = true;
     if (isPaused()) return;
     if (!getScriptCfg().pojieSignIn) return;
-    // 已处于任务页时不重复触发
+
     if (location.pathname === '/home.php' && /mod=task/.test(location.search)) return;
 
-    const SIGN_TASK_ID = 2;            // Discuz 每日打卡任务 ID（站点改版时在此调整）
-    const POLL_TIMEOUT = 6000;         // 最长等待入口出现时间
+    const SIGN_TASK_ID = 2;
+    const POLL_TIMEOUT = 6000;
     const selector = `#um a[href^="home.php?mod=task&do=apply&id=${SIGN_TASK_ID}"]`;
 
-    // 出现等待走 MutationObserver（本模块已有 ncObserve 收口）：入口是「出现即处理」，
-    //   不需要 400ms 轮询；IntersectionObserver 观测不到「元素出现」，此处用 MO 才是对的工具。
     let done = false;
     function trySignIn() {
       try {
@@ -7573,18 +6691,18 @@
       } catch(e) {}
     }
     const unob = ncObserve(document.documentElement, function () { trySignIn(); }, { childList: true, subtree: true });
-    trySignIn(); // 入口可能已在 DOM，先查一次
+    trySignIn();
     ncTimeout(function () { try { unob(); } catch (e) {} }, POLL_TIMEOUT);
 
     function doSignIn(link) {
       try {
-        // XHR 无法完成签到，用隐藏 iframe 打开签到页
+
         const iframe = document.createElement('iframe');
         iframe.style.cssText = 'position:absolute;width:0;height:0;border:0;left:-9999px;';
         iframe.src = link.href;
         iframe.addEventListener('load', () => setTimeout(() => iframe.remove(), 1500), { once: true });
         (document.body || document.documentElement).appendChild(iframe);
-        // 把“打卡签到”图标替换为“签到完毕”
+
         const icon = link.querySelector('.qq_bind');
         if (icon) icon.src = 'https://www.52pojie.cn/static/image/common/wbs.png';
         link.href = 'javascript:void(0);';
@@ -7593,36 +6711,23 @@
     }
   }
 
-  /* ================================================================
-   *  YouTube 播放器工具栏（旋转/翻转/填充 + 视频下载）
-   *  原 ytp-rotate v3.4.3 集成：普通视频按钮嵌入 ytp-right-controls，Shorts 嵌入 #right-controls
-   *  视频下载按钮同样挂在此处（YouTube 新版 #info-contents 已不可用）
-   *  全局 MutationObserver + yt-navigate-finish + 兜底轮询保证按钮不丢失
-   *  由 cfg.ytpRotate / cfg.kgyoumv 任一开启即激活；仅 YouTube 域初始化一次
-   * ================================================================ */
   function initYoutubeRotate() {
     if (!inHost('youtube.com')) return;
     if (isPaused()) return;
     const cfg = getScriptCfg();
-    // 视频旋转/翻转 与 视频下载 都挂载到播放器工具栏；任一开启都需要初始化该模块
+
     if (!cfg.ytpRotate && !cfg.kgyoumv) return;
     if (initYoutubeRotate._init) return;
     initYoutubeRotate._init = true;
     const ytpRotateEnabled = !!cfg.ytpRotate;
     const ytpDownloadEnabled = !!cfg.kgyoumv;
 
-    /* ============================================================
-     * 常量
-     * ============================================================ */
     const CSS_VAR  = "--ytp-r-tf";
     const CLS_VID  = "ytp-rotate-vid";
     const CLS_BTN  = "ytp-rotate-btn";
     const ATTR_KEY = "data-ytp-rotate";
     const STORAGE  = "ytp-rotate-state";
 
-    /**
-     * 集中管理所有 YT DOM 选择器。改 YT 布局时只需改这一处。
-     */
     const SELECTORS = Object.freeze({
       PLAYER: ".html5-video-player",
       VIDEO: ".html5-main-video",
@@ -7656,10 +6761,6 @@
           toggle: "Toggle ytp-rotate",
         };
 
-    /* ============================================================
-     * SVG 图标 — 24×24 viewBox, stroke:currentColor
-     * 全部用 document.createElementNS 手动构建（零字符串解析）
-     * ============================================================ */
     const _SVG_NS = "http://www.w3.org/2000/svg";
 
     function _svgEl(tag, attrs, children) {
@@ -7711,21 +6812,15 @@
       ]),
     };
 
-    /* ============================================================
-     * 状态（localStorage 持久化用户的旋转偏好）
-     * ============================================================ */
     const R = { rotate: 0, flipH: false, flipV: false, cover: true, enabled: true };
     try {
       const s = JSON.parse(localStorage.getItem(STORAGE));
       if (s) Object.assign(R, s);
-    } catch { /* ignore */ }
+    } catch {  }
     function persist() {
-      try { localStorage.setItem(STORAGE, JSON.stringify(R)); } catch { /* ignore */ }
+      try { localStorage.setItem(STORAGE, JSON.stringify(R)); } catch {  }
     }
 
-    /* ============================================================
-     * CSS
-     * ============================================================ */
     let _cssDone = false;
     function ensureCSS() {
       if (_cssDone) return;
@@ -7780,7 +6875,7 @@
 .ytp-rotate-shorts-embed-btn[aria-pressed="true"] { opacity: 1; background: rgba(255,255,255,0.2); }
 .ytp-rotate-shorts-embed-btn svg { width: 24px !important; height: 24px !important; pointer-events: none; }
 
-/* 原生控件条找不到时的自建竖排工具条（YT 改版兜底，保证按钮永远可见） */
+
 .ytp-rotate-shorts-bar {
   position: absolute !important;
   right: 8px;
@@ -7803,9 +6898,6 @@
       (document.head || document.documentElement).appendChild(el);
     }
 
-    /* ============================================================
-     * Transform 计算 & 应用
-     * ============================================================ */
     let _rafPending = false;
     function _apply($video, $player) {
       if (!$video || !$video.isConnected) return;
@@ -7814,8 +6906,7 @@
       const isNone = rotate === 0 && !flipH && !flipV;
       if (isNone) { $video.style.setProperty(CSS_VAR, "none"); return; }
       const parts = [`rotate(${rotate * 90}deg)`];
-      // 只有 90°/270° 旋转会改变视频方向与容器的匹配关系，需要缩放；
-      // 0°/180° 及纯翻转（flip）不应缩放，否则画面会被不必要地缩小一圈。
+
       if (rotate % 2 === 1) parts.push(`scale(${_calcScale($video, $player)})`);
       if (flipH) parts.push(rotate % 2 === 1 ? "rotateX(180deg)" : "rotateY(180deg)");
       if (flipV) parts.push(rotate % 2 === 1 ? "rotateY(180deg)" : "rotateX(180deg)");
@@ -7824,14 +6915,14 @@
     function _calcScale($video, $player) {
       if (!$player || !$video) return 1;
       const pw = $player.clientWidth, ph = $player.clientHeight;
-      // 用视频原始分辨率计算，避免 clientWidth/clientHeight 被当前 transform 污染
+
       const vw = $video.videoWidth || $video.clientWidth;
       const vh = $video.videoHeight || $video.clientHeight;
       if (!vw || !vh || !pw || !ph) return 1;
-      // 90°/270° 旋转后，视频的宽高与容器互换
+
       const dw = vh, dh = vw;
       if (dw === 0 || dh === 0) return 1;
-      // cover=true 填满容器（可能裁切），cover=false 完整显示（可能有黑边）
+
       return R.cover ? Math.max(pw / dw, ph / dh) : Math.min(pw / dw, ph / dh);
     }
     function requestUpdate($video, $player) {
@@ -7840,9 +6931,6 @@
       requestAnimationFrame(() => { _rafPending = false; _apply($video, $player); });
     }
 
-    /* ============================================================
-     * 按钮操作
-     * ============================================================ */
     function doRotate($v, $p) { R.rotate = (R.rotate + 1) % 4; persist(); requestUpdate($v, $p); }
     function doCover($v, $p)  { R.cover = !R.cover; persist(); requestUpdate($v, $p); }
     function doFlipH($v, $p)  { R.flipH = !R.flipH; persist(); requestUpdate($v, $p); }
@@ -7850,39 +6938,25 @@
     function doToggle($v, $p) { R.enabled = !R.enabled; persist(); requestUpdate($v, $p); }
     function doReset($v, $p)  { R.rotate = 0; R.flipH = false; R.flipV = false; R.cover = false; persist(); requestUpdate($v, $p); }
 
-    /* ============================================================
-     * 图标挂载
-     * ============================================================ */
     function _setIcon($el, icon) {
       while ($el.firstChild) $el.removeChild($el.firstChild);
       if (icon instanceof Element) $el.appendChild(icon);
       else if (icon && typeof icon === "string") dbg("[ytp-rotate] _setIcon: 字符串图标不再支持", icon.slice(0, 40));
     }
 
-    /* ============================================================
-     * 视频下载：点击按钮直接跳转用户配置的下载站（在设置页选择）
-     * 无需二级菜单，链接会在跳转地址中预填（见 openVideoDownloader）
-     * ============================================================ */
-    /**
-     * Shorts 的 /shorts/<id> 路径大多数下载站不识别，统一归一化成 /watch?v=<id>；
-     * /embed/<id> 同理。其余页面（/watch、直播等）保持原样。
-     */
     function _ytDownloadUrl() {
       try {
         const m = location.pathname.match(/^\/shorts\/([\w-]{6,})/);
         if (m) return location.origin + "/watch?v=" + m[1];
         const e = location.pathname.match(/^\/embed\/([\w-]{6,})/);
         if (e) return location.origin + "/watch?v=" + e[1];
-      } catch (err) { /* ignore */ }
+      } catch (err) {  }
       return location.href;
     }
     function _doDownload() {
       openVideoDownloader(_ytDownloadUrl());
     }
 
-    /* ============================================================
-     * 普通视频 — 按钮嵌入 ytp-right-controls
-     * ============================================================ */
     function _cloneSettingsBtn($player) {
       const orig = $player.querySelector(SELECTORS.SETTINGS_BTN);
       if (!orig) return null;
@@ -7984,22 +7058,6 @@
       });
     }
 
-    /* ============================================================
-     * Shorts — 按钮注入
-     *
-     * 重写要点（修复「Shorts 旋转/镜像/下载失效」）：
-     *  1. 控件容器只在**当前 reel 内部**查找，绝不跨 reel 回退。
-     *     旧实现优先取 `ytd-reel-video-renderer[selected]`，甚至 document 级兜底，
-     *     导致 A reel 的按钮被塞进 B reel 的控件条，而 handler 闭包里握的是 A 的 video —
-     *     点了按钮等于在操作一个不可见的视频，表现就是「完全没反应」。
-     *  2. handler 改为**点击时实时解析** video / player，不再捕获快照。
-     *     Shorts 上下滑动会复用播放器并替换 <video> 元素，旧闭包里的 $v 变成 detached，
-     *     _apply() 的 isConnected 检查直接 return，旋转/镜像静默失效。
-     *  3. 容器选择器扩展为候选列表（新老版 YouTube 均覆盖），
-     *     并在**全部找不到时自建悬浮竖排工具条**，保证按钮永远可见 —— 不再被 YT 改版一击致命。
-     *  4. 只有真正注入成功才打标记，失败留给 healer 重试。
-     *  5. 下载链接把 /shorts/<id> 归一化成 /watch?v=<id>，多数下载站不认 shorts 路径。
-     * ============================================================ */
     let _shortsContainerCache = null;
     function _getShortsContainer() {
       if (_shortsContainerCache && document.contains(_shortsContainerCache)) return _shortsContainerCache;
@@ -8011,7 +7069,6 @@
       return _shortsContainerCache;
     }
 
-    /** 在 reel 内解析出 { $p, $v }；解析不到返回 null。绝不跨 reel。 */
     function _shortsCtx($reel) {
       if (!$reel || !$reel.isConnected) return null;
       const $p = $reel.querySelector(SELECTORS.PLAYER) || $reel.querySelector("#shorts-player") || null;
@@ -8021,20 +7078,16 @@
       return { $p, $v };
     }
 
-    /**
-     * 在 reel 内部找原生右侧控件条。候选覆盖新老多版 DOM；找不到返回 null。
-     * 注意：只在 $reel 子树里找（含 shadowRoot），不做 document 级兜底。
-     */
     function _findShortsRightControls($reel) {
       if (!$reel || !$reel.isConnected) return null;
 
       const HOSTS = [
-        SELECTORS.SHORTS_PLAYER_CONTROLS,          // ytd-shorts-player-controls（旧版）
-        "ytd-reel-player-overlay-renderer",        // 新版覆盖层
+        SELECTORS.SHORTS_PLAYER_CONTROLS,
+        "ytd-reel-player-overlay-renderer",
         "#overlay",
       ];
       const RCS = [
-        SELECTORS.SHORTS_RIGHT_CONTROLS,           // #right-controls
+        SELECTORS.SHORTS_RIGHT_CONTROLS,
         "#actions",
         ".shorts-video-actions",
         "#menu",
@@ -8053,7 +7106,7 @@
             }
           }
         }
-        // reel 直接子层再兜一次（有些版本 #actions 直接挂在 reel 下）
+
         for (const rcSel of RCS) {
           const rc = $reel.querySelector(rcSel);
           if (rc) return rc;
@@ -8063,23 +7116,18 @@
 
       const native = hit();
       if (native) {
-        // 原生控件条（重新）出现了：撤掉之前的兜底条，避免两套按钮并存
+
         const stale = $reel.querySelector(".ytp-rotate-shorts-bar");
         if (stale) { try { stale.remove(); } catch (e) {} }
         $reel._ytpNativeMiss = 0;
         return native;
       }
-      // 原生找不到：复用已建的兜底条
+
       const mine = $reel.querySelector(".ytp-rotate-shorts-bar");
       if (mine) return mine;
       return null;
     }
 
-    /**
-     * 原生控件条找不到时自建竖排悬浮工具条。
-     * 连续 3 次（≈6s，healer 2s 一轮）都找不到原生控件才自建，
-     * 避免只是「覆盖层还没渲染完」就急着加一条多余的工具条。
-     */
     function _createShortsBar($reel) {
       if (!$reel || !$reel.isConnected) return null;
       let bar = $reel.querySelector(".ytp-rotate-shorts-bar");
@@ -8090,11 +7138,11 @@
       bar.className = "ytp-rotate-shorts-bar";
       const anchor = $reel.querySelector(SELECTORS.PLAYER) || $reel.querySelector("#shorts-player");
       const host = (anchor && anchor.parentElement) || $reel;
-      // 宿主需要定位上下文，否则 absolute 会跑到更外层
+
       try {
         const pos = getComputedStyle(host).position;
         if (pos === "static") host.style.position = "relative";
-      } catch (e) { /* ignore */ }
+      } catch (e) {  }
       host.appendChild(bar);
       return bar;
     }
@@ -8112,7 +7160,7 @@
       btn.setAttribute("aria-label", cfg.title);
       btn.setAttribute("data-rt-key", key);
       if (cfg.pressed) btn.setAttribute("aria-pressed", "true");
-      // 阻止冒泡：Shorts 覆盖层的点击会被 YT 用来暂停/播放
+
       btn.addEventListener("click", (ev) => {
         ev.preventDefault();
         ev.stopPropagation();
@@ -8127,17 +7175,12 @@
       updatePressed($controls, ".ytp-rotate-shorts-embed-btn[data-rt-key]");
     }
 
-    /**
-     * 保证 $reel 上有按钮，并把 transform 类挂到**当前**的 video 上。
-     * 返回 true = 本次新注入了按钮。
-     */
     function _ensureShortsButtons($reel) {
       if (!$reel || !$reel.isConnected) return false;
       let $controls = _findShortsRightControls($reel);
       if (!$controls) $controls = _createShortsBar($reel);
       if (!$controls) return false;
 
-      // 每轮都重新解析 video —— Shorts 滑动会换 <video> 元素
       const ctx = _shortsCtx($reel);
       if (ctx && ytpRotateEnabled) {
         if (!ctx.$v.classList.contains(CLS_VID)) ctx.$v.classList.add(CLS_VID);
@@ -8147,7 +7190,6 @@
       const $fullscreen = $controls.querySelector(SELECTORS.SHORTS_FULLSCREEN);
       const before = ($fullscreen && $fullscreen.parentNode === $controls) ? $fullscreen : null;
 
-      // handler 统一走实时解析，杜绝闭包持有失效引用
       const live = (act) => () => {
         const c = _shortsCtx($reel);
         if (!c) return;
@@ -8175,7 +7217,7 @@
         });
         if (btn) added++;
       }
-      // 按钮已存在时也要同步高亮态
+
       updateShortsPressed($controls);
       return added > 0 || !!$controls.querySelector(".ytp-rotate-shorts-embed-btn");
     }
@@ -8194,10 +7236,7 @@
     const _healReels = new Set();
     let _healerTimer = null;
     let _healIO = null;
-    // Shorts 自愈走 IntersectionObserver：reel 进入视口（含 200px 预取）时才修按钮，
-    //   不再每 2s 全量扫一遍。reel 被移出 DOM 时顺手清理 ResizeObserver 与登记。
-    //   5s 兜底扫描（下方 backup-scan）仍在：覆盖「按钮在视口内被重渲染
-    //   丢掉」这种 IO 看不到的场景。无 IO 的极老环境才保留 2s 轮询兜底。
+
     function _healIOEnsure() {
       if (_healIO) return _healIO;
       if (!window.IntersectionObserver) return null;
@@ -8223,7 +7262,7 @@
       if (io) { try { io.observe($reel); } catch (e) {} }
     }
     function _startGlobalHealer() {
-      // IO 存在但创建失败时回落到 2s 轮询，不静默失效。
+
       if (window.IntersectionObserver) { try { if (_healIOEnsure()) return; } catch (e) {} }
       _healerTimer = setInterval(() => {
         if (document.hidden) return;
@@ -8243,15 +7282,12 @@
     function setupShortsReel($reel) {
       const key = ATTR_KEY + "-s";
       const ok = _ensureShortsButtons($reel);
-      // 只有注入成功才打标记，失败下一轮 scanAndSetup / healer 继续重试
+
       if (ok && !$reel.hasAttribute(key)) $reel.setAttribute(key, "1");
       if (ytpRotateEnabled) _ensureShortsResize($reel);
       _registerHeal($reel);
     }
 
-    /* ============================================================
-     * 右键菜单
-     * ============================================================ */
     let _menuReady = false;
     let _contextVRef = null;
     let _contextPRef = null;
@@ -8306,9 +7342,6 @@
     }
     function _injectMenuItems() { setTimeout(_tryInjectMenu, 50); }
 
-    /* ============================================================
-     * 全局扫描
-     * ============================================================ */
     function scanAndSetup() {
       const players = document.querySelectorAll(SELECTORS.PLAYER + ":not([" + ATTR_KEY + "])");
       for (const p of players) {
@@ -8327,9 +7360,6 @@
       }
     }
 
-    /* ============================================================
-     * 键盘快捷键（Alt+Shift + R/F/H/V）
-     * ============================================================ */
     function findActiveVideoCtx() {
       const players = document.querySelectorAll(SELECTORS.PLAYER);
       for (const p of players) {
@@ -8361,9 +7391,6 @@
       });
     }
 
-    /* ============================================================
-     * 右键菜单实时注入 — 持续监听（仅在旋转功能开启时才注入旋转菜单项）
-     * ============================================================ */
     if (ytpRotateEnabled) {
       document.addEventListener("contextmenu", (ev) => {
         const player = ev.target.closest?.(SELECTORS.PLAYER);
@@ -8375,9 +7402,6 @@
       }, { passive: true });
     }
 
-    /* ============================================================
-     * 全局 MutationObserver（缩 scope 到 #content / ytd-app）
-     * ============================================================ */
     let _scanRaf = false;
     function scheduleScan() {
       if (_scanRaf) return;
@@ -8388,9 +7412,6 @@
     const _obsTarget = document.querySelector("#content") || document.querySelector("ytd-app") || document.body;
     const _unobBodyMO = ncObserve(_obsTarget, scheduleScan, { childList: true, subtree: true });
 
-    /* ============================================================
-     * SPA 导航
-     * ============================================================ */
     document.addEventListener("yt-navigate-finish", () => {
       document.querySelectorAll('[data-ytp-rotate-menu]').forEach((el) => el.remove());
       _menuReady = false;
@@ -8398,13 +7419,6 @@
       setTimeout(scanAndSetup, 300);
     });
 
-    /* ============================================================
-     * 兜底轮询 — 每 5s 扫描未标记播放器
-     * ============================================================ */
-    // 与上方 MutationObserver 职责不同：MO 是响应式（DOM 一变动就跑），本项是 5s 兜底，
-    // 覆盖 MO 漏掉的场景（如 SPA 内的样式/状态变化但无节点增删）。用 ncInterval 收口，
-    // 由 pagehide 统一清理，并给稳定 id 便于重复调用时去重。
-    // P0 门控：仅旋转功能开启时注册；只开视频下载的用户不需要每 5s 扫播放器。
     if (ytpRotateEnabled) {
       ncInterval(() => {
         if (document.hidden) return;
@@ -8412,9 +7426,6 @@
       }, 5000, 'ytp-rotate-backup-scan');
     }
 
-    /* ============================================================
-     * Shorts 滑动切换监听
-     * ============================================================ */
     function setupShortsScrollWatch() {
       const sc = _getShortsContainer();
       if (!sc) return;
@@ -8440,26 +7451,18 @@
       }, { childList: true, subtree: true, attributes: true, attributeFilter: ["selected"] });
     }
 
-    /* ============================================================
-     * 启动
-     * ============================================================ */
     ensureCSS();
-    // P0 门控：Shorts 自愈（IO / 极老环境 2s 轮询兜底）只在旋转功能开启时注册；只开视频下载时不常驻。
+
     if (ytpRotateEnabled) _startGlobalHealer();
     setTimeout(() => { scanAndSetup(); setupShortsScrollWatch(); }, 500);
     window.addEventListener("pagehide", () => {
-      // 仅注销本模块持有的 MutationObserver；setInterval 计时器(_backupTimer/_healerTimer)由 ncInterval 在 pagehide 全局统一清空，无需重复清理
+
       try { _unobBodyMO(); } catch (e) {}
     }, { once: true });
 
     dbg("[ytp-rotate] integrated v3.4.3 ready");
   }
 
-  /* ================================================================
-   *  5.1 好看视频暂停广告屏蔽
-   *  修复原失效脚本（选择器 .tieba-pause-ad-container/.close-btn 早已不存在）；
-   *  现用真实 DOM：.lianmeng-pause(.lianmeng-pause-show) + .mediago-pause-close
-   * ================================================================ */
   function initHaokanPauseAd() {
     if (!inHost('haokan.baidu.com')) return;
     if (isPaused()) return;
@@ -8470,16 +7473,10 @@
     const AD = '.lianmeng-pause';
     const CLOSE = '.mediago-pause-close';
 
-    /* ============================================================
-     * 1) 终极兜底：CSS 永久隐藏广告层，彻底杜绝闪烁
-     * ============================================================ */
     const style = document.createElement('style');
     style.textContent = AD + '{display:none!important}';
     (document.documentElement || document.head || document.body).appendChild(style);
 
-    /* ============================================================
-     * 2) 关闭逻辑：优先点官方关闭按钮，再强制隐藏兜底
-     * ============================================================ */
     function closeAd() {
       const ads = document.querySelectorAll(AD);
       if (!ads.length) return;
@@ -8487,7 +7484,7 @@
         if (!ad.classList.contains('lianmeng-pause-show')) return;
         const btn = ad.querySelector(CLOSE);
         if (btn) { try { btn.click(); } catch (e) {} }
-        // 兜底：直接移除元素，确保广告彻底消失不反复
+
         ad.classList.remove('lianmeng-pause-show');
         try { ad.style.setProperty('display', 'none', 'important'); } catch (e) {}
         try { ad.remove(); } catch (e) {}
@@ -8495,10 +7492,6 @@
       });
     }
 
-    /* ============================================================
-     * 3) 即时监听：广告注入或显示态变化时立刻关闭
-     *    同时顺便绑定后续出现的 <video> 的 pause 事件
-     * ============================================================ */
     function bindPause() {
       const v = document.querySelector('video');
       if (v && !v._hkPauseBound) {
@@ -8512,40 +7505,25 @@
     }, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] });
     bindPause();
 
-    /* ============================================================
-     * 4) 兜底自愈：低频轮询，覆盖“仅靠 class 变化漏接”的边缘情况
-     * ============================================================ */
     const heal = setInterval(() => {
       if (document.hidden) return;
       try { closeAd(); } catch (e) {}
     }, 1200);
 
-    /* ============================================================
-     * 清理
-     * ============================================================ */
     window.addEventListener('pagehide', () => {
       try { _unobHaokan(); } catch (e) {}
       clearInterval(heal);
     }, { once: true });
 
-    // 立即尝试一次
     closeAd();
     dbg("[haokan-pause-ad] integrated ready");
   }
 
-  /* ================================================================
-   *  6. 通用功能
-   * ================================================================ */
-
-  // 百度热搜榜 class 实时同步
   function updateBaiduHotClass() {
     if (getScriptCfg().baiduhot) document.documentElement.classList.add('adc-hide-baiduhot');
     else document.documentElement.classList.remove('adc-hide-baiduhot');
   }
 
-  // 站点「自带深色模式」判定：不能只看"当前渲染成暗色"——本脚本的美化 CSS / 护眼蒙版也会把页面染暗，
-  // 那样会误判（谷歌白卡 bug 的根因）。这里只认站点自己的深色信号：html/根元素上的深色类名、
-  // data-theme、color-scheme 声明（meta 或 computed）。判定前先剔除本脚本自己加的类，避免自证循环。
   function ncSiteNativeDarkCapable() {
     try {
       const htmlEl = document.documentElement;
@@ -8563,17 +7541,10 @@
     return false;
   }
 
-  // B2（v1.1.0）：通用「站点级功能覆盖」解析器。把暗黑 darkSkip/darkForce 两套名单泛化为一份
-  //   siteOverrides 表，覆盖所有功能键。结构：{ [功能键]: { skip:[hosts], force:[hosts] } }，
-  //   host 小写，'*' 表示全部站点。skip=全局开时本功能在本站关；force=全局关时本站强制开。
-  // B3（v1.1.0）：用户自定义选择器规则。站点改版导致内置选择器失效时用户可自行补充，不必等作者发版。
-  //   存取骨架沿用 captcha 模块 cat_rules 的「get/save 一对函数」写法，但值落在主配置
-  //   cfg.baidu.customSelectors（随云同步一起走），避免再造第二份真相。
   function ncGetSelectorRules() {
     try { const v = getScriptCfg().customSelectors; return (typeof v === 'string') ? v : ''; } catch (e) { return ''; }
   }
-  // 解析为 CSS 规则数组：按分号 / 换行切分（**不按逗号** —— 逗号在 :not(a,b) 里是合法语法）。
-  //   裸选择器自动补 {display:none!important}；已是完整规则（含 { ）则原样使用。
+
   function ncSaveSelectorRules(v) {
     try { const c = getConfig(); if (!c.baidu) c.baidu = {}; c.baidu.customSelectors = String(v || ''); setConfig(c); return true; } catch (e) { return false; }
   }
@@ -8585,17 +7556,7 @@
     }); } catch (e) {}
     return out;
   }
-  // SELECTOR_REGISTRY v1（P0 Lane B）：关键选择器登记表 —— 站点改版自愈的地基。
-  //   只登记、不接管：现有选择器行为一律不动，不一次性全迁；本表目前只供
-  //   「关于 → 本页体检 → 选择器体检」读取（命中数展示）与诊断信息复制。
-  //   选型原则：只登记脚本「不删除」的结构型选择器（结果卡片 / 信息流 / 正文容器），
-  //   命中 0 即可能改版（红），命中 >0 为正常（绿）。广告类选择器不进表 ——
-  //   命中 0 可能是「本站无广告」，无法区分失效与干净，会误报。
-  //   移动端字段（移动端第一轮）：mobile = 移动端替代选择器（移动端计分用它，不用桌面 sel）；
-  //   desktopOnly = true 表示该选择器只在桌面端存在，移动端整条跳过、不计入也不报红；
-  //   mobileVerified = 移动选择器最后一次真机核对日期，'' 表示未核对（本机无移动 DOM 可验）。
-  //   无 mobile 且无 desktopOnly 的条目表示桌面/移动同一选择器。
-  //   verified：最后一次人工核对该选择器仍在代码中使用 / 站点结构未变的日期。
+
   const SELECTOR_REGISTRY = [
     { site: 'baidu.com',    sel: '#content_left',               use: '搜索结果列容器',     verified: '2026-12-08', desktopOnly: true },
     { site: 'baidu.com',    sel: '#content_left .c-container', use: 'PC 搜索结果卡片',    verified: '2026-12-08', mobile: '.c-result', mobileVerified: '' },
@@ -8631,19 +7592,14 @@
     { site: 'twitter.com',  sel: 'article',                  use: '推文条目',           verified: '2026-12-08' },
     { site: 'twitter.com',  sel: 'div[role="group"][id^="id"]', use: '推文操作区',       verified: '2026-12-08' }
   ];
-  // 同站别名：google.com.hk 与 google.com 共用同一套选择器。
+
   const NC_SEL_SITE_ALIAS = { 'google.com.hk': 'google.com', 'x.com': 'twitter.com', 'weibo.cn': 'weibo.com' };
-  // 跑当前站已注册选择器：返回 [{ site, sel, use, verified, hits }]；
-  //   hits 为命中数，-1 表示选择器语法异常（querySelectorAll 抛错）。
-  //   移动端（isMobile 省略时读模块级 IS_MOBILE）：有 mobile 字段的用移动选择器计分
-  //   （行里的 sel 即实际查的选择器，mobileVerified 附在其后）；desktopOnly 的条目跳过不计分，
-  //   避免移动端把「桌面端才有的结构」误报成改版。
+
   function ncSelectorHealthForHost(host, isMobile) {
     var h = String(host || '').toLowerCase();
     var site = NC_SEL_SITE_ALIAS[h] || h;
     if (site === h) {
-      // 子域名也走别名：m.weibo.cn → weibo.cn → weibo.com（裸域名别名只覆盖精确 host，
-      // 移动端主站 m.weibo.cn 否则匹配不到 weibo.com 的登记条目）。
+
       for (var ak in NC_SEL_SITE_ALIAS) {
         if (h.slice(-(ak.length + 1)) === '.' + ak) { site = NC_SEL_SITE_ALIAS[ak]; break; }
       }
@@ -8661,8 +7617,7 @@
       return row;
     });
   }
-  // 诊断信息文本（供「复制诊断信息」按钮）：只含站点、去 query 的 URL、脚本版本、
-  //   失效选择器（0 命中）、命中数；不含用户配置、页面正文，不发网络请求。
+
   function ncBuildSelectorDiagText(rows, host) {
     var L = [];
     L.push('NetClean 诊断信息');
@@ -8691,13 +7646,13 @@
       if (ncHostMatch(ov.skip, host)) return 'skip'; } catch (e) {}
     return undefined;
   }
-  // 站点级覆盖 + 全局开关的统一判定（B2 契约函数：ncSiteOverride 之上再并一次全局值）
+
   function ncEffOn(cfg, key, host) {
     var ov = ncSiteOverride(cfg, key, host);
     if (ov === 'force') return true; if (ov === 'skip') return false;
     var v = cfg ? cfg[key] : undefined; return !!v;
   }
-  // 旧 darkSkipHosts/darkForceHosts → siteOverrides.darkMode 一次性迁移（与 B4 配置迁移链同源）
+
   function ncMigrateSiteOverrides(cfg) {
     try { if (!cfg.siteOverrides) cfg.siteOverrides = {};
       if (!cfg.siteOverrides.darkMode && (cfg.darkSkipHosts || cfg.darkForceHosts)) {
@@ -8705,7 +7660,7 @@
           force: Array.isArray(cfg.darkForceHosts) ? cfg.darkForceHosts.slice() : [] };
       } } catch (e) {}
   }
-  // 页面本身已是深色（暗黑系站点）：跳过反色，避免被洗成刺眼亮色
+
   function ncSiteAlreadyDark() {
     try {
       const el = document.body || document.documentElement;
@@ -8715,16 +7670,14 @@
       if (!m) return false;
       const p = m[1].split(',').map(Number);
       const alpha = p.length > 3 ? p[3] : 1;
-      if (alpha < 0.1) return false;          // 背景透明无从判断，按亮色处理
+      if (alpha < 0.1) return false;
       const lum = 0.2126 * p[0] + 0.7152 * p[1] + 0.0722 * p[2];
-      return lum < 70;                         // 亮度足够低 → 视为深色站点
+      return lum < 70;
     } catch (e) { return false; }
   }
 
-  // prefersDark change 监听只需注册一次：applyDarkMode 在开关切换时会被反复调用，
-  // 无幂等守卫会持续叠加监听器（闭包还持有旧的 htmlEl）。用模块级标志保证单次注册。
   let _ncPrefersDarkBound = false;
-  // 暗黑模式
+
   function applyDarkMode() {
     const cfg = getScriptCfg();
     updateBaiduHotClass();
@@ -8734,38 +7687,34 @@
     const _ov = ncSiteOverride(cfg, 'darkMode', host);
     const forced = _ov === 'force';
     const skipped = _ov === 'skip';
-    // 让行策略（用户明确要求，简单可预期）：
-    //   站点自带深色模式 / 当前已渲染为深色 → 脚本暗黑直接禁用，交给网站自己处理。
-    //   否则两套暗色（站点的 + 脚本的）会同时生效、互相打架，观感最差。
-    //   优先级：用户手动 darkForceHosts 强制接管 > 让行判定 > darkSkipHosts 用户手动让行。
+
     let wantDark = !!cfg.darkMode;
-    if (forced) wantDark = true; // B2（v1.1.0）：本站 force 覆盖 → 即使全局关闭也强制开启
+    if (forced) wantDark = true;
     let standDown = false;
     if (wantDark && !forced && (skipped || ncSiteAlreadyDark() || ncSiteNativeDarkCapable())) {
       wantDark = false; standDown = true;
     }
     htmlEl.classList.toggle(DARK_CLASS, wantDark);
-    // 让行状态打在 html 上，供设置面板渲染时读取并显式告知用户
-    // （开关仍显示「已勾选」但页面无变化时，用户会误判脚本失效）
+
     try {
       if (standDown) htmlEl.setAttribute('data-nc-dark-standdown', '1');
       else htmlEl.removeAttribute('data-nc-dark-standdown');
     } catch (e) {}
-    // 让行时提示一次，避免用户以为脚本坏了（自带深色站点本来就没变化）
+
     if (standDown && host && !_ncStandDownNotified[host]) {
       _ncStandDownNotified[host] = 1;
       try { notify('本站已自带暗黑模式，脚本已让行（可在油猴菜单里强制接管）'); } catch (e) {}
     }
-    // 暗黑 × 护眼联动：切换暗色后立即刷新护眼蒙版配色，避免两者叠加越叠越暗
+
     try { if (getScriptCfg().baidueye) applyEyeCare(); } catch (e) {}
-    // 运行时残留亮块扫描：静态选择器覆盖不到的未知容器，交给自适应扫描兜底
+
     if (wantDark) { try { ncInitForceDarkObserver(); ncScheduleForceScan(500); } catch (e) {} }
 
     if (!_ncPrefersDarkBound) {
       _ncPrefersDarkBound = true;
       prefersDark.addEventListener('change', (e) => {
         if (getScriptCfg().darkMode !== true) return;
-        // 每次重新取 documentElement：SPA 场景下旧闭包捕获的节点可能已脱离文档
+
         const h = document.documentElement;
         h.classList.toggle(DARK_CLASS, ncIsFineDarkSite() || (!ncSiteAlreadyDark() && e.matches));
         try { if (getScriptCfg().baidueye) applyEyeCare(); } catch (e) {}
@@ -8773,16 +7722,6 @@
     }
   }
 
-  // 护眼模式（全新护眼蒙版重构，版本号维持 1.0.0 回归基线）：
-  //   * 视觉柔和层：position:fixed 全屏 overlay + mix-blend-mode:multiply 暖色乘色 → 降视觉刺激、缓解眼疲劳
-  //     （注：multiply 不改变屏幕蓝光发射量，真正降蓝光需 OS 级护眼模式：Windows Night Light / macOS Night Shift / 屏幕硬件护眼；
-  //      蒙版的真实作用是减少纯白刺眼 + 降对比度 + 画面柔和）
-  //   * 行为护眼层（20-20-20 提醒）：每 20 分钟 zkToast 提醒「远眺 20 英尺外的物体 20 秒」—— 科学共识最有效的护眼手段
-  //   * 全站生效（bootCore 阶段3 全局）、覆盖全面、不遮挡脚本面板（z-index 2147483640 < 2147483646）
-  // 暗黑模式下的护眼色自适应：把预设暖色按 ratio 向白提亮后再参与 multiply。
-  // 数学依据——multiply 结果 = 底色 × 蒙版色。暗底（如 #16213e）再乘强暖色会越叠越暗、糊成一团；
-  // 把蒙版色提亮到接近白后，乘法结果接近底色并带上暖色调 —— 即「只染色、不压暗」。
-  // 混合方式仍为 multiply（HELP 与 verify_eyecare_overlay 均以此为准），不引入反色。
   function ncLightenForDark(color, ratio) {
     try {
       const m = color.match(/(\d+(?:\.\d+)?)\D+(\d+(?:\.\d+)?)\D+(\d+(?:\.\d+)?)/);
@@ -8793,7 +7732,6 @@
     } catch (e) { return 'rgba(255,250,240,1)'; }
   }
 
-  // B5：护眼时间表窗口判定助手
   function ncParseHM(s) {
     var m = /^(\d{1,2}):(\d{2})$/.exec((s || '').trim());
     if (!m) return -1;
@@ -8801,12 +7739,7 @@
     if (h > 23 || mm > 59) return -1;
     return h * 60 + mm;
   }
-  // 3A（2.0.0）：日出日落自动开关 —— NOAA 简化太阳位置算法。
-  //   返回当日日出/日落（**UT 分钟数**，0~1440；已按算法要求归一到 [0,24)，
-  //   事件可能跨日 —— 调用方用 ncEyeSunAutoActive 的前后三天 bracketing 判定，
-  //   不要直接拿 sunrise/sunset 当「同一天内的先后」比较）；极昼返回
-  //   { polar: 'day' }，极夜 { polar: 'night' }，入参非法返回 null。
-  //   纯函数，便于回归测试（不读配置、不碰 DOM）。昼长 = (sunset - sunrise + 1440) % 1440。
+
   function ncSunTimes(lat, lon, date) {
     try {
       lat = Number(lat); lon = Number(lon);
@@ -8814,7 +7747,7 @@
       var d = (date instanceof Date) ? date : new Date(date);
       if (isNaN(d.getTime())) return null;
       var rad = Math.PI / 180, deg = 180 / Math.PI;
-      // N 取传入日期的 UT 日序（算法的 t 以 UT 日为基准）
+
       var start = Date.UTC(d.getUTCFullYear(), 0, 0);
       var N = Math.floor((Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate()) - start) / 86400000);
       var lngHour = lon / 15;
@@ -8845,7 +7778,7 @@
       return { sunrise: rise.minutes, sunset: set.minutes, polar: null };
     } catch (e) { return null; }
   }
-  // 3A：经纬度缺省时按本机时区估算（常见时区映射表）；查不到则返回 null（调用方退化为固定 18:30–06:30 夜间窗口）
+
   var NC_TZ_LATLON = {
     'Asia/Singapore': [1.35, 103.82], 'Asia/Shanghai': [31.23, 121.47], 'Asia/Chongqing': [29.56, 106.55],
     'Asia/Taipei': [25.03, 121.56], 'Asia/Hong_Kong': [22.32, 114.17], 'Asia/Tokyo': [35.68, 139.69],
@@ -8864,11 +7797,7 @@
       return null;
     } catch (e) { return null; }
   }
-  // 3A：当前是否处于「夜间」（日落之后 / 日出之前）—— 日出日落自动开关的判定。
-  //   日出/日落时刻是 UT 分钟数且可能跨日（如新加坡日出在 UT 23:00、日落在 UT 11:00），
-  //   不能直接比较当日分钟数；取前后三天的日出/日落事件排成时间线，
-  //   看「离现在最近的已发生事件」是日落（夜间）还是日出（白天）。
-  //   极昼/极夜按整段处理（过渡期的 1 天误差可接受）。
+
   function ncEyeSunAutoActive(cfg, now) {
     try {
       if (!cfg || !cfg.baidueyeSunAuto) return false;
@@ -8909,20 +7838,18 @@
   }
   function applyEyeCare() {
     const cfg = getScriptCfg();
-    ncEyeScheduleSync(); // P0：时间表开关变化即同步 60s 轮询的注册/取消，面板里改开关无需刷新
-    // 3C：prefers-reduced-motion（Media Queries L5，W3C 标准）：系统要求减弱动态效果时，
-    //   护眼蒙版取消 0.6s 淡入淡出、立即出现/消失；护眼效果本身不变，只去掉动画。
-    //   （放 ncEyeScheduleSync() 之后：verify_timer_gating 要求该调用紧跟函数头、无 } 隔断。）
+    ncEyeScheduleSync();
+
     var _ncReducedMotion = false;
     try { _ncReducedMotion = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches); } catch (e) {}
     var _eyeFade = cfg.baidueyeFade && !_ncReducedMotion;
     const existingOverlay = document.getElementById('nc-eye-overlay');
-    ncEyeRestStop();   // 任何状态变更都先停止旧定时器（幂等）
-    // 3A：日出日落自动开关 —— 夜间（日落之后 / 日出之前）视为开启，与手动开关、时间表并联
+    ncEyeRestStop();
+
     const _sunNight = cfg.baidueyeSunAuto && ncEyeSunAutoActive(cfg);
     if (!(cfg.baidueye || (cfg.baidueyeScheduleEnabled && ncEyeWindowActive(cfg)) || _sunNight)) {
       if (existingOverlay) {
-        // 3A：渐变过渡 —— 开启时 0.6s 淡出再移除；关闭渐变则立即移除
+
         if (_eyeFade && !existingOverlay.getAttribute('data-nc-fading')) {
           existingOverlay.setAttribute('data-nc-fading', '1');
           existingOverlay.style.transition = 'background .6s ease, opacity .6s ease';
@@ -8938,7 +7865,7 @@
     const strength = cfg.baidueyestrength || 'standard';
     const alphaMap = { soft: 0.16, standard: 0.26, strong: 0.38 };
     const alpha = Object.prototype.hasOwnProperty.call(alphaMap, strength) ? alphaMap[strength] : 0.26;
-    // 与暗黑模式相辅相成：暗底下把暖色提亮 + 降 alpha，避免乘法叠加导致画面过暗
+
     const isDarkNow = document.documentElement.classList.contains(DARK_CLASS);
     const overlayBg = isDarkNow
       ? ncColorToRgba(ncLightenForDark(color), Math.min(alpha, 0.14))
@@ -8948,29 +7875,25 @@
     if (!overlayEl) {
       overlayEl = document.createElement('div');
       overlayEl.id = 'nc-eye-overlay';
-      // 挂 documentElement 而非 body：保证跨页面结构（含全屏 video、站点内 shadow-root）仍能盖住
+
       (document.documentElement || document.body).appendChild(overlayEl);
     }
-    // cssText 会整体覆盖行内样式（含 transition/opacity），所以先写 cssText 再补过渡状态
+
     overlayEl.style.cssText = 'position:fixed;inset:0;z-index:2147483640;pointer-events:none;mix-blend-mode:multiply;background:' + overlayBg + ';' + (_eyeFade ? 'transition:background .6s ease, opacity .6s ease;' : '');
     if (_eyeFade) {
       overlayEl.removeAttribute('data-nc-fading');
       if (_isNewOverlay) {
-        // 3A：渐变过渡 —— 新建蒙版时从透明淡入
+
         overlayEl.style.opacity = '0';
         setTimeout(function () { try { overlayEl.style.opacity = '1'; } catch (e) {} }, 30);
       } else {
         overlayEl.style.opacity = '1';
       }
     }
-    // 启动 20-20-20 休息提醒（行为护眼，真正能起作用的部分）
+
     if (cfg.baidueyerest) ncEyeRestStart();
   }
-  // B5：护眼时间表 —— 启用后每分钟检查一次，按起止时间自动开关护眼蒙版（接管手动开关）
-  //   P0 门控：60s 轮询只在 baidueyeScheduleEnabled 开时才注册，关时取消，
-  //   不再常驻空转（原先顶层无条件注册，每分钟醒一次只为查开关）。
-  //   3A：日出日落自动开关（baidueyeSunAuto）共用同一路 60s 轮询（同一 id，幂等）。
-  //   ncInterval 同 id 先清旧再建新，故注册即幂等；取消走 ncClearIntervalById。
+
   function ncEyeScheduleSync() {
     try {
       const cfg = getScriptCfg();
@@ -8983,10 +7906,6 @@
   }
   ncEyeScheduleSync();
 
-  // 20-20-20 法则休息提醒：每 20 分钟 toast 一次。
-  //   * 闭包内 module-level 单例 timer（_ncRestTimer），多次 applyEyeCare 调用幂等
-  //   * 与护眼蒙版共用同一开关（baidueye）+ 独立静默开关（baidueyerest）
-  //   * toast 用 zkToast（非阻塞、不挡操作），dur=8s 够读完
   let _ncRestTimer = null;
   function ncEyeRestStart() {
     if (_ncRestTimer) return;
@@ -9001,9 +7920,7 @@
   function ncEyeRestStop() {
     if (_ncRestTimer) { try { clearInterval(_ncRestTimer); } catch (e) {} _ncRestTimer = null; }
   }
-  // （旧版 applyEyeCare 已合并到上方"护眼模式"区块的新版定义，含 ncEyeRestStart/Stop timer；ncColorToRgba 见下方）
 
-  // 将用户色（rgba/rgb/hex/#rrggbb）转成带指定 alpha 的 rgba 字符串（取色器给的是 alpha=1，这里叠加强度档位）
   function ncColorToRgba(color, alpha) {
     const inputStr = String(color || '').trim();
     const matchArr = inputStr.match(/rgba?\(\s*(\d+)[,\s]+(\d+)[,\s]+(\d+)/);
@@ -9012,17 +7929,15 @@
     if (/^[0-9a-fA-F]{6}$/.test(hexBody)) {
       return 'rgba(' + parseInt(hexBody.substring(0,2),16) + ',' + parseInt(hexBody.substring(2,4),16) + ',' + parseInt(hexBody.substring(4,6),16) + ',' + alpha + ')';
     }
-    return 'rgba(199,237,204,' + alpha + ')'; // 兜底：橄榄绿
+    return 'rgba(199,237,204,' + alpha + ')';
   }
 
-  // 干净复制（去除追踪参数）
   const NC_COPY_TRACK = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'spm', 'from', 'source', 'ref', 'share_token', 'share_source', 'vd_source'];
   const NC_COPY_SUFFIX = /^(本文为|本文链接|本文地址|文章地址|原文链接|来源[：:]|作者[：:]|版权声明|原标题[：:]|本文经授权|扫码关注|关注公众号|责任编辑[：:]|免责声明|本文来自|转载请注明|侵删|声明[：:])/;
 
-  // 干净复制：只改写 text/plain；HTML 保持原样。纯函数，便于回归测试。
   function ncCleanCopiedText(text) {
     let out = String(text == null ? '' : text);
-    // 1) 清理 URL 里的追踪参数
+
     out = out.replace(/https?:\/\/[^\s"'<>]+/g, function (u) {
       try {
         const url = new URL(u);
@@ -9030,7 +7945,7 @@
         return url.toString();
       } catch (e) { return u; }
     });
-    // 2) 去掉末尾整行的网站声明（只删末尾，避免误伤正文中间）
+
     const lines = out.split(/\r?\n/);
     while (lines.length > 1 && NC_COPY_SUFFIX.test(lines[lines.length - 1].trim())) lines.pop();
     return lines.join('\n').replace(/\n{3,}/g, '\n\n').trim();
@@ -9047,7 +7962,7 @@
         const cleaned = ncCleanCopiedText(text);
         if (cleaned === text) return;
         if (e.clipboardData) {
-          // 不 preventDefault：HTML 仍按原样复制，只替换纯文本
+
           e.clipboardData.setData('text/plain', cleaned);
         } else {
           e.preventDefault();
@@ -9057,10 +7972,6 @@
     }, true);
   }
 
-  /* ── 视频倍速 · v1.1.0 ───────────────────────────────────────────────
-     滑块映射：0~100 的分段指数刻度，让 1x 精确落在正中间（50），两端各自等比，
-     左半 0.1x→1x（×10）、右半 1x→16x（×16），拖动手感均匀（线性刻度下 0.1~1 会被挤成一坨）。
-     参考：0→0.1x · 25→0.32x · 50→1x · 75→4x · 100→16x                            */
   function ncVideoSpeedToSpeed(t) {
     t = Math.max(0, Math.min(100, Number(t) || 0));
     return t <= 50 ? 0.1 * Math.pow(10, t / 50) : Math.pow(16, (t - 50) / 50);
@@ -9074,10 +7985,7 @@
     var r = Math.round(s * 100) / 100;
     return (r === Math.round(r) ? String(Math.round(r)) : String(r)) + 'x';
   }
-  // 判断某元素是不是「本脚本自己的 UI」。
-  //   为什么必须排除：设置面板的自定义面板里本身就带 <video> 预览元素（挂在面板 shadow root 下），
-  //   若不排除，ncAllVideos() 会把它们当成「页面视频」→ 悬浮球在无视频页面也常显，
-  //   更糟的是 ncApplyVideoSpeed() 会去改这些 UI 预览元素的 playbackRate（改了也看不出来，纯隐性错误）。
+
   function ncIsOwnUI(el) {
     try {
       if (!el || el.nodeType !== 1) return false;
@@ -9088,14 +7996,7 @@
     } catch (e) {}
     return false;
   }
-  // 收集当前页面所有 <video>：直系 + **穿透 shadow DOM**（排除脚本自身 UI）。
-  //   为什么必须穿透：B站( bwp-video )等自研播放器把 <video> 放进影子根，document.querySelector('video')
-  //   返回 null —— 这正是「明明在放视频却看不到悬浮球 / 倍速不生效」的根因。
-  //   带 600ms 缓存：滑块拖动时 input 事件可达每秒数十次，不能每次都全量扫 DOM。
-  //   ⚠ 守卫里的 `list.length` **不是疏忽，是刻意为之**：只缓存「确认有视频」的正面结果。
-  //     若连空结果一起缓存，页面初始无视频、稍后由 SPA/懒加载插入 <video> 的场景下，
-  //     悬浮球会延迟最长 600ms 才脱离待机 —— 由 verify_v110_video_speed_ui.js 的 R5b 守住。
-  //     （v1.2.0 曾把此处简化为「只看时间戳」，R5b 立即报红，故回滚。）
+
   var NC_VIDEO_CACHE = { t: 0, list: [] };
   function ncAllVideos() {
     var now = Date.now();
@@ -9117,15 +8018,11 @@
     return out;
   }
   function ncHasVideo() { return ncAllVideos().length > 0; }
-  // 立即把倍速应用到当前页面所有 <video>（直接改 playbackRate，覆盖站点自设值）
+
   function ncApplyVideoSpeed(s) {
     try { s = Math.max(0.1, Math.min(16, parseFloat(s) || 1)); ncAllVideos().forEach(function (v) { try { v.playbackRate = s; } catch (e) {} }); } catch (e) {}
   }
 
-  /* ── 视频悬浮球 · v1.1.0 ─────────────────────────────────────────────
-     可拖动圆球：页面存在 <video> 时才显示（自动识别当前页是否在放视频），
-     点击展开「播放倍速 / 静默播放 / 恢复 1x」。拖动位置用独立 GM key 记忆，
-     不写入 allconfig（纯 UI 状态不压配置历史快照）。                          */
   var NC_VIDEO_FLOAT_TD = null;
   function ncSetVideoFloat(on) {
     try { if (NC_VIDEO_FLOAT_TD) { NC_VIDEO_FLOAT_TD(); NC_VIDEO_FLOAT_TD = null; } } catch (e) {}
@@ -9136,8 +8033,6 @@
     var oldEl = document.getElementById(BALL_ID);
     if (oldEl) { try { oldEl.remove(); } catch (e) {} }
 
-    // 尺寸刻意压到最小：悬浮球是「顺手一调」的工具，面板只容纳 1 个滑块 + 1 个开关 + 1 个按钮，
-    //   做成 252px 的大卡片会盖住视频内容（第一版被反馈「菜单 UI 太大」，故整体收窄）。
     var css = '#' + BALL_ID + '{position:fixed;right:16px;bottom:92px;z-index:2147483000;font:12px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif}'
       + '#' + BALL_ID + ' *{box-sizing:border-box}'
       + '#' + BALL_ID + ' .ncvf-ball{width:38px;height:38px;padding:0;border-radius:50%;border:none;background:rgba(22,119,255,.92);color:#fff;font-size:16px;line-height:1;display:flex;align-items:center;justify-content:center;cursor:grab;box-shadow:0 4px 14px rgba(0,0,0,.26);user-select:none;-webkit-user-select:none;touch-action:none;transition:transform .15s,box-shadow .15s}'
@@ -9157,9 +8052,7 @@
       + '#' + BALL_ID + ' .ncvf-sw.on i{left:18px}'
       + '#' + BALL_ID + ' .ncvf-reset{width:100%;padding:5px;border:1px solid #e2e8f0;background:#f8fafc;color:#475569;border-radius:7px;cursor:pointer;font-size:11px;font-family:inherit}'
       + '#' + BALL_ID + ' .ncvf-reset:hover{background:#eef2ff;border-color:#a5b4fc;color:#4338ca}'
-      // 待机态：本页（含 shadow DOM）没扫到 <video> 时半透明显示而不是整个藏起来 ——
-      //   iframe 内播放器（脚本带 @noframes，进不去）、canvas 播放器等场景扫不到视频，
-      //   若直接 display:none，用户会以为「开了悬浮球却没出现」（第一版就被这样反馈过）。
+
       + '#' + BALL_ID + '.idle{opacity:.32;transition:opacity .25s}'
       + '#' + BALL_ID + '.idle:hover{opacity:1}'
       + '#' + BALL_ID + ' .ncvf-hint{font-size:10.5px;color:#94a3b8;margin-top:6px;text-align:center;line-height:1.4}';
@@ -9182,7 +8075,7 @@
     var valEl = panel.querySelector('[data-role="val"]');
     var muteSw = panel.querySelector('[data-role="mute"]');
     var cur = Math.max(0.1, Math.min(16, parseFloat(getScriptCfg().videoSpeed) || 1));
-    var muted = null;   // null = 未干预，沿用各站点/元素自身的静音状态
+    var muted = null;
     var render = function () {
       slider.value = ncVideoSpeedToSlider(cur);
       valEl.textContent = ncVideoSpeedLabel(cur);
@@ -9206,7 +8099,6 @@
     muteSw.addEventListener('click', function () { muted = (muted === true) ? false : true; render(); applyMute(); });
     panel.querySelector('.ncvf-reset').addEventListener('click', function () { cur = 1; render(); persist(1); apply(1); });
 
-    // 拖动：指针事件（兼容触屏）。位移 ≤4px 记为点击（展开/收起面板）
     var drag = null, moved = false, suppressClick = false;
     ball.addEventListener('pointerdown', function (e) {
       var r = wrap.getBoundingClientRect();
@@ -9236,8 +8128,6 @@
       if (pos && pos.l && pos.t) { wrap.style.left = pos.l; wrap.style.top = pos.t; wrap.style.right = 'auto'; wrap.style.bottom = 'auto'; }
     } catch (e) {}
 
-    // 自动识别：本页扫到 <video> 即常显（不透明）；扫不到则半透明待机（仍可点开使用、可拖动）。
-    //   MutationObserver 的 subtree 回调非常频繁，做 400ms 防抖且只改 class，避免拖慢页面。
     var syncVisible = function () {
       try {
         var has = ncHasVideo();
@@ -9264,13 +8154,6 @@
     };
   }
 
-  /* ── 视频增强 · 3A（2.0.0）──────────────────────────────────────────
-     画中画 / 循环播放 / 截图 / 音量记忆（跨页）：四项默认全关。
-     循环与音量记忆是「配置驱动」—— 开启后对当前及后续动态插入的 <video> 生效；
-     画中画与截图是「动作按钮」，挂在 #nc-video-enhance 浮动条上（仅当二者
-     至少一项开启且页面有视频时显示，无视频时半透明待机，与倍速悬浮球同款）。
-     截图用 canvas drawImage：跨域视频会污损画布（toBlob 抛错），此时 toast
-     告知失败，不静默吞掉。音量用独立 GM key 记忆，不写进 allconfig。 */
   var NC_VIDEO_VOL_KEY = 'nc_video_volume_v1';
   function ncVideoVolLoad() {
     try {
@@ -9303,8 +8186,7 @@
       ncAllVideos().forEach(function (v) { try { v.loop = on; } catch (e) {} });
     } catch (e) {}
   }
-  // 循环 + 音量记忆对动态插入视频的生效：监听新增 <video> 节点即应用（与倍速 observer 分开，
-  //   倍速 observer 只在 speed!==1 时注册，本 observer 只在两项至少一项开启时注册）。
+
   var _ncVideoEnhObsOff = null;
   function ncInitVideoEnhanceRuntime() {
     try { if (_ncVideoEnhObsOff) { _ncVideoEnhObsOff(); _ncVideoEnhObsOff = null; } } catch (e) {}
@@ -9338,11 +8220,7 @@
     try { if (NC_VIDEO_ENH_TD) { NC_VIDEO_ENH_TD(); NC_VIDEO_ENH_TD = null; } } catch (e) {}
     if (on) { try { NC_VIDEO_ENH_TD = ncInitVideoEnhance(); } catch (e) {} }
   }
-  // 3C：帧同步抓取（HTMLVideoElement.requestVideoFrameCallback，Chrome 83+ / Safari 15.4+ / Firefox 132+；
-  //   见 MDN 与 web.dev《Perform efficient per-video-frame operations》，平台标准 API、无第三方代码）。
-  //   回调在「新帧送达合成器」时触发，drawImage 抓到的是刚呈现的那一帧；旧做法直接 drawImage
-  //   可能抓到上一帧。限制：暂停的视频不产生新帧，rVFC 永远不回调——必须用 250ms 超时兜底回
-  //   直接抓帧，否则暂停视频点截图会没反应；不支持 rVFC 的浏览器直接走旧路径。
+
   function ncVideoEnhShotCapture(v, done) {
     var doneOnce = false;
     var finish = function () { if (doneOnce) return; doneOnce = true; try { done(); } catch (e) {} };
@@ -9440,10 +8318,6 @@
     };
   }
 
-
-  // 全局视频速度控制（按需：页面出现 <video> 才设置，移除全站每秒轮询）
-  // v1.1.0：改为「配置驱动」—— 面板改滑块即刷新当前页所有 <video>（不必先刷新页面）；
-  //   videoSpeedFloat 开启时另挂可拖动悬浮球（倍速 / 静默播放 / 恢复 1x）。
   function initVideoSpeedControl() {
     if (ncSkip('video')) return;
     const cfg = getScriptCfg();
@@ -9453,7 +8327,7 @@
     const applyAll = () => ncApplyVideoSpeed(speed);
     if (speed !== 1) {
       applyAll();
-      // 仅监听后续动态插入的 <video>（如 YouTube / 视频站懒加载），不再每秒全量扫描
+
       _unobSpeed = ncObserve(document.documentElement, function (muts) {
         for (const m of muts) {
           for (const node of m.addedNodes) {
@@ -9465,10 +8339,8 @@
       }, { childList: true, subtree: true });
     }
 
-    // 悬浮球：仅当面板开启「视频倍速悬浮球」时生成
     ncSetVideoFloat(!!cfg.videoSpeedFloat);
 
-    // 3A 视频增强：画中画/截图浮动条 + 循环/音量记忆运行时（默认全关时三者皆为空操作）
     ncSetVideoEnhance(!!(cfg.videoPip || cfg.videoShot));
     ncInitVideoEnhanceRuntime();
 
@@ -9482,16 +8354,8 @@
     document.addEventListener('adckill:teardown', stop);
   }
 
-  /* ================================================================
-   *  7. 内置设置面板 v6.1（自动保存 + 高效排版）
-   * ================================================================ */
-
-  // 下拉框选中态字面量（18 处共用），只作标识符引用。
   const NC_SEL = ' selected';
-  // 设置项帮助说明：作用 / 实现原理 / 失效维护 / 开关风险
-  // P0 懒加载：HELP 字典（~58KB 对象字面量）只在面板渲染/帮助弹窗时构建，
-  //   启动期不再建表。字面量行保持原样（verify_help_coverage 按 `_HELP = {` 切片），
-  //   调用点统一走 getHELP()。
+
   let _HELP = null;
   function getHELP() {
     if (_HELP) return _HELP;
@@ -9624,7 +8488,6 @@
     return _HELP;
   }
 
-  // ===== 控制面板图标（内联 SVG，零外链；Lucide / Tabler 风格路径） =====
   const ZK_ICON_PATHS = {
     adblock: '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>',
     captcha: '<circle cx="7.5" cy="15.5" r="4.5"/><path d="M10.7 12.3 21 2m-3 3 3 3m-6-1 2 2"/>',
@@ -9641,10 +8504,7 @@
     const p = ZK_ICON_PATHS[key] || ZK_ICON_PATHS.about;
     return '<span class="zk-ic zk-set-cat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + p + '</svg><i class="zk-ic-ring"></i></span>';
   }
-  // 明暗开关的图标：一个「太阳 ⇄ 月亮」的可变形 SVG。
-  //   做法是同一枚圆盘 + 一块 mask 挖圆：浅色时挖圆停在画布外（= 完整太阳 + 光芒），
-  //   夜间把挖圆平移进来（= 月牙），光芒同时缩放淡出。位移/缩放都走 CSS transition，
-  //   所以切换时是「太阳慢慢瘦成月牙」的连续动画，而不是两个图标硬切。
+
   function zkThemeIconSvg() {
     return '<svg class="zk-thm-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">'
       + '<defs><mask id="zk-thm-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">'
@@ -9658,8 +8518,7 @@
       + '<circle class="zk-thm-disc" cx="12" cy="12" r="6.2" fill="currentColor" mask="url(#zk-thm-mask)"/>'
       + '</svg>';
   }
-  // 简→繁 笔画拆散重拼动效：hanzi-writer 逐笔路径（简 13 笔 / 繁 17 笔）。
-  // 两组路径同处一个 viewBox；切换时当前字各笔错峰飞散，目标字各笔飞入拼装。
+
   function zkGlyphSvg(){
     return '<svg class="zk-glyph" viewBox="61 -878 896 982" aria-hidden="true" focusable="false">'
       + '<g class="zk-glyph-jian">'+"<path d=\"M 327 -709 Q 340 -731 354 -749 Q 364 -761 350 -775 Q 313 -806 285 -803 Q 275 -800 276 -786 Q 289 -708 207 -612 Q 195 -600 173 -572 Q 166 -557 180 -562 Q 195 -563 214 -579 Q 277 -625 312 -684 Q 313 -687 315 -689 L 327 -709 Z\" style=\"--dx:448px;--dy:0px;--rot:7deg;--d:0ms\"/><path d=\"M 315 -689 Q 351 -673 413 -687 Q 446 -696 483 -704 Q 502 -708 504 -712 Q 511 -719 507 -726 Q 500 -736 475 -741 Q 456 -744 380 -718 Q 355 -712 327 -709 C 297 -706 287 -700 315 -689 Z\" style=\"--dx:-269px;--dy:247px;--rot:-31deg;--d:11ms\"/><path d=\"M 349 -608 Q 370 -592 392 -572 Q 405 -563 417 -564 Q 426 -565 429 -576 Q 432 -589 423 -612 Q 414 -634 342 -647 Q 329 -648 324 -647 Q 320 -643 322 -633 Q 326 -624 349 -608 Z\" style=\"--dx:38px;--dy:-436px;--rot:1deg;--d:22ms\"/><path d=\"M 621 -725 Q 621 -734 662 -803 Q 671 -816 655 -828 Q 610 -858 588 -850 Q 578 -847 581 -833 Q 600 -757 525 -643 Q 510 -628 488 -592 Q 481 -576 495 -582 Q 511 -586 531 -605 Q 580 -651 609 -702 L 621 -725 Z\" style=\"--dx:217px;--dy:283px;--rot:45deg;--d:33ms\"/><path d=\"M 609 -702 Q 661 -684 705 -696 Q 837 -730 840 -733 Q 849 -740 844 -749 Q 837 -759 808 -765 Q 778 -769 750 -757 Q 722 -747 692 -738 Q 658 -729 621 -725 C 591 -722 580 -711 609 -702 Z\" style=\"--dx:-463px;--dy:-82px;--rot:-11deg;--d:44ms\"/><path d=\"M 657 -627 Q 720 -584 730 -584 Q 739 -585 741 -596 Q 744 -608 734 -630 Q 728 -646 702 -654 Q 645 -667 632 -663 Q 628 -659 630 -649 Q 634 -642 657 -627 Z\" style=\"--dx:340px;--dy:-217px;--rot:34deg;--d:55ms\"/><path d=\"M 312 -521 Q 363 -458 385 -457 Q 398 -456 405 -474 Q 406 -487 397 -508 Q 387 -523 365 -531 Q 331 -546 317 -548 Q 307 -549 306 -538 Q 305 -529 312 -521 Z\" style=\"--dx:-126px;--dy:468px;--rot:-51deg;--d:66ms\"/><path d=\"M 223 -478 Q 251 -415 238 -217 Q 205 -49 212 -31 Q 218 -9 229 3 Q 239 18 250 3 Q 280 -30 282 -152 Q 282 -366 298 -446 Q 299 -464 284 -473 Q 262 -492 235 -501 Q 225 -502 219 -494 Q 216 -490 223 -478 Z\" style=\"--dx:-208px;--dy:-399px;--rot:-32deg;--d:77ms\"/><path d=\"M 495 -509 Q 479 -509 483 -499 Q 490 -487 512 -477 Q 525 -470 547 -474 Q 719 -531 732 -491 Q 736 -478 740 -446 Q 753 -277 744 -83 Q 743 -55 733 -47 Q 718 -38 653 -57 Q 637 -60 638 -51 Q 639 -44 651 -38 Q 709 7 740 42 Q 759 61 772 58 Q 784 55 794 28 Q 810 -15 809 -77 Q 794 -330 795 -424 Q 795 -461 806 -483 Q 818 -504 808 -515 Q 798 -528 753 -552 Q 732 -562 671 -542 Q 541 -515 495 -509 Z\" style=\"--dx:459px;--dy:167px;--rot:-41deg;--d:88ms\"/><path d=\"M 420 -378 Q 402 -391 382 -397 Q 375 -398 370 -391 Q 369 -387 374 -379 Q 405 -310 381 -188 Q 369 -178 379 -149 Q 386 -124 396 -114 Q 405 -104 412 -115 Q 419 -125 423 -143 L 428 -170 Q 428 -179 429 -249 L 429 -275 Q 429 -333 431 -352 C 432 -370 432 -370 420 -378 Z\" style=\"--dx:-428px;--dy:177px;--rot:-2deg;--d:99ms\"/><path d=\"M 541 -158 Q 565 -127 581 -98 Q 588 -83 597 -84 Q 610 -85 623 -111 Q 638 -141 633 -216 Q 624 -342 641 -363 Q 648 -373 641 -381 Q 628 -397 586 -416 Q 573 -423 560 -416 Q 530 -403 420 -378 C 391 -371 402 -346 431 -352 Q 465 -358 549 -377 Q 565 -380 575 -374 Q 596 -353 579 -183 L 579 -181 Q 575 -168 561 -173 C 532 -170 532 -170 541 -158 Z\" style=\"--dx:160px;--dy:-343px;--rot:-54deg;--d:110ms\"/><path d=\"M 429 -249 Q 490 -259 537 -266 Q 556 -270 549 -281 Q 539 -294 517 -297 Q 484 -300 429 -275 C 402 -263 399 -244 429 -249 Z\" style=\"--dx:164px;--dy:522px;--rot:56deg;--d:121ms\"/><path d=\"M 423 -143 Q 489 -153 541 -158 C 570 -161 570 -161 561 -173 Q 551 -188 529 -191 Q 496 -195 428 -170 C 400 -160 393 -139 423 -143 Z\" style=\"--dx:-318px;--dy:-184px;--rot:-7deg;--d:132ms\"/>"+'</g>'
@@ -9668,9 +8527,7 @@
   }
   const ZK_ICON_CSS = `
     .zk-ic{position:relative;width:28px;height:28px;border-radius:9px;background:linear-gradient(145deg,rgba(56,189,248,.2),rgba(22,119,255,.05));border:1px solid rgba(125,211,252,.22);display:inline-flex;align-items:center;justify-content:center;flex:none;overflow:hidden;font-size:0}
-    /* 交互特效（替代常驻旋转）：平时静止，省电、不晃眼；只有悬浮该分类行或点按时才转一圈。
-       悬浮：图标 0.9s 转一圈、虚线环 1.6s 反向转一圈；点按：.zk-ic-click 由分类点击处理挂上，0.6s 转一圈后摘掉。
-       常驻的 18s/26s infinite 已删；真正的加载 spinner（sh-spin，瞬时 1s）不在这里，不动。 */
+    
     .zk-ic svg{width:17px;height:17px;transform-origin:50% 50%;color:#7dd3fc}
     .zk-ic-ring{position:absolute;inset:2px;border-radius:7px;border:1px dashed rgba(125,211,252,.22);pointer-events:none}
     #zk-set-settings-sidebar .zk-set-cat:hover .zk-ic svg{animation:zk-ic-spin .9s cubic-bezier(.4,0,.2,1) 1;color:#bae6fd}
@@ -9681,16 +8538,13 @@
     @media (prefers-reduced-motion:reduce){.zk-ic svg,.zk-ic-ring{animation:none!important}}
   `;
   const PANEL_GLASS_CSS = `
-    /* ===== 配色令牌层 =====
-       浅色 = 冷白商务玻璃；夜间 = 深空蓝玻璃。所有规则只引用 var(--nc-*)，
-       切换主题时仅替换令牌，不动任何结构样式 —— 这样夜间模式不可能漏掉某个元素。 */
+    
     :host{
       --nc-ink:#0f2740;--nc-ink2:#3b5170;--nc-ink3:#5c7089;--nc-ink4:#8798ab;
       --nc-surface:rgba(255,255,255,.30);
       --nc-side:rgba(255,255,255,.14);
       --nc-side-ink:#2b4a6b;--nc-side-hl:rgba(22,119,255,.10);
-      /* 3B：弹窗面层 —— 比面板本体更不透明一档（.66），保证小弹窗内文字在任意网页背景上都可读；
-         帮助弹层 / 主题询问卡共用；body 级弹窗（zk-dlg / 云备份 / 配置历史 / 引导页）用同值字面量。 */
+      
       --nc-pop:rgba(255,255,255,.66);
       --nc-main:transparent;
       --nc-bar:linear-gradient(180deg,rgba(255,255,255,.66),rgba(255,255,255,.34));
@@ -9730,13 +8584,10 @@
   --nc-tile:linear-gradient(160deg,rgba(46,61,87,.60),rgba(22,31,47,.50));
   --nc-tile-bd:rgba(120,170,225,.20);
 }
-/* 常量令牌：太阳/月亮滑块的底色与图标色与主题无关（浅色下太阳才该是暖色），
-   单独声明在两套主题之外，避免把它们也塞进夜间块造成「同值重复」。 */
+
 :host{--nc-sun-bg:linear-gradient(135deg,#ffd88a,#ffb443);--nc-sun-ink:#7a4300;--nc-moon-bg:linear-gradient(135deg,#4f7cc4,#2b4a86);--nc-moon-ink:#e8f1ff}
-    /* ===== 面板骨架 =====
-       text-align / direction 必须重置：Shadow DOM 只隔离选择器，**可继承属性照样从宿主元素漏进来**。
-       有些站点 body{text-align:center}，漏进来后「关于」页整段文案会居中错位（踩过）。 */
-    #zk-set-settings-box{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;letter-spacing:.012em;text-align:left;direction:ltr;text-indent:0;text-transform:none;font-style:normal;background:var(--nc-surface)!important;color:var(--nc-ink)!important;backdrop-filter:blur(28px) saturate(1.9);-webkit-backdrop-filter:blur(28px) saturate(1.9);border:1px solid var(--nc-card-bd)!important;box-shadow:0 1px 2px rgba(24,28,50,.06),0 24px 64px var(--nc-shadow),inset 0 1px 0 rgba(255,255,255,.7),inset 0 -1px 0 rgba(255,255,255,.12)!important}
+    
+    #zk-set-settings-box{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;letter-spacing:.012em;line-height:1.5;text-align:left;direction:ltr;text-indent:0;text-transform:none;font-style:normal;background:var(--nc-surface)!important;color:var(--nc-ink)!important;backdrop-filter:blur(28px) saturate(1.9);-webkit-backdrop-filter:blur(28px) saturate(1.9);border:1px solid var(--nc-card-bd)!important;box-shadow:0 1px 2px rgba(24,28,50,.06),0 24px 64px var(--nc-shadow),inset 0 1px 0 rgba(255,255,255,.7),inset 0 -1px 0 rgba(255,255,255,.12)!important}
     #zk-set-settings-box.zk-nc-switching{animation:zk-nc-pulse .52s cubic-bezier(.4,0,.2,1)}
     @keyframes zk-nc-pulse{0%{filter:brightness(1)}38%{filter:brightness(.86) saturate(1.15)}100%{filter:brightness(1)}}
     #zk-set-settings-sidebar{background:var(--nc-side)!important;color:var(--nc-side-ink)!important;backdrop-filter:blur(26px) saturate(1.4);-webkit-backdrop-filter:blur(26px) saturate(1.4);border-radius:0 22px 22px 0;box-shadow:inset -1px 0 0 rgba(255,255,255,.35)}
@@ -9752,24 +8603,20 @@
     #zk-set-settings-sidebar .zk-set-cat:hover .zk-ic svg,#zk-set-settings-sidebar .zk-set-cat.active .zk-ic svg{color:var(--nc-accent)}
     #zk-set-settings-sidebar .zk-ic-ring{border-color:rgba(22,119,255,.20)}
     #zk-set-settings-main{background:var(--nc-main)!important;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);position:relative}
-    /* 回到顶部：液态玻璃圆钮，浮在主区右下角；内容滚动超过 240px 才出现（.show 由滚动监听挂上）。
-       配色全走令牌（--nc-pop 面层 / --nc-card-bd 描边 / --nc-accent 箭头 / --nc-shadow 投影），
-       浅/深两套主题共用同一套规则，只换令牌值；窄屏放大到 44px，保证手机上能点到。
-       inset 顶光 rgba(255,255,255,.35) 是面板玻璃的通用手法（侧栏 active 项、头部边框同款），浅/深共用。 */
+    
     #zk-set-settings-main .zk-set-to-top{position:absolute;right:18px;bottom:18px;z-index:5;width:40px;height:40px;border-radius:50%;border:1px solid var(--nc-card-bd);background:var(--nc-pop);color:var(--nc-accent);box-shadow:0 8px 24px var(--nc-shadow),inset 0 1px 0 rgba(255,255,255,.35);backdrop-filter:blur(16px) saturate(1.5);-webkit-backdrop-filter:blur(16px) saturate(1.5);display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:0;transform:translateY(10px) scale(.92);pointer-events:none;transition:opacity .22s,transform .22s}
     #zk-set-settings-main .zk-set-to-top.show{opacity:1;transform:none;pointer-events:auto}
     #zk-set-settings-main .zk-set-to-top:hover{background:var(--nc-card);transform:translateY(-2px)}
     #zk-set-settings-main .zk-set-to-top:focus-visible{outline:2px solid var(--nc-accent);outline-offset:2px}
     #zk-set-settings-main .zk-set-to-top svg{width:18px;height:18px;display:block}
     @media (max-width:640px){#zk-set-settings-main .zk-set-to-top{right:12px;bottom:12px;width:44px;height:44px}}
-    /* 头部不再单独做玻璃：它必须和面板同层透明，光斑才能连成一片（图1 就是这样）。
-       原来叠加 --nc-bar + backdrop-filter 会在顶部糊出一条实心白带。 */
+    
     #zk-set-settings-header{background:transparent!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border-bottom:1px solid rgba(255,255,255,.35)!important;box-shadow:none!important;position:relative;z-index:2}
     #zk-set-settings-header h2{font-size:19px;font-weight:700;letter-spacing:.02em;color:var(--nc-ink)!important}
     #zk-set-settings-body{background:transparent!important}
     #zk-set-settings-footer{background:var(--nc-bar)!important;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-top:none!important;box-shadow:0 -14px 30px -28px var(--nc-shadow);position:relative;z-index:2}
     #zk-set-settings-footer .zk-set-status,#zk-set-stats{color:var(--nc-ink3)!important}
-    /* ===== 搜索 / 卡片 / 行 ===== */
+    
     .zk-set-search{background:var(--nc-field)!important;border:1px solid var(--nc-field-bd)!important;border-radius:999px!important;height:36px!important;padding:0 12px!important;gap:8px!important;backdrop-filter:blur(14px) saturate(1.6);-webkit-backdrop-filter:blur(14px) saturate(1.6);box-shadow:inset 0 1px 0 rgba(255,255,255,.55);transition:border-color .18s,box-shadow .18s}
     .zk-set-search:focus-within{border-color:var(--nc-accent)!important;box-shadow:0 0 0 3px rgba(22,119,255,.18),inset 0 1px 0 rgba(255,255,255,.55)}
     .zk-set-search input:focus-visible{outline:none!important}
@@ -9780,9 +8627,9 @@
     #zk-set-search-clear:hover{background:var(--nc-row-hv)!important}
     #zk-set-settings-close{color:var(--nc-ink2)!important;background:var(--nc-btn)!important;border:1px solid var(--nc-btn-bd)!important}
     #zk-set-settings-close:hover{color:var(--nc-accent)!important;border-color:var(--nc-accent)!important}
-    /* 卡片：数值照抄提案稿 .scene.light .group（22% 白 + .5 白描边 + 双面内高光 + 双层投影） */
+    
     .zk-set-group{background:var(--nc-card)!important;border:1px solid var(--nc-card-bd)!important;border-radius:18px!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.75),inset 0 -1px 0 rgba(255,255,255,.10),0 1px 2px rgba(24,28,50,.05),0 12px 32px rgba(24,28,50,.08)!important;margin-bottom:24px}
-    /* 3B · 分组内纯说明行（无开关）：键盘提示等静态文字走这里，配色与分组卡片同口径 */
+    
     .zk-set-note{font-size:12px;line-height:1.9;color:var(--nc-ink2);background:var(--nc-card);border:1px solid var(--nc-card-bd);border-radius:12px;padding:10px 14px;margin:2px 0 4px}
     .zk-set-note .zk-set-help{margin-left:6px}
     #zk-set-settings-box.zk-nc-dark .zk-set-group{box-shadow:inset 0 1px 0 rgba(255,255,255,.10),0 14px 36px rgba(0,0,0,.28)!important}
@@ -9794,12 +8641,12 @@
     .zk-set-row-label{color:var(--nc-ink)!important}
     .zk-set-row-desc{color:var(--nc-ink2)!important;line-height:1.65}
     .zk-set-sub{color:var(--nc-ink2)!important}
-    /* ===== 表单控件（对比度重点：浅色下要有可见描边）===== */
+    
     .zk-set-select,.zk-set-text,.zk-fb-input,.zk-fb-out,.zk-set-import-ta{background:var(--nc-field)!important;border:1px solid var(--nc-field-bd)!important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:10px!important;color:var(--nc-field-ink)!important;box-shadow:inset 0 1px 2px rgba(15,42,74,.04)}
     .zk-set-select:hover,.zk-set-text:hover,.zk-fb-input:hover{border-color:var(--nc-accent)!important}
     .zk-set-select:focus,.zk-set-text:focus,.zk-fb-input:focus,.zk-set-import-ta:focus{border-color:var(--nc-accent)!important;box-shadow:0 0 0 3px var(--nc-glow)!important}
     .zk-set-text::placeholder,.zk-fb-input::placeholder{color:var(--nc-ink4)!important}
-    /* 原生下拉列表的 option 必须不透明：半透明会让选项文字与背后内容叠在一起看不清 */
+    
     .zk-set-select option{background:#fff;color:#14304d}
     #zk-set-settings-box.zk-nc-dark .zk-set-select option{background:#16203a;color:#e0eaf7}
     input[type="checkbox"]{appearance:none;-webkit-appearance:none;width:16px;height:16px;flex:0 0 auto;border:1.5px solid var(--nc-check-bd);border-radius:5px;background:var(--nc-check-bg);cursor:pointer;position:relative;transition:background .16s,border-color .16s,box-shadow .16s;vertical-align:-3px}
@@ -9817,7 +8664,7 @@
     #zk-fb-gen,#zk-fb-gitee,#zk-fb-form{background:linear-gradient(135deg,var(--nc-accent),var(--nc-accent2))!important;color:#fff!important;border:none!important}
     #zk-fb-copy,#zk-fb-dl,#zk-fb-github{background:var(--nc-btn)!important;border:1px solid var(--nc-btn-bd)!important;color:var(--nc-btn-ink)!important}
     .zk-set-help{background:rgba(22,119,255,.14)!important;color:var(--nc-accent)!important;border-color:rgba(22,119,255,.30)!important}
-    /* ===== 名单 / 导入 ===== */
+    
     .zk-set-list{background:var(--nc-field)!important;border:1px solid var(--nc-field-bd)!important}
     .zk-set-list-item{background:var(--nc-btn)!important;border:1px solid var(--nc-card-bd)!important;color:var(--nc-ink)!important}
     .zk-set-list-item span.zk-set-list-val{color:var(--nc-ink2)!important}
@@ -9829,7 +8676,7 @@
     .zk-set-import{border:1px solid var(--nc-field-bd)!important;background:var(--nc-field)!important}
     .zk-set-import-mini,.zk-set-import-file{background:var(--nc-btn)!important;color:var(--nc-btn-ink)!important;border:1px solid var(--nc-btn-bd)!important}
     .zk-set-items:empty:after,.zk-set-list-empty{color:var(--nc-ink4)!important}
-    /* ===== 划词搜索 / 云同步 / 视频下载（自定义子面板）===== */
+    
     .zkss-field label,.zkss-title,.zkss-sub,.zkcs-field label{color:var(--nc-ink2)!important}
     .zkss-tip,.zkcs-tip,.zkss-hint{color:var(--nc-ink3)!important}
     .zkss-field input,.zkss-field select,.zkss-field textarea,.zkcs-field input{background:var(--nc-field)!important;border:1px solid var(--nc-field-bd)!important;color:var(--nc-field-ink)!important}
@@ -9838,7 +8685,7 @@
     .zkss-sw i{background:#fff!important;box-shadow:0 1px 3px rgba(15,42,74,.28)}
     .zkss-card,.zkss-engine,.zkss-item,.zkcs-card{background:var(--nc-btn)!important;border-color:var(--nc-card-bd)!important;color:var(--nc-ink)!important}
     .zkss-val{color:var(--nc-ink3)!important}
-    /* 划词搜索的「搜索引擎管理」表格：浅色下是白底表格，夜间必须整块换成令牌色，否则一片刺眼白 */
+    
     .zkss-etable{background:var(--nc-field)!important;border-color:var(--nc-field-bd)!important}
     .zkss-ehead{background:var(--nc-row)!important;color:var(--nc-ink2)!important;border-bottom:1px solid var(--nc-line)!important}
     .zkss-erow{border-bottom:1px solid var(--nc-line)!important;color:var(--nc-ink2)!important}
@@ -9848,7 +8695,7 @@
     .zkss-ebtn,.zkss-eact{background:var(--nc-btn)!important;border:1px solid var(--nc-btn-bd)!important;color:var(--nc-btn-ink)!important}
     .zkss-eenable .zkss-sw{background:var(--nc-sw-off)!important}
     .zkss-eenable .zkss-sw.on{background:var(--nc-accent)!important}
-    /* ===== 关于页：圆形导航 / 详情 / 反馈 ===== */
+    
     .zk-aw-dhead{background:var(--nc-bar)!important;backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border:1px solid var(--nc-card-bd)!important;border-radius:14px!important;padding:9px 12px!important;margin:0 0 14px!important;box-shadow:0 10px 28px var(--nc-shadow),inset 0 1px 0 rgba(255,255,255,.3)!important;position:sticky;top:0;z-index:6}
     .zk-aw-dtitle{color:var(--nc-ink)!important}
     .zk-aw-back{border-color:var(--nc-btn-bd)!important;color:var(--nc-btn-ink)!important;background:var(--nc-btn)!important}
@@ -9869,16 +8716,13 @@
     .zk-fb-opts label{color:var(--nc-ink2)!important}
     .zk-fb-shot{border-color:var(--nc-card-bd)!important;background:var(--nc-btn)!important}
     .zk-fb-shot-hint{color:var(--nc-ink2)!important}
-    /* 关于页里的数据看板卡片 */
+    
     .zk-dash-panel,.zk-dash-card,.zk-about-dash{background:var(--nc-card)!important;border-color:var(--nc-card-bd)!important}
-    /* ===== 左栏底部：语言 / 明暗 双联开关（等宽等高的两块）===== */
+    
     .zk-ui-dock{margin:12px 12px 14px;margin-top:auto;display:flex;gap:8px;position:relative;z-index:1}
-    /* 【v1.5.3 形态对齐提案稿】dock 收成一个胶囊，里面两枚透明圆按钮，不再有卡片外壳与文字标注。
-       原 .zk-ui-tile / .zk-ui-pill 规则保留（守卫与无障碍仍依赖），这里用更靠后的覆盖规则改观感：
-       tile 走 display:contents → 不产生盒子，子按钮直接参与 dock 的 flex 排布。 */
+    
     .zk-ui-dock{display:inline-flex;align-self:flex-start;gap:4px;padding:4px;border-radius:999px;background:rgba(255,255,255,.30);box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 8px 20px -12px rgba(24,28,50,.4),0 0 0 1px rgba(34,197,94,.10),0 0 14px -4px rgba(34,197,94,.22);transition:box-shadow .45s ease}
-    /* 自动保存的极简表达：胶囊常驻一圈极淡绿光，保存瞬间「呼吸」一次变亮再回落。
-       替代原来底部整条「⚡自动保存 · 本次0 · 累计N · 当前站点0」状态栏。 */
+    
     .zk-ui-dock.zk-ui-saved{box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 8px 20px -12px rgba(24,28,50,.4),0 0 0 1px rgba(34,197,94,.34),0 0 20px -2px rgba(34,197,94,.55)}
     .zk-ui-savedot{position:absolute;right:5px;bottom:5px;width:5px;height:5px;border-radius:50%;background:#22c55e;opacity:.55;box-shadow:0 0 5px rgba(34,197,94,.8);pointer-events:none;transition:opacity .45s ease,transform .45s ease}
     .zk-ui-dock.zk-ui-saved .zk-ui-savedot{opacity:1;transform:scale(1.35)}
@@ -9892,7 +8736,7 @@
     .zk-ui-pill:focus-visible{outline:2px solid var(--nc-accent);outline-offset:2px}
     .zk-ui-thumb{position:absolute;left:3px;top:3px;width:28px;height:18px;border-radius:999px;background:linear-gradient(135deg,var(--nc-accent),var(--nc-accent2));box-shadow:0 2px 8px var(--nc-glow);transition:transform .34s cubic-bezier(.34,1.4,.5,1),background .34s;display:flex;align-items:center;justify-content:center;z-index:0}
     .zk-ui-pill.alt .zk-ui-thumb{transform:translateX(28px)}
-    /* 未选中那一侧露出的淡图标：让「这是两态开关」一眼可见 */
+    
     .zk-ui-tico{position:absolute;top:0;bottom:0;width:28px;display:flex;align-items:center;justify-content:center;color:var(--nc-ink4);z-index:0;pointer-events:none;opacity:.75}
     .zk-ui-tico.l{left:3px}
     .zk-ui-tico.r{right:3px}
@@ -9910,12 +8754,10 @@
     #zk-set-settings-box.zk-nc-dark .zk-ui-theme .zk-thm-svg{color:var(--nc-moon-ink)}
     #zk-set-settings-box.zk-nc-dark .zk-thm-cut{transform:translateX(-9.4px)}
     #zk-set-settings-box.zk-nc-dark .zk-thm-rays{opacity:0;transform:scale(.5) rotate(35deg)}
-    /* ===== 简→繁 笔画拆散重拼 / 太阳月亮咬合（v1.5.2）=====
-       语言块：文字按钮保留可点（守卫与无障碍），视觉交给笔画 SVG。
-       切繁时「简」各笔错峰飞散 →「繁」各笔飞入拼装；太阳→月亮用 8 点光芒收拢 + 咬合圆滑入。 */
+    
     .zk-ui-lang .zk-ui-opt{color:transparent!important;z-index:3;height:100%;line-height:1}
     .zk-ui-lang .zk-ui-opt.on{color:transparent!important}
-    /* 整枚圆按钮可点：两个内部按钮撑满 40px 圆，点任何位置都能切换 */
+    
     .zk-ui-pill.zk-ui-lang .zk-ui-opt{height:40px;min-width:20px}
     .zk-glyph{position:absolute;left:50%;top:50%;width:26px;height:26px;transform:translate(-50%,-50%);overflow:visible;z-index:2;pointer-events:none;color:var(--nc-accent)}
     .zk-ui-pill.zk-ui-lang{width:40px;height:40px;padding:0;border-radius:999px;justify-content:center;background:transparent;border:0}
@@ -9926,7 +8768,7 @@
     .zk-ui-lang.alt .zk-glyph-jian path{transform:translate(var(--dx),var(--dy)) rotate(var(--rot));opacity:0}
     .zk-ui-lang.alt .zk-glyph-fan path{transform:translate(0,0) rotate(0);opacity:1}
     .zk-ui-tile-lang .zk-ui-cap{letter-spacing:.06em}
-    /* 明暗按钮也做成同款圆形状态点：透明底、hover 有浅底，太阳=暖橙、月亮=靛蓝 */
+    
     .zk-ui-pill.zk-ui-theme{width:40px;height:40px;padding:0;border-radius:999px;justify-content:center;background:transparent;border:0}
     .zk-ui-pill.zk-ui-theme:hover{background:rgba(58,91,255,.14)}
     .zk-ui-pill.zk-ui-theme .zk-ui-thumb{position:relative;left:auto;top:auto;width:30px;height:30px;transform:none!important;background:transparent!important;box-shadow:none!important}
@@ -9934,13 +8776,7 @@
     .zk-ui-pill.zk-ui-theme .zk-ui-tico{display:none}
     .zk-ui-pill.zk-ui-theme .zk-thm-svg{width:26px;height:26px;color:var(--nc-accent)!important}
     #zk-set-settings-box.zk-nc-dark .zk-ui-pill.zk-ui-theme .zk-thm-svg{color:#cfe1ff!important}
-    /* ===== 面板内动态光斑（液态玻璃的「有色背景」）=====
-       1:1 照抄 ui_proposal_preview.html 的 .scene 做法：光斑不是实心圆盘，
-       而是径向渐变圆盘（中心 alpha ≤.30，60% 处透明），尺寸/位置/漂移都照抄
-       提案稿的 .blob（90–180px、drift1/drift2、9–13s）；面板底色 --nc-surface
-       是提案稿 panel 的 .30 白 / .72 深，main 不再盖遮罩。颜色只用提案稿
-       .scene 的 4 个洗色（蓝/青/紫），不再靠元素 opacity 控色。
-       prefers-reduced-motion 时静止。 */
+    
     #zk-set-settings-box{overflow:hidden}
     #zk-set-settings-box .zk-glass-blobs{position:absolute;inset:0;overflow:hidden;border-radius:inherit;pointer-events:none;z-index:0}
     .zk-glass-blobs i{position:absolute;border-radius:50%;filter:blur(24px);opacity:1;will-change:transform}
@@ -9958,7 +8794,7 @@
     #zk-set-settings-box.zk-nc-dark .zk-glass-blobs .g5{background:radial-gradient(circle at center,rgba(150,90,255,.22),transparent 60%)}
     @media (prefers-reduced-motion:reduce){.zk-glass-blobs i{animation:none!important}}
     #zk-set-settings-sidebar,#zk-set-settings-main{position:relative;z-index:1}
-    /* ===== 主题切换询问弹层 ===== */
+    
     .zk-ask{position:fixed;inset:0;z-index:2147483645;background:rgba(9,15,26,.42);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;animation:zk-ask-in .18s ease both;pointer-events:auto}
     .zk-ask[hidden]{display:none!important}
     @keyframes zk-ask-in{from{opacity:0}to{opacity:1}}
@@ -9973,10 +8809,7 @@
     .zk-ask-btn:hover{border-color:var(--nc-accent);color:var(--nc-accent)}
     .zk-ask-btn.pri{background:linear-gradient(135deg,var(--nc-accent),var(--nc-accent2));border-color:transparent;color:#fff;box-shadow:0 6px 16px var(--nc-glow)}
     .zk-ask-btn.pri:hover{filter:brightness(1.06);color:#fff}
-    /* ===== 自绘下拉 =====
-       原生 <select> 的弹层由系统绘制（方角 + 系统蓝高亮），CSS 完全管不到，
-       所以把原生 select 保留为「数据源」（真实 value / change 事件不变），
-       上面盖一枚自绘的胶囊按钮 + 圆角浮层，视觉与夜间主题完全可控。 */
+    
     .zk-sel{position:relative;display:block;width:100%;min-width:0}
     .zk-set-row > .zk-sel{flex:none;width:260px;max-width:260px}
     .zk-sel > select{padding:0;border:0;background:none}
@@ -9987,10 +8820,9 @@
     .zk-sel-txt{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
     .zk-sel-arw{width:13px;height:13px;flex:none;color:var(--nc-ink3);transition:transform .22s,color .22s}
     .zk-sel-face.open .zk-sel-arw{transform:rotate(180deg);color:var(--nc-accent)}
-    /* 夜间：浮层用令牌，这里只需保证阴影/描边不消失在深背景里 */
+    
     .zk-nc-dark .zk-sel-pop{box-shadow:0 22px 52px rgba(0,0,0,.62),inset 0 1px 0 rgba(255,255,255,.08)!important}
-    /* ⚠ 宿主 :host 是 pointer-events:none（为了不挡页面空白），而浮层是它的**直接子节点**，
-     必须显式 auto，否则整块浮层对鼠标不可点（键盘仍可用 → 表现为"只能上下键选择"）。 */
+    
     .zk-sel-pop{pointer-events:auto;position:fixed;z-index:60;padding:6px;border-radius:13px;background:var(--nc-surface);border:1px solid var(--nc-card-bd);box-shadow:0 22px 52px var(--nc-shadow),inset 0 1px 0 rgba(255,255,255,.34);backdrop-filter:blur(22px) saturate(1.6);-webkit-backdrop-filter:blur(22px) saturate(1.6);max-height:264px;overflow:auto;animation:zk-sel-in .14s cubic-bezier(.2,.8,.2,1) both}
     @keyframes zk-sel-in{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:none}}
     .zk-sel-opt{display:block;width:100%;padding:8px 11px;border:0;border-radius:8px;background:none;font:inherit;font-size:12.5px;text-align:left;color:var(--nc-ink);cursor:pointer;white-space:nowrap;transition:background .14s,color .14s}
@@ -9998,8 +8830,7 @@
     .zk-sel-opt.on{background:linear-gradient(135deg,var(--nc-accent),var(--nc-accent2));color:#fff;font-weight:600}
     .zk-sel-opt.on:hover{filter:brightness(1.06);color:#fff}
 
-    /* ===== 夜间：子面板 / 自定义控件 / 关于页内的卡片 =====
-       这些类原来写死了浅色（#fff / #f8fafc / #cbd5e1…），只靠主面板令牌覆盖不到。 */
+    
     .zk-nc-dark .zkss-etable,.zk-nc-dark .zkss-ico-prev,.zk-nc-dark .zkss-note{background:var(--nc-field)!important;border-color:var(--nc-field-bd)!important;color:var(--nc-ink2)!important}
     .zk-nc-dark .zkss-ehead{background:var(--nc-row)!important;color:var(--nc-ink2)!important;border-color:var(--nc-line)!important}
     .zk-nc-dark .zkss-erow{border-color:var(--nc-line)!important}
@@ -10052,8 +8883,7 @@
     .zk-nc-dark .zk-fb-opts label,.zk-nc-dark .zk-fb-tip,.zk-nc-dark .zk-fb-privacy,.zk-nc-dark .zk-fb-desc{color:var(--nc-ink2)!important}
     .zk-nc-dark .zk-about-desc{background:var(--nc-field)!important;border-color:var(--nc-field-bd)!important;color:var(--nc-ink2)!important}
 
-    /* 帮助弹层（#zk-set-help-pop 在 shadow 内、是面板盒子的兄弟 → 只能用宿主类命中）
-       3B：全部走 --nc-* 令牌（与浅色规则同口径），不再写死深色 rgba；面层用 --nc-pop。 */
+    
     :host(.zk-nc-dark) #zk-set-help-backdrop{background:rgba(4,8,16,.5)!important}
     :host(.zk-nc-dark) #zk-set-help-pop{background:var(--nc-pop)!important;border:1px solid var(--nc-card-bd)!important;box-shadow:0 26px 80px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.05) inset,0 1px 0 rgba(255,255,255,.08) inset!important;color:var(--nc-ink)!important}
     :host(.zk-nc-dark) #zk-set-help-pop .zk-set-help-head{background:linear-gradient(90deg,var(--nc-side-hl),rgba(30,58,99,.16))!important;color:var(--nc-ink)!important;border-bottom:1px solid var(--nc-line)!important;box-shadow:none!important}
@@ -10067,20 +8897,18 @@
     :host(.zk-nc-dark) #zk-set-help-pop div:not(.zk-set-help-head){color:var(--nc-ink2)!important}
     :host(.zk-nc-dark) #zk-set-help-pop code{background:var(--nc-side-hl)!important;border-color:var(--nc-card-bd)!important;color:var(--nc-accent)!important}
     :host(.zk-nc-dark) #zk-set-help-pop .zk-set-help-body{color:var(--nc-ink2)!important}
-    /* 「第三方服务」引导按钮：出现在视频下载 / 验证码等需要用户自备站点的地方 */
+    
     .zk-doc-btn{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:9px;
       border:1px dashed rgba(22,119,255,.45);background:rgba(22,119,255,.10);color:var(--nc-accent);font:inherit;font-size:12px;
       font-weight:700;cursor:pointer;transition:border-color .18s,color .18s,background .18s,transform .18s}
     .zk-doc-btn:hover{border-color:var(--nc-accent);background:rgba(22,119,255,.18);transform:translateY(-1px)}
     .zk-vd-docrow{margin:12px 0 14px;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
     .zk-vd-docrow .zk-set-row-desc{margin:0}
-    /* ===== 底栏改成浮动模块：圆角 + 留白，与内容区不再是一条直角横线 ===== */
+    
     #zk-set-settings-footer{margin:0 14px 12px!important;padding:9px 14px!important;border-radius:15px!important;background:var(--nc-card)!important;border:1px solid var(--nc-card-bd)!important;box-shadow:0 12px 26px -18px var(--nc-shadow),inset 0 1px 0 rgba(255,255,255,.32)!important;backdrop-filter:blur(18px) saturate(1.5);-webkit-backdrop-filter:blur(18px) saturate(1.5)}
     @media (max-width:720px){.zk-ui-dock{margin:8px 10px 12px}.zk-ui-tile{height:60px}#zk-set-settings-footer{margin:0 10px 8px!important;padding:8px 10px!important}}
-    /* 3B · 窄屏 dock 收紧：侧栏变横向 tab 条后，dock 只留图标胶囊（标签始终隐藏），
-       避免两列带标签的 tile 把 tab 条撑高、遮挡分类；胶囊居中贴边、不参与横向拉伸。 */
-    @media (max-width:640px){#zk-set-settings-sidebar .zk-ui-dock{margin:0 8px;align-items:center;align-self:center;flex-shrink:0;padding:4px;gap:4px}}
-    /* ===== 2.1.0 · 本站推荐栏（净化增强页右侧；窄屏移到该页顶部）===== */
+    
+    
     .zk-rec-wrap{display:flex;gap:16px;align-items:flex-start}
     .zk-rec-main{flex:1;min-width:0}
     .zk-rec-rail{flex:0 0 248px;position:sticky;top:0;background:var(--nc-card);border:1px solid var(--nc-card-bd);border-radius:14px;padding:12px 12px 8px;box-shadow:0 8px 24px var(--nc-shadow)}
@@ -10098,10 +8926,10 @@
     .zk-rec-foot{font-size:11px;color:var(--nc-ink4);line-height:1.6;padding:8px 4px 4px}
     .zk-set-alias{display:none!important}
     .zk-rec-flash{animation:zkRecFlash 3s ease both}
-    /* 减弱动效下动画被禁：静态描边兜底，高亮照样留够 3 秒（到时由 setTimeout 摘掉类名） */
+    
     .zk-set-row.zk-rec-flash{box-shadow:0 0 0 2px var(--nc-accent)}
     @keyframes zkRecFlash{0%{background:var(--nc-glow);box-shadow:0 0 0 2px var(--nc-accent)}100%{background:transparent;box-shadow:0 0 0 0 transparent}}
-    /* 2.1.0 修复批：推荐栏抽走 264px 后，带固定 260px 控件的行（下拉 .zk-sel/输入框/滑块/取色器）文本只剩约 32px、压成一字一行（桌面复发 3B 窄屏同款问题）。栏页内控件改 flex:1 让渡宽度、藏掉空占位槽；与 3B 的 640px 修法同款，特异度同样带 #zk-set-settings-box。 */
+    
     #zk-set-settings-box .zk-rec-main .zk-set-row > .zk-sel,
     #zk-set-settings-box .zk-rec-main .zk-set-row > .zk-set-select,
     #zk-set-settings-box .zk-rec-main .zk-set-row > .zk-set-text,
@@ -10120,31 +8948,27 @@
       #zk-set-settings-box.zk-nc-dark .zk-set-group,#zk-set-settings-box.zk-nc-dark .zk-fb,#zk-set-settings-box.zk-nc-dark .zk-aw-upd{background:#1a2436!important}
     }
   `;
-  /* 自绘下拉：把面板里的原生 <select> 包起来，盖一枚自绘胶囊 + 圆角浮层。
-     原生 select 仍是唯一数据源（value / change 事件、既有监听、守卫断言全部不变），
-     只是视觉上被透明化 —— 因为系统弹层的方角与系统蓝高亮无法用 CSS 覆盖。
-     ⚠ 必须在 tTree(sr) 之后调用：浮层/胶囊里显示的是 option 的文本，早于转繁会残留简体。 */
+
   function ncEnhanceSelects(sr, box) {
     if (!sr || !box) return;
     const sels = sr.querySelectorAll('select:not([data-nc-sel]):not([data-nc-native])');
     if (!sels.length) return;
-    let activeClose = null;   // 当前打开的下拉（同一时刻只允许一个）
+    let activeClose = null;
     const closeActive = function () { if (activeClose) { try { activeClose(); } catch (e) {} activeClose = null; } };
-    // 面板内任意位置按下（含滚动区）即收起；事件从 shadow 内部冒泡，天然不会误伤页面上的点击
+
     try {
       sr.addEventListener('pointerdown', function (e) {
         if (!activeClose) return;
         const path = e.composedPath ? e.composedPath() : [];
         if (activeClose.keep && activeClose.keep(path)) return;
-        // 保险：目标在浮层/选项内就绝不关闭（不同浏览器 composedPath 在 capture 阶段可能不含 shadow 内部节点）
+
         const t = e.target;
         if (t && t.closest && t.closest('.zk-sel-pop, .zk-sel-face')) return;
         closeActive();
       }, true);
     } catch (e) {}
     Array.prototype.forEach.call(sels, function (sel) {
-      // 先在离屏把胶囊建好，最后一步才插入 DOM —— 中途任何异常都不会留下
-      // 「select 已透明、却没有胶囊可点」的死控件。
+
       const wrap = document.createElement('span');
       wrap.className = 'zk-sel';
       const face = document.createElement('button');
@@ -10159,7 +8983,7 @@
         sel.parentNode.insertBefore(wrap, sel);
         wrap.appendChild(sel);
       } catch (e) {
-        // 兜底回滚：把 select 放回原位、删掉容器，保持原生可用
+
         try { sel.removeAttribute('data-nc-sel'); if (wrap.parentNode) { wrap.parentNode.insertBefore(sel, wrap); wrap.remove(); } } catch (e2) {}
         return;
       }
@@ -10190,14 +9014,13 @@
         pop.style.minWidth = Math.max(120, r.width) + 'px';
         const ph = pop.offsetHeight || 0;
         let top = r.bottom - hr.top + 6;
-        // 下方放不下就翻到上方（面板高 720，下拉最多 264）
+
         if (ph && (r.bottom + ph + 14) > hr.bottom) top = Math.max(6, r.top - hr.top - ph - 6);
         pop.style.top = top + 'px';
         pop.style.left = Math.max(6, r.left - hr.left) + 'px';
         face.classList.add('open');
         Array.prototype.forEach.call(pop.querySelectorAll('.zk-sel-opt'), function (b) {
-          // 选中走 pointerdown：真实鼠标/触控板下它先于 click，且不会被上层 capture 吞掉；
-          // click 作为兜底（键盘/老浏览器），用 done 标志避免重复触发。
+
           let done = false;
           function pick(ev) {
             if (ev) { try { ev.preventDefault(); ev.stopPropagation(); } catch (e) {} }
@@ -10210,12 +9033,12 @@
             sync(); close();
           }
           b.addEventListener('pointerdown', pick);
-          b.addEventListener('mousedown', pick);   // 老环境/被 polyfill 时兜底
+          b.addEventListener('mousedown', pick);
           b.addEventListener('click', pick);
         });
         const cur = pop.querySelector('.zk-sel-opt.on');
         if (cur && typeof cur.scrollIntoView === 'function') { try { cur.scrollIntoView({ block: 'nearest' }); } catch (e) {} }
-        // 供 sr 的 pointerdown 判断「点在浮层或胶囊上 = 不算外部」
+
         activeClose = close;
         close.keep = function (path) { return path.indexOf(pop) >= 0 || path.indexOf(face) >= 0; };
       }
@@ -10235,16 +9058,14 @@
         }
         if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); if (pop) close(); else open(); }
       });
-      wrap._ncSync = sync;   // 供配置回读刷新胶囊文字（改 value 不触发 change，得手动同步）
-      sel.addEventListener('change', sync);   // 其它代码改 select.value 时（如语言重建/守卫脚本），胶囊文本跟着变
+      wrap._ncSync = sync;
+      sel.addEventListener('change', sync);
       sync();
     });
   }
-  // body 级浮层（确认框 / 备份管理 / 配置历史）不在 shadow 内，拿不到 --nc-* 令牌，
-  // 靠 <html class="nc-ui-dark"> + 一次性注入的样式表统一压暗。
+
   const NC_UI_DARK_CSS = `
-  /* body 级浮层（不在 shadow 里，拿不到面板令牌）→ 用 html.nc-ui-dark 统一压暗
-     3B：夜间面层与 --nc-pop 夜间值一致（rgba(22,24,34,.78)），内联已带 backdrop-filter，这里只换底色/描边。 */
+  
   html.nc-ui-dark #zk-dlg{background:rgba(4,8,15,.66)!important}
   html.nc-ui-dark #zk-dlg > div{background:rgba(22,24,34,.78)!important;color:#dbe7f5!important;box-shadow:0 24px 70px rgba(0,0,0,.62)!important;border:1px solid rgba(120,170,225,.2)!important}
   html.nc-ui-dark #zk-dlg > div div{color:#dbe7f5!important}
@@ -10285,22 +9106,17 @@
   function openSettings(forceRebuild) {
     const old = document.getElementById('zk-set-cleaner-settings');
     if (old) {
-      // 面板已存在：默认是「再点一次菜单 = 关闭面板」；
-      // 但 forceRebuild（语言切换场景）时先移除旧面板，再继续往下构建全新面板。
+
       if (old._close) old._close(); else old.remove();
       if (!forceRebuild) return;
     }
 
     const cfg = getConfig();
     const baidu = cfg.baidu;
-    ncMigrateSiteOverrides(baidu); // B2（v1.1.0）：旧 dark 覆盖名单迁移进 siteOverrides
+    ncMigrateSiteOverrides(baidu);
 
-    // Toast（转发到统一 zkToast）
     function toast(msg, type) { zkToast(msg, { type: (type === 'err' || type === 'warn') ? type : 'ok', dur: 1800 }); }
 
-    // 自动保存单个开关；immediate=true 时立即落盘（离散操作：开关/下拉/滑块松手），
-    // 不再等 400ms 防抖，避免「改完马上刷新」丢改动。
-    // 保存脉冲：胶囊淡绿光「呼吸」一次。视觉上替代原来的底部「自动保存」状态栏。
     let _savedTimer = 0;
     function pulseSaved() {
       try {
@@ -10318,13 +9134,10 @@
       pulseSaved();
     }
 
-    // 代理开关：面板里的开关直接读写「顶层配置的嵌套字段」，与功能实际读取的
-    // 字段保持同一数据源，避免同一功能两处 UI 各存一份导致状态不一致。
     const PROXY_SWITCH = { selSearchTransAuto: ['selSearchTrans', 'auto'] };
     function readProxy(p) { const o = cfg[p[0]]; return o ? o[p[1]] : undefined; }
     function saveProxy(p, val) { if (!cfg[p[0]]) cfg[p[0]] = {}; cfg[p[0]][p[1]] = val; setConfig(cfg); try { flushConfig(); } catch (e) {} }
 
-    // 自填接口地址输入框的「如何获取」按钮文案与提示：按 key 区分，避免两个按钮内容完全相同且与实际接口性质不符
     const PRESET_HINTS = {
       captchaApiFast: {
         title: '极速接口：需你自备一个 OCR 服务地址（脚本不内置任何服务商）',
@@ -10359,30 +9172,30 @@
                     { title: '① 通用防护与外观（全站生效）', items: [
             { k: 'kgpingbis', al:'ad', t: '被动去广告', d: '通用算法扫描悬浮/弹窗牛皮癣广告。作用范围可选：仅已知站点（默认，轻）/ 全站（更重，慎开）/ 关闭', type: 'select', opts: [['known','仅已知站点（默认）'],['all','全站（更重）'],['off','关闭']] },
             { k: 'kgpingbiiframe', al:'iframe', t: '禁用第三方 iframe', d: '屏蔽来自其他域名的内嵌框架，阻断联盟广告与跟踪' },
-            // 【护眼归位】护眼模式 + 护眼色 + 护眼强度同框（v1.1.0 起），避免开关与取色器分居两页
+
             { k: 'baidueye', p:'eyecare', t: '护眼模式', d: '全站护眼蒙版（视觉柔和）+ 20-20-20 休息提醒，覆盖全站、视频不反色' },
             { k: 'baidueyeScheduleEnabled', p:'eyecare', t: '护眼时间表', d: '按起止时间自动开关护眼模式（如 07:00–22:00 日间开、夜间关），开启后时间表接管手动开关' },
             { k: 'baidueyeScheduleOn', p:'eyecare', t: '开始时间', d: '护眼模式自动开启时间（HH:MM，24 小时制）', type: 'text', tip: 'HH:MM' },
             { k: 'baidueyeScheduleOff', p:'eyecare', t: '结束时间', d: '护眼模式自动关闭时间（HH:MM，24 小时制）', type: 'text', tip: 'HH:MM' },
             { k: 'baidueyecolor', p:'eyecare', t: '护眼色', d: '选预设暖色调（Kindle/Night Shift 风格）或用取色器自定义', type: 'color',
-              // 暖色调色板：昏黄/暖黄系（Kindle/Night Shift/f.lux 经典夜览配色），跟 mix-blend-mode:multiply 让画面更柔和
+
               presets: [
-                { name: '羊皮纸黄', rgb: '244,236,216' },   // Kindle 经典护眼，柔和
-                { name: '暖黄',     rgb: '255,236,179' },   // 偏暖，接近 f.lux 的 3400K
-                { name: '米黄',     rgb: '250,236,205' },   // 米色纸感，明度略高
-                { name: '淡橄榄绿', rgb: '204,232,207' },   // 绿色系，原文护眼色（默认）
-                { name: '暖橙',     rgb: '255,221,170' },   // 黄昏感，最强暖调
-                { name: '月光蓝',   rgb: '214,228,240' },   // 3A 新增：冷蓝灰，夜间低刺激
-                { name: '秋日米棕', rgb: '238,220,190' }    // 3A 新增：暖米棕，纸感更浓
+                { name: '羊皮纸黄', rgb: '244,236,216' },
+                { name: '暖黄',     rgb: '255,236,179' },
+                { name: '米黄',     rgb: '250,236,205' },
+                { name: '淡橄榄绿', rgb: '204,232,207' },
+                { name: '暖橙',     rgb: '255,221,170' },
+                { name: '月光蓝',   rgb: '214,228,240' },
+                { name: '秋日米棕', rgb: '238,220,190' }
               ] },
             { k: 'baidueyestrength', p:'eyecare', t: '护眼强度', d: '护眼蒙版的深浅：柔和 / 标准 / 增强，档位越高画面越柔和', type: 'select', opts: [['soft','柔和'],['standard','标准'],['strong','增强']] },
             { k: 'baidueyerest', p:'eyecare', t: '护眼休息提醒', d: '开启护眼模式后，每 20 分钟提醒你远眺 20 秒（20-20-20 法则）' },
-            // 3A（2.0.0）：日出日落自动开关 + 渐变过渡（默认全关）
+
             { k: 'baidueyeSunAuto', p:'eyecare', t: '日出日落自动开关', d: '按日出日落自动开关护眼模式：日落后自动开、日出后自动关；经纬度留空时按本机时区估算' },
             { k: 'baidueyeLat', p:'eyecare', t: '纬度（日出日落）', d: '纬度（-90 ~ 90，如 31.23）；留空则按本机时区估算', type: 'text', tip: '如 31.23，留空按时区估算' },
             { k: 'baidueyeLon', p:'eyecare', t: '经度（日出日落）', d: '经度（-180 ~ 180，如 121.47）；留空则按本机时区估算', type: 'text', tip: '如 121.47，留空按时区估算' },
             { k: 'baidueyeFade', p:'eyecare', t: '渐变过渡', d: '护眼开关时色温/透明度 0.6 秒平滑过渡，不刺眼' },
-            // —— 以下属于「外观 · 页面行为」，与护眼组分开；不要插进护眼那 6 项中间 ——
+
             { k: 'darkMode', al:'dark mode', t: '暗黑模式', d: '全站深色主题（与护眼模式二选一即可，可同时开但建议只用一种）' },
             { k: 'cleanCopy', al:'clean copy', t: '干净复制', d: '复制正文时去掉末尾声明与 utm / spm 等追踪参数' },
             { k: 'autoUnfold', al:'auto unfold', t: '通用自动展开', d: '自动展开简书 / 知乎 / B站专栏等站点的折叠内容（CSDN 由上方「CSDN 自动展开」负责）' },
@@ -10410,10 +9223,10 @@
             { k: 'kgtwied', p:'twitter', t: 'Twitter / X 推广过滤', d: '隐藏推广推文' },            { k: 'ytpRotate', p:'yt', t: 'YouTube 旋转 / 翻转', d: '嵌入旋转 / 翻转 / 填充工具栏（普通视频 + Shorts）' },
             { k: 'kgbiliQuality', p:'bili', t: 'B站画质解锁', d: '未登录状态解锁 1080P 画质选项' },
             { k: 'kgbiliLogin', p:'bili', t: 'B站绕过登录', d: '关闭登录弹窗和"请登录后观看"提示' },
-            // 3A（2.0.0）：B站弹幕过滤（默认关）
+
             { k: 'biliDanmaku', p:'bili', t: 'B站弹幕过滤', d: '按关键词/正则过滤 B站弹幕（仅 DOM 渲染的弹幕行；Canvas 弹幕请配合 B站自带屏蔽词）' },
             { k: 'biliDanmakuKeywords', p:'bili', t: '弹幕过滤词', d: '弹幕过滤词：换行/分号/逗号分隔；/正则/ 或 /正则/i 为正则匹配', type: 'text', tip: '关键词或 /正则/，换行或分号分隔' },
-            // 2.0.4：B站系列融合（默认全关）
+
             { k: 'biliComments', p:'bili', t: 'B站未登录评论', d: '没登录也能看视频评论：最热/最新、无限加载，只读不发言' },
             { k: 'biliNoPause', p:'bili', t: 'B站防自动暂停', d: '拦住未登录自动暂停和登录弹窗；自己点的暂停照常生效' },
             { k: 'biliHomeRefresh', p:'bili', t: 'B站首页刷新免登录', d: '未登录时首页下拉刷新不再要求登录' },
@@ -10423,13 +9236,13 @@
             { k: 'kgtwimv', p:'twitter', t: 'Twitter / X 视频下载按钮', d: '在推文视频旁添加下载按钮' },
             { k: 'videoSpeed', al:'video speed', t: '视频倍速', d: '全站视频统一播放倍速，1x 位于滑块正中；右侧「1x」一键复位', type: 'range' },
             { k: 'videoSpeedFloat', al:'speed', t: '倍速悬浮球', d: '页面有视频时在角落显示可拖动小球，点开即可切倍速 / 静默播放 / 恢复 1x；无视频页面自动隐藏' },
-            // 3A（2.0.0）：视频增强（默认全关）
+
             { k: 'videoPip', al:'pip', t: '视频画中画', d: '页面有视频时在角落显示「画中画」按钮，点按切入/退出画中画' },
             { k: 'videoLoop', al:'loop', t: '视频循环播放', d: '全站视频循环播放（新加载的视频也自动循环）' },
             { k: 'videoShot', al:'screenshot', t: '视频截图', d: '页面有视频时在角落显示「截图」按钮，点按把当前帧存为 PNG' },
             { k: 'videoVolMemory', al:'volume', t: '音量记忆', d: '跨页记住上次音量：打开新页面视频时自动恢复上次音量' }]},
           { title: '④ 社区内容 · 广告与登录墙', items: [            { k: 'kgzhihued', p:'zhihu', t: '知乎广告 + 登录弹窗', d: '过滤知乎广告、关闭登录弹窗并重定向登录页' },
-            // 3A（2.0.0）：知乎低质量回答过滤（默认关）
+
             { k: 'zhihuLowQuality', p:'zhihu', t: '知乎低质量回答过滤', d: '隐藏低质量回答：短回答且低赞，或已折叠且低赞；顶部有恢复条，可一键恢复' },
             { k: 'zhihuLQMinLen', p:'zhihu', t: '最短字数', d: '正文少于该字数才算短回答（默认 30 字）', type: 'text', tip: '如 30' },
             { k: 'zhihuLQMinUpvotes', p:'zhihu', t: '最少赞同', d: '赞同少于该数才算低赞（默认 5）', type: 'text', tip: '如 5' },
@@ -10437,7 +9250,7 @@
             { k: 'zhihuLQWhitelist', p:'zhihu', t: '保留名单（作者/关键词）', d: '保留名单：作者名或正文命中即永不隐藏；换行/分号/逗号分隔，支持 /正则/', type: 'text', tip: '作者名或关键词，换行或分号分隔' },
             { k: 'kgdoubaned', p:'douban', t: '豆瓣广告 + 登录墙', d: '过滤广告并关闭登录弹窗' },
             { k: 'kgweiboed', p:'weibo', t: '微博广告过滤', d: '过滤微博信息流广告' },
-            // 3A（2.0.0）：微博时间线清理（默认关）
+
             { k: 'weiboTimeline', p:'weibo', t: '微博时间线清理', d: '清理微博时间线：过滤推广/广告与重复推荐内容' },
             { k: 'weiboTimelineHidePromo', p:'weibo', t: '过滤推广/广告', d: '隐藏带「推广 / 广告 / 热推」徽章或广告容器的微博' },
             { k: 'weiboTimelineHideDup', p:'weibo', t: '过滤重复推荐', d: '隐藏与前面已出现微博正文相同的重复推荐（首条保留）' },
@@ -10453,9 +9266,7 @@
             { k: 'pojieSignIn', p:'pojie', t: '吾爱破解自动签到', d: '进入吾爱破解论坛后自动完成每日签到' },            { k: 'ldNewTab', p:'linuxdo', t: 'linux.do 标题新标签', d: '点击话题标题时在新标签页打开' },
             { k: 'ldFloor', p:'linuxdo', t: 'linux.do 帖子内楼层号', d: '在帖子页每个回复头部显示「N 楼」（楼主显示「楼主」）' },
             { k: 'ldQuickShare', p:'linuxdo', t: 'linux.do 快捷分享', d: '帖子页右下角显示「分享」按钮，一键复制标题 / 分类 / 标签 / 链接' }]},
-          // ⑧ 内容屏蔽（关键词 / 网址）原在「净化增强」组，但它的**名单**（pingbikw / pingbiurl）
-          //   一直挂在「名单管理」组 —— 开关与名单分居两处，用户按直觉去「名单管理」找开关会扑空。
-          //   v1.1.0：整节迁到「名单管理」，与③内容级名单同页，开关与名单终于同框。
+
         ]
       },
       {
@@ -10500,10 +9311,7 @@
       {
         key: 'perf', label: '性能与高级', icon: '⚡',
         sections: [
-          // 「性能模式」section 已撤销：其唯一一项「仅在名单内网站运行」在 v1.1.0 被并入
-          // 「名单管理 → ① 站点级 · 生效范围」（模式选「仅名单内生效」），这里不再重复出现。
-          // 「全局增强」section 已撤销：darkMode（暗黑模式）与 cleanCopy（干净复制）归位到
-          // 「净化增强 → ① 通用防护（全站生效）」与护眼模式同框；界面语言 uiLang 移至左栏。
+
           { title: '统计与显示', items: [
             { k: 'adStats', al:'stats', t: '广告拦截统计', d: '统计并显示本次/累计/当前站点拦截数量。关闭后不再扫描 DOM，可略微降低开销，设置面板仍显示「统计已关闭」' },
             { k: 'adBadge', al:'badge', t: '右下角拦截计数角标', d: '在页面右下角常驻一个小盾牌，显示本次已拦截的广告数量，点击可查看明细（本次/累计/当前站点）。默认关闭，避免遮挡页面内容。' }
@@ -10511,33 +9319,21 @@
         ]
       },
       {
-        // ── 名单管理：把原先散落在 3 个分组的 6 份表单集中到一页，按「作用层级」分 3 段 ──
-        //   ① 站点级：决定整站跑不跑脚本（暂停名单 / 仅在名单内网站运行）
-        //   ② 验证码级：只在验证码模块内生效（自动扫描 / 跳过识别）
-        //   ③ 内容级：只删搜索结果条目，不影响整站（屏蔽网址 / 屏蔽关键词）
-        //   集中理由：同一件事的表单散在不同分组时，用户既找不到、也不知道彼此关系；
-        //   集中后 3 段并列，一眼看清「这一条到底管多大范围」。
+
         key: 'lists', label: '名单管理', icon: '📋',
-        // ── 3 张卡（v1.1.0 合并后由 6 份表单收敛而来），按「作用层级」排列 ──
-        //   ① 站点级：一个模式 + 一份名单，决定整站跑不跑脚本（原「暂停名单」+「仅在名单内网站运行」）
-        //   ② 验证码级：只在验证码模块内生效（自动扫描 / 跳过识别）
-        //   ③ 内容级：一张卡装「总开关 + 网址名单 + 关键词名单」，只删搜索结果条目
-        // 集中理由：同一件事的表单散在不同分组时，用户既找不到、也不知道彼此关系；
-        //   集中后 3 段并列，一眼看清「这一条到底管多大范围」。
+
         listSections: [
-          // ① 站点级 —— 模式单选（全部站点 / 仅名单内生效 / 名单内不生效）+ 三态共用同一份名单
+
           { key: 'siteScopeList', title: '① 站点级 · 生效范围',
             desc: '决定脚本在哪些站点运行：上方选模式，下方填名单。名单匹配规则为「当前域名包含该条目」（填 baidu.com 即覆盖其全部子域），填主域名即可。想只停当前站：上方模式切为「名单内不生效」，下方填当前域名，刷新后生效。',
             placeholder: '如 icbc.com.cn（填主域名即可）',
             switch: { k: 'siteScopeMode', t: '生效范围', d: '决定脚本在哪些站点运行：全部站点 = 不限；仅名单内生效 = 只在下方名单内的站点运行，其余站点注入后秒退（近零开销）；名单内不生效 = 名单内站点整站暂停（不注入任何净化/美化/划词/验证码）。改动需刷新页面生效。',
               type: 'select', opts: [['all', '全部站点'], ['only', '仅名单内生效'], ['except', '名单内不生效']] },
             actions: [ { id: 'import-preset', label: '导入预设敏感站点' }, { id: 'clear', label: '清空名单' } ] },
-          // ② 验证码级
+
           { key: 'captchaWhitelist', title: '② 验证码级 · 自动扫描站点', desc: '只在「验证码识别」模块内生效：触发方式选「白名单站点」时，仅这些站点会自动扫描识别。填完整 URL 或 *.example.com 亦可（脚本会自动提取域名主体）。不影响广告净化等其他功能。', placeholder: '如 example.com' },
           { key: 'captchaBlacklist', title: '② 验证码级 · 跳过识别站点', desc: '只在「验证码识别」模块内生效：URL 含其中字符串的页面会跳过验证码识别，避免在与验证码无关的页面反复出错打扰。不影响广告净化等其他功能。', placeholder: '输入网址片段' },
-          // ③ 内容级 —— 总开关 + 两份名单同卡
-          //   【v1.1.0 归位】开关原先独立挂在「净化增强」分组、名单在「名单管理」，用户按直觉
-          //   来名单管理找开关会扑空；现移入本卡顶部，与它管辖的两份名单同框。
+
           { key: 'pingbiurl', title: '③ 内容级 · 内容屏蔽（网址 / 关键词）',
             desc: '只在搜索结果里生效：命中即移除该结果条目（百度 / Google / Bing / 360 / Yandex 等），不影响整站运行。上方开关总控下方两份名单。建议填有区分度的条目；过短的条目（如 com、通用词）会误伤大量结果。',
             placeholder: '输入网址关键词',
@@ -10555,7 +9351,7 @@
           { title: 'YouTube 视频旋转', items: [
             { k: 'shortcutYtp', p:'yt', t: '旋转快捷键', d: 'Alt+Shift+R/F/H/V 旋转/填充/翻转视频' }
           ]},
-          /* 3B：面板内键盘操作说明（纯文字行，带两个 ? 帮助入口） */
+
           { title: '面板内键盘操作', note: 'Tab 在面板内移动焦点 · Esc 关闭面板 · Ctrl+Shift+A 打开面板', noteHelp: ['shortcutEsc', 'shortcutTab'], items: [] }
         ]
       },
@@ -10569,13 +9365,10 @@
       }
     ];
 
-    // 「关于」是收尾用的信息类分组（版本号 / 隐私声明 / 免责声明 / 问题反馈），
-    // 信息架构上不属于「功能分类」序列，因此**固定排在左栏最末**，且不参与拖拽重排。
     const NC_PINNED_LAST_CAT = 'about';
 
-    // 应用已保存的自定义分类顺序（用户拖拽重排后持久化在 cfg.ui.catOrder）
     (function applyCatOrder() {
-      // 先钉住收尾项：无论有没有自定义顺序，「关于」都必须落在最后。
+
       groups.sort((a, b) =>
         (a.key === NC_PINNED_LAST_CAT ? 1 : 0) - (b.key === NC_PINNED_LAST_CAT ? 1 : 0));
       const saved = (getConfig().ui && Array.isArray(getConfig().ui.catOrder) && getConfig().ui.catOrder.length) ? getConfig().ui.catOrder : [];
@@ -10583,11 +9376,7 @@
       const sortable = groups.filter(g => g.key !== NC_PINNED_LAST_CAT);
       const keys = sortable.map(g => g.key);
       const order = saved.filter(k => keys.indexOf(k) >= 0);
-      // 【本次新增、用户还没拖过顺序的分类，必须插回它在自然顺序里的位置，不能一律追加到末尾】
-      // 历史 bug：`keys.forEach(k => order.push(k))` 把新增分类 append 到尾部，于是新增的
-      // 「📋 名单管理」排到了「ℹ️ 关于」后面，老用户左栏变成 …cloud > about > lists，
-      // 「关于」被挤到倒数第二。改为「插到它在自然顺序中前一个已存在分类的后面」，
-      // 这样新分类落在它该在的位置（名单管理紧跟性能与高级），「关于」始终收尾。
+
       keys.forEach((k, i) => {
         if (order.indexOf(k) >= 0) return;
         let at = 0;
@@ -10604,9 +9393,6 @@
       pinned.forEach(g => groups.push(g));
     })();
 
-    // 2.1.0：平台别名 + 本站推荐 + 组内聚类（三者共用 item 上的 p 标记）
-    //   p 驱动聚类与搜索别名；al 为空时用 NC_ALIAS[p]，有值时优先用 al。
-    //   别名只写平台名/俗称/缩写，平台内各开关共用一条，不逐项抄名字，体积最小。
     const NC_ALIAS = {
       bili: 'bilibili 哔哩哔哩 b站', yt: 'youtube 油管', twitter: 'twitter 推特 x',
       weibo: 'weibo 微博', zhihu: 'zhihu 知乎', baidu: 'baidu 百度',
@@ -10617,10 +9403,7 @@
       linuxdo: 'linux.do linuxdo', captcha: 'captcha 验证码',
       selsearch: 'selection search 划词', eyecare: 'eye care 护眼'
     };
-    // 推荐表：[平台, 站名, host 特征, 默认推荐 keys, [页面特征, keys][]]
-    //   host 匹配：('.' + HOST + '.') 含 '.特征.'（子域/区域域名都命中，x.com 不会误撞 box.com）；
-    //   页面规则按顺序取第一条命中，否则用默认 keys；顺序：具体 host 在前（haokan 在 baidu 前）。
-    //   推荐只放布尔开关（videoSpeed 是 range 滑块，不进栏）。
+
     const NC_REC_MAP = [
       ['bili', '哔哩哔哩', 'bilibili.com',
         ['biliHomeRefresh', 'kgbilied', 'kgbiliQuality', 'biliComments', 'biliNoPause', 'biliDanmaku', 'biliMobile'],
@@ -10649,9 +9432,9 @@
       ['linuxdo', 'linux.do', 'linux.do', ['ldNewTab', 'ldFloor', 'ldQuickShare']],
       ['pojie', '吾爱破解', '52pojie.cn', ['pojieSignIn']]
     ];
-    // 无专属推荐的站：通用项（都在净化增强 ① 组，跳转不出本组）
+
     const NC_REC_GENERIC = ['darkMode', 'baidueye', 'cleanCopy', 'autoUnfold'];
-    // 当前站点的画像：{ p, site, keys }，没命中返回 null
+
     function ncSiteProfile() {
       const h = '.' + String(HOST || '').toLowerCase() + '.';
       const href = String((typeof location !== 'undefined' && location.href) || '');
@@ -10667,21 +9450,20 @@
       return null;
     }
     const NC_PROFILE = ncSiteProfile();
-    // item.k → item（推荐栏取标题/描述用；复用 groups 里现成的 t/d，不另写文案）
+
     const ITEM_BY_KEY = {};
     groups.forEach(g => {
       (g.sections || []).forEach(sec => (sec.items || []).forEach(it => { ITEM_BY_KEY[it.k] = it; }));
       (g.listSections || []).forEach(ls => { if (ls.switch) ITEM_BY_KEY[ls.switch.k] = ls.switch; });
     });
-    // 组内按平台聚类：同一平台的项排在一起（键 = 平台首次出现位置，通用项用自身下标锚定，
-    //   相对顺序不动）；当前站点的平台键为 -1，提到组最前面。只改顺序，不改功能与开关。
+
     function ncClusterItems(items, curP) {
       const first = {};
       items.forEach((it, i) => { if (it.p && first[it.p] === undefined) first[it.p] = i; });
       return items.map((it, i) => ({ it: it, k: it.p ? (it.p === curP ? -1 : first[it.p]) : i, i: i }))
         .sort((a, b) => (a.k - b.k) || (a.i - b.i)).map(x => x.it);
     }
-    // 本站推荐栏：只挂在「净化增强」组右侧（桌面）；窄屏 CSS 里改到该页顶部。
+
     function buildRecRail() {
       const prof = NC_PROFILE;
       const keys = prof ? prof.keys : NC_REC_GENERIC;
@@ -10701,7 +9483,6 @@
         + '<div class="zk-rec-foot">' + escHtml(tp('panel.recHint', '点一行跳到对应设置，开关可直接切换')) + '</div></aside>';
     }
 
-    // 生成切换开关 / 下拉 / 文本 HTML
     function buildSwitch(item, val) {
       const help = getHELP()[item.k] ? `<span class="zk-set-help" data-help="${item.k}" title="${t('panel.helpTip')}">?</span>` : '';
       let ctrl = '';
@@ -10711,12 +9492,11 @@
           `</select>`;
       } else if (item.type === 'text') {
         ctrl = `<input type="text" class="zk-set-text" data-key="${item.k}" placeholder="${tp('ph.' + item.k, item.tip || '')}" value="${val || ''}">`;
-        // 自填接口地址的输入框：附一个「如何获取」引导按钮（不内置任何第三方地址，仅展示填写引导）。
+
         if (item.preset) {
           const ph = PRESET_HINTS[item.k];
           const phTitle = ph ? ph.title : tp('panel.apiGuide', '接口填写说明');
-          // 按钮**显示文本**固定为「如何获取」（避免把超长 ph.title 当按钮文本撑爆布局），
-          // 完整说明放进 title tooltip。
+
           const phLabel = t('panel.apiGuide') || '如何获取';
           if (ph && ph.url) {
             ctrl += `<a class="zk-set-preset-btn" href="${ph.url}" target="_blank" rel="noopener noreferrer" data-preset="${item.k}" title="${phTitle}">${phLabel}</a>`;
@@ -10725,8 +9505,7 @@
           }
         }
       } else if (item.type === 'color') {
-        // 护眼色取色器 + 预设色卡：数据驱动渲染，被折叠容器正常包裹
-        //   item.presets 可选：[{name, rgb}, ...]（rgb 格式 'r,g,b'），点击 chip 即用预设色
+
         const rgba = val || 'rgba(204,232,207,1)';
         const _m = String(rgba).match(/rgba?\(\s*(\d+)[,\s]+(\d+)[,\s]+(\d+)/);
         const _cur = _m ? [+_m[1], +_m[2], +_m[3]] : null;
@@ -10743,9 +9522,7 @@
         ctrl = '<div class="zk-set-color-wrap">' + _presets +
           '<div class="zk-set-color"><input type="color" value="' + ncRgbToHex(rgba) + '"><span>' + rgba + '</span></div></div>';
       } else if (item.type === 'range') {
-        // 【视频倍速 · v1.1.0】滑块横条：0~100 的分段指数刻度，1x 落在正中间
-        //   （左半 0.1x→1x、右半 1x→16x，两端等比）。显示值走 ncVideoSpeedLabel。
-        //   右侧另配「1x」重置按钮：指数刻度下想手动拖回正中的 1x 很难拖准，一键复位更实用。
+
         var _sv = parseFloat(val); if (isNaN(_sv)) _sv = 1;
         var _resetBtn = item.reset === false ? '' : '<button type="button" class="zk-set-range-reset" title="' + t('panel.reset1x') + '">1x</button>';
         ctrl = '<div class="zk-set-range" data-key="' + item.k + '">'
@@ -10755,14 +9532,10 @@
       } else {
         ctrl = `<label class="zk-set-switch"><input type="checkbox" ${val ? 'checked' : ''}><span class="zk-set-slider"></span></label>`;
       }
-      // 【i18n】item.t / item.d 走 t('item.t.<k>') || item.t 自动 fallback 简中。
-      //   字典命中繁中值则显示繁中，否则 fallback 简中；简中不触发 tTree，
-      //   若希望繁体也对 t/d 转繁，单独加 s2t 处理（当前 t() 已对字典缺失 zh-TW 键自动 s2t 回退），
-      //   但 t() 只对 I18N 字典生效，这里 item.t 是 data 字符串，需手动调 tTree 才能覆盖。
+
       const tLabel = tp('item.t.' + item.k, item.t);
       let tDesc = tp('item.d.' + item.k, item.d);
-      // 暗黑让行可见性：开关仍为「已开启」但本站已自带暗黑时，脚本实际让行不生效，
-      //   若不在描述里点明，用户会误判脚本坏了。标记由 applyDarkMode() 写在 <html> 上。
+
       if (item.k === 'darkMode') {
         try {
           if (document.documentElement && document.documentElement.hasAttribute('data-nc-dark-standdown')) {
@@ -10770,12 +9543,7 @@
           }
         } catch (e) {}
       }
-      // B2（v1.1.0）：每个布尔开关行右侧加「仅本站」站点覆盖按钮。
-      //   全局开→点一下变「本站跳过」(skip)；全局关→点一下变「本站强制」(force)；再点取消。
-      // 【对齐统一 · v1.1.0】非布尔行也占一个**等宽空槽**：布尔行是 [控件][仅本站 68px]、
-      //   非布尔行是 [控件][空槽 68px]，于是所有行的控件右边界落在同一条竖线上。
-      //   （第一版把按钮挪进标题行，78 个布尔行的标题后都多出一个按钮、长标题还会折行 ——
-      //     反而更乱，故改回行尾 + 占位通道。）
+
       let siteOvBtn = '<span class="zk-set-site-ov zk-set-site-ov-empty" aria-hidden="true"></span>';
       if (item.type === undefined) {
         try { const _sh = String(HOST || (location && location.hostname) || '').toLowerCase();
@@ -10786,7 +9554,7 @@
           siteOvBtn = '<button type="button" class="zk-set-site-ov' + _cls + '" data-key="' + item.k + '" title="在本站单独开启/关闭此功能">'+ _txt + '</button>';
         } catch (e) {}
       }
-      // 2.1.0：搜索别名（名称 + 描述 + 别名一起匹配；别名不进可见文本，只进 textContent 供搜索命中）
+
       const _al = item.al || (item.p ? (NC_ALIAS[item.p] || '') : '');
       const _aliasHtml = _al ? `<span class="zk-set-alias">${_al}</span>` : '';
       return `<div class="zk-set-row" data-key="${item.k}">
@@ -10795,28 +9563,24 @@
       </div>`;
     }
 
-    // 分组标题右侧的「全部开启」：只有 ≥2 个开关时才有意义（单开关时等于开关本身，纯噪音）
     function buildGroupToggle(sec) {
       const n = (sec.items || []).filter(it => it.type !== 'select' && it.type !== 'text' && it.type !== 'color' && it.type !== 'range').length;
       if (n < 2) return '';
       return `<button class="zk-set-group-toggle" data-group="${sec.title}">${t('panel.allOn')}</button>`;
     }
 
-    // 生成 section 内所有内容
     function buildSectionsHtml(sections) {
       let h = '';
       for (const sec of sections) {
-        // 【i18n】sec.title 走 t('sec.<title>') 自动 fallback 简中
-        //   sec 没稳定的 k 字段，直接用 title 作 key 后缀（中文字符串作 object key 合法）
+
         const secKey = 'sec.' + sec.title;
         const secTitle = tp(secKey, sec.title);
         h += `<div class="zk-set-group" data-group="${sec.title}"><div class="zk-set-group-title"><span class="zk-set-group-title-text">${secTitle}</span>${buildGroupToggle(sec)}</div>`;
-        // 2.1.0：组内按平台聚类重排（当前站点平台置顶）；只改顺序，不改功能与开关
+
         for (const item of ncClusterItems(sec.items, NC_PROFILE ? NC_PROFILE.p : '')) {
           h += buildSwitch(item, PROXY_SWITCH[item.k] ? readProxy(PROXY_SWITCH[item.k]) : baidu[item.k]);
         }
-        // 3B：纯说明行（无开关）：sec.note 是简中 fallback，走 tp('panel.kbdHint') 取字典；
-        //   noteHelp 列出的 HELP 条目各挂一个 ?，点开即对应帮助弹层。
+
         if (sec.note) {
           const helps = (sec.noteHelp || []).map(k => `<span class="zk-set-help" data-help="${k}" title="${t('panel.helpTip')}">?</span>`).join('');
           h += `<div class="zk-set-note">${tp('panel.kbdHint', sec.note)}${helps}</div>`;
@@ -10826,19 +9590,14 @@
       return h;
     }
 
-    // 生成列表 section 的 HTML
-    //   · ls.switch —— 卡片顶部挂着名单的**归属开关**（布尔或 select），开关与名单同框，
-    //                  省得用户「开关在一个分组、名单在另一个分组」两头找（v1.1.0 归位）。
-    //   · ls.more   —— 同一张卡片内追加的**子名单**：[{ key, placeholder }, ...]，
-    //                  用于把「总开关 + 网址名单 + 关键词名单」收进同一张卡（v1.1.0 ③ 内容级）。
     function buildListSectionsHtml(listSections) {
-      // 单份名单的完整块：列表 + 单条添加 + 批量导入；data-list 决定它读写哪份配置
+
       function listBlockHtml(listKey, ph) {
         return `<div class="zk-set-list" data-list="${listKey}"><div class="zk-set-items"></div>
           <div class="zk-set-add"><input type="text" placeholder="${ph}"><button>${t('panel.add') || '添加'}</button><button type="button" class="zk-set-add-batch" title="批量导入：选择 txt / csv 文件，或直接粘贴多行内容">批量导入</button></div>
           <div class="zk-set-import" hidden><textarea class="zk-set-import-ta" rows="5" placeholder="每行一个；也支持用逗号 / 分号 / Tab 分隔。可直接 Ctrl+V 粘贴多行，或选择 txt / csv 文件；以 # 开头的行会被忽略。"></textarea><div class="zk-set-import-bar"><button type="button" class="zk-set-import-mini" data-imp="clip" title="读取系统剪贴板并填入上方文本框（需要浏览器授权）">从剪贴板粘贴</button><label class="zk-set-import-file" title="选择本地 txt / csv 文件，内容会填入上方文本框供你确认">选择 txt / csv 文件<input type="file" accept=".txt,.csv,.tsv,text/plain,text/csv"></label><span class="zk-set-import-count"></span><span class="zk-set-import-spacer"></span><button type="button" class="zk-set-import-mini zk-set-import-cancel">取消</button><button type="button" class="zk-set-import-go">导入</button></div></div></div>`;
       }
-      // 子名单小标题（ls.sub.<key>），字典里没有就整行不渲染（单名单卡片因此完全无感）
+
       function subLabelHtml(listKey) {
         const s = tp('ls.sub.' + listKey, '');
         return s ? `<div class="zk-set-sub">${s}</div>` : '';
@@ -10848,7 +9607,7 @@
         const help = getHELP()[ls.key] ? `<span class="zk-set-help" data-help="${ls.key}" title="${t('panel.helpTip')}">?</span>` : '';
         const actions = ls.actions ? `<div class="zk-set-list-actions">` + ls.actions.map(a => `<button type="button" class="zk-set-list-action-btn" data-action="${a.id}">${a.label}</button>`).join('') + `</div>` : '';
         const swRow = ls.switch ? buildSwitch(ls.switch, PROXY_SWITCH[ls.switch.k] ? readProxy(PROXY_SWITCH[ls.switch.k]) : baidu[ls.switch.k]) : '';
-        // 【i18n】listSection 的 title/desc/placeholder 也走 tp() 自动 fallback 原值
+
         const lsTitle = tp('ls.title.' + ls.key, ls.title);
         const lsDesc = tp('ls.desc.' + ls.key, ls.desc);
         const lsPh = tp('ls.ph.' + ls.key, ls.placeholder);
@@ -10862,17 +9621,13 @@
       return h;
     }
 
-    // 构建完整面板 HTML
     let sectionsHtml = '';
     for (const g of groups) {
       sectionsHtml += `<div class="zk-set-section" data-section="${g.key}">`;
-      // 标准 sections 与 custom 自定义面板必须能并存：划词组既有「总开关」又有专属面板。
-      // 旧写法是 if(custom){...}else{...}，导致 custom 组的 sections 被整体跳过 ——
-      // 划词的 4 个总开关（含「启用划词搜索」）在面板里根本不渲染，用户想关都关不掉。
-      // 顺序：总开关在上，自定义详细面板在下。
+
       if (g.sections) {
         const sHtml = buildSectionsHtml(g.sections);
-        // 2.1.0：净化增强页右侧挂「本站推荐」栏（桌面右侧栏；窄屏 CSS 里改到该页顶部）
+
         sectionsHtml += (g.key === 'adblock')
           ? '<div class="zk-rec-wrap"><div class="zk-rec-main">' + sHtml + '</div>' + buildRecRail() + '</div>'
           : sHtml;
@@ -10897,8 +9652,8 @@
       #zk-set-settings-sidebar .zk-set-cat:hover{background:rgba(255,255,255,.06);color:#e2e8f0;transform:translateX(2px)}
       #zk-set-settings-sidebar .zk-set-cat.active{background:linear-gradient(90deg,rgba(22,119,255,.22),rgba(22,119,255,.08));color:#fff;border-left-color:#38bdf8;font-weight:600;box-shadow:0 4px 20px rgba(22,119,255,.15)}
       #zk-set-settings-sidebar .zk-set-cat .zk-set-cat-icon{font-size:16px;width:26px;text-align:center;filter:drop-shadow(0 0 6px rgba(56,189,248,.35))}
-      /* 左栏底部「语言 / 明暗」双联开关的结构与配色统一写在 PANEL_GLASS_CSS（令牌驱动，明暗两套自动跟随） */
-      #zk-set-settings-main{flex:1;display:flex;flex-direction:column;min-width:0;background:linear-gradient(180deg,#f8fafc 0%,#f1f5f9 100%)}
+      
+      #zk-set-settings-main{flex:1 1 auto;display:flex;flex-direction:column;min-width:0;min-height:0;background:linear-gradient(180deg,#f8fafc 0%,#f1f5f9 100%)}
       #zk-set-settings-header{padding:18px 26px;border-bottom:1px solid rgba(255,255,255,.35);display:flex;justify-content:space-between;align-items:center;background:transparent;position:relative;z-index:2}
       #zk-set-settings-header h2{margin:0;font-size:18px;color:#0f172a;font-weight:700;letter-spacing:-.3px}
       #zk-set-settings-close{width:36px;height:36px;border:none;background:#f1f5f9;font-size:22px;line-height:36px;cursor:pointer;color:#64748b;border-radius:50%;transition:all .2s;display:flex;align-items:center;justify-content:center}
@@ -10909,7 +9664,7 @@
       #zk-set-search-clear{display:none;border:none;background:transparent;color:#94a3b8;font-size:18px;cursor:pointer;line-height:20px;width:20px;height:20px;border-radius:50%;text-align:center;padding:0}
       #zk-set-search-clear.show{display:block}
       .zk-set-search-note{padding:12px 26px;color:#64748b;font-size:13px;background:rgba(22,119,255,.05);border-bottom:1px solid #e2e8f0}
-      #zk-set-settings-body{flex:1;overflow-y:auto;padding:26px;position:relative}
+      #zk-set-settings-body{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:26px;position:relative}
       #zk-set-settings-body::-webkit-scrollbar{width:6px}
       #zk-set-settings-body::-webkit-scrollbar-track{background:transparent}
       #zk-set-settings-body::-webkit-scrollbar-thumb{background:#cbd5e1;border-radius:3px}
@@ -10921,12 +9676,12 @@
     .zk-set-preset-chip.active{box-shadow:0 0 0 2px var(--nc-accent)!important}
       .zk-set-group{margin-bottom:26px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.42);border-radius:16px;padding:22px 26px;box-shadow:0 4px 20px rgba(15,23,42,.04),0 1px 3px rgba(15,23,42,.03);transition:box-shadow .25s ease,transform .25s ease}
       .zk-set-group:hover{box-shadow:0 8px 30px rgba(15,23,42,.07);transform:translateY(-1px)}
-      .zk-set-group-title{font-size:14px;font-weight:700;color:#0f172a;margin-bottom:16px;display:flex;align-items:center;gap:10px}
-      .zk-set-group-title-text{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+      .zk-set-group-title{font-size:14px;line-height:1.45;font-weight:700;color:#0f172a;margin-bottom:16px;display:flex;align-items:center;gap:10px}
+      .zk-set-group-title-text{flex:1;min-width:0;line-height:1.45;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
       .zk-set-group-title:before{content:'';display:inline-block;width:5px;height:18px;background:linear-gradient(180deg,#1677ff,#38bdf8);border-radius:3px}
       .zk-set-group-title .zk-set-group-toggle{margin-left:auto;font-weight:500;font-size:11px;color:#1677ff;background:rgba(22,119,255,.06);border:1px solid rgba(22,119,255,.2);border-radius:6px;padding:4px 12px;cursor:pointer;transition:all .2s}
       .zk-set-group-title .zk-set-group-toggle:hover{background:#1677ff;color:#fff;box-shadow:0 2px 8px rgba(22,119,255,.25)}
-      /* —— 可见精修：分组折叠动画 + SVG 图标 + 焦点环 —— */
+      
       .zk-set-group-body{display:grid;grid-template-rows:1fr;transition:grid-template-rows .3s cubic-bezier(.4,0,.2,1);min-height:0}
       .zk-set-group.collapsed .zk-set-group-body{grid-template-rows:0fr}
       .zk-set-group-inner{overflow:hidden;min-height:0}
@@ -10943,8 +9698,7 @@
       .zk-set-row-info{flex:1;min-width:0;margin-right:24px}
       .zk-set-row-label{font-size:14px;color:#1e293b;margin-bottom:4px;font-weight:600;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
       .zk-set-row-desc{font-size:12px;color:#64748b;line-height:1.5}
-      /* 【对齐统一 · v1.1.0】右列控件固定宽 + 末尾留一条 68px 固定「仅本站」通道。
-         布尔行放真按钮、非布尔行放等宽空槽 → 两种行的控件右边界落在同一条竖线上。 */
+      
       .zk-set-row > .zk-set-select,.zk-set-row > .zk-set-text{flex:none;width:260px;max-width:260px}
       .zk-set-row > .zk-set-range{flex:none;width:210px}
       .zk-set-row > .zk-set-switch{flex:none}
@@ -10975,7 +9729,7 @@
       .zk-set-list-item .zk-set-list-edit{flex:1;min-width:0;font-size:12px;color:#0f172a;border:1px solid #93c5fd;border-radius:6px;padding:4px 8px;outline:none;background:#fff;font-family:inherit}
       .zk-set-list-item .zk-set-list-edit:focus{box-shadow:0 0 0 3px rgba(22,119,255,.12)}
       .zk-set-list-empty{font-size:12px;color:#94a3b8;padding:4px 2px}
-      /* 同一张卡里的子名单小标题（如 ③ 内容级的「屏蔽这些网址 / 屏蔽这些关键词」） */
+      
       .zk-set-sub{font-size:12px;font-weight:600;color:#475569;margin:0 0 6px}
       .zk-set-list + .zk-set-sub,.zk-set-row + .zk-set-sub{margin-top:14px}
       .zk-set-add{display:flex;gap:10px;margin-top:10px}
@@ -10983,7 +9737,7 @@
       .zk-set-add input:focus{border-color:#1677ff;box-shadow:0 0 0 3px rgba(22,119,255,.1)}
       .zk-set-add button{background:linear-gradient(90deg,#1677ff,#38bdf8);color:#fff;border:none;padding:9px 18px;border-radius:8px;cursor:pointer;font-size:13px;font-weight:500;transition:all .2s;box-shadow:0 2px 8px rgba(22,119,255,.2)}
       .zk-set-add button:hover{transform:translateY(-1px);box-shadow:0 4px 12px rgba(22,119,255,.3)}
-      /* 批量导入：入口按钮走「次级」视觉（不与主「添加」抢焦点），面板默认折叠 */
+      
       .zk-set-add .zk-set-add-batch{background:#fff;color:#475569;border:1px solid #cbd5e1;box-shadow:none;font-weight:500;white-space:nowrap}
       .zk-set-add .zk-set-add-batch:hover{background:#f8fafc;border-color:#1677ff;color:#1677ff;transform:none;box-shadow:none}
       .zk-set-add .zk-set-add-batch.active{background:#eff6ff;border-color:#1677ff;color:#1677ff}
@@ -11014,15 +9768,10 @@
       .zk-set-btn.danger{background:transparent;color:#94a3b8;border:1px solid #e2e8f0;box-shadow:none}
       .zk-set-btn.danger:hover{background:#fef2f2;color:#ef4444;border-color:#fecaca}
       .zk-set-color{display:flex;align-items:center;gap:10px;flex-shrink:0}
-      /* ⚠ 修复记录：此前有一条选类规则只写了 padding 就换行、大括号未闭合，
-         把紧随其后的两条规则连同 select 自身的 border / radius / max-width 全吞进了同一个声明块，
-         浏览器按错误恢复整段丢弃 → 面板里的下拉/输入框没有边框、也没有统一宽度
-         （这正是「菜单各项对不齐」的直接元凶之一）。改 CSS 后务必肉眼验一条。 */
+      
       .zk-set-select,.zk-set-text{padding:8px 12px;border:1px solid #cbd5e1;border-radius:8px;font-size:13px;outline:none;max-width:240px;background:#fff;color:#1e293b;transition:all .2s}
       .zk-set-select:focus,.zk-set-text:focus{border-color:#1677ff;box-shadow:0 0 0 3px rgba(22,119,255,.1)}
-      /* 【视频倍速滑块 · v1.1.0】0~100 刻度，1x 居中。
-         尺寸刻意收窄（210px / 细轨道 / 小圆点）：滑块只是「一行里的一个开关」，不该比整行标题还抢眼。
-         右侧再挂一个「1x」复位按钮 —— 指数刻度下 1x 只在正中一格，手动拖回正中很难拖准。 */
+      
       .zk-set-range{display:flex;align-items:center;gap:8px;flex-shrink:0;width:210px}
       .zk-set-range input[type=range]{flex:1;min-width:0;-webkit-appearance:none;appearance:none;height:5px;border-radius:3px;outline:none;background:linear-gradient(90deg,#1677ff,#38bdf8);cursor:pointer}
       .zk-set-range input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:15px;height:15px;border-radius:50%;background:#fff;border:2px solid #1677ff;box-shadow:0 1px 3px rgba(0,0,0,.24);cursor:pointer}
@@ -11045,13 +9794,10 @@
       @keyframes zkSetSectionIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
       .zk-set-help{display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:linear-gradient(135deg,#1677ff,#38bdf8);color:#fff;font-size:10px;font-weight:700;font-family:Georgia,serif;cursor:pointer;margin-left:6px;flex-shrink:0;vertical-align:middle;transition:all .2s;box-shadow:0 2px 5px rgba(22,119,255,.2)}
       .zk-set-help:hover{transform:scale(1.1);box-shadow:0 3px 8px rgba(22,119,255,.3)}
-      /* 【v1.5.1 蒙版圆角】宿主带 transform → position:fixed 的遮罩以宿主为包含块，
-         恰好盖住面板矩形；边角必须与面板盒同为 20px 圆角，否则四角露出直角暗块（用户实测反馈）。 */
+      
       #zk-set-help-backdrop{position:fixed;inset:0;background:rgba(15,23,42,.45);z-index:${NC_Z_TOP};display:none;align-items:center;justify-content:center;padding:20px;backdrop-filter:blur(14px) saturate(1.3);pointer-events:auto;border-radius:20px;overflow:hidden}
       #zk-set-help-backdrop.show{display:flex}
-      /* 【v1.5.1 帮助弹层 · 液态玻璃重构】半透玻璃 + saturate 提亮；四段改为圆角子卡片，
-         去掉生硬的下划分隔线。⚠ text-align/direction 必须显式重置：弹层是面板盒子的兄弟节点，
-         Shadow DOM 只隔离选择器、可继承属性照样从页面漏进来（站点 body{text-align:center} 会把帮助文字顶成居中）。 */
+      
       #zk-set-help-pop{position:relative;width:440px;max-width:92vw;max-height:74vh;overflow-y:auto;background:var(--nc-pop);backdrop-filter:blur(28px) saturate(1.7);-webkit-backdrop-filter:blur(28px) saturate(1.7);border-radius:18px;box-shadow:0 24px 80px rgba(15,23,42,.30),0 0 0 1px rgba(255,255,255,.35) inset,0 1px 0 rgba(255,255,255,.55) inset;border:1px solid var(--nc-card-bd);animation:zkSetFadeIn .25s ease;text-align:left;direction:ltr;color:var(--nc-ink)}
       #zk-set-help-pop .zk-set-help-head{padding:13px 18px;background:linear-gradient(90deg,var(--nc-side-hl),rgba(56,189,248,.07));color:var(--nc-accent);font-weight:700;font-size:14px;display:flex;justify-content:space-between;align-items:center;gap:10px;border-radius:18px 18px 0 0;position:sticky;top:0;backdrop-filter:blur(24px) saturate(1.6);-webkit-backdrop-filter:blur(24px) saturate(1.6);border-bottom:1px solid var(--nc-card-bd);box-shadow:0 1px 0 rgba(15,23,42,.04)}
       #zk-set-help-pop .zk-set-help-head button{background:var(--nc-btn);border:1px solid var(--nc-btn-bd);color:var(--nc-ink2);width:26px;height:26px;border-radius:50%;cursor:pointer;font-size:15px;line-height:22px;flex-shrink:0;transition:all .2s;backdrop-filter:blur(8px)}
@@ -11064,7 +9810,7 @@
       #zk-set-help-pop .zk-set-help-sec p{margin:0;font-size:12.5px;color:var(--nc-ink2);line-height:1.75;word-break:break-word}
       #zk-set-help-pop .zk-set-help-sec p b{color:var(--nc-accent);font-weight:700}
       #zk-set-help-pop code{background:var(--nc-side-hl);border:1px solid var(--nc-card-bd);color:var(--nc-accent);border-radius:5px;padding:1px 5px;font-size:11.5px}
-      /* —— 划词搜索自定义面板样式（安东蓝主题 #1677ff）—— */
+      
       .zkss-root{font-size:13px}
       .zkss-hint-inline{margin-left:auto;font-size:11px;font-weight:400;color:#1677ff;opacity:.75}
       .zkss-actions{display:flex;gap:8px;margin-bottom:12px}
@@ -11078,40 +9824,46 @@
       .zkss-erow:last-child{border-bottom:none}
       .zkss-erow input{width:100%;padding:6px 8px;border:1px solid #ddd;border-radius:6px;font-size:12px;box-sizing:border-box;outline:none}
       .zkss-erow input:focus{border-color:#1677ff}
-      /* —— 移动端响应式（≤640px）：侧边栏折叠为顶部横向 tab —— */
+      
       @media (max-width:640px){
-        #zk-set-settings-box{flex-direction:column;width:100%;height:100%;max-width:100vw;max-height:100vh;border-radius:0;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+        
+        :host{left:0;top:0;transform:none;width:100vw;height:100vh;height:100dvh}
+        #zk-set-settings-box{flex-direction:column;width:100%;height:100%;max-width:none;max-height:none;border-radius:0;padding-top:env(safe-area-inset-top,0px)}
         #zk-set-help-backdrop{border-radius:0;padding:0}
-        #zk-set-settings-sidebar{width:100%!important;flex-direction:row!important;overflow-x:auto;overflow-y:hidden;flex-shrink:0;padding:0;border-bottom:1px solid rgba(255,255,255,.08);background:linear-gradient(180deg,#16273f,#0f1d31)}
+        
+        #zk-set-settings-box #zk-set-settings-sidebar{position:fixed!important;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));width:auto!important;height:68px;flex-direction:row!important;align-items:stretch;overflow-x:auto;overflow-y:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:6px;gap:2px;border-radius:999px!important;background:var(--nc-bar)!important;backdrop-filter:blur(24px) saturate(1.7);-webkit-backdrop-filter:blur(24px) saturate(1.7);border:1px solid var(--nc-card-bd);box-shadow:0 18px 44px -12px var(--nc-shadow),inset 0 1px 0 rgba(255,255,255,.55),inset 0 -1px 0 rgba(255,255,255,.18)!important;z-index:6}
+        #zk-set-settings-sidebar::-webkit-scrollbar{display:none}
+        #zk-set-settings-sidebar:before{display:none}
         #zk-set-settings-sidebar .zk-set-logo{display:none}
-        #zk-set-settings-sidebar .zk-set-cat{padding:13px 14px;white-space:nowrap;border-left:none;border-bottom:3px solid transparent}
-        #zk-set-settings-sidebar .zk-set-cat.active{border-left:none;border-bottom-color:#1677ff;background:rgba(22,119,255,.2)}
-        #zk-set-settings-sidebar .zk-set-cat .zk-set-cat-icon{width:auto;margin-right:2px}
-        #zk-set-settings-main{min-width:0}
-        #zk-set-settings-body{padding:16px 14px}
-        #zk-set-settings-header{padding:14px 16px}
+        #zk-set-settings-sidebar .zk-set-cat{flex:0 0 auto;min-width:60px;margin:0;padding:5px 6px;flex-direction:column;align-items:center;justify-content:center;gap:2px;white-space:nowrap;border-left:none;border-radius:999px!important;font-size:11px;line-height:1.2}
+        #zk-set-settings-sidebar .zk-set-cat .zk-ic{width:24px;height:24px;border-radius:8px}
+        #zk-set-settings-sidebar .zk-set-cat.active{border-left:none;box-shadow:inset 0 1px 0 rgba(255,255,255,.45)!important}
+        
+        #zk-set-settings-header .zk-ui-dock{margin:0;flex:none;align-self:center}
+        #zk-set-settings-main{flex:1 1 auto;min-width:0;min-height:0}
+        
+        #zk-set-settings-body{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;padding:16px 14px calc(96px + env(safe-area-inset-bottom,0px))}
+        #zk-set-settings-header{flex:0 0 auto;padding:14px 16px;gap:8px}
         #zk-set-settings-footer{padding:14px 16px calc(14px + env(safe-area-inset-bottom,0px));flex-wrap:wrap;white-space:normal}
-        /* 3B · 窄屏标题不折行：h2 是 flex 子项、默认可缩，390px 下「净化增强」会被压成一字一行；
-           nowrap + flex:none 让它占整宽，搜索框 flex:1 自己缩（margin 从 14px 收窄到 8px）。 */
+        
+        #zk-set-settings-main .zk-set-to-top{right:16px;bottom:calc(92px + env(safe-area-inset-bottom,0px))}
+        
         #zk-set-settings-header h2{font-size:16px;white-space:nowrap;flex:none}
-        .zk-set-search{margin:0 8px}
+        
+        .zk-set-search{margin:0 8px;min-width:0}
+        #zk-set-settings-close{flex:none}
         .zk-set-group{padding:14px 14px;margin-bottom:14px}
         .zk-set-row{padding:13px 0}
         .zk-set-row-label{font-size:14px}
         .zk-set-select,.zk-set-text{font-size:16px}
-        /* 3B · 窄屏搜索框也 16px：iOS 上 <16px 的输入框聚焦时会整页放大，面板会被顶出视口 */
+        
         #zk-set-search{font-size:16px}
         .zk-set-switch{width:52px;height:30px}
         .zk-set-slider:before{height:24px;width:24px}
         .zk-set-select,.zk-set-text{max-width:none;width:100%}
-        /* 移动端：右列不再固定 260px（否则窄屏溢出），控件占满剩余宽度。
-           ⚠ 目标必须是 .zk-sel 而不是 .zk-set-select：下拉框是自定义面（.zk-sel > button + 藏起来的原生 select），
-           原生 select 根本不是 .zk-set-row 的直接子元素 —— 旧规则 .zk-set-row > .zk-set-select 从自定义下拉框
-           引入那天起就没命中过，260px 固定宽 + 68px 空槽把 330px 的行吃满，标题/描述被压成一字一行（3B 截图实测）。
-           ⚠ 选择器必须带 #zk-set-settings-box：.zk-sel 的 260px 定宽在玻璃覆盖层（后注入的 <style>），
-           同特异度下后注入者胜，媒体查询里的裸规则拼不过 —— 加 id 提一级特异度才压得住。 */
+        
         #zk-set-settings-box .zk-set-row > .zk-sel,#zk-set-settings-box .zk-set-row > .zk-set-select,#zk-set-settings-box .zk-set-row > .zk-set-text{width:auto;max-width:none;flex:1;min-width:0}
-        /* 3B · 窄屏藏掉「仅本站」空占位槽（aria-hidden 的对齐用空 span，68px）：行宽本来就紧，空槽纯占地方 */
+        
         .zk-set-site-ov-empty{display:none}
         .zk-set-row > .zk-set-range{width:auto;flex:1;min-width:0}
         .zk-set-list-item{font-size:13px;padding:9px 10px}
@@ -11121,7 +9873,7 @@
         .zkss-field{flex-wrap:wrap}
         .zkss-field > label{min-width:auto;flex-basis:auto}
         .zkss-field select,.zkss-field input[type=text]{font-size:16px;max-width:none}
-        /* 移动端：固定 132px/320px 的列宽会撑破窄屏，改为「标签独占一行 + 控件占满剩余宽度」 */
+        
         .zkss-field select,.zkss-field input[type=text],.zkcs-field input[type=text],.zkcs-field input[type=password],.zkcs-type{flex:1 1 auto;min-width:0;width:auto;max-width:none}
         .zkcs-field{flex-wrap:wrap}
         .zkcs-field > label{min-width:auto;flex-basis:auto}
@@ -11156,28 +9908,23 @@
       .zkss-sw.on{background:linear-gradient(90deg,var(--nc-accent),var(--nc-accent2));box-shadow:inset 0 1px 3px rgba(0,0,0,.16),0 2px 8px var(--nc-glow)}
       .zkss-sw.on i{left:23px}
       .zkss-field{display:flex;align-items:flex-start;gap:10px;margin-bottom:12px}
-      /* 【对齐统一 · v1.1.0】标签=固定左对齐列，控件=对齐的右列。
-         ⚠ 之前只写 min-width:120px：长标签（如「API 地址（支持 {q} {tl} {key} 占位符）」）
-         会把控件推到不同起点，短标签又留白，同一面板里控件左边界参差 —— 用户反馈
-         「划词搜索/云同步的选项文本跟别的菜单项不一样、像是居中」。这里统一：
-           · 标签列固定 132px 且**显式左对齐**（不继承任何居中），长标签在列内自然折行；
-           · 控件列固定 320px，使同一面板内所有输入框/下拉的左边界对齐成一条竖线。 */
+      
       .zkss-field > label{font-weight:600;font-size:13px;flex:0 0 132px;min-width:132px;line-height:1.45;text-align:left;justify-content:flex-start}
       .zkss-field select,.zkss-field input[type=text]{padding:6px 10px;border:1px solid #ddd;border-radius:6px;font-size:13px;outline:none;background:#fff;color:#333;text-align:left;flex:0 0 320px;max-width:320px;box-sizing:border-box}
       .zkss-field select:focus,.zkss-field input:focus{border-color:#1677ff}
-      /* inline 行（开关类）沿用同一列宽 —— 此前 min-width:auto 让它与上方输入框行错位，是「对不齐」的另一元凶 */
+      
       .zkss-field.zkss-inline > label{flex:0 0 132px;min-width:132px}
       .zkss-field input[type=range]{flex:1;max-width:320px;-webkit-appearance:none;height:6px;background:#e6e8eb;border-radius:3px;outline:none}
       .zkss-field input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;background:#1677ff;border-radius:50%;cursor:pointer}
       .zkss-val{color:#1677ff;font-weight:600;min-width:auto!important}
       .zkss-tip{font-size:11px;color:#999}
       .zkss-note{margin-top:10px;color:#666;font-size:12px;line-height:1.7;background:#f7f9fc;border-radius:8px;padding:12px}
-      /* 翻译面板外观：分组副标题 + 实时预览 */
+      
       .zkss-subline{margin:14px 0 8px;padding-top:10px;border-top:1px dashed #dbe6f3;font-size:12px;font-weight:700;color:#3b5170}
       .zkss-pv{margin:12px 0 4px}
       .zkss-pv-stage{position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--nc-card-bd);padding:11px 13px;display:flex;flex-direction:column;gap:10px;
         background:linear-gradient(120deg,#e8f1fb 0%,#f7f2ec 38%,#eef7f0 66%,#f3eefb 100%);transition:box-shadow .2s,border-color .2s}
-      /* 深色面板下的模拟背景：整体压暗，浮层靠描边/阴影区分，不会刺眼 */
+      
       .zk-nc-dark .zkss-pv-stage{background:linear-gradient(120deg,#3b465c 0%,#44506a 38%,#3b4762 66%,#47405e 100%);border-color:rgba(150,185,225,.30)}
       .zk-nc-dark .zkss-pv-stage:before{opacity:.55}
       .zk-nc-dark .zkss-pv-tag{color:#9fb4cc}
@@ -11185,9 +9932,9 @@
       .zk-nc-dark .zkss-pv-cap{color:#8fa3b8}
       .zkss-pv-stage:before{content:'';position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(circle at 82% 22%,rgba(22,119,255,.20) 0 20px,transparent 21px),radial-gradient(circle at 92% 74%,rgba(239,68,68,.18) 0 24px,transparent 25px),radial-gradient(circle at 68% 92%,rgba(16,185,129,.18) 0 16px,transparent 17px)}
       .zkss-pv-row{position:relative;display:flex;align-items:center;gap:8px}
-      /* 底层正文 + 浮层叠放：浮层 alpha 变化时，下层文字透出程度随之变化 —— 这就是最直观的透明度反馈 */
+      
       .zkss-pv-cell{position:relative;flex:1 1 auto;min-width:0;min-height:44px}
-      /* 底层正文两行铺满；浮层只盖住上半 —— 半透明时上排字透出、下排始终清晰，对比很直观 */
+      
       .zkss-pv-under{position:absolute;inset:0;padding:3px 9px;font-size:10.5px;line-height:1.55;color:#7b8ca3;
         overflow:hidden;white-space:normal;word-break:break-all}
       .zk-nc-dark .zkss-pv-under{color:#9fb2c8}
@@ -11201,13 +9948,12 @@
       .zkss-pv-meta{margin-top:7px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
       .zkss-pv-sum{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:999px;background:rgba(22,119,255,.12);border:1px solid rgba(22,119,255,.28);font-size:12px;font-weight:700;color:var(--nc-accent);letter-spacing:.01em}
       .zkss-pv-cap{font-size:11px;color:var(--nc-ink4)}
-      /* 参数变化时给预览一次明显的边框脉冲，让"我改了哪里"有反馈 */
+      
       .zkss-pv-stage.pv-flash{animation:zk-pv-flash .45s ease}
       @keyframes zk-pv-flash{0%{box-shadow:0 0 0 0 rgba(22,119,255,.55)}60%{box-shadow:0 0 0 5px rgba(22,119,255,.10)}100%{box-shadow:0 0 0 0 rgba(22,119,255,0)}}
       .zkss-trfollow{color:#94a3b8}
       .zkss-note code{background:#eef2f7;padding:2px 6px;border-radius:4px;font-family:Consolas,monospace;color:#c7254e}
-      /* 云同步表单：与划词面板同口径（固定左对齐标签列 132px + 对齐的控件列），
-         避免两个自定义面板「同一件事看起来两套排版」。 */
+      
       .zkcs-field{display:flex;align-items:flex-start;gap:10px;margin-bottom:12px}
       .zkcs-field > label{font-weight:600;font-size:13px;flex:0 0 132px;min-width:132px;line-height:1.45;text-align:left}
       .zkcs-field input[type=text],.zkcs-field input[type=password]{padding:6px 10px;border:1px solid #ddd;border-radius:6px;font-size:13px;outline:none;background:#fff;color:#333;text-align:left;flex:0 0 320px;max-width:320px;box-sizing:border-box}
@@ -11224,7 +9970,7 @@
       .zkcs-status{margin-top:8px;font-size:12px;color:#888}
       .zkcs-tip{font-size:11px;color:#999}
       .zkcs-note{margin-bottom:14px;color:#666;font-size:12px;line-height:1.7;background:#f7f9fc;border-radius:8px;padding:12px}
-      /* —— 关于面板 —— */
+      
       .zk-about{font-size:13px}
       .zk-about-desc{font-size:13px;color:#475569;line-height:1.7;background:#eef4ff;border:1px solid #dbeafe;border-radius:10px;padding:12px 14px;margin:0 0 14px}
       .zk-about-desc b{color:#1677ff}
@@ -11233,7 +9979,7 @@
       .zk-about-intro>summary::-webkit-details-marker{display:none}
       .zk-about-intro>summary:before{content:'▸ ';color:#94a3b8}
       .zk-about-intro[open]>summary:before{content:'▾ '}
-      /* ===== 「关于」页顶部数据看板（B6 统计汇总）===== */
+      
       .zk-dash{margin:0 0 14px;border:1px solid #dbeafe;border-radius:12px;background:linear-gradient(180deg,#f8fbff 0%,#f3f8ff 100%);padding:14px 16px}
       .zk-dash-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
       .zk-dash-title{font-size:13px;font-weight:700;color:#0f172a}
@@ -11272,7 +10018,7 @@
         .zk-set-search{max-width:none;margin:0 8px}
       }
       .zk-about-a.open{display:block;animation:zkSetSectionIn .2s ease}
-      /* —— 问题反馈（About 页）—— */
+      
       .zk-fb{margin:0 0 14px;border:1px solid #dbeafe;border-radius:12px;background:linear-gradient(180deg,#f8fbff,#f3f8ff);padding:14px 16px}
       .zk-fb-desc{font-size:12px;color:#475569;line-height:1.7;margin:0 0 10px}
       .zk-fb-input{width:100%;min-height:64px;resize:vertical;border:1px solid #cbd5e1;border-radius:8px;padding:8px 10px;font-size:12.5px;line-height:1.6;outline:none;box-sizing:border-box;background:#fff;color:#1e293b;font-family:inherit}
@@ -11288,7 +10034,7 @@
       .zk-fb-shot-img{display:block;max-width:100%;max-height:240px;margin-top:8px;border-radius:8px;border:1px solid #e2e8f0}
       .zk-fb-shot-acts{display:flex;gap:8px;margin-top:8px}
       .zk-fb-privacy{margin:10px 0 0;font-size:11px;color:#94a3b8;line-height:1.7}
-      /* —— 侧栏分类拖拽态 —— */
+      
       #zk-set-settings-sidebar .zk-set-cat{cursor:grab}
       #zk-set-settings-sidebar .zk-set-cat:active{cursor:grabbing}
       #zk-set-settings-sidebar .zk-set-cat.dragging{opacity:.45;background:rgba(22,119,255,.18);border-left-color:#38bdf8;box-shadow:0 4px 20px rgba(22,119,255,.25)}
@@ -11297,21 +10043,16 @@
     const box = document.createElement('div');
     box.id = 'zk-set-cleaner-settings';
     const sr = box.attachShadow({ mode: 'open' });
-    _panelSr = sr;   // 供 setConfig 之后的面板回读使用
-    // 无障碍：对话框语义 + Tab 焦点陷阱 + 焦点还原
+    _panelSr = sr;
+
     box.setAttribute('role', 'dialog');
     box.setAttribute('aria-modal', 'true');
     box.setAttribute('aria-label', '脚本设置');
-    // 明暗主题：类要同时挂在「宿主」和「面板盒子」上 ——
-    //   宿主上的类让 :host(.zk-nc-dark) 那套配色令牌生效（面板盒子和它的兄弟弹层都能继承到），
-    //   盒子上的类则给 `.zk-nc-dark .xxx` 这类后代选择器用。
+
     if (uiTheme() === 'dark') box.classList.add('zk-nc-dark');
     ncSyncUiDarkClass();
     const _prevFocus = document.activeElement;
-    // Tab 焦点陷阱：焦点在面板内循环，不跑到面板背后的页面去。
-    //   Esc 不在这里处理 —— 真实按键是 composed 事件，会先经过 document 捕获阶段；
-    //   若 shadow 内再单独处理 Esc，同一按键会被 onDocEsc 与 bootCore 全局 Esc（6b）各关一次。
-    //   Esc 的唯一归属是下面的 onDocEsc（document 捕获），按「顶层弹窗 → 帮助弹层 → 询问层 → 面板」顺序处理。
+
     sr.addEventListener('keydown', function(e) {
       if (e.key !== 'Tab') return;
       const f = sr.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
@@ -11327,8 +10068,7 @@
         <div id="zk-set-settings-sidebar">
           <div class="zk-set-logo">${zkIconSvg('gear')}${t('panel.title').replace(/^[^\u4e00-\u9fa5A-Za-z0-9]+/u, '')}<span class="zk-set-ver">v${VERSION}</span></div>
           ${groups.map(g => `<div class="zk-set-cat" data-cat="${g.key}">${zkIconSvg(g.key)}${tp('cat.' + g.key, g.label)}</div>`).join('')}
-          <!-- 【UI v1.4.1】左栏底部双联开关：左边语言（简/繁滑块）、右边明暗（太阳⇄月亮）。
-               两块等宽等高（flex:1 + 同 height），避免之前"一个大一个小"的观感。 -->
+          
           <div class="zk-ui-dock" title="${t('panel.autoSaveTip')}">
             <span class="zk-ui-savedot" aria-hidden="true"></span>
             <span class="zk-set-stats" id="zk-set-stats" hidden></span>
@@ -11359,8 +10099,7 @@
           <button type="button" id="zk-set-to-top" class="zk-set-to-top" title="${t('panel.toTop')}" aria-label="${t('panel.toTop')}"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg></button>
         </div>
       </div>
-      <!-- 切换明暗后主动询问：划词搜索条要不要跟着换配色（可勾「不再提示」）。
-           弹层放在 shadow root 内，颜色走同一套令牌，明暗两种主题下都不会突兀。 -->
+      
       <div class="zk-ask" id="zk-ask-theme" hidden role="dialog" aria-modal="true" aria-labelledby="zk-ask-title">
         <div class="zk-ask-card">
           <div class="zk-ask-h"><span class="zk-ask-ico"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5h.01"/></svg></span><span id="zk-ask-title">${tp('ui.followTitle', '划词搜索条要跟着变吗？')}</span></div>
@@ -11381,9 +10120,22 @@
     } catch (e) {}
     document.body.appendChild(box);
 
-    /* ===== 左栏底部：语言（简/繁滑块）+ 明暗（太阳⇄月亮）=====
-       两个开关都是「一枚胶囊 + 一个滑动滑块」的同款结构，宽高由 CSS 强制等分，
-       不会出现一个大一个小。明暗切换后主动询问划词搜索条是否跟随（可勾不再提示）。 */
+    (function relocateDock() {
+      const dock = sr.querySelector('.zk-ui-dock');
+      const sidebar = sr.querySelector('#zk-set-settings-sidebar');
+      const header = sr.querySelector('#zk-set-settings-header');
+      const closeBtn = sr.querySelector('#zk-set-settings-close');
+      if (!dock || !sidebar || !header) return;
+      const mq = window.matchMedia('(max-width:640px)');
+      function place() {
+        if (!box.isConnected) { try { mq.removeEventListener('change', place); } catch (e) {} return; }
+        if (mq.matches) { if (dock.parentElement !== header) header.insertBefore(dock, closeBtn); }
+        else if (dock.parentElement !== sidebar) sidebar.appendChild(dock);
+      }
+      place();
+      try { mq.addEventListener('change', place); } catch (e) {}
+    })();
+
     (function wireUiDock() {
       const boxEl = sr.querySelector('#zk-set-settings-box');
       const langPill = sr.querySelector('.zk-ui-lang');
@@ -11392,14 +10144,9 @@
       const askDesc = sr.querySelector('#zk-ask-desc');
       const askNever = sr.querySelector('#zk-ask-never');
 
-      // —— 语言：简 / 繁 ——
-      //   ⚠ 不重建面板：以前走 openSettings(true) 整块重建（几百节点 + 全部事件重绑），
-      //     既丢滚动位置又明显卡顿，还会把笔画动画掐断。改为「原地换字」：
-      //     切繁时缓存每个文本节点的简中原值再 s2t；切简时优先用缓存还原（零歧义），
-      //     无缓存（面板重开后再切简）才走 t2s 反向映射。
       if (langPill) {
-        const langOrig = new WeakMap();      // 文本节点 → 原始简中
-        const langOrigAttr = new WeakMap();  // 元素 → { 属性名: 原始值 }
+        const langOrig = new WeakMap();
+        const langOrigAttr = new WeakMap();
         function retranslate(root, toTW) {
           if (!root) return;
           const SKIP = { SCRIPT: 1, STYLE: 1, NOSCRIPT: 1, SVG: 1, INPUT: 1, TEXTAREA: 1 };
@@ -11409,7 +10156,7 @@
           for (const node of nodes) {
             const p = node.parentElement;
             if (!p || SKIP[p.tagName]) continue;
-            if (p.closest && p.closest(NC_S2T_SKIP_SEL)) continue;   // 用户数据不转
+            if (p.closest && p.closest(NC_S2T_SKIP_SEL)) continue;
             const v = node.nodeValue;
             if (!v || !v.trim()) continue;
             if (toTW) {
@@ -11444,9 +10191,7 @@
             });
           });
         }
-        // 统一切换入口：视觉上这枚圆按钮只显示一种语言，点任意位置＝切到另一种。
-        //   ⚠ 不能再按「点到哪个 data-lang 就设哪个」：两个透明按钮各占一半、只有 18px 高，
-        //     用户点中「当前语言」那一半时会命中 `v === uiLang() → return`，表现就是「点了没反应」。
+
         function toggleLang() {
           const v = uiLang() === 'zh-TW' ? 'zh-CN' : 'zh-TW';
           const toTW = v === 'zh-TW';
@@ -11462,8 +10207,7 @@
           e.preventDefault(); e.stopPropagation();
           toggleLang();
         });
-        // 内部两个 data-lang 按钮：保留给无障碍与守卫（键盘/ARIA），
-        // 点击时阻止冒泡避免与整块 pill 叠加触发两次（会「切了又切回来」＝看着没反应）。
+
         langPill.querySelectorAll('.zk-ui-opt[data-lang]').forEach(function (btn) {
           btn.addEventListener('click', function (e) {
             e.preventDefault(); e.stopPropagation();
@@ -11472,26 +10216,19 @@
         });
       }
 
-      // —— 划词搜索条 / 翻译面板配色：跟随控制面板 ——
-      //   ⚠ 层级必须与「运行期读取方」一致：initSelectionSearch 里的 ssTheme() 读的是
-      //     getConfig().selSearchTheme（**配置根层**，与 selSearchEngines / selSearchTrans 同级）。
-      //     曾经误写到 getScriptCfg().selSearchTheme（baidu 层）→ 面板里点「一起跟随」看着成功，
-      //     运行时却读不到，划词条与翻译面板纹丝不动。改这里务必回头看一眼 ssTheme()。
       function applySelBarTheme(mode) {
         try {
           const c = getConfig();
           if (!c.selSearchTheme || typeof c.selSearchTheme !== 'object') c.selSearchTheme = {};
           c.selSearchTheme.mode = mode === 'dark' ? 'dark' : 'light';
           setConfig(c);
-          try { flushConfig(); } catch (e) {}   // 立即落盘：关标签页也不会丢
-          if (typeof ncSelThemeApply === 'function') ncSelThemeApply();   // 已存在的划词条立即换色
-          // 面板里「工具栏外观」的主题下拉与预览必须跟着改，否则显示与实际相反
+          try { flushConfig(); } catch (e) {}
+          if (typeof ncSelThemeApply === 'function') ncSelThemeApply();
+
           try { if (_refreshSelLookUI) _refreshSelLookUI(); } catch (e) {}
         } catch (e) {}
       }
 
-      // 划词条当前「实际」呈现的主题：mode 可能是 auto / time，按运行期同一套规则解析。
-      //   不能假设它与控制面板一致 —— 很多人面板是深色、划词条仍是浅色。
       function selBarCur() {
         try {
           const t = getConfig().selSearchTheme || {};
@@ -11522,9 +10259,9 @@
       }
       if (ask) {
         ask.addEventListener('click', function (e) {
-          if (e.target === ask) { hideAsk(); return; }             // 点遮罩空白 = 保持原样
+          if (e.target === ask) { hideAsk(); return; }
           const act = e.target && e.target.closest ? e.target.closest('[data-act]') : null;
-          if (!act) return;                                        // 点「不再提示」复选框本身：只改勾选，不关闭
+          if (!act) return;
           if (askNever && askNever.checked) autoSave('uiThemeAskOff', true, true);
           if (act.getAttribute('data-act') === 'yes') applySelBarTheme(uiTheme());
           hideAsk();
@@ -11532,26 +10269,22 @@
         ask.addEventListener('keydown', function (e) { if (e.key === 'Escape') { e.stopPropagation(); hideAsk(); } });
       }
 
-      // —— 明暗 ——
       function syncThemeUi() {
         const dark = uiTheme() === 'dark';
         const mode = uiThemeMode();
         if (themeBtn) {
           themeBtn.classList.toggle('alt', dark);
           themeBtn.setAttribute('aria-checked', dark ? 'true' : 'false');
-          // 标题：当前档位（白天/夜间/跟随系统；跟随系统只来自旧配置，按钮已改为两态、不再经过它）
-          //   后缀走 I18N 键 ui.themeNow：硬编码「当前：」在繁中模式下会被 tTree 漏掉（title 属性是
-          //   syncThemeUi() 在 tTree 之后才设置的），t() 会自动 s2t 转繁。
+
           const label = mode === 'auto' ? tp('ui.themeAuto', '跟随系统') : dark ? tp('ui.themeDark', '夜间') : tp('ui.themeLight', '白天');
           themeBtn.title = tp('ui.themeTip', '切换控制面板配色') + t('ui.themeNow', { v: label });
         }
-        // 宿主 + 盒子双挂：宿主负责配色令牌（:host(.zk-nc-dark)），盒子负责后代选择器
+
         box.classList.toggle('zk-nc-dark', dark);
         ncSyncUiDarkClass();
         if (boxEl) boxEl.classList.toggle('zk-nc-dark', dark);
       }
-      // 面板主题跟随：只绑一次系统切换监听；面板开着且档位为 auto 时实时跟随，
-      //   手动切过一次后档位不再是 auto，系统切换不再影响面板（以手动为准）。
+
       try { _ncPanelThemeSync = syncThemeUi; } catch (e) {}
       if (!_ncThemeMediaBound) {
         _ncThemeMediaBound = true;
@@ -11560,20 +10293,19 @@
       if (themeBtn) {
         themeBtn.addEventListener('click', function (e) {
           e.preventDefault(); e.stopPropagation();
-          // 两态切换：每次点击按解析后的当前主题取反（浅→深→浅……）；
-          //   旧三态循环（白天→夜间→跟随系统→白天）会在浅色系统上点到 auto 时毫无变化，看着像“每隔一次失效”。
+
           const next = uiTheme() === 'dark' ? 'light' : 'dark';
           autoSave('uiTheme', next, true);
           syncThemeUi();
           const resolved = uiTheme();
-          // 「柔和又有科技感」：整块面板亮度轻微回落再复原，像灯被拨了一下
+
           if (boxEl) {
             boxEl.classList.remove('zk-nc-switching');
-            void boxEl.offsetWidth; // 强制回流，让动画可重复触发
+            void boxEl.offsetWidth;
             boxEl.classList.add('zk-nc-switching');
             setTimeout(function () { try { boxEl.classList.remove('zk-nc-switching'); } catch (err) {} }, 560);
           }
-          // 划词条已经是目标主题 → 不必询问（否则会出现「确认了却什么都没变」的困惑）
+
           if (selBarCur() === resolved) { if (askVisible()) hideAsk(); return; }
           if (getScriptCfg().uiThemeAskOff) { applySelBarTheme(resolved); return; }
           if (askVisible()) hideAsk();
@@ -11583,7 +10315,6 @@
       syncThemeUi();
     })();
 
-    // 划词搜索 / 云端同步 / 视频下载 自定义面板
     sr.querySelectorAll('.zkss-root').forEach(root => {
       if (root.dataset.zkss === 'selsearch') buildSelSearchUI(root);
       else if (root.dataset.zkss === 'cloud') buildCloudSyncUI(root);
@@ -11591,7 +10322,6 @@
       else if (root.dataset.zkss === 'about') buildAboutUI(root);
     });
 
-    // 可见精修：把每个分组的内容包进可折叠 body，并绑定标题点击折叠（手风琴）
     (function wrapGroupBodies(root) {
       root.querySelectorAll('.zk-set-group').forEach(g => {
         const title = g.querySelector(':scope > .zk-set-group-title');
@@ -11604,17 +10334,11 @@
         chev.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>';
         title.insertBefore(chev, title.firstChild);
         title.addEventListener('click', e => {
-          if (e.target.closest('.zk-set-group-toggle')) return;   // 不拦截「全部开启」按钮
+          if (e.target.closest('.zk-set-group-toggle')) return;
           g.classList.toggle('collapsed');
         });
       });
     })(sr);
-
-    // 【护眼色已改为数据驱动渲染】护眼色（baidueyecolor）作为①组 items 里的 type:'color' 分支，
-    //   由 buildSwitch() 渲染并被折叠容器正常包裹 —— 不再需要此处手动 append。
-    //   先前该特殊字段被 append 到「adblock 分组下第一个 .zk-set-group」之后，脱离了 .zk-set-group-body
-    //   折叠容器，导致护眼色前不着村后不着店（既在①组、又游离于正常行布局之外）。
-    //   事件绑定见下方「.zk-set-color input」color 输入框绑定器。
 
     function ncRgbToHex(rgb) {
       const matchArr = String(rgb).match(/rgba?\((\d+),\s*(\d+),\s*(\d+)/);
@@ -11626,9 +10350,6 @@
       return `rgba(${parseInt(hexBody.substring(0, 2), 16)},${parseInt(hexBody.substring(2, 4), 16)},${parseInt(hexBody.substring(4, 6), 16)},${alpha})`;
     }
 
-    // 自动保存：所有 checkbox toggle 即时写入
-    //   2.1.0：只绑主行里的开关（.zk-set-row 内）；推荐栏的开关另有专属绑定，
-    //   若也走这里，closest('.zk-set-row') 会取到 null 而抛错。
     sr.querySelectorAll('.zk-set-row .zk-set-switch input[type="checkbox"]').forEach(cb => {
       cb.addEventListener('change', function() {
         const row = this.closest('.zk-set-row');
@@ -11639,13 +10360,13 @@
           if (key === 'baidueye') {
             const colorRow = sr.querySelector('[data-key="baidueyecolor"]');
             if (colorRow) colorRow.style.opacity = this.checked ? '1' : '0.4';
-            // 开/关护眼模式：立即注入/移除全局护眼蒙版（无需刷新）
+
             try { applyEyeCare(); } catch (e) {}
           }
           if (key === 'baiduhot') {
             updateBaiduHotClass();
           }
-          // 拦截角标：开关即时生效（无需刷新），联动「广告拦截统计」做前置提示
+
           if (key === 'adBadge') {
             try { ncUpdateAdBadge(); } catch (e) {}
             if (this.checked && getConfig().baidu.adStats === false) {
@@ -11659,12 +10380,12 @@
           if (['baiducss','googlecss','bingcss','yandexcss','so360css'].includes(key)) {
             toast('搜索美化设置已保存，刷新页面后生效');
           }
-          // 【视频倍速悬浮球 · v1.1.0】开关即时增删悬浮球（无需刷新）
+
           if (key === 'videoSpeedFloat') {
             try { ncSetVideoFloat(this.checked); } catch (e) {}
             toast(this.checked ? '已开启：页面角落会出现可拖动的倍速悬浮球（关闭本面板即可看到；本页无视频时它半透明待机）' : '已关闭视频倍速悬浮球');
           }
-          // 3A（2.0.0）：新开关即时生效（无需刷新）
+
           if (key === 'baidueyeSunAuto' || key === 'baidueyeFade') {
             try { applyEyeCare(); } catch (e) {}
           }
@@ -11686,15 +10407,13 @@
           if (key === 'videoVolMemory') {
             try { ncInitVideoEnhanceRuntime(); } catch (e) {}
           }
-          // 2.1.0：主行改了，推荐栏里的同一开关也要跟着变（双向同步的另一半）
+
           try { const _rs = sr.querySelector('.zk-rec-row[data-key="' + key + '"] input[type="checkbox"]'); if (_rs) _rs.checked = this.checked; } catch (e) {}
-          // 说明：站点级生效范围（siteScopeMode）是 select 而非 checkbox，它的提示在下方
-          //   「下拉 / 文本 即时保存」分支里，不在本分支。
+
         }
       });
     });
 
-    // 2.1.0：本站推荐栏 —— 点行跳转 + 高亮，开关直切（走主行同一个 change 处理）
     (function bindRecRail() {
       const rail = sr.querySelector('.zk-rec-rail');
       if (!rail) return;
@@ -11715,7 +10434,7 @@
         setTimeout(() => { try { row.classList.remove('zk-rec-flash'); } catch (e) {} }, 3200);
       }
       rail.addEventListener('click', e => {
-        if (e.target.closest('.zk-rec-switch')) return; // 开关自己处理，不跳转
+        if (e.target.closest('.zk-rec-switch')) return;
         const row = e.target.closest('.zk-rec-row');
         if (row) jumpToSetting(row.getAttribute('data-key'));
       });
@@ -11738,13 +10457,12 @@
       });
     })();
 
-    // 「如何获取」引导按钮：只跳 README 的第三方服务章节，不会自动写入任何地址（脚本不内置任何服务商）。
     sr.querySelectorAll('.zk-set-preset-btn').forEach(btn => {
       btn.addEventListener('click', function() {
         const key = this.getAttribute('data-preset');
         const ph = PRESET_HINTS[key];
         if (!ph) { toast('本脚本不内置任何第三方接口。请在上方粘贴你信任的接口地址；留空则对应引擎跳过。'); return; }
-        // 现在 url 多数指向 README 的「第三方服务」章节（脚本不内置任何服务商），措辞要区分开
+
         const isDoc = !!ph.url && /github\.com\/.+README\.md/i.test(ph.url);
         const msg = ph.url
           ? (isDoc ? '已在新标签页打开说明文档（含可选服务与填写示例）：' : '已在新标签页打开官网：') + ph.url + '。' + (ph.disclaimer || '')
@@ -11753,39 +10471,36 @@
       });
     });
 
-    // 下拉 / 文本 即时保存（性能模式 / 验证码引擎等）
     sr.querySelectorAll('.zk-set-select,.zk-set-text').forEach(el => {
       const ev = el.tagName === 'SELECT' ? 'change' : 'input';
       el.addEventListener(ev, function() {
         const key = this.getAttribute('data-key');
         if (key) {
           autoSave(key, this.value, true);
-          // 【i18n 方案 C】切换界面语言：立即重建面板让新语言生效；
-          //   油猴菜单项是脚本启动时注册的，只能在刷新后变 → 明确提示用户。
+
           if (key === 'uiLang') {
             try { toast(t('toast.langSwitched')); } catch (e) {}
-            // forceRebuild：语言切换要「重开同一面板」而非关闭，让新语言立即生效
+
             setTimeout(() => { try { openSettings(true); } catch (e) {} }, 320);
             return;
           }
-          // 护眼强度：改后立即重建全局护眼蒙版（applyEyeCare 读取最新 baidueyestrength，无需刷新）
+
           if (key === 'baidueyestrength') {
             try { applyEyeCare(); } catch (e) {}
             toast('已立即应用护眼强度');
           }
-          // 3A：经纬度改后立即重算日出日落（仅日出日落自动开关开启时有效）
+
           if (key === 'baidueyeLat' || key === 'baidueyeLon') {
             try { applyEyeCare(); } catch (e) {}
           }
-          // 3A：弹幕过滤词 / 知乎阈值与保留名单改后立即重跑过滤（先恢复再重算，阈值放宽后已隐藏的也能回来）
+
           if (key === 'biliDanmakuKeywords') {
             try { if (getScriptCfg().biliDanmaku) { ncRestoreBiliDanmaku(document); ncApplyBiliDanmakuFilter(document); } } catch (e) {}
           }
           if (key === 'zhihuLQMinLen' || key === 'zhihuLQMinUpvotes' || key === 'zhihuLQWhitelist') {
             try { if (getScriptCfg().zhihuLowQuality) { ncRestoreZhihuLowQuality(); ncApplyZhihuLowQuality(); } } catch (e) {}
           }
-          // 站点级生效范围（v1.1.0 合并）：改动只在下次加载生效，且可能把「当前站点」直接关进小黑屋
-          //   （模式改为「仅名单内生效」而本站不在名单内 = 刷新后脚本在本站消失），必须提前说清楚。
+
           if (key === 'siteScopeMode') {
             const v = this.value, hit = ncSiteScopeHit();
             if (v === 'all') toast('已改为「全部站点」：所有站点都会运行脚本（刷新页面后确认）');
@@ -11805,8 +10520,6 @@
       });
     });
 
-    // 自定义面板（云同步 / 视频下载 / 划词设置等）不走 autoSave：在面板根部兜底，
-    // 任何 input/change 后 300ms 落盘一次；关页前 _flushOnHide 还会补发 change + flush。
     try {
       let _panelFlushTimer = null;
       const _panelFlush = function () {
@@ -11820,8 +10533,6 @@
       sr.addEventListener('change', _panelFlush, true);
     } catch (e) {}
 
-    // 【视频倍速滑块 · v1.1.0】拖动即时改当前页所有 <video> 的 playbackRate 并同步右侧读数，
-    //   松手（change）才写配置 —— 拖动过程不写盘，避免 400ms 防抖被高频 input 反复重置。
     sr.querySelectorAll('.zk-set-range').forEach(function (box) {
       var key = box.getAttribute('data-key'); if (!key) return;
       var input = box.querySelector('input[type=range]');
@@ -11836,7 +10547,7 @@
         var s = ncVideoSpeedToSpeed(this.value);
         autoSave(key, String(Math.round(s * 100) / 100), true);
       });
-      // 「1x」复位按钮：一键回到正常倍速（指数刻度下用手拖回正中太费劲）
+
       var resetBtn = box.querySelector('.zk-set-range-reset');
       if (resetBtn) resetBtn.addEventListener('click', function () {
         var s = key === 'videoSpeed' ? 1 : parseFloat(input.min) || 0;
@@ -11847,7 +10558,6 @@
       });
     });
 
-    // 护眼色取色器：color 输入框是 hex 值，需转 rgba 再写入配置，并同步显示值
     sr.querySelectorAll('.zk-set-color input[type="color"]').forEach(el => {
       el.addEventListener('input', function() {
         const row = this.closest('.zk-set-row');
@@ -11857,16 +10567,15 @@
         autoSave(key, rgba);
         const span = this.closest('.zk-set-color').querySelector('span');
         if (span) span.textContent = rgba;
-        // 护眼色改后立即重建全局护眼蒙版（取色器拖动时实时预览护眼效果）
+
         if (key === 'baidueyecolor') {
           try { applyEyeCare(); } catch (e) {}
         }
       });
-      // 取色器关闭时补一次强制落盘（input 过程高频，仍走 400ms 防抖；change 是最终值）
+
       el.addEventListener('change', function () { try { flushConfig(); } catch (e) {} });
     });
 
-    // B2（v1.1.0）：「仅本站」站点覆盖按钮 —— 在当前 host 上对该功能键设置 skip/force 覆盖。
     sr.querySelectorAll('.zk-set-site-ov').forEach(function (btn) {
       btn.addEventListener('click', function () {
         var key = this.getAttribute('data-key'); if (!key) return;
@@ -11887,7 +10596,6 @@
       });
     });
 
-    // 护眼色预设色卡：点击即写入配置 + 同步取色器与显示值 + 重启蒙版（无需刷新）
     sr.querySelectorAll('.zk-set-preset-chip').forEach(function (btn) {
       btn.addEventListener('click', function () {
         const rgb = this.getAttribute('data-rgb');
@@ -11908,7 +10616,6 @@
       });
     });
 
-    // 分区总开关
     sr.querySelectorAll('.zk-set-group-toggle').forEach(btn => {
       btn.addEventListener('click', function() {
         const group = this.closest('.zk-set-group');
@@ -11919,20 +10626,18 @@
         this.textContent = newState ? '全部关闭' : '全部开启';
         toast((newState ? '已开启' : '已关闭') + '「' + group.getAttribute('data-group') + '」全部选项');
       });
-      // 初始化按钮文字
+
       const group = btn.closest('.zk-set-group');
       const cbs = group.querySelectorAll('.zk-set-switch input[type="checkbox"]');
       btn.textContent = Array.from(cbs).every(cb => cb.checked) ? '全部关闭' : '全部开启';
     });
 
-    // 初始状态同步（护眼色紧跟护眼模式）
     const eyeSwitch = sr.querySelector('[data-key="baidueye"] input');
     if (eyeSwitch && !eyeSwitch.checked) {
       const colorRow = sr.querySelector('[data-key="baidueyecolor"]');
       if (colorRow) colorRow.style.opacity = '0.4';
     }
 
-    // ===== 云端同步自定义面板（WebDAV）=====
     function buildCloudSyncUI(root) {
       const cfg = getConfig();
       const cs = cfg.cloudSync || { enabled: false, type: 'webdav', server: '', username: '', password: '', path: NC_CFG_PATH, protect: false, gistToken: '', gistDescription: 'NetClean config backup', oauthToken: '', oauthFolder: '/netclean-backups', lastSync: 0 };
@@ -11941,8 +10646,7 @@
         if (!ts) return '未同步';
         try { return new Date(ts).toLocaleString('zh-CN', { hour12: false }); } catch(e) { return '未知'; }
       }
-      // 上次同步状态行：成功显示绿色时间；失败显示红色「时间（原因）」。
-      // 失败原因取本次会话内的 cs.lastSyncError，截断到 60 字避免撑破面板。
+
       function fmtSyncStatus() {
         if (cs.lastSyncOk === false && cs.lastSyncError) {
           const t0 = cs.lastSync ? '（' + fmtTime(cs.lastSync) + '）' : '';
@@ -11954,7 +10658,7 @@
         const el = root.querySelector('.zkcs-status');
         if (el) { el.textContent = msg; el.style.color = type === 'err' ? '#ff5252' : (type === 'ok' ? '#52c41a' : '#888'); }
       }
-      // 复位为「上次同步」信息行（手动按钮成功/失败后的短暂反馈会随后复位到它）
+
       function refreshStatus() {
         const el = root.querySelector('.zkcs-status');
         if (!el) return;
@@ -11974,7 +10678,7 @@
           fieldsHtml += '<div class="zkcs-field"><label>' + escHtml(f.label) + '</label><input type="' + inputType + '" class="zkcs-inp" data-cskey="' + f.key + '" value="' + escAttr(val || '') + '" placeholder="' + escAttr(f.placeholder || '') + '"><div class="zkcs-tip">' + escHtml(f.help || '') + '</div></div>';
         }
       }
-      // 提示：OAuth 类 provider 需要 token
+
       const isOAuth = ['dropbox','onedrive','gdrive','yandex'].indexOf(cs.type) >= 0;
       const oauthNotice = isOAuth
         ? '<div class="zkcs-notice">该方式需要你先获取访问令牌：在对应云盘的开发者后台创建应用 → 完成授权 → 把回调网址里的 <code>access_token=...</code>（或后台生成的令牌）粘贴到上方。</div>'
@@ -12005,17 +10709,17 @@
         + '</div>';
 
       function readForm() {
-        // 读 provider 类型
+
         const typeSel = root.querySelector('.zkcs-type');
         if (typeSel) cs.type = typeSel.value || 'webdav';
-        // 读文本/密码字段
+
         root.querySelectorAll('.zkcs-inp[data-cskey]').forEach(inp => {
           const key = inp.getAttribute('data-cskey');
           let v = inp.value;
           if (key === 'path') { v = v.trim() || NC_CFG_PATH; if (!v.startsWith('/')) v = '/' + v; }
           cs[key] = v;
         });
-        // 开关字段在各自的 onclick 里维护，这里汇总一下
+
         root.querySelectorAll('.zkss-sw[data-cskey]').forEach(sw => {
           cs[sw.getAttribute('data-cskey')] = sw.classList.contains('on');
         });
@@ -12034,7 +10738,7 @@
       root.querySelector('.zkcs-type').onchange = function() {
         cs.type = this.value;
         persist();
-        buildCloudSyncUI(root); // 切换 provider 后重绘凭证表单
+        buildCloudSyncUI(root);
       };
       root.querySelector('#zkcs-enabled').onclick = function() {
         cs.enabled = !cs.enabled;
@@ -12042,12 +10746,11 @@
         persist();
         setStatus(cs.enabled ? '已开启自动同步' : '已关闭自动同步', 'ok');
       };
-      // 3C：本地配置管理行的 ? 是后渲染的（云同步区按分类懒加载，切换 provider 还会重绘），
-      //   openSettings 初次绑定的 .zk-set-help 覆盖不到它，这里每次重绘后单独绑一次 openHelp。
+
       root.querySelectorAll('.zk-set-help').forEach(function (icon) {
         icon.addEventListener('click', function (e) { e.stopPropagation(); openHelp(this.getAttribute('data-help')); });
       });
-      // 异步按钮统一包装：进入时禁用 + 文案切换，结束（成功/异常/超时）后恢复
+
       function ncAsyncBtn(btn, busyText, fn) {
         if (!btn) return;
         btn.onclick = async () => {
@@ -12071,7 +10774,7 @@
         setStatus('正在上传…');
         const r = await cloudSyncUp(true);
         setStatus(r.msg, r.ok ? 'ok' : 'err');
-        if (r.ok) setTimeout(refreshStatus, 1500); // 成功提示短暂展示后复位为「上次同步：成功 时间」
+        if (r.ok) setTimeout(refreshStatus, 1500);
       });
       ncAsyncBtn(root.querySelector('.zkcs-down'), '下载中…', async () => {
         if (!(await zkConfirm('从云端下载会覆盖当前本地配置，确定继续？', { title: t('sec.从云端下载'), okText: '确定下载' }))) return;
@@ -12088,7 +10791,7 @@
         const r = await p.test(getConfig());
         setStatus(r.msg, r.ok ? 'ok' : 'err');
       });
-      // 云备份文件管理：带错误兜底，解决用户反馈的按钮无反应
+
       const lBkNow = root.querySelector('.zkcs-backup-now');
       if (lBkNow) lBkNow.onclick = async () => {
         try {
@@ -12100,11 +10803,11 @@
       };
       const lBkMgr = root.querySelector('.zkcs-backup-mgr');
       if (lBkMgr) {
-        // 只绑一次事件（addEventListener），避免 .click() 既触发 listener 又触发 onclick 造成双开弹窗/闪烁
+
         let mgrBusy = false;
         lBkMgr.addEventListener('click', (e) => {
           e.preventDefault(); e.stopPropagation();
-          if (mgrBusy) return; // 去抖
+          if (mgrBusy) return;
           mgrBusy = true;
           setTimeout(() => { mgrBusy = false; }, 1200);
           try { readForm(); } catch (err) { console.error('[readForm]', err); }
@@ -12119,7 +10822,6 @@
       const lHis = root.querySelector('.zkcs-history'); if (lHis) lHis.onclick = () => { openConfigHistory(); };
     }
 
-    // ===== 视频下载自定义面板（站点选择 / 添加 / 删除）=====
     function buildVideoDlUI(root) {
       const cfg = getConfig();
       if (!cfg.videoDownload) cfg.videoDownload = JSON.parse(JSON.stringify(DEFAULT_CONFIG.videoDownload));
@@ -12128,7 +10830,6 @@
       if (!vd.active) vd.active = DEFAULT_CONFIG.videoDownload.active;
       function persist() { setConfig(getConfig()); }
 
-      // 局部样式：直接注入到 Shadow DOM 内部（root 在 shadowRoot 中，挂 document.head 会被隔离、不生效）
       const VD_STYLE =
         '.zkvd-list{display:flex;flex-direction:column;gap:10px;margin:6px 0 16px}'
         + '.zkvd-row{display:flex;align-items:center;gap:10px;background:#f6f8fb;border:1px solid #e6eaf0;border-left:3px solid transparent;border-radius:10px;padding:9px 12px;transition:background .15s,border-color .15s}'
@@ -12234,29 +10935,11 @@
       render();
     }
 
-    /* ================================================================
-     *  「关于」页顶部数据看板（B6 统计汇总）
-     * ================================================================
-     *  全部图形用内联 SVG 自绘 —— 单文件油猴脚本不能引外部图表库
-     *  （体积 + CSP + 明网加载都会出问题），所以饼图用 path 弧、折线用 polyline。
-     *
-     *  三个区块：
-     *   ① 关键数字卡：累计拦截 / 今日拦截 / 节省时间（估算）/ 覆盖站点
-     *   ② 扇形图：拦截来源占比（网络请求 / 样式规则 / 视频贴片 / 脚本注入）
-     *   ③ 折线图：趋势（7 / 30 / 90 天切换），柱线叠加便于看单日峰值
-     *
-     *  空态：一次都没拦截过时，整块换成引导话术，不留空白也不报错。
-     * ================================================================ */
-
-  // 趋势图天数 / 扇形图配色：已在文件顶部「0.0b 统计」段声明（跨函数共享的模块级状态
-  //   必须放 IIFE 顶层；放到这里会落进 openSettings 的嵌套作用域并触发 TDZ）。
-  // 角度 → 坐标（圆心 cx,cy 半径 r，0° 指向 12 点方向，顺时针）
     function zkPieXY(cx, cy, r, deg) {
       const rad = (deg - 90) * Math.PI / 180;
       return [cx + r * Math.cos(rad), cy + r * Math.sin(rad)];
     }
-    // 画一整圈扇形图。items = [{ k, label, value }]，value 全 0 时返回空字符串。
-    //   centerText 显示在圆环中心（默认显示 items 合计）。
+
     function zkPieSVG(items, size, centerText) {
       const total = items.reduce(function (a, b) { return a + (b.value || 0); }, 0);
       if (!(total > 0)) return '';
@@ -12268,7 +10951,7 @@
         const a0 = acc / total * 360;
         acc += v;
         let a1 = acc / total * 360;
-        // 单个维度占满 100% 时 a0===a1，弧退化 → 收敛 0.01°，再用闭合路径表现整圆
+
         if (a1 - a0 >= 359.99) a1 = a0 + 359.99;
         const p0 = zkPieXY(cx, cy, r, a0), p1 = zkPieXY(cx, cy, r, a1);
         const q0 = zkPieXY(cx, cy, ri, a0), q1 = zkPieXY(cx, cy, ri, a1);
@@ -12281,7 +10964,7 @@
         return '<path d="' + d + '" fill="' + color + '" stroke="#fff" stroke-width="1.5"><title>' +
           escHtml(it.label + '：' + v + ' 条（' + (v / total * 100).toFixed(1) + '%）') + '</title></path>';
       }).join('');
-      // 圆心文案：数字按位数自适应字号（内圈直径 ~76px，四位数以上必须缩小才不会溢出）
+
       const cText = String(centerText == null ? total : centerText);
       const cSize = cText.length >= 6 ? 11 : (cText.length >= 5 ? 13 : (cText.length >= 4 ? 17 : 20));
       const center = '<text x="' + cx + '" y="' + (cy - 1) + '" text-anchor="middle" class="zk-dash-axis" ' +
@@ -12290,12 +10973,12 @@
       return '<svg class="zk-dash-pie" viewBox="0 0 ' + size + ' ' + size + '" role="img" aria-label="拦截来源占比">' +
         paths + center + '</svg>';
     }
-    // 折线 + 柱线趋势图。series = [{ day, n }]（按日期升序、连续）
+
     function zkTrendSVG(series) {
       const W = 520, H = 150, padL = 30, padR = 12, padT = 14, padB = 22;
       const innerW = W - padL - padR, innerH = H - padT - padB;
       const max = Math.max.apply(null, series.map(function (s) { return s.n; }).concat([1]));
-      // 纵轴取整到「好看的刻度」：把 max 抬到 1/2/5 × 10^n
+
       const pow = Math.pow(10, Math.floor(Math.log10(max)));
       const niceMax = Math.max(1, Math.ceil(max / pow) * pow);
       const n = series.length;
@@ -12313,7 +10996,7 @@
       const area = 'M' + xAt(0).toFixed(2) + ',' + (padT + innerH).toFixed(2) + ' L' +
         series.map(function (s, i) { return xAt(i).toFixed(2) + ',' + yAt(s.n).toFixed(2); }).join(' L') +
         ' L' + xAt(n - 1).toFixed(2) + ',' + (padT + innerH).toFixed(2) + 'Z';
-      // 网格线 + 纵轴刻度（0 / 半数 / 满刻度三档，保持清爽）
+
       const grid = [0, niceMax / 2, niceMax].map(function (v) {
         const y = yAt(v).toFixed(2);
         return '<line x1="' + padL + '" y1="' + y + '" x2="' + (W - padR) + '" y2="' + y +
@@ -12321,10 +11004,10 @@
           '<text x="' + (padL - 5) + '" y="' + (Number(y) + 3.5).toFixed(2) + '" text-anchor="end" class="zk-dash-axis">' +
           (v >= 1000 ? (v / 1000).toFixed(1) + 'k' : Math.round(v)) + '</text>';
       }).join('');
-      // 横轴日期标签：首 / 中 / 末 三点，避免密集重叠
+
       const tickIdx = n <= 2 ? [0, n - 1] : [0, Math.floor((n - 1) / 2), n - 1];
       const xLabels = tickIdx.map(function (i) {
-        const d = series[i].day.slice(5);   // YYYY-MM-DD → MM-DD
+        const d = series[i].day.slice(5);
         const anchor = i === 0 ? 'start' : (i === n - 1 ? 'end' : 'middle');
         return '<text x="' + xAt(i).toFixed(2) + '" y="' + (H - 6) + '" text-anchor="' + anchor +
           '" class="zk-dash-axis">' + escHtml(d) + '</text>';
@@ -12357,7 +11040,6 @@
       const siteCount = Object.keys(siteBlocked).filter(function (h) { return siteBlocked[h] > 0; }).length;
       const hasData = segTotal > 0 || totalBlocked > 0;
 
-      // ---- 空态：从没用过 / 从没拦到过 ----
       if (!hasData) {
         host.innerHTML = '<div class="zk-dash">' +
           '<div class="zk-dash-head"><div class="zk-dash-title">\u{1F4CA} 拦截数据看板<span>等待数据填充</span></div></div>' +
@@ -12382,10 +11064,8 @@
           '<span class="zk-dash-card-u">' + escHtml(c.u) + '</span></div></div>';
       }).join('');
 
-      // ---- 扇形图 + 图例 ----
       const pieItems = NC_STAT_KINDS.map(function (o) { return { k: o.k, label: o.label, value: kindTotals[o.k] || 0 }; });
-      // 圆心显示「按天序列合计」（= 最近 90 天），与下方图例占比同源；
-      //   不用 totalBlocked（那是全生命周期，可能远大于图上四个扇区之和，会让人以为算错了）
+
       const pieSVG = zkPieSVG(pieItems, 132, segTotal);
       const legend = pieItems.map(function (it, i) {
         const pct = segTotal > 0 ? (it.value / segTotal * 100) : 0;
@@ -12416,24 +11096,19 @@
         '仅供参考，不代表精确测量。按天数据仅保留最近 ' + NC_STATS_KEEP_DAYS + ' 天。</p>' +
         '</div>';
 
-      // 天数切换只重绘看板，不重建整个「关于」页（保留功能索引的展开态与搜索词）
       host.querySelectorAll('.zk-dash-range button').forEach(function (b) {
         b.addEventListener('click', function () {
           const d = parseInt(b.getAttribute('data-range'), 10);
           if (!(d > 0) || d === _zkDashRange) return;
           _zkDashRange = d;
           buildAboutDash(root);
-          try { tTree(host); } catch (e) {}   // 重绘出来的标签是简体源文，补一次转繁
+          try { tTree(host); } catch (e) {}
         });
       });
-      // 首次渲染也可能晚于面板的 tTree（本函数在 buildAboutUI 内被调用，顺序靠前，
-      // 但保险起见这里也扫一遍：tTree 幂等，已转过的字不会被二次改动）
+
       try { tTree(host); } catch (e) {}
     }
 
-      // ===== 「本页体检」：全部读本机运行时状态，不发任何请求 =====
-      //   为什么不再用「近期更新」：那份列表是写死在脚本里的，每次发版都要手工同步，
-      //   漏一次就出现「已经 v1.5.0 了，关于页还写着 v1.4.0 当前」这种事。
       function renderDiag(root) {
         if (!root) return;
         const box = root.querySelector('#zk-aw-diag');
@@ -12443,7 +11118,7 @@
         const mode = ncSiteScopeMode();
         const ee = NC_EARLY_EXIT;
         const statOn = cfg.adStats !== false;
-        // 已启用的开关数：只数布尔项，且排除 UI 偏好（uiTheme/uiThemeAskOff 之类不算「功能」）
+
         const UI_KEYS = { uiTheme: 1, uiThemeAskOff: 1, shortcutPanel: 1, shortcutPause: 1, shortcutYtp: 1 };
         let enabled = 0;
         try {
@@ -12454,7 +11129,7 @@
         } catch (e) {}
         const errs = (NC_ERR_LOG || []).slice(-3).reverse();
         const host = HOST || (location && location.hostname) || '—';
-        // 选择器体检：只跑当前站已注册的选择器（SELECTOR_REGISTRY v1），命中数展示
+
         const selRows = ncSelectorHealthForHost(host);
         const rows = [
           ['当前域名', escHtml(host)],
@@ -12498,8 +11173,7 @@
                 : '<ul><li>' + escHtml(t('diag.selEmpty')) + '</li></ul>')
           + '</div>'
           + (function () {
-              // 隐私请求可视化（第 6 阶段）：本次会话的外部请求去向，按域名+用途分组。
-              //   开关状态按用途读当前配置；云同步读 cloudSync.enabled/type。
+
               const cs = (cfg && cfg.cloudSync) || {};
               const nlSwitch = {
                 favicon: cfg.baidulogo ? t('netlog.on') : t('netlog.off'),
@@ -12530,26 +11204,25 @@
           + '</div>';
         const copyBtn = box.querySelector('.zk-aw-diag-copy');
         if (copyBtn) copyBtn.addEventListener('click', function () {
-          // 复用问题反馈里已经测过的「生成 + 复制」链路，不重复造
+
           const gen = root.querySelector('#zk-fb-gen'), cp = root.querySelector('#zk-fb-copy');
           if (gen) gen.click();
           setTimeout(function () { if (cp) cp.click(); }, 80);
         });
-        // 「复制诊断信息」：只含站点、去 query 的 URL、脚本版本、失效选择器、命中数；
-        //   不含用户配置、页面正文，不发网络请求（ncBuildSelectorDiagText）。
+
         const selCopyBtn = box.querySelector('.zk-aw-diag-copy-sel');
         if (selCopyBtn) selCopyBtn.addEventListener('click', function () {
           try { ncCopyText(ncBuildSelectorDiagText(ncSelectorHealthForHost(host), host)); } catch (e) {}
           try { if (typeof zkToast === 'function') zkToast(t('diag.selCopied'), { type: 'ok', dur: 1600 }); } catch (e) {}
         });
-        // 繁中模式：诊断内容是「构建后才生成」的，必须自己再扫一遍
+
         try { tTree(box); } catch (e) {}
         const fixBtn = box.querySelector('.zk-aw-diag-fix');
         if (fixBtn) fixBtn.addEventListener('click', function () {
           try { if (typeof ncOpenRescue === 'function') ncOpenRescue(); } catch (e) {}
         });
       }
-    // ===== 关于面板（三瓣圆盘导航：数据 / 反馈 / 体检）=====
+
     function buildAboutUI(root) {
 
       const CX = 230, CY = 230, R1 = 96, R2 = 168;
@@ -12562,25 +11235,20 @@
           + ' L' + p2[0].toFixed(2) + ',' + p2[1].toFixed(2)
           + ' A' + R1 + ',' + R1 + ' 0 ' + large + ' 0 ' + p3[0].toFixed(2) + ',' + p3[1].toFixed(2) + ' Z';
       }
-      // ⚠ 三个扇形必须严格「等大 + 等缝」，且 3×扇形 + 3×缝隙 必须刚好 360°，否则两段会在交界处重叠：
-      //   SVG 按文档顺序绘制，后画的扇形会盖住前一个（用户实测：悬浮「数据看板」时蓝色被紫色压掉一节）。
-      //   取 117° + 3° 缝 = 360°，三段中心正好落在 -90° / 30° / 150°（彼此差 120°），左右完全对称，
-      //   顶上那瓣的切线也就正好是水平方向（标签 rot=0）。
+
       const sectors = [
         { key: 'data', a0: -148.5, a1: -31.5, fill: 'url(#zk-aw-g1)', icon: '📊', title: '数据看板', sub: '拦截统计 · 趋势', accent: '#1677ff', desc: '累计拦截、来源占比、近 7 / 30 / 90 天趋势，只统计本机。' },
         { key: 'feedback', a0: -28.5, a1: 88.5, fill: 'url(#zk-aw-g2)', icon: '💬', title: '问题反馈', sub: '一键报告 · 脱敏', accent: '#06b6d4', desc: '填一句现象生成脱敏报告，可直达 Gitee / 问卷，截图可粘贴。' },
         { key: 'diag', a0: 91.5, a1: 208.5, fill: 'url(#zk-aw-g3)', icon: '🩺', title: '本页体检', sub: '状态 · 排障', accent: '#8b5cf6', desc: '看本站是否生效、启用了哪些功能、最近有没有报错，一键复制诊断报告。' }
       ];
-      // 标签排版规则：文字沿扇形「切线」方向排（与半径成 90°），顶扇形就是水平、其余两瓣斜排，
-      // 三行文字则沿半径方向叠起来 —— 这样才不会像沿半径排时那样把长句子顶出扇环外。
-      // 切线有两个方向（差 180°），翻转的那一支会把文字倒过来，所以统一归一化到 (-90°, 90°] 保证从左往右可读。
+
       function tangentRot(mid) {
         let r = mid + 90;
         while (r > 90) r -= 180;
         while (r <= -90) r += 180;
         return r;
       }
-      const RM = (R1 + R2) / 2; // 标签块中心半径：取环带正中，三行文字上下留白才均匀
+      const RM = (R1 + R2) / 2;
       function radialPt(r, a) { return [CX + r * Math.cos(a * Math.PI / 180), CY + r * Math.sin(a * Math.PI / 180)]; }
       const segHtml = sectors.map(function (s) {
         const d = arc(s.a0, s.a1);
@@ -12588,9 +11256,7 @@
         const pos = radialPt(RM, mid);
         const lx = +pos[0].toFixed(2), ly = +pos[1].toFixed(2);
         const rot = +tangentRot(mid).toFixed(1);
-        // 三行「图标 / 标题 / 副标题」的叠放顺序**不随旋转翻转**：局部 -y 在三个扇形里映射到的
-        // 屏幕方向都偏「上」，所以图标始终显示在标题上方，和顶部扇形一致。若改成按半径内外翻转，
-        // 下方两瓣会变成「副标题在上、图标在下」，读起来像顺序反了。
+
         return '<g class="zk-aw-g" data-sec="' + s.key + '" tabindex="0" role="button" aria-label="' + escAttr(s.title + '：' + s.sub) + '">'
           + '<path class="zk-aw-seg" d="' + d + '" fill="' + s.fill + '"></path>'
           + '<g class="zk-aw-label-g" transform="rotate(' + rot + ' ' + lx + ' ' + ly + ')">'
@@ -12610,8 +11276,7 @@
           .zk-aw-stage[hidden],.zk-aw-detail[hidden],.zk-aw-intro[hidden]{display:none!important}
           .zk-aw-wheel{width:min(460px,84vw);height:auto;overflow:visible;animation:zk-aw-float 7s ease-in-out infinite}
           @keyframes zk-aw-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
-          /* 常驻旋转改交互特效（与分类图标同理）：虚线环与中心提示圈平时静止，悬浮整个圆盘时才各转一圈。
-             7s 浮动是位移呼吸（非旋转、幅度 4px），保留；减弱动效时浮动与旋转全停。 */
+          
           .zk-aw-ring{transform-origin:230px 230px;opacity:.75}
           .zk-aw-wheel:hover .zk-aw-ring{animation:zk-aw-spin 5s linear 1}
           .zk-aw-wheel:hover .zk-aw-core-hint{animation:zk-aw-spin 6s linear 1 reverse}
@@ -12638,7 +11303,7 @@
           .zk-aw-core-ver{fill:#64748b;font-size:11px}
           .zk-aw-core-tag{fill:#94a3b8;font-size:10px;letter-spacing:2px}
           .zk-aw-pane p{font-size:12px;line-height:1.75;color:#475569;margin:0 0 10px}
-          /* 「关于 NetClean」详情：一句导语 + 三张信息卡（标题点 + 短条目），不再堆长段落 */
+          
           .zk-aw-lead{font-size:12.5px;line-height:1.7;color:#475569;margin:0 0 14px}
           .zk-aw-info{border:1px solid #e4eefb;border-radius:12px;padding:11px 13px 9px;margin:0 0 10px;background:linear-gradient(180deg,#fff,#f7fbff)}
           .zk-aw-info-t{display:flex;align-items:center;gap:7px;font-size:12.5px;font-weight:700;color:#0f2740;margin-bottom:6px}
@@ -12661,7 +11326,7 @@
           .zk-aw-tagline{text-align:center;color:#64748b;font-size:12px;margin:0 0 2px}
           .zk-aw-tip{text-align:center;color:#94a3b8;font-size:11px;letter-spacing:.3px;margin:2px 0 4px}
 
-          /* 「本页体检」：状态条 + 键值表 + 最近错误 */
+          
           .zk-aw-diag-st{display:flex;gap:9px;align-items:flex-start;padding:11px 13px;border-radius:12px;border:1px solid var(--nc-card-bd);background:var(--nc-card);margin:0 0 12px}
           .zk-aw-diag-st.ok{border-color:rgba(34,197,94,.38)}
           .zk-aw-diag-st.bad{border-color:rgba(245,158,11,.48)}
@@ -12678,7 +11343,7 @@
           .zk-aw-diag-acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:2px}
           .zk-aw-diag-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;padding-top:10px;border-top:1px dashed var(--nc-card-bd);flex-wrap:wrap}
           .zk-aw-diag-ver{font-size:11.5px;color:var(--nc-ink3)}
-          /* 「选择器体检」：命中数行（0 红 / >0 绿）+ 说明小字 */
+          
           .zk-aw-sel ul{margin:0;padding:0;list-style:none}
           .zk-aw-sel li{position:relative;font-size:12px;line-height:1.7;color:#475569;padding-left:13px;margin:0 0 3px}
           .zk-aw-sel li:before{content:'';position:absolute;left:2px;top:.62em;width:4px;height:4px;border-radius:50%;background:#a9c3e0}
@@ -12823,7 +11488,7 @@
         const r = stage.getBoundingClientRect();
         const pw = preview.offsetWidth || 238, ph = preview.offsetHeight || 96;
         const localX = e ? e.clientX - r.left : r.width / 2;
-        // 朝鼠标外侧展开：右半边放右边，左半边放左边；放不下再翻边
+
         let left = localX + (localX > r.width / 2 ? 18 : -pw - 18);
         if (left < 8) left = localX + 18;
         if (left + pw > r.width - 8) left = localX - pw - 18;
@@ -12840,14 +11505,12 @@
         placePreview(e);
       }
       function hidePreview() { preview.classList.remove('show'); }
-      // SVG 没有 z-index，绘制顺序就是文档顺序：被悬浮的扇形要临时「提到圆心之前」
-      // （即三个扇形里的最后一个），否则放大 1.035 时的外发光会被相邻扇形压住一节。
-      // ⚠ 只挪到 core 之前、不做 appendChild 到最后：圆心的 NetClean 必须始终盖在扇形上面。
+
       const wheelEl = root.querySelector('.zk-aw-wheel');
       const coreEl = root.querySelector('.zk-aw-core-g');
       function raiseSector(g) {
         if (!wheelEl || !coreEl || !g || g === coreEl) return;
-        if (g.nextElementSibling === coreEl) return; // 已在最上层，避免无意义的 DOM 变动
+        if (g.nextElementSibling === coreEl) return;
         try { wheelEl.insertBefore(g, coreEl); } catch (e) {}
       }
       function openPane(key) {
@@ -12855,7 +11518,7 @@
         activeKey = key;
         stage.hidden = true; detail.hidden = false;
         footEls.forEach(function (el) { el.style.display = 'none'; });
-        titleEl.textContent = twText(m.title);   // 晚于 tTree 的动态写入，必须自己转繁
+        titleEl.textContent = twText(m.title);
         panes.forEach(function (p) { p.classList.toggle('active', p.getAttribute('data-aw-pane') === key); });
         if (key === 'diag') { try { renderDiag(root); } catch (e) { dbg('[NetClean] 体检面板渲染失败', e); } }
         hidePreview();
@@ -12868,12 +11531,12 @@
         detail.hidden = true; stage.hidden = false;
         footEls.forEach(function (el) { el.style.display = ''; });
         hidePreview();
-        // silent：由侧栏「关于」触发时不要抢焦点（否则面板会跟着滚动到扇形上）
+
         if (opts && opts.silent) return;
         const g = root.querySelector('[data-sec="' + (prev || 'data') + '"]');
         try { if (g) g.focus(); } catch (e) {}
       }
-      // 供侧栏「关于」复用：再次点击「关于」→ 回到圆形首页（三个扇形那一屏）
+
       root._ncAwReset = function () {
         try { closePane({ silent: true }); } catch (e) {}
         try { root.scrollTop = 0; } catch (e) {}
@@ -12905,7 +11568,6 @@
       if (gotoFb) gotoFb.addEventListener('click', function () { openPane('feedback'); });
     }
 
-    // ===== 划词搜索自定义面板（引擎管理 / 外观 / 翻译）=====
     function buildSelSearchUI(root) {
       const cfg = getConfig();
       let engines = cfg.selSearchEngines;
@@ -12927,11 +11589,11 @@
         let m = t.mode; if (m === 'auto') m = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; else if (m === 'time') m = ncThemeByTime();
         const p = P[m] || P.dark; const r = document.documentElement;
         r.style.setProperty('--sh-bg-rgb', p.bg); r.style.setProperty('--sh-text', p.text); r.style.setProperty('--sh-hover-rgb', p.hover); r.style.setProperty('--sh-hover-op', p.hop);
-        // 存的透明度 → CSS alpha（applyThemeLive 里这一行同时负责 blur / border，不能拆断）
+
         r.style.setProperty('--sh-opacity', 1 - (t.opacity != null ? t.opacity : 0));
         r.style.setProperty('--sh-blur', t.glass ? '12px' : '0px');
         r.style.setProperty('--sh-border', p.border);
-        // 翻译面板独立外观：有独立设置就写 --tr-*，跟随则清掉让其回落到 --sh-*
+
         try {
           const lk = look;
           const KEYS = ['--tr-bg-rgb', '--tr-text', '--tr-border', '--tr-op', '--tr-blur'];
@@ -13066,7 +11728,7 @@
             persist();
             toast('图标已本地化（32px PNG 内联）');
           } else {
-            // 降级：保留原始网址，不阻断使用
+
             engine.icon = url;
             if (icoInput) icoInput.value = url;
             if (prev) prev.innerHTML = ssRenderIcon(url);
@@ -13089,7 +11751,7 @@
         cfg.selSearchEngines = engines; persist(); rerenderElist();
         const rows = elist.querySelectorAll('.zkss-erow'); const last = rows[rows.length - 1];
         if (last) {
-          // scrollIntoView 不是所有环境都实现（jsdom / 部分内嵌 WebView 没有），包一层防止整段中断
+
           try { last.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e) {}
           const inp = last.querySelector('.zkss-n'); if (inp) inp.focus();
         }
@@ -13097,30 +11759,28 @@
       root.querySelector('.zkss-reset').onclick = async () => {
         if (await zkConfirm('恢复默认搜索引擎？当前自定义将被覆盖', { title: '恢复默认引擎', okText: '确定恢复', danger: true })) { engines = JSON.parse(JSON.stringify(DEFAULT_SEL_ENGINES)); cfg.selSearchEngines = engines; persist(); rerenderElist(); toast('已恢复默认引擎'); }
       };
-      // 三个控件都要写 pvRender()：只调 applyThemeLive 只会改真实浮层的变量，预览块不会重绘
-      // （用户实测：拖工具栏透明度时预览不动，非要点一下毛玻璃才刷新）
+
       root.querySelector('.zkss-mode').onchange = function () { theme.mode = this.value; persist(); applyThemeLive(theme); pvRender(); };
       root.querySelector('.zkss-opacity').oninput = function () {
         const tr = parseFloat(this.value);
-        theme.opacity = ncTransToAlpha(tr);                 // 存 alpha，界面显示透明度
+        theme.opacity = ncTransToAlpha(tr);
         root.querySelector('.zkss-val').textContent = Math.round(tr) + '%';
         persist(); applyThemeLive(theme); syncTrFollow(); pvRender();
       };
       root.querySelector('#zkss-glass').onclick = function () { theme.glass = !theme.glass; this.classList.toggle('on', theme.glass); persist(); applyThemeLive(theme); syncTrFollow(); pvRender(); };
 
-      // —— 翻译面板独立外观 ——
       function pvResolve(mode) {
         if (mode === 'auto') return matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
         if (mode === 'time') return ncThemeByTime();
         return mode === 'light' ? 'light' : 'dark';
       }
-      // bd 是预览里的描边：深色浮层在深色模拟背景上必须靠一圈浅描边分层，否则糊成一块
+
       const PV_PALETTE = { dark: { bg: '42,42,46', text: '#fff', bd: 'rgba(255,255,255,.26)' }, light: { bg: '255,255,255', text: '#333', bd: 'rgba(0,0,0,.10)' } };
-      // 实时预览：直接按当前参数算颜色，写内联样式（不依赖全局 --sh-*/--tr-*，不影响真实浮层）
+
       function pvRender() {
         const bm = pvResolve(theme.mode || 'dark');
         const bp = PV_PALETTE[bm] || PV_PALETTE.dark;
-        const bOp = 1 - (theme.opacity != null ? theme.opacity : 0);   // 预览用 alpha
+        const bOp = 1 - (theme.opacity != null ? theme.opacity : 0);
         const bar = root.querySelector('.zkss-pv-bar');
         if (bar) {
           bar.style.background = 'rgba(' + bp.bg + ',' + bOp + ')';
@@ -13129,7 +11789,7 @@
           bar.style.backdropFilter = 'blur(' + (theme.glass ? '6px' : '0px') + ')';
           bar.style.webkitBackdropFilter = bar.style.backdropFilter;
         }
-        // 翻译面板：follow 时与工具栏同参，否则用自己的三件套
+
         const follow = look.mode === 'follow';
         const tm = follow ? bm : pvResolve(look.mode);
         const tp = PV_PALETTE[tm] || PV_PALETTE.dark;
@@ -13143,7 +11803,7 @@
           trEl.style.backdropFilter = 'blur(' + (tGlass ? '6px' : '0px') + ')';
           trEl.style.webkitBackdropFilter = trEl.style.backdropFilter;
         }
-        // 参数摘要 + 变化高亮：让人一眼看出"工具栏是深色 60% 有毛玻璃 / 翻译面板跟着走"
+
         const sum = root.querySelector('.zkss-pv-sum');
         if (sum) {
           const name = function (m) { return m === 'dark' ? '深色' : m === 'light' ? '浅色' : (m === 'auto' ? '跟随系统' : m === 'time' ? '跟随时间' : m); };
@@ -13162,9 +11822,7 @@
         }
       }
       function sumKey(a, b, c, d, e, f) { return [a, b, c, d, e, f].join('|'); }
-      // 「跟随工具栏」= 真正的跟随：两项自动取工具栏的值，并**置灰不可改**。
-      //   要单独调，先把明暗切成「固定深色 / 固定浅色」——这样"跟随"与"自定义"边界清楚，
-      //   不会出现"我明明选了跟随，透明度却跟工具栏不一致"的怪状态。
+
       function syncTrFollow() {
         const follow = look.mode === 'follow';
         const opEl = root.querySelector('.zkss-tropacity');
@@ -13177,7 +11835,7 @@
           if ('disabled' in el) { try { el.disabled = follow; } catch (e) {} }
         };
         if (follow) {
-          // 值也同步成工具栏的（不是只灰掉还显示旧值）
+
           if (opEl) opEl.value = String(ncAlphaToTrans(theme.opacity));
           if (tv) tv.textContent = ncAlphaToTrans(theme.opacity) + '%';
           if (gEl) gEl.classList.toggle('on', !!theme.glass);
@@ -13206,11 +11864,9 @@
         persist(); applyThemeLive(theme); syncTrFollow(); pvRender();
       };
 
-      // 暴露给「切换控制面板明暗 → 一起跟随」：跟随写入后，本面板的控件与预览要同步刷新，
-      //   否则会出现「已选深色、面板里还显示浅色」的自相矛盾。
       _refreshSelLookUI = function () {
         try {
-          // 主题下拉是自绘胶囊：只改 select.value 不会更新胶囊文字（用户实测「仍显示浅色」）
+
           const sel = root.querySelector('.zkss-mode');
           if (sel) {
             sel.value = theme.mode || 'dark';
@@ -13247,21 +11903,19 @@
       bindKeys(keysDiv);
     }
 
-    // 列表值转义：名单内容来自用户输入，直接拼 innerHTML 会破坏结构（甚至注入标签）
     function escListVal(s) {
       return String(s == null ? '' : s)
         .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
         .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
     }
 
-    // 列表渲染（支持就地编辑 / 上移 / 下移 / 删除，且全部转义）
     function renderList(listKey) {
       const container = sr.querySelector(`.zk-set-list[data-list="${listKey}"] .zk-set-items`);
       if (!container) return;
       const arr = cfg[listKey] || [];
       if (!arr.length) {
         container.innerHTML = '<div class="zk-set-list-empty">（暂无条目）</div>';
-        try { tTree(container); } catch (e) {}   // 重渲染晚于面板 tTree
+        try { tTree(container); } catch (e) {}
         return;
       }
       container.innerHTML = arr.map((val, idx) =>
@@ -13275,7 +11929,7 @@
           `</span>` +
         `</div>`
       ).join('');
-      try { tTree(container); } catch (e) {}   // 条目文本/按钮 tooltip 重渲染后补转繁（名单值本身被 tTree 跳过）
+      try { tTree(container); } catch (e) {}
       container.querySelectorAll('.zk-set-list-btn').forEach(btn => {
         btn.addEventListener('click', async () => {
           try {
@@ -13284,8 +11938,7 @@
             const idx = parseInt(item.getAttribute('data-idx'));
             const act = btn.getAttribute('data-act');
             const list = cfg[listKey] || [];
-            // 越界防护：DOM 与配置可能不同步（并发修改 / 面板未重绘），
-            // 若不校验，list.splice(undefined,1) 会被 ToInteger 成 0 而误删首项
+
             if (!Number.isInteger(idx) || idx < 0 || idx >= list.length) {
               toast('数据已过期，请重新打开设置面板', 'err');
               return;
@@ -13293,16 +11946,14 @@
             if (act === 'del') {
               if (!(await zkConfirm('确定删除「' + list[idx] + '」？删除后 5 秒内可撤销。', { title: '删除条目', okText: '确定删除', danger: true }))) return;
               const removed = list[idx];
-              // 站点级名单删空时模式自动退回「全部站点」：与「清空名单」同款处理，
-              // 否则会留下「空名单 + 名单内不生效」的假管控状态。原先由油猴菜单「恢复当前网站」守着这条不变量，
-              // 菜单精简（6 → 4）后改由面板单条删除守；撤销时把模式也一并恢复。
+
               const modeBeforeDel = listKey === 'siteScopeList' ? (cfg.baidu && cfg.baidu.siteScopeMode) : null;
               list.splice(idx, 1);
               if (listKey === 'siteScopeList' && list.length === 0 && modeBeforeDel === 'except') cfg.baidu.siteScopeMode = 'all';
               setConfig(cfg); renderList(listKey);
               zkToast('已删除「' + removed + '」', { type: 'ok', action: { label: '撤销', fn: () => {
                 const cur = cfg[listKey] || [];
-                if (cur.indexOf(removed) !== -1) return;   // 已被重新加回，不重复插入
+                if (cur.indexOf(removed) !== -1) return;
                 cur.splice(Math.min(idx, cur.length), 0, removed);
                 if (listKey === 'siteScopeList' && modeBeforeDel === 'except') cfg.baidu.siteScopeMode = 'except';
                 setConfig(cfg); renderList(listKey); toast('已恢复「' + removed + '」', 'ok');
@@ -13324,7 +11975,6 @@
       });
     }
 
-    // 就地编辑：文本 → 输入框，回车 / 「保存」提交，Esc 取消
     function startListEdit(item, idx, oldVal, listKey) {
       if (!item || item.classList.contains('editing')) return;
       item.classList.add('editing');
@@ -13338,7 +11988,7 @@
       ops.insertBefore(saveBtn, ops.firstChild);
       input.focus(); input.select();
       let finished = false;
-      // 写回配置（不重绘）。blur 时用它静默落盘，避免「点另一个条目编辑」因重绘丢失点击。
+
       const commit = () => {
         const v = input.value.trim();
         if (!v || v === oldVal) return false;
@@ -13366,20 +12016,12 @@
         blurTimer = setTimeout(() => { blurTimer = null; commit(); }, 150);
       });
     }
-    // 5 份名单（全部集中在「📋 名单管理」分类下渲染；③ 内容级的「网址 / 关键词」两份同卡）
+
     ['pingbiurl', 'pingbikw', 'siteScopeList', 'captchaWhitelist', 'captchaBlacklist'].forEach(renderList);
 
-    // 站点级名单的批量操作：「导入预设敏感站点」/「清空名单」
-    // 两个批量操作都是破坏性的（清空 = 整份名单失效），补二次确认与空操作识别。
-    // ⚠ 导入预设必须**连模式一起改**：预设全是银行/支付/政务站，用户的意图必然是「这些站别跑脚本」。
-    //   若只塞进名单而不把模式置为「名单内不生效」，条目就躺在一份不生效的名单里 —— 点了等于没点；
-    //   更糟的是模式为「仅名单内生效」时，银行站反而会从「不跑」翻转成「跑」，与意图完全相反。
     const blBox = sr.querySelector('.zk-set-list[data-list="siteScopeList"]');
     if (blBox) {
-      // ⚠ 批量按钮渲染在**卡片**（.zk-set-group）里、而不是 .zk-set-list 内部
-      //   （见 listSectionsHtml：`${moreHtml}${actions}` 与 listBlock 同级）。
-      //   之前用 blBox.querySelectorAll(...) 查，命中 0 个 → 一个监听都没挂上，
-      //   用户点「导入预设敏感站点 / 清空名单」毫无反应。必须从卡片层查。
+
       const actScope = blBox.closest('.zk-set-group') || blBox.parentElement || blBox;
       actScope.querySelectorAll('.zk-set-list-action-btn').forEach(btn => {
         btn.addEventListener('click', async () => {
@@ -13404,7 +12046,7 @@
             const backup = (cfg.siteScopeList || []).slice();
             const modeBackup = cfg.baidu.siteScopeMode;
             cfg.siteScopeList = [];
-            if (modeBackup === 'except') cfg.baidu.siteScopeMode = 'all';   // 名单空了，「名单内不生效」再无意义
+            if (modeBackup === 'except') cfg.baidu.siteScopeMode = 'all';
             setConfig(cfg); renderList('siteScopeList');
             zkToast('已清空名单（' + backup.length + ' 条）', { type: 'ok', action: { label: '撤销', fn: () => {
               cfg.siteScopeList = backup; cfg.baidu.siteScopeMode = modeBackup;
@@ -13416,7 +12058,6 @@
       });
     }
 
-    // 列表添加
     sr.querySelectorAll('.zk-set-add').forEach(addBox => {
       const listKey = addBox.parentElement.getAttribute('data-list');
       const input = addBox.querySelector('input');
@@ -13425,14 +12066,13 @@
         const v = input.value.trim();
         if (!v) return;
         if (listKey === 'pingbikw' && v.length < 2) { toast('关键词至少2个字', 'err'); return; }
-        // 域名类名单允许短条目，但 <4 字符几乎会命中大量站点，需二次确认。
-        // 站点级名单沿用旧暂停名单的宽松策略（短条目 + 确认），避免用户被「网址太短」硬拦。
+
         const shortOk = (listKey === 'siteScopeList' || listKey === 'captchaWhitelist' || listKey === 'captchaBlacklist');
         if (listKey !== 'pingbikw' && !shortOk && v.length < 4) { toast('网址太短', 'err'); return; }
         if (shortOk && v.length < 4) {
           if (!(await zkConfirm('「' + v + '」太短：名单按「当前域名包含该字符串」匹配，过短的条目可能命中大量站点。确定添加？', { title: '过短条目确认', okText: '仍然添加', danger: true }))) return;
         }
-        // 自杀式条目拦截：这条会命中当前正在配置的站点，且「名单内不生效」模式下脚本会在本站暂停
+
         if (listKey === 'siteScopeList' && HOST && HOST.includes(v)) {
           const swOn = ncSiteScopeMode() === 'except';
           const tip = swOn
@@ -13452,54 +12092,26 @@
       input.addEventListener('keydown', e => { if (e.key === 'Enter') doAdd(); });
     });
 
-    /* ================================================================
-     *  名单批量导入（txt / csv 文件 + 多行粘贴）
-     *  ----------------------------------------------------------------
-     *  背景：6 份名单原先只能一条一条加。真实场景里用户经常要「一次加 N 个」——
-     *  整份银行 / 政务站点清单、从别处复制来的一批待屏蔽域名、一列搜索引擎垃圾站。
-     *  逐条粘贴回车 N 次既慢又容易漏。
-     *
-     *  设计取舍（四条，均为「宁可少做不可做错」）：
-     *   ① 先入框、再导入：文件 / 剪贴板内容一律先填进文本框，用户可见、可改、可核对，
-     *      按「导入」才写配置。不做「选完文件立刻注入」——批量改名单是不可逆的高风险动作，
-     *      必须留一个复核口。
-     *   ② 归一化按名单类型分派，不做一刀切：
-     *      · 域名类（站点级生效范围 siteScopeList / 验证码自动扫描站点 captchaWhitelist）——
-     *        匹配口径是 HOST.includes(条目)，
-     *        留着 `https://`、`www.`、`/path` 只会让条目永不命中，故归一化为「域名主体 + 小写」。
-     *      · 链接 / 关键词类（屏蔽网址 pingbiurl / 验证码跳过 captchaBlacklist / 屏蔽关键词 pingbikw）——
-     *        匹配口径是整串 includes，子串本身有意义（URL 路径、大小写敏感的关键词），**原样保留**。
-     *   ③ 校验收口（对齐单条添加的规则），但把确认聚合：
-     *      单条添加时「过短条目」「会命中当前站点的致命条目」各弹一次是合理的；
-     *      批量场景下弹 N 次不可接受 → 每类聚合成**一次**确认框，并给出示例与「跳过它们」出口。
-     *   ④ 可撤销：导入完成后 toast 带「撤销」，一键回到导入前的名单快照。
-     * ================================================================ */
     const IMP_DOMAIN_LISTS = ['siteScopeList', 'captchaWhitelist'];
-    // CSV 表头识别词：命中则整行跳过（表格模式下只作用于前 3 行内）
+
     const IMP_HEADER_WORDS = ['url', 'urls', 'link', 'links', '网址', '链接', '域名', '站点', '网站',
       '关键词', '关键字', 'keyword', 'keywords', 'domain', 'domains', 'site', 'sites', 'host', 'hosts',
       'value', 'item', '条目', '备注', '说明'];
     const IMP_MAX = 999;
 
-    // 域名归一化：https://www.icbc.com.cn/icbc/index.html → icbc.com.cn
-    //   也有意处理用户从浏览器地址栏复制的各种形态：*.baidu.com、www.a.com/、a.com:8080、user@a.com
     function impNormDomain(v) {
       let s = String(v == null ? '' : v).trim().toLowerCase();
       if (!s) return '';
-      s = s.replace(/^[a-z][a-z0-9+.-]*:\/\//, '').replace(/^\/\//, '');  // 协议
-      s = s.split(/[\/?#]/)[0];                                          // 路径 / 查询 / 锚点
-      s = s.replace(/:\d+$/, '');                                        // 端口
-      s = s.split('@').pop();                                            // userinfo
-      s = s.replace(/\*/g, '');                                          // 通配符
-      s = s.replace(/^\.+|\.+$/g, '');                                   // 首尾点
-      s = s.replace(/^www\./, '');                                       // www.（匹配是子串包含，留 www. 反而漏 m.xxx）
+      s = s.replace(/^[a-z][a-z0-9+.-]*:\/\//, '').replace(/^\/\//, '');
+      s = s.split(/[\/?#]/)[0];
+      s = s.replace(/:\d+$/, '');
+      s = s.split('@').pop();
+      s = s.replace(/\*/g, '');
+      s = s.replace(/^\.+|\.+$/g, '');
+      s = s.replace(/^www\./, '');
       return /[a-z0-9]/.test(s) ? s : '';
     }
 
-    // 解析文本 → { entries, normCount, headerSkipped, tableMode }
-    //   分隔符：换行 / 逗号（中英）/ 分号（中英）/ Tab
-    //   CSV 判定：多列行占比 ≥60% 视作表格（只取第一列 + 跳过表头）；否则视作平铺清单（多列内容全部收下）
-    //   例外：带 `://` 的行不按逗号拆 —— 否则会把 URL 的 query 参数切碎成多条垃圾条目
     function impParse(text, listKey) {
       const isDomain = IMP_DOMAIN_LISTS.indexOf(listKey) >= 0;
       const raw = String(text == null ? '' : text).replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n');
@@ -13507,7 +12119,7 @@
       const usable = [];
       raw.split('\n').forEach(l => {
         const t = l.trim();
-        if (!t || t.charAt(0) === '#') return;   // 空行 / # 注释行
+        if (!t || t.charAt(0) === '#') return;
         usable.push({ line: t, cells: cellOf(t) });
       });
       const multi = usable.filter(u => u.cells.length >= 2).length;
@@ -13518,9 +12130,9 @@
         let cells = u.cells;
         if (tableMode) {
           if (!headerSkipped && i < 3 && IMP_HEADER_WORDS.indexOf(String(cells[0] || '').toLowerCase()) >= 0) { headerSkipped++; return; }
-          cells = [cells[0]];                    // 表格模式：只取第一列，忽略备注列
+          cells = [cells[0]];
         } else if (cells.length < 2 || /:\/\//.test(u.line)) {
-          cells = [u.line];                      // 平铺模式：整行即一条（关键词可含空格）
+          cells = [u.line];
         }
         cells.forEach(c => {
           let v = String(c == null ? '' : c).trim().replace(/^"(.*)"$/, '$1').replace(/^'(.*)'$/, '$1').trim();
@@ -13555,7 +12167,7 @@
         countEl.innerHTML = '已识别 <b>' + freshN + '</b> 条' + (extra.length ? '（' + extra.join('，') + '）' : '') + ' · ' + typeHint;
       }
       function closePanel() { panel.hidden = true; batchBtn.classList.remove('active'); }
-      // 追加式喂入：保留用户已手动编辑过的内容，多来源（文件 + 粘贴）可叠加
+
       function feed(text) {
         const txt = String(text == null ? '' : text).replace(/\r\n?/g, '\n');
         if (!txt.trim()) return false;
@@ -13573,7 +12185,6 @@
       ta.addEventListener('input', refreshCount);
       panel.querySelector('.zk-set-import-cancel').addEventListener('click', () => { ta.value = ''; refreshCount(); closePanel(); });
 
-      // ① 文件导入（txt / csv）——拖拽到文本框等效
       const fileInput = panel.querySelector('.zk-set-import-file input');
       function readFile(f) {
         if (!f) return;
@@ -13595,11 +12206,10 @@
       ta.addEventListener('drop', e => {
         const f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
         ta.style.borderColor = '';
-        if (!f) return;                        // 非文件拖放（拖文本）：交回浏览器默认行为
+        if (!f) return;
         e.preventDefault(); readFile(f);
       });
 
-      // ② 剪贴板一键粘贴（需浏览器授权；失败不静默，明确引导手动 Ctrl+V）
       const clipBtn = panel.querySelector('[data-imp="clip"]');
       if (clipBtn) clipBtn.addEventListener('click', async () => {
         try {
@@ -13613,7 +12223,6 @@
         }
       });
 
-      // ③ 执行导入
       panel.querySelector('.zk-set-import-go').addEventListener('click', async () => {
         const res = impParse(ta.value, listKey);
         if (!res.entries.length) { toast('没有识别到可导入的条目', 'warn'); return; }
@@ -13624,16 +12233,15 @@
           if (oldLower.indexOf(String(v).toLowerCase()) >= 0) { dupN++; return; }
           if (fresh.indexOf(v) < 0) fresh.push(v);
         });
-        // 重复条目不报错、不弹窗 —— 重复导入是批量的常态（改完清单再导一次），静默计数即可
+
         if (!fresh.length) { toast('这 ' + dupN + ' 条都已在名单中，无需重复导入', 'warn'); return; }
 
-        // 硬拦：关键词 <2 字（与单条添加同口径，剔除后在结果里说明）
         let ignoredKw = 0, pool = fresh;
         if (listKey === 'pingbikw') {
           pool = fresh.filter(v => v.length >= 2);
           ignoredKw = fresh.length - pool.length;
         }
-        // 过短条目（域名 / 链接类）：单条时逐条确认，批量时聚合成一次
+
         if (listKey !== 'pingbikw') {
           const shortOnes = pool.filter(v => v.length < 4);
           if (shortOnes.length) {
@@ -13649,7 +12257,6 @@
         }
         if (!pool.length) { toast('已跳过全部条目，名单未改动', 'warn'); return; }
 
-        // 致命条目（仅站点级生效范围名单）：命中的条目会让脚本在**当前站点**暂停
         if (listKey === 'siteScopeList') {
           const selfHits = pool.filter(v => HOST && HOST.indexOf(v.toLowerCase()) !== -1);
           if (selfHits.length) {
@@ -13669,7 +12276,7 @@
         const overflow = merged.length > IMP_MAX ? (merged.length - IMP_MAX) : 0;
         cfg[listKey] = merged.slice(0, IMP_MAX);
         setConfig(cfg);
-        renderList(listKey);                    // siteScopeList 会在 renderList 内顺带刷新菜单名
+        renderList(listKey);
         ta.value = ''; refreshCount(); closePanel();
         const parts = ['已导入 ' + pool.length + ' 条（名单共 ' + cfg[listKey].length + ' 条）'];
         if (dupN) parts.push('跳过重复 ' + dupN + ' 条');
@@ -13683,10 +12290,6 @@
       });
     });
 
-    
-    // ===== 回到顶部 =====
-    // 内容区（#zk-set-settings-body）是滚动容器；滚动超过 240px 才亮出右下角玻璃圆钮，
-    // 点按平滑回顶。减弱动效（prefers-reduced-motion）时直接回顶，不做平滑滚动。
     const toTopBtn = sr.querySelector('#zk-set-to-top');
     const toTopBody = sr.querySelector('#zk-set-settings-body');
     function updateToTop() {
@@ -13704,22 +12307,21 @@
     });
     updateToTop();
 
-    // 分类切换
     const cats = sr.querySelectorAll('.zk-set-cat');
     const sections = sr.querySelectorAll('.zk-set-section');
-    // 设置项全局搜索过滤
+
     const searchInput = sr.querySelector('#zk-set-search');
     const searchClear = sr.querySelector('#zk-set-search-clear');
-    // 列表条目（.zk-set-list-item）也纳入搜索范围 —— 之前搜「icbc」搜不到黑名单里的条目
+
     const NC_FILTER_ROWS = '.zk-set-row, .zkvd-row, .zk-about-li, .zk-set-list-item';
     function clearFilter() {
       searchInput.value = '';
       searchClear.classList.remove('show');
       sr.querySelectorAll(NC_FILTER_ROWS + ', .zk-set-group').forEach(el => el.style.removeProperty('display'));
       const note = sr.querySelector('#zk-set-search-note'); if (note) note.remove();
-      // 2.1.0：搜索时推荐栏藏起来（它的行不参与过滤计数，留着会误导）；清空搜索时恢复
+
       const _rail = sr.querySelector('.zk-rec-rail'); if (_rail) _rail.style.removeProperty('display');
-      updateToTop(); // 过滤会改变内容高度，重新判断回顶按钮显隐
+      updateToTop();
     }
     function applyFilter() {
       const q = (searchInput.value || '').trim().toLowerCase();
@@ -13738,9 +12340,7 @@
         s.querySelectorAll('.zk-set-group').forEach(g => {
           const titleEl = g.querySelector('.zk-set-group-title-text') || g.querySelector('.zk-set-group-title');
           const titleHit = !!titleEl && titleEl.textContent.toLowerCase().indexOf(q) >= 0;
-          // 列表卡片的说明文字也参与匹配（否则搜「敏感站点」只能靠条目命中，卡片本身被隐藏）
-          // 注意：wrapGroupBodies 会把内容搬进 .zk-set-group-inner，不能用 :scope > 取。
-          // 仅列表卡片有自带的 .zk-set-row-desc，且它在 DOM 中排在条目之前，querySelector 取到的就是它。
+
           const descEl = g.querySelector('.zk-set-list') ? g.querySelector('.zk-set-row-desc') : null;
           const descHit = !!descEl && descEl.textContent.toLowerCase().indexOf(q) >= 0;
           let vis = titleHit || descHit;
@@ -13753,19 +12353,18 @@
       let note = sr.querySelector('#zk-set-search-note');
       if (!note) { note = document.createElement('div'); note.id = 'zk-set-search-note'; note.className = 'zk-set-search-note'; sr.querySelector('#zk-set-settings-body').prepend(note); }
       note.textContent = total ? ('匹配到 ' + total + ' 项，已展开相关分类') : '没有匹配的设置项';
-      updateToTop(); // 过滤会改变内容高度，重新判断回顶按钮显隐
+      updateToTop();
     }
     searchInput.addEventListener('input', applyFilter);
     searchClear.addEventListener('click', () => { searchInput.value = ''; applyFilter(); searchInput.focus(); });
     cats.forEach(cat => {
       cat.addEventListener('click', (e) => {
-        // 点按反馈：该行图标转一圈（.zk-ic-click，动画结束即摘掉）。
-        // 只认真实点击：面板打开时 cats[0].click() 与搜索过滤触发的 act.click() 都是程序化点击，不转。
+
         if (e && e.isTrusted) {
           const ic = cat.querySelector('.zk-ic');
           if (ic) {
             ic.classList.remove('zk-ic-click');
-            void ic.offsetWidth; // 强制重排，否则连续点击不会重启动画
+            void ic.offsetWidth;
             ic.classList.add('zk-ic-click');
             setTimeout(() => ic.classList.remove('zk-ic-click'), 700);
           }
@@ -13774,24 +12373,29 @@
         cats.forEach(c => c.classList.remove('active'));
         sections.forEach(s => s.classList.remove('active'));
         cat.classList.add('active');
+
+        try {
+          const sb = sr.querySelector('#zk-set-settings-sidebar');
+          if (sb && sb.scrollWidth > sb.clientWidth) {
+            const left = cat.offsetLeft, right = left + cat.offsetWidth;
+            if (left < sb.scrollLeft) sb.scrollLeft = Math.max(0, left - 8);
+            else if (right > sb.scrollLeft + sb.clientWidth) sb.scrollLeft = right - sb.clientWidth + 8;
+          }
+        } catch (e) {}
         const catKey = cat.getAttribute('data-cat');
         const target = sr.querySelector(`.zk-set-section[data-section="${catKey}"]`);
         if (target) target.classList.add('active');
-        // 「关于」页有二级视图（圆形首页 ⇄ 详情）。再次点侧栏「关于」应回到圆形首页，
-        // 否则用户从详情页切走再回来，会停在上次看的那块内容上，看着像「点不动」。
+
         if (catKey === 'about') {
           const aw = sr.querySelector('.zkss-root[data-zkss="about"]');
           if (aw && typeof aw._ncAwReset === 'function') { try { aw._ncAwReset(); } catch (e) {} }
         }
         sr.querySelector('#zk-set-settings-header h2').textContent = cat.textContent.trim();
-        updateToTop(); // 切换分类后内容高度变了，重新判断回顶按钮显隐
+        updateToTop();
       });
     });
     cats[0].click();
 
-    // ===== 分类拖拽重排（用户自定义菜单顺序，自动保存）=====
-    // 注意：「关于」是钉在末尾的收尾项（NC_PINNED_LAST_CAT），不参与拖拽、也不写进 catOrder。
-    // 否则用户可以把它拖到中间，下次打开面板被 applyCatOrder 拉回末尾 —— 看起来像「拖了没生效」。
     (function enableCatDrag() {
       const sidebar = sr.querySelector('#zk-set-settings-sidebar');
       const bodyEl = sr.querySelector('#zk-set-settings-body');
@@ -13812,7 +12416,7 @@
           if (dragEl) dragEl.classList.remove('dragging');
           dragEl = null;
           const nowOrder = Array.from(sr.querySelectorAll('.zk-set-cat')).map(c => c.dataset.cat).join(',');
-          if (cat._startOrder && cat._startOrder === nowOrder) return; // 顺序未变，不保存、不触发云上传
+          if (cat._startOrder && cat._startOrder === nowOrder) return;
           saveCatOrder();
         });
       });
@@ -13825,8 +12429,7 @@
           const r = c.getBoundingClientRect();
           if (e.clientY < r.top + r.height / 2) { after = c; break; }
         }
-        // 插入点不得越过固定的收尾项：命中「关于」时 insertBefore 天然就是插到它前面，
-        // 所以只需处理「拖到底部」（after==null）这一种越界情形。
+
         if (after === dragEl) return;
         if (after == null) {
           const tail = sr.querySelector('.zk-set-cat[data-cat="' + NC_PINNED_LAST_CAT + '"]');
@@ -13834,7 +12437,7 @@
         } else sidebar.insertBefore(dragEl, after);
       });
       function saveCatOrder() {
-        // 固定收尾项不写入 catOrder（写进去也只会在下次 applyCatOrder 时被拉到末尾）
+
         const order = Array.from(sr.querySelectorAll('.zk-set-cat'))
           .map(c => c.dataset.cat).filter(k => k !== NC_PINNED_LAST_CAT);
         order.forEach(k => { const s = bodyEl.querySelector('[data-section="' + k + '"]'); if (s) bodyEl.appendChild(s); });
@@ -13843,7 +12446,6 @@
       }
     })();
 
-    // 帮助图标弹窗（带遮罩，点击外部关闭）
     const helpBackdrop = document.createElement('div');
     helpBackdrop.id = 'zk-set-help-backdrop';
     const helpPop = document.createElement('div');
@@ -13854,12 +12456,7 @@
     function openHelp(key) {
       const data = getHELP()[key];
       if (!data) return;
-      // ⚠【必须转义】HELP 文案是**数据**，里面会正常出现 `<video>`、`<div.serp-item>` 这类写法。
-      //   直接塞进 innerHTML 时，浏览器会把 `<video>` 解析成一个真实的空视频元素
-      //   —— 它默认约 300×150，并把紧随其后的整段说明文字吞成自己的 fallback 内容：
-      //   表现出来就是「帮助弹层里出现一大片空白 + 文字排版全乱」（用户实测反馈）。
-      //   【v1.5.1】另支持 **加粗** 标记：转义后把 **x** 渲染成 <b>x</b>，
-      //   否则星号原样显示在弹层里（selOpacity / customSelectors 都踩过）。
+
       const escHelp = s => escHtml(s || '-').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\n/g, '<br>');
       helpPop.innerHTML = `
         <div class="zk-set-help-head"><span>${escHtml(data.title || key)}</span><button id="zk-set-help-close" aria-label="关闭">&times;</button></div>
@@ -13869,9 +12466,7 @@
           <div class="zk-set-help-sec"><h4>🔧 失效维护</h4><p>${escHelp(data.maintain)}</p></div>
           <div class="zk-set-help-sec"><h4>⚠️ 开关风险</h4><p>${escHelp(data.risk)}</p></div>
         </div>`;
-      // 【i18n】点击 ? 弹窗是动态创建、在 tTree(sr) 之后渲染的，必须单独转繁
-      //   头部的"功能作用/实现原理/失效维护/开关风险"是硬编码简中（保持中文按方案 C 约束），
-      //   但用户既然要求"优化好繁体版"，这些标题/正文也一并转。
+
       try { tTree(helpPop); } catch (e) { dbg('[NetClean] helpPop tTree 失败', e); }
       helpBackdrop.classList.add('show');
       helpPop.querySelector('#zk-set-help-close').addEventListener('click', () => { helpBackdrop.classList.remove('show'); });
@@ -13884,11 +12479,9 @@
       });
     });
 
-    // 点击弹窗内容不关闭，点击遮罩背景关闭
     helpPop.addEventListener('click', e => { e.stopPropagation(); });
     helpBackdrop.addEventListener('click', () => { helpBackdrop.classList.remove('show'); });
 
-    // 状态与通用操作函数（供底部状态栏及配置同步面板复用）
     function updatePauseUI() {
       const pauseBtn = sr.querySelector('.zkcs-pause');
       if (pauseBtn) {
@@ -13896,7 +12489,7 @@
         pauseBtn.style.color = BLOCKING_PAUSED ? '#ff5252' : '';
       }
     }
-    // 「第三方服务」引导按钮：统一委托，文档地址只在 NC_DOC 一处维护
+
     try {
       sr.addEventListener('click', function (e) {
         const b = e.target && e.target.closest ? e.target.closest('.zk-doc-btn') : null;
@@ -13907,9 +12500,7 @@
         try { window.open(url, '_blank', 'noopener'); } catch (err) { try { location.href = url; } catch (e2) {} }
       }, true);
     } catch (e) {}
-    // 供模块级的 ncTogglePauseGlobal 反向调用：快捷键/菜单切换暂停后，面板若开着需同步按钮态。
-    // 面板关闭后 _syncPauseUI 置空，避免闭包持有已卸载的 DOM。
-    // 用 try 包裹：此行若抛错会中断其后的「关闭」按钮绑定（面板将无法关闭），绝不能让它逃逸。
+
     try { _syncPauseUI = function () { try { updatePauseUI(); } catch (e) {} }; } catch (e) {}
     function updateStats() {
       const el = sr.querySelector('#zk-set-stats');
@@ -13920,10 +12511,10 @@
         return;
       }
       const site = siteBlocked[HOST] || 0;
-      // 这行是 tTree 之后每 2 秒刷新的 → 必须自己转繁
+
       const txt = twText('本次 ' + STATS.skippedAds + ' · 累计 ' + totalBlocked + ' · 当前站点 ' + site);
       if (el) el.textContent = txt;
-      // 状态栏已并入左下角胶囊：数字走 hover 提示，绿光表达「自动保存」
+
       if (dock) dock.title = t('panel.autoSaveTip') + '\n' + txt;
     }
     updatePauseUI();
@@ -13931,14 +12522,11 @@
     const statsTimer = setInterval(updateStats, 2000);
 
     function doPauseToggle() {
-      // 复用模块级实现，确保与快捷键/菜单路径行为完全一致（此前两边分裂：
-      // 面板内只改按钮文字、不弹胶囊；快捷键弹胶囊但 2.5s 后消失）。
-      // 传 onlyToast=true：面板内已有按钮态反馈，由 ncTogglePauseGlobal 统一负责 toast
-      // （此前此处再 toast 一次会与内部 notify 重复弹两条，虽然后者会被覆盖，但属冗余）。
+
       ncTogglePauseGlobal(true);
     }
     function doExport() {
-      // 导出带 _nc 信封：旧版本读到 schema 更高时会提示「新增字段保留但不生效」，而不是静默吃掉
+
       const payload = ncBuildExportPayload(cfg);
       const blob = new Blob([JSON.stringify(payload, null, 2)], { type: NC_JSON });
       const url = URL.createObjectURL(blob);
@@ -13961,7 +12549,7 @@
             const res = ncParseImported(JSON.parse(reader.result));
             setConfig(res.cfg);
             flushConfig();
-            // 有警告（旧版本迁移 / 来自更高版本 / 保留未知字段）时逐条说明，避免"导入了但好像少了什么"
+
             if (res.warnings && res.warnings.length) {
               toast('导入成功（有 ' + res.warnings.length + ' 条提示）：' + res.warnings[0]);
             } else {
@@ -13987,8 +12575,6 @@
       close(); openSettings();
     }
 
-    // ===== 配置历史 / 回滚 =====
-    // 展示最近 CONFIG_HISTORY_MAX 份「改动前快照」，点击即回滚。回滚前会自动把当前配置存一份，可再回滚回来。
     function openConfigHistory() {
       const old = document.getElementById('zk-cfg-hist'); if (old) old.remove();
       const list = getConfigHistory();
@@ -13997,8 +12583,7 @@
       box.style.cssText = 'position:fixed;inset:0;z-index:' + NC_Z_TOP + ';background:rgba(15,23,42,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:20px;';
       const card = document.createElement('div');
       card.setAttribute('role', 'dialog'); card.setAttribute('aria-modal', 'true');
-      // 3B · 液态玻璃：面层走 --nc-pop 同值（rgba .66）+ blur 28；内层行/按钮的浅色内联值不变，
-      //   夜间仍由 NC_UI_DARK_CSS 里 [style*="..."] 那组规则覆盖（勿改内联色值，否则暗色选择器失效）。
+
       card.style.cssText = 'background:rgba(255,255,255,.66);backdrop-filter:blur(28px) saturate(1.7);-webkit-backdrop-filter:blur(28px) saturate(1.7);border:1px solid rgba(255,255,255,.55);border-radius:16px;width:520px;max-width:100%;max-height:82vh;display:flex;flex-direction:column;box-shadow:0 20px 60px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.55);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;color:#1f2937;overflow:hidden;';
 
       const fmtTime = (ts) => { try { return new Date(ts).toLocaleString(); } catch (e) { return String(ts); } };
@@ -14061,9 +12646,8 @@
       });
     }
 
-    // 关闭
     function close() { clearInterval(statsTimer); document.removeEventListener('click', onDocClick, true); document.removeEventListener('keydown', onDocEsc, true); box.remove(); _syncPauseUI = null; _ncPanelThemeSync = null; _panelSr = null; try { flushConfig(); } catch (e) {} if (_prevFocus && _prevFocus.focus) { try { _prevFocus.focus(); } catch (e) {} } }
-    box._close = close; // 供全局 Esc 监听复用，避免重复注册 keydown 造成泄漏
+    box._close = close;
     box._doPauseToggle = doPauseToggle;
     box._doExport = doExport;
     box._doImport = doImport;
@@ -14071,72 +12655,40 @@
     box._doResetOrder = doResetOrder;
     box._updatePauseUI = updatePauseUI;
     sr.querySelector('#zk-set-settings-close').addEventListener('click', close);
-    // 透明化后宿主不再覆盖全屏，通过 document capture 监听点击面板外部关闭；延迟绑定以避免触发打开面板的当前点击事件立即关闭
-    // 注意：云备份弹窗 #zk-bk-mgr、主题对话框 #zk-dlg 都挂在 document.body（本面板 box 的兄弟节点，不在 box 子树内）。
-    // 若点这些浮层内部也被判定为"点击外部"→ 会误关刚打开的设置面板。因此命中我们自己的顶层浮层时忽略，不关闭。
+
     const ZK_KEEP_OPEN_IDS = ['zk-bk-mgr', 'zk-dlg', 'nc-modal'];
     function onDocClick(e) {
-      // 修复：本脚本会对页面元素做程序化 .click()（CSDN 自动展开全文/代码块、贴片广告跳过按钮、
-      // 验证码识别点击等）。这类合成点击会冒泡到 document 捕获阶段，被误判为「用户点面板外部」，
-      // 导致刚打开的设置面板被立刻关闭（CSDN 文章页表现为「面板闪烁一下就退出」）。
-      // 只有真实用户点击（e.isTrusted === true）才应触发外部点击关闭；合成点击一律忽略。
+
       if (e.isTrusted === false) return;
       if (!document.body.contains(box)) { document.removeEventListener('click', onDocClick, true); return; }
       const path = (e.composedPath && e.composedPath()) || [];
       for (let i = 0; i < path.length; i++) {
         const n = path[i];
-        if (n && n.id && ZK_KEEP_OPEN_IDS.indexOf(n.id) >= 0) return; // 点在我们自己的顶层浮层内 → 不关设置面板
+        if (n && n.id && ZK_KEEP_OPEN_IDS.indexOf(n.id) >= 0) return;
       }
       if (!path.includes(box)) close();
     }
     setTimeout(() => { if (document.body.contains(box)) document.addEventListener('click', onDocClick, true); }, 0);
-    // 3B · 面板 Esc 的唯一归属（焦点在面板内/外都走这里）：
-    //   真实按键是 composed 事件，会先经过 document 捕获阶段；若 shadow 内再单独处理 Esc，
-    //   同一按键会被这里与 bootCore 全局 Esc（6b）各关一次。故 sr 监听只留 Tab 循环，
-    //   Esc 全由这里按「顶层弹窗 → 帮助弹层 → 询问层 → 面板」顺序处理，处理完立即截断事件，
-    //   不让它继续走到 6b（否则云备份刚关掉、6b 发现没弹窗了就会把面板也关掉）。
+
     function onDocEsc(e) {
       if (!e || e.key !== 'Escape') return;
       if (!document.body.contains(box)) { document.removeEventListener('keydown', onDocEsc, true); return; }
-      // 顶层弹窗开着时让它们先处理 Esc（确认框 / 云备份 / nc-modal / 配置历史各有自己的 Esc），
-      //   这里直接放行、不关面板 —— 否则一按 Esc 会把确认框下面的面板也关掉。
+
       if (document.getElementById('zk-dlg') || document.getElementById('zk-bk-mgr') || document.getElementById('nc-modal') || document.getElementById('zk-cfg-hist')) return;
       const hb = sr.querySelector('#zk-set-help-backdrop');
       if (hb && hb.classList.contains('show')) { hb.classList.remove('show'); e.stopImmediatePropagation(); return; }
       const ask = sr.querySelector('#zk-ask-theme');
-      if (ask && !ask.hidden) { ask.hidden = true; e.stopImmediatePropagation(); return; } // 等价于 hideAsk（ask.hidden = true），焦点在哪都生效
+      if (ask && !ask.hidden) { ask.hidden = true; e.stopImmediatePropagation(); return; }
       e.stopImmediatePropagation();
       close();
     }
     document.addEventListener('keydown', onDocEsc, true);
-    // 【i18n 方案 C】繁体模式：面板构建完成后把整棵子树的可见文本（含未进字典的
-    //   菜单项标题/说明、分组名）统一转繁 —— 这正是「繁体不建第三份字典」的关键：
-    //   新功能即使只写了简体中文，繁体模式下也会自动跟着转，永远不会漏翻。
+
     try { tTree(sr); } catch (e) { dbg('[NetClean] tTree 转换失败', e); }
-    // 自绘下拉必须在 tTree 之后：胶囊上显示的是 option 文本，早于转繁会残留简体
+
     try { ncEnhanceSelects(sr, box); } catch (e) { dbg('[NetClean] 下拉增强失败', e); }
   }
 
-  /* ================================================================
-   *  8. 注册 & 启动
-   * ================================================================ */
-
-  /* ================================================================
-   *  验证码自动识别（可选模块，默认关闭）
-   *  触发方式：manual=点按钮才扫（最省）/ whitelist=仅白名单站点自动 / global=全站常驻（最耗）
-   *  配置读取主脚本 cfg.baidu.captcha*；识别规则/黑名单独立存储，避免污染主配置。
-   * ================================================================ */
-  /* A6（v1.1.0）★ 验证码模块【冻结扩张】★
-   * 决策：本模块自 v1.1.0 起冻结扩张 —— 不再新增识别引擎、不再新增站点规则。
-   * 现状保持：默认关闭 + 免责声明 + 用户自填接口（脚本不内置任何第三方接口地址）。
-   * 理由（详见 REVIEW_feature_scope.md A6）：
-   *   1) 它是单文件里最重的可选模块（11 个开关 + 一组自定义规则存储 cat_rules）；
-   *   2) HELP 已自述风险（绕过安全校验 / 图片上传第三方 / 拖拽有概率失败）；
-   *   3) 把图片上传第三方是 GreasyFork 审核敏感点（v1.0.10 已据此清掉 file:// 与死 @connect）；
-   *   4) 工作区已有独立脚本先例 captcha-auto-fill.user.js，下沉路径已经趟过。
-   * 中期方向：评估把 11 个开关 + cat_rules 整体下沉到独立脚本，主脚本只留轻量钩子。
-   * 约束：冻结不等于无人看管 —— verify_a6_captcha_freeze.js 会断言开关数不再增长。
-   */
   function initCaptcha() {
     if (BLOCKING_PAUSED) return;
     const cap = () => getScriptCfg();
@@ -14152,30 +12704,22 @@
       const getStyle = (el) => (window.getComputedStyle ? window.getComputedStyle(el, null) : el.currentStyle);
       const cGetNum = (s) => { try { return Number(String(s).split('.')[0].replace(/[^0-9]/gi, '')) || 0; } catch (e) { return 0; } };
       const cIsVisible = (el) => { if (!el) return false; const s = getStyle(el); return s.display !== 'none' && s.visibility !== 'hidden' && cGetNum(s.width) > 0 && cGetNum(s.height) > 0; };
-      // 识别接口地址由用户在「设置 → 验证码识别」中自行填写。
-      // 本脚本【不内置任何第三方打码平台地址】：留空 = 对应引擎直接跳过，
-      // 不会向任何外部服务器上传你的验证码图片或当前网址，规避隐私与合规风险。
+
       const _apiBase = (v) => String(v || '').trim().replace(/\/+$/, '');
       const API_FAST = () => _apiBase(cap().captchaApiFast);
       const API_PRECISE = () => _apiBase(cap().captchaApiPrecise);
-      // 部分识别服务会在请求体里校验协议版本字段，固定传一个兼容值（与本脚本 VERSION 解耦）。
+
       const OCR_API_VERSION = '7.0';
-      // 算术验证码的接口地址由用户填写（本脚本不内置任何服务商）；空 = 该能力直接跳过。
+
       const API_MATH = () => _apiBase(cap().captchaMathApi);
-      // 「开发者标识」(developer_tag) 同样是用户自填的可选项，本脚本不内置。
+
       const cache = {};
       const cacheGet = (k) => { const v = cache[k]; if (v && v.exp > Date.now()) return v.val; return null; };
       const cacheSet = (k,  v, ttl) => { cache[k] = { val: v, exp: Date.now() + (ttl || 600000) }; };
-      // 与原 crab 脚本一致的 DJB 哈希：把图片 base64 压成短串作为去重键，避免同一张图反复请求服务端
+
       function strHash(input) { let h = 5381; input = String(input || ''); for (let i = 0; i < input.length; i++) { h = ((h << 5) + h) + input.charCodeAt(i); } return (h >>> 0).toString(36); }
       const HINTS = ['code', 'captcha', 'yzm', 'check', 'random', 'veri', 'vcode', 'verify', 'yanzhengma', '验证码', '看不清', '换一张', 'login'];
 
-      // 顶部提示：统一转发到全局 zkToast 的 top 变体（安东蓝主题一致，不再自带一套样式）。
-      //   * 类型推断：文案含「错误 / 失败 / 超时 / 不可用 / 不足 / 未设置 / 未开启 / 未找到 / 请先」
-      //     等否定词 → warn/err 配色；其余按普通状态（ok 蓝）显示，与原 #cat_topNotice 观感一致。
-      //   * 队列：原实现同一时刻只显示一条（后到覆盖前条）。改为「串行队列」，
-      //     连续调用时逐条播放，避免「手动加规则」这种需要用户读多步指引的场景被后一条冲掉。
-      //   * 容器：zkToast 的 top 变体走独立 id #zk-toast-top，不会与底部 notify() 互抢。
       const _tnQueue = [];
       let _tnBusy = false;
       function _tnKind(msg) {
@@ -14191,12 +12735,12 @@
         let finished = false;
         const done = () => { if (finished) return; finished = true; _tnBusy = false; setTimeout(_tnDrain, 120); };
         try { zkToast(item.msg, { type: item.kind, dur: item.dur, top: true }); } catch (e) {}
-        // +420ms：等 zkToast 自身的 320ms 淡出动画播完再放下一条，避免后条 remove 掉正在淡出的前条
+
         setTimeout(done, item.dur + 420);
       }
       function topNotice(msg, dur) {
         if (!msg) return;
-        // 队列过长时丢弃早期条目（避免用户点了 10 次后要看 10 条 20 秒的提示）
+
         if (_tnQueue.length >= 4) _tnQueue.shift();
         _tnQueue.push({ msg: msg, dur: Math.max(1200, dur || 3500), kind: _tnKind(msg) });
         _tnDrain();
@@ -14226,7 +12770,7 @@
           const c = document.createElement('canvas'); c.width = w; c.height = h;
           const ctx = c.getContext('2d'); ctx.drawImage(srcCanvas, 0, 0);
           const imgData = ctx.getImageData(0, 0, w, h); const d = imgData.data;
-          // 灰度 + 自适应二值化（验证码字符通常比背景深）
+
           let totalGray = 0;
           const grays = new Float32Array(w * h);
           for (let i = 0, p = 0; i < d.length; i += 4, p++) {
@@ -14234,13 +12778,13 @@
             grays[p] = gray; totalGray += gray;
           }
           const meanGray = totalGray / (w * h);
-          // 阈值取均值与 128 的较小值，保证浅色背景上的深色字符被保留
+
           const threshold = Math.min(128, meanGray * 0.85);
           for (let i = 0, p = 0; i < d.length; i += 4, p++) {
             const val = grays[p] < threshold ? 0 : 255;
             d[i] = d[i+1] = d[i+2] = val;
           }
-          // 去孤立噪点：周围少于 3 个黑点的黑点视为噪点
+
           const get = (x, y) => { if (x < 0 || y < 0 || x >= w || y >= h) return 255; return d[(y*w+x)*4]; };
           let nd = new Uint8ClampedArray(d);
           for (let y = 1; y < h - 1; y++) {
@@ -14253,7 +12797,7 @@
               }
             }
           }
-          // 第二次：去水平/垂直单像素干扰线（邻域纵向/横向黑像素极少时视为线噪声）
+
           for (let y = 2; y < h - 2; y++) {
             for (let x = 2; x < w - 2; x++) {
               const idx = (y*w+x)*4;
@@ -14304,17 +12848,16 @@
         const src = (el.getAttribute && el.getAttribute('src')) || '';
         if (src.indexOf('image/gif') !== -1) return true;
         if (/\.gif($|\?|#)/i.test(src)) return true;
-        // Discuz! 验证码由 misc.php?mod=seccode 动态返回 image/gif，src 没有 .gif 后缀
+
         if (/misc\.php\?mod=seccode/i.test(src)) return true;
         const id = el.id || '';
         if (/^imgseccode_/i.test(id)) return true;
         return false;
       }
-      // GIF 动画验证码（循环：部分帧是杂乱噪声、部分帧是清晰数字/字母）多帧采样 + 多数投票
+
       async function gifRecognize(img) {
         if (cap().captchaShowHint) topNotice('正在识别 GIF 验证码（多帧采样，请稍候）…', 8000);
-        // 51kanong 等 Discuz 弹窗 GIF：前 1.5s 噪声 + 后 2.5s 清晰，共约 4s 循环。
-        // 采样 22 帧 × 230ms ≈ 5.1s，确保覆盖一个完整循环并拿到多数清晰帧。
+
         const votes = {}; const SAMPLE = 22, GAP = 230;
         for (let i = 0; i < SAMPLE; i++) {
           try {
@@ -14342,7 +12885,7 @@
       function recFast(code) {
         return new Promise((resolve) => {
           const base = API_FAST();
-          // 未填写接口地址：不向任何外部服务器发起请求，静默跳过（仅在调试模式记录）
+
           if (!base) { dbg('[NetClean:recFast] 未填写极速接口地址，已跳过（脚本不内置第三方打码平台）'); resolve(''); return; }
           try { ncNetLog(base + '/identify_GeneralCAPTCHA', 'captcha'); } catch (e) {}
           GM_xmlhttpRequest({ method: 'POST', url: base + '/identify_GeneralCAPTCHA', data: JSON.stringify({ ImageBase64: String(code) }),
@@ -14367,18 +12910,17 @@
       function recPrecise(postData) {
         return new Promise((resolve) => {
           const base = API_PRECISE();
-          // 未填写接口地址：不向任何外部服务器发起请求，静默跳过（仅在调试模式记录）
+
           if (!base) { dbg('[NetClean:recPrecise] 未填写精准接口地址，已跳过（脚本不内置第三方打码平台）'); resolve(null); return; }
           postData.idCard = cap().captchaPreciseId || '';
           postData.version = LIKE996_API_VERSION;
-          // 注意：请求会带上你的识别码 idCard 与当前页面网址（header path）。
-          // 该地址由你自行填写，请确认对方可信后再启用。
+
           try { ncNetLog(base + '/hello', 'captcha'); } catch (e) {}
           GM_xmlhttpRequest({ method: 'POST', url: base + '/hello', data: JSON.stringify(postData),
             headers: { 'Content-Type': 'application/json; charset=UTF-8', 'path': window.location.href }, responseType: 'json', timeout: 20000,
             onload: (r) => {
               const d = r.response || {};
-              // 成功时返回 code=200，description 可能附带版本警告/升级链接
+
               const isSuccess = d.valid === true || d.code === 200 || (d.data && !d.msg);
               if (isSuccess) {
                 const desc = String(d.description || '');
@@ -14391,7 +12933,7 @@
                 resolve(d); return;
               }
               const err = d.description || d.msg || (r.status !== 200 ? 'HTTP ' + r.status : '接口返回无效');
-              // 脱敏后再打印：图片 base64 截断，识别码/令牌一律掩码，避免敏感信息落到控制台
+
               dbg('[NetClean:recPrecise] 识别失败：', err, 'postData=', JSON.parse(JSON.stringify(postData, (k, v) => (k === 'img' || k === 'big_image' || k === 'small_image') ? (v && v.length > 20 ? v.slice(0, 20) + '...' : v) : (k === 'idCard' || k === 'token' || k === 'id_card') ? (v ? String(v).slice(0, 4) + '****' : v) : v)));
               if (err && cap().captchaShowHint) topNotice('识别错误：' + err, 5000);
               resolve(null);
@@ -14406,8 +12948,7 @@
           if (!api) { topNotice('算术验证码需先在设置里填写「接口地址」（见文档第三方服务）'); resolve(''); return; }
           const token = (cap().captchaYunmaToken || '').replace(/\+/g, '%2B');
           if (!token) { topNotice('算术验证码请先填写服务 Token'); resolve(''); return; }
-          // 开发者标识为可选项：用户未填写时请求体不含 developer_tag 字段（而非传空值），
-          // 缺失时由服务方按「无归属」记账，属预期行为。
+
           const yunmaDev = String(cap().captchaYunmaDev || '').trim();
           const yunmaData = { image: String(code), type: '50100', token: token };
           if (yunmaDev) yunmaData.developer_tag = yunmaDev;
@@ -14421,7 +12962,7 @@
       }
       async function recognizeText(code, isMath) {
         const eng = cap().captchaEngine;
-        // 与原 crab 脚本一致的「识别结果缓存」：同一张图的 base64 在 TTL 内只请求服务端一次，避免自动查找反复触发 OCR 请求导致识别码被封
+
         const cacheKey = 'RT_' + strHash((code || '') + '|' + eng + '|' + (isMath ? 1 : 0));
         const cached = cacheGet(cacheKey);
         if (cached !== null) { dbg('[NetClean:ocr] recognizeText 命中本地缓存：', cached); return cached; }
@@ -14467,8 +13008,7 @@
         return null;
       }
       function autoFind() {
-        // Discuz! 弹窗验证码：img[id^="imgseccode_"] + input[name="seccodeverify"]
-        // 这类弹窗在点击登录后动态插入，且验证码为 GIF 动画，优先处理
+
         const discuzImgs = c$$('img[id^="imgseccode_"]').filter(cIsVisible);
         for (const img of discuzImgs) {
           const input = c$('input[name="seccodeverify"]') || findInputNear(img);
@@ -14481,8 +13021,7 @@
         return null;
       }
       const gifCache = {};
-      // 图片哈希去重缓存（#118）：同一张验证码图（base64 完全相同）在 TTL 内直接复用识别结果，
-      // 避免对同一图片向识别接口高频重复请求导致封禁。跨目标/跨次加载均生效；默认 5 分钟过期。
+
       const _recCache = Object.create(null);
       const _REC_TTL = 5 * 60 * 1000;
       function recCacheGet(code) {
@@ -14505,7 +13044,7 @@
           let ans;
           const maybeGif = (isGif(target.img) || target.discuz) && !isMath;
           if (maybeGif) {
-            // 很多 Discuz 弹窗实际返回的是静态图（或单帧），先尝试静态识别一次；失败再走 GIF 多帧采样兜底
+
             try {
               const code = await imgToBase64(target.img);
               if (code) {
@@ -14526,7 +13065,7 @@
               }
             }
           } else {
-            // canvas 标签大概率是程序生成的干扰验证码，优先使用预处理后的图片识别
+
             const isCanvas = target.img.tagName.toLowerCase() === 'canvas';
             let code = '';
             try {
@@ -14536,7 +13075,7 @@
             const prev = target._last; if (prev && prev === code) return;
             target._last = code;
             ans = await recognizeCached(code, isMath);
-            // 预处理失败（canvas 或 img）时，回退原图再试一次
+
             if (!ans) {
               try {
                 const code2 = await imgToBase64(target.img);
@@ -14588,7 +13127,7 @@
         const hash = 'sb_' + w; if (cacheGet(hash)) return; cacheSet(hash, 1, 60000);
         recPrecise({ ocr_type: 5, small_image_width: w, salt: Date.now() }).then(d => { if (d && d.data) moveSlider(move, cGetNum(d.data) + 5); });
       }
-      // 兼容旧版保存的 Discuz 动态 id 规则（如 #imgseccode_SaL5j）
+
       function resolveImg(rule) {
         if (!rule) return null;
         if (rule.type === 'canvas') return document.querySelectorAll('canvas')[rule.imgIndex] || null;
@@ -14617,7 +13156,7 @@
           }
         } catch (e) {}
       }
-      // 手动强识别：优先用当前页规则，其次 Discuz 弹窗特征，再次自动查找；带结果反馈
+
       async function forceRecognize() {
         if (!cap().captchaEnabled) { topNotice('验证码识别未开启（请先在设置开启）', 4000); return; }
         topNotice('正在识别当前页验证码…', 4000);
@@ -14662,12 +13201,12 @@
       }
       let moTimer = null;
       function observe() {
-        // 复用统一管理器：与 startObserver / 优酷 / 腾讯视频共享同一 body observer
+
         ncObserve(document.body || document.documentElement, function () { if (moTimer) return; moTimer = setTimeout(() => { moTimer = null; tick(); }, 300); }, { childList: true, subtree: true });
       }
       function inBlacklist() { const url = window.location.href; return (getConfig().captchaBlacklist || []).some(s => s && url.indexOf(s) !== -1); }
       function indexOfEl(tag, el) { return Array.from(document.querySelectorAll(tag)).indexOf(el); }
-      // 判断 id 是否为动态 token（如 imgseccode_SaL5j、verifyImg_7a3B），避免保存会失效的精确 id
+
       function looksDynamicId(id) {
         if (!id) return false;
         const m = String(id).match(/^(.+_)([A-Za-z0-9]+)$/);
@@ -14679,7 +13218,7 @@
         if (el.id) {
           if (looksDynamicId(el.id)) {
             const prefix = el.id.replace(/^(.+_)[A-Za-z0-9]+$/, '$1');
-            return '[id^="' + prefix + '"]'; // 如 [id^="imgseccode_"]
+            return '[id^="' + prefix + '"]';
           }
           return '#' + el.id;
         }
@@ -14699,7 +13238,7 @@
         const onCtx = async (e) => {
           if (e.button !== 2) return; e.preventDefault(); document.removeEventListener('contextmenu', onCtx, true);
           const img = e.target;
-          // 用 zkConfirm 替代原生 confirm。正文用「文字类/滑动类」与按钮 oktText/cancelText 对齐
+
           const isText = await zkConfirm('请选择该验证码的类型：\n· 文字类：数字 / 字母 / 算术验证码（需要填字）\n· 滑动类：滑动拼图 / 滑块行为验证码', { title: '验证码类型', okText: '文字类', cancelText: '滑动类' });
           if (!isText) { setupSlideRule(img); return; }
           topNotice('请左键点击验证码输入框', 20000);
@@ -14707,7 +13246,7 @@
             ev.preventDefault(); document.removeEventListener('click', onClick, true);
             const input = ev.target;
             if (input.tagName !== 'INPUT') { topNotice('请点击 INPUT 输入框'); addRuleManually(); return; }
-            // 用 zkConfirm 替代原生 confirm。正文用「算术/数英」与按钮 oktText/cancelText 对齐
+
             const isMath = await zkConfirm('请选择该验证码的子类：\n· 算术：算术题（需云码 Token 识别）\n· 数英：纯数字 / 字母（本地识别）', { title: '验证码子类', okText: '算术', cancelText: '数英' });
             const rules = getRules();
             const isDiscuz = /^imgseccode_/i.test(img.id || '');
@@ -14741,19 +13280,19 @@
         if (rules[k]) { delete rules[k]; saveRules(rules); topNotice('当前页面规则已删除，刷新后生效'); } else topNotice('当前页面无规则');
       }
       function createThemedModal(title, bodyHtml, width) {
-        // 防御性去重：防止重复创建导致同一 id DOMException；同时避免旧 host 被遗弃导致 listener 难回收
+
         const existing = document.getElementById('nc-modal');
         if (existing) { try { existing.remove(); } catch (e) {} }
         const host = document.createElement('div');
         host.id = 'nc-modal';
-        // 3B · 夜间态：按当前面板主题给 host 挂 nc-dark，影子样式里用 :host(.nc-dark) 覆盖。
+
         try { if (uiTheme() === 'dark') host.classList.add('nc-dark'); } catch (e) {}
         host.style.cssText = 'position:fixed;inset:0;z-index:' + NC_Z_TOP + ';display:flex;align-items:center;justify-content:center;background:rgba(15,23,42,.45);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;';
         const sr = host.attachShadow({ mode: 'open' });
         sr.innerHTML = `
           <style>
             *{box-sizing:border-box}
-            /* 3B · 液态玻璃：面层 rgba .66 + blur 28（与 --nc-pop 同值；本影子根拿不到面板令牌，用字面量） */
+            
             .nc-modal-wrap{width:${width || '520px'};max-width:94vw;max-height:86vh;display:flex;flex-direction:column;background:rgba(255,255,255,.66);backdrop-filter:blur(28px) saturate(1.7);-webkit-backdrop-filter:blur(28px) saturate(1.7);border-radius:16px;box-shadow:0 24px 80px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.2) inset;border:1px solid rgba(255,255,255,.55);animation:ncModalIn .25s ease;pointer-events:auto}
             .nc-modal-head{padding:14px 18px;background:linear-gradient(90deg,rgba(22,119,255,.14),rgba(56,189,248,.07));color:#0b57d0;font-weight:700;font-size:15px;display:flex;justify-content:space-between;align-items:center;border-radius:16px 16px 0 0}
             .nc-modal-head span{letter-spacing:-.2px}
@@ -14769,11 +13308,11 @@
             .nc-btn.danger{background:transparent;color:#ef4444;border:1px solid #fecaca}
             .nc-btn.danger:hover{background:#fef2f2}
             @keyframes ncModalIn{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
-            /* 键盘可达性：弹窗内按钮补可见焦点环 */
+            
             .nc-btn:focus-visible,.nc-modal-close:focus-visible{outline:2px solid #1677ff;outline-offset:2px}
             @media (prefers-reduced-motion: reduce){.nc-modal-wrap{animation:none!important;transition:none!important}}
             .nc-empty{text-align:center;color:#94a3b8;font-size:13px;padding:22px 0}
-            /* 夜间玻璃：面层 rgba(22,24,34,.78)（与 --nc-pop 夜间值一致） */
+            
             :host(.nc-dark) .nc-modal-wrap{background:rgba(22,24,34,.78);border-color:rgba(120,170,225,.2);color:#dbe7f5}
             :host(.nc-dark) .nc-modal-head{background:linear-gradient(90deg,rgba(96,165,250,.16),rgba(59,130,246,.06));color:#eaf2ff}
             :host(.nc-dark) .nc-modal-close{background:rgba(255,255,255,.08);color:#bcd2ec}
@@ -14852,7 +13391,7 @@
           if (list.indexOf(z) === -1) { list.push(z); const cfg = getConfig(); cfg.captchaBlacklist = list; setConfig(cfg); render(); topNotice('已添加，刷新页面生效'); } else topNotice('已在黑名单中');
         };
       }
-      // 拖动复用顶层 ncMakeDraggable（见本文件顶部；验证码齿轮与移动端浮钮共用）。
+
       function mountButton() {
         if (typeof sessionStorage !== 'undefined') {
           try { if (sessionStorage.getItem('cat_gear_hidden') === '1') return; } catch(e) {}
@@ -14861,12 +13400,12 @@
         gear.id = 'cat_gear';
         gear.textContent = '识';
         gear.title = '拖动调整位置｜左键打开菜单｜菜单里可隐藏（刷新恢复）';
-        // 键盘可达性：div 默认不可聚焦；补 tabindex/role/aria 后可 Tab 到并按 Enter/Space 打开菜单
+
         gear.setAttribute('tabindex', '0');
         gear.setAttribute('role', 'button');
         gear.setAttribute('aria-label', '验证码识别工具');
         gear.style.cssText = 'position:fixed;right:calc(12px + env(safe-area-inset-right));bottom:calc(120px + env(safe-area-inset-bottom));width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#1677ff,#38bdf8);color:#fff;font-size:18px;font-weight:700;line-height:44px;text-align:center;cursor:pointer;z-index:2147483646;box-shadow:0 6px 20px rgba(22,119,255,.35);transition:box-shadow .2s,filter .2s;user-select:none;touch-action:none;';
-        // 恢复上次拖拽位置
+
         try {
           const pos = GM_getValue('cat_gear_pos');
           if (pos && typeof pos === 'object' && pos.right != null && pos.bottom != null) {
@@ -14901,7 +13440,7 @@
             (document.head || document.documentElement).appendChild(st);
           }
           (document.body || document.documentElement).appendChild(menu);
-          // 统一关闭函数：先解除 capture 监听器再移除节点，防止内部选项点击后遗留监听器
+
           let _catBd = null;
           const closeMenuNow = () => {
             if (_catBd) { try { document.removeEventListener('click', _catBd, true); } catch (e) {} _catBd = null; }
@@ -14913,7 +13452,7 @@
           menu.querySelector('[data-act="bl"]').onclick = () => { closeMenuNow(); manageBlacklist(); };
           menu.querySelector('[data-act="hide"]').onclick = () => { closeMenuNow(); gear.remove(); topNotice('验证码按钮已隐藏，刷新页面后恢复', 3000); try { sessionStorage.setItem('cat_gear_hidden', '1'); } catch(e) {} };
           setTimeout(() => {
-            if (!document.body.contains(menu)) return; // 已被关闭则无需再绑监听器
+            if (!document.body.contains(menu)) return;
             _catBd = (e2) => {
               const p = e2.composedPath && e2.composedPath();
               if (!p || p.indexOf(menu) < 0) closeMenuNow();
@@ -14921,13 +13460,12 @@
             document.addEventListener('click', _catBd, true);
           }, 0);
         };
-        // 隐藏只留菜单内「🙈 隐藏按钮」一项（移动端无右键，长按会误触隐藏，故删右键隐藏）
+
         (document.body || document.documentElement).appendChild(gear);
       }
 
-      // 启动
       if (inBlacklist()) { return; }
-      // 刷新页面后重置隐藏状态：sessionStorage 在刷新后仍存活，需显式清理，让按钮重新出现
+
       try {
         const navEntry = window.performance && window.performance.getEntriesByType && window.performance.getEntriesByType('navigation')[0];
         if (navEntry && navEntry.type === 'reload' && typeof sessionStorage !== 'undefined') {
@@ -14935,7 +13473,7 @@
         }
       } catch(e) {}
       const trigger = cap().captchaTrigger || 'manual';
-      // 白名单域名归一化：兼容用户填成 https://www.baidu.com/、www.baidu.com/*、*.baidu.com 等形式，只取域名主体做子串匹配
+
       const wlToken = (u) => {
         if (!u) return '';
         let s = String(u).trim().toLowerCase().replace(/^https?:\/\//, '').replace(/^[*]+\.?/, '').replace(/^www\./, '');
@@ -14944,26 +13482,19 @@
         return m ? m[0] : s;
       };
       const inCapWl = (getConfig().captchaWhitelist || []).some(u => { const t = wlToken(u); return t && HOST.toLowerCase().indexOf(t) !== -1; });
-      // 按钮显示策略：手动/全局始终显示；白名单模式下只有命中白名单的站点才显示
+
       const shouldShowButton = trigger === 'manual' || trigger === 'global' || (trigger === 'whitelist' && inCapWl);
       if (shouldShowButton) mountButton();
       let bootLast = window.location.href;
       if (trigger === 'global' || (trigger === 'whitelist' && inCapWl)) {
         observe(); tick();
-        /* 【v1.0.5 P3】带 id 注册：ncInterval 对同 id 先清旧再建新，脚本意外重复初始化时不会叠加多个轮询 */
+
         setInterval(() => { if (window.location.href !== bootLast) { bootLast = window.location.href; tick(); } }, 1500, 'captcha-boot-poll');
       }
-      // manual 模式：仅浮动按钮，不观察者、不轮询（零常驻开销）
+
     })();
   }
 
-  /* ================================================================
-   *  首次安装图形化引导页
-   *  仅在首次运行（无 adc_onboarded 标记）弹出；介绍核心功能并给一键开启推荐。
-   * ================================================================ */
-  // 浮钮拖动（验证码齿轮与移动端面板入口共用）：pointer 事件统一鼠标/触摸，
-  // touch-action:none（元素 style 里已有）保证触摸拖动时页面不滚动；拖动后位置
-  // 持久化到 saveKey；onHold 供长按菜单（移动端浮钮）复用，拖动中不触发。
   function ncMakeDraggable(el, saveKey, onHold) {
     let startX, startY, startR, startB, dragging = false, holdTimer = 0;
     el.addEventListener('pointerdown', (e) => {
@@ -14995,14 +13526,7 @@
       if (onHold) holdTimer = setTimeout(() => { holdTimer = 0; if (!dragging) onHold(); }, 600);
     });
   }
-  /* ================================================================
-   *  划词搜索模块（移植自 [BIGOceana]划词搜索助手 Pro）
-   *  - 选中网页文字弹出工具条，多引擎搜索 + 划词翻译
-   *  - 配置统一读写 allconfig.selSearch*，便于设置页联动
-   *  - selectionSearch 为 false 时整体不初始化
-   * ================================================================ */
-  // 划词搜索条的「主题立即生效」钩子：initSelectionSearch 里的 applyTheme 是闭包内部函数，
-  // 面板（另一个作用域）改完 selSearchTheme 后需要它把 --sh-* 变量重新写一遍，否则要等下次刷新。
+
   let ncSelThemeApply = null;
   function initSelectionSearch() {
     if (ncSkip('sel')) return;
@@ -15012,7 +13536,6 @@
     }
     dbg('[NetClean] 划词搜索开始初始化（host=' + HOST + ', url=' + HREF() + '）');
 
-    /* —— 配置读写（统一走 allconfig）—— */
     function ssEngines() {
       const e = getConfig().selSearchEngines;
       return (Array.isArray(e) && e.length) ? e : JSON.parse(JSON.stringify(DEFAULT_SEL_ENGINES));
@@ -15025,7 +13548,7 @@
       const c = getConfig().selSearchTransLook;
       return (c && typeof c === 'object') ? c : { mode: 'follow', opacity: 1, glass: false };
     }
-    // 把翻译面板外观写进 --tr-*（mode='follow' 则清空，让 #sh-trans 回落到 --sh-*）
+
     function ncApplyTransLook(r) {
       try {
         const lk = ssTransLook();
@@ -15051,7 +13574,6 @@
       return ssEngines().filter(e => e && e.enabled).sort((a, b) => (a.order || 0) - (b.order || 0));
     }
 
-    /* —— 图标（内置 SVG / 自定义 SVG / 图片网址）—— */
     const ICONS = {
       link:        '<svg viewBox="0 0 24 24"><path fill="currentColor" d="M10.6 13.4a1 1 0 0 1 0-1.4l3-3a3 3 0 1 1 4.2 4.2l-1.5 1.5a1 1 0 1 1-1.4-1.4l1.5-1.5a1 1 0 0 0-1.4-1.4l-3 3a1 1 0 0 1-1.4 0Zm2.8-2.8a1 1 0 0 1 0 1.4l-3 3a3 3 0 0 0 4.2 4.2l1.5-1.5a1 1 0 1 1 1.4 1.4l-1.5 1.5a5 5 0 1 1-7.1-7.1l3-3a1 1 0 0 1 1.4 0Z"/></svg>',
       copy:        '<svg viewBox="0 0 24 24"><path fill="currentColor" d="M16 1H4v2h12V1Zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2Zm0 16H8V7h11v14Z"/></svg>',
@@ -15101,24 +13623,22 @@
       return ICONS.copy;
     }
 
-    /* —— URL 智能识别 —— */
     const looksLikeURL = s => {
       if (typeof s !== 'string') return false;
       s = s.trim();
       if (!s) return false;
-      // 已带 scheme
+
       if (/^[a-z][a-z0-9+.\-]*:\/\//i.test(s)) return true;
-      // IPv6 [addr] 或 [addr]:port
+
       if (/^\[[0-9a-f:]+\](?::\d{2,5})?$/i.test(s)) return true;
-      // 域名（含中文）+ 可选端口 + / 或行尾，例 example.com:1205
+
       if (/^(?:[a-z0-9\u4e00-\u9fa5](?:[a-z0-9\u4e00-\u9fa5\-]*[a-z0-9\u4e00-\u9fa5])?\.)+[a-z]{2,}(?::\d{2,5})?(?:\/|$)/i.test(s)) return true;
-      // IPv4 + 可选端口
+
       if (/^\d{1,3}(?:\.\d{1,3}){3}(?::\d{2,5})?(?:\/|$)/.test(s)) return true;
       return false;
     };
     const normalizeURL = s => /^[a-z][a-z0-9+.\-]*:\/\//i.test(s.trim()) ? s.trim() : 'https://' + s.trim();
 
-    /* —— 主题系统 —— */
     const THEME_PRESETS = {
       dark:  { bg: '42,42,46',    text: '#fff', hover: '255,255,255', hop: '.18', border: 'transparent' },
       light: { bg: '255,255,255', text: '#333', hover: '0,0,0',      hop: '.06', border: 'rgba(0,0,0,.08)' }
@@ -15128,14 +13648,7 @@
       if (mode === 'time') return ncThemeByTime();
       return THEME_PRESETS[mode] ? mode : 'dark';
     }
-    // 划词条主题只跟面板里的「划词工具栏主题」设置走（ssTheme()，每次现读现算）：
-    //   主题变量除了写到 <html> 上，还要写到 #sh-bar / #sh-trans 宿主元素自身上。
-    //   宿主自带 inline 变量后，工具条不再依赖 <html> 的 inline style 存活——
-    //   ① 其它标签页改了主题，本页配置缓存已同步（allconfig 跨页监听）但 applyTheme() 没重跑时，
-    //      下一次划词仍按新设置出条（旧行为：沿用初始化时的旧变量，百度浅色、同花顺深色）；
-    //   ② 站点暗黑的 html.adc-dark-mode{--sh-...!important} 覆盖不到宿主自身声明；
-    //   ③ 页面脚本清空 <html> style 也不会把工具条打回 :root 深色默认值。
-    //   （元素自身声明永远胜过继承值，与 !important 无关；Shadow DOM 内按钮继承宿主变量。）
+
     function ncApplySelThemeToHost(el) {
       if (!el || !el.style) return;
       const t = ssTheme();
@@ -15144,30 +13657,27 @@
       el.style.setProperty('--sh-text', p.text);
       el.style.setProperty('--sh-hover-rgb', p.hover);
       el.style.setProperty('--sh-hover-op', p.hop);
-      el.style.setProperty('--sh-opacity', 1 - (t.opacity != null ? t.opacity : 0));   // 存的透明度 → CSS alpha
+      el.style.setProperty('--sh-opacity', 1 - (t.opacity != null ? t.opacity : 0));
       el.style.setProperty('--sh-blur', t.glass ? '12px' : '0px');
       el.style.setProperty('--sh-border', p.border);
       ncApplyTransLook(el);
     }
     function applyTheme() {
       ncApplySelThemeToHost(document.documentElement);
-      // 面板在本页改主题后，正在显示的工具条/翻译面板也立即跟随（不只下一次划词）
+
       try { if (bar) ncApplySelThemeToHost(bar); } catch (e) {}
       try { if (transPanel) ncApplySelThemeToHost(transPanel); } catch (e) {}
-      // 面板改划词条主题模式后也同步 time 轮询，无需刷新（见下方 ncSelThemeTimeSync）
+
       try { ncSelThemeTimeSync(); } catch (e) {}
     }
-    ncSelThemeApply = applyTheme; // 暴露给控制面板（明暗切换后让搜索条立即跟随）
+    ncSelThemeApply = applyTheme;
 
-    /* —— 工具 —— */
     let bar = null, lastText = '', lastRAF = 0, barShownAt = 0;
-    let _ncSelTouching = false, _ncSelLastTouchEnd = 0; // 触屏调选区手柄的状态（见 selectionchange）
+    let _ncSelTouching = false, _ncSelLastTouchEnd = 0;
     const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
     const removeBar = () => {
       if (!bar) return;
-      // 【B-划词-08 SPA 后竖向排列修复】百度 SPA 会移除我们注入到 <head> 的 <style>，
-      //   类规则 #sh-bar.sh-hide{opacity:0;transform:translateY(4px) scale(.98)} 失效。
-      // 改用 inline style 驱动 hide 动画（单属性赋值，保留其它 inline 不被冲掉）。
+
       bar.classList.remove('sh-show'); bar.classList.add('sh-hide');
       bar.style.opacity = '0';
       bar.style.transform = 'translateX(-50%) translateY(4px) scale(.98)';
@@ -15178,8 +13688,7 @@
       const old = document.querySelector('.sh-toast'); if (old) old.remove();
       const d = document.createElement('div');
       d.className = 'sh-toast'; d.textContent = t;
-      // 【B-划词-08】自包含 inline 布局：初始 opacity:0 transform:translateX(-50%) translateY(8px) +
-      //   transition —— 避免在 SPA 后的页面调用 toast 时 head <style> 被清空导致按钮"瞬间"出现。
+
       d.style.cssText =
         'position:fixed;left:50%;bottom:80px;' +
         'background:rgba(0,0,0,.78);color:#fff;' +
@@ -15211,13 +13720,12 @@
       try { window.open(url, '_blank'); } catch (_) { location.href = url; }
     };
 
-    /* —— 选中监听 —— */
     const SKIP_INPUT_TYPES = /^(?:password|hidden|button|submit|reset|file|image|color|range|checkbox|radio)$/i;
     function toRectObj(r) {
       return { left: r.left, top: r.top, right: r.right, bottom: r.bottom, width: r.width, height: r.height };
     }
     function eventPointRect(e) {
-      // 取鼠标/触摸释放位置作为兜底定位点
+
       let x, y;
       if (e && e.changedTouches && e.changedTouches.length) {
         x = e.changedTouches[0].clientX; y = e.changedTouches[0].clientY;
@@ -15227,18 +13735,12 @@
       if (x == null || y == null) return null;
       return { left: x, top: y, right: x, bottom: y, width: 0, height: 0, fromEvent: true };
     }
-    // 3C：Intl.Segmenter 扩词（ECMA-402 国际化 API，Chrome 87+ / Safari 14.1+ / Firefox 125+，
-    //   平台标准、无第三方代码）。中文没有空格，双击常只选中单个字，搜/译都无意义；
-    //   Segmenter 按语言习惯切出词边界，把短选区扩到整词。纯函数：返回应扩到的
-    //   [start, end)（UTF-16 码元下标，与 Range 在文本节点里的偏移一致），扩不到返回 null。
-    //   限制：只扩「整个选区落在一个 isWordLike 词段内」的情形；Segmenter 的中文切词是
-    //   按 Unicode 词边界规则的启发式结果，不是词典分词，专名/新词边界可能与语感不符，
-    //   此时扩出的仍是合法词段、不会扩错到标点或空格里。
+
     function ncWordSegmentFor(text, start, end) {
       try {
         if (!text || typeof Intl === 'undefined' || !Intl.Segmenter) return null;
         if (start == null || end == null || start < 0 || start > end || end > text.length) return null;
-        if (end - start > 12) return null; // 已选够长，不扩
+        if (end - start > 12) return null;
         var seg = new Intl.Segmenter(undefined, { granularity: 'word' });
         var parts = seg.segment(text);
         for (var it = parts[Symbol.iterator](), cur = it.next(); !cur.done; cur = it.next()) {
@@ -15255,7 +13757,6 @@
       let text = '';
       if (sel && sel.rangeCount) text = sel.toString().trim();
 
-      // 输入框选中文本优先走独立分支
       const ae = document.activeElement;
       if ((!text || text.length === 0) && ae && (ae.tagName === 'INPUT' || ae.tagName === 'TEXTAREA') && ae.isConnected && !ae.disabled && ae.readOnly !== true) {
         const t = (ae.type || 'text').toLowerCase();
@@ -15283,9 +13784,6 @@
         return null;
       }
 
-      // 3C：短选区（≤12 字）按 Intl.Segmenter 扩到整词：双击中文常只选中单个字，
-      //   扩词后搜索/翻译才有意义。只在选区落在单个文本节点内时扩；扩失败（无 Segmenter /
-      //   已是整词 / 跨词段）一律保持原选区不动。改的是用户当前选区本身（与编辑器双击选词一致）。
       try {
         if (sel && sel.rangeCount && text.length <= 12) {
           var _rg = sel.getRangeAt(0);
@@ -15300,15 +13798,13 @@
       if (sel && sel.rangeCount) {
         const range = sel.getRangeAt(0);
 
-        // 1. 首选 range 包围盒
         const br = range.getBoundingClientRect();
         if (br && (br.width > 0 || br.height > 0)) return { text, rect: toRectObj(br) };
 
-        // 2. B站/动态站点中 range 包围盒可能为 0，但 getClientRects 仍有精确行盒
         try {
           const rects = range.getClientRects();
           if (rects && rects.length) {
-            // 取面积最大的行盒，避免取到零宽光标盒
+
             let best = null;
             for (let i = 0; i < rects.length; i++) {
               const cr = rects[i];
@@ -15319,7 +13815,6 @@
           }
         } catch (_) {}
 
-        // 3. 从选区起点向上找包含该段文字的最小元素（限制在 6 层内，且不能是 body/html）
         try {
           const sample = text.slice(0, 30);
           let node = range.startContainer;
@@ -15336,12 +13831,9 @@
         } catch (_) {}
       }
 
-      // 4. 兜底：用鼠标/触摸释放位置定位，避免弹框飞到页面顶部
       const evRect = eventPointRect(e);
       if (evRect) return { text, rect: evRect };
 
-      // 【B-划词-04 失效诊断】文本有但 4 级定位全部失败（range 无可见矩形 + 祖先无包含 + 兜底无事件坐标）：
-      // 多半是选区落在隐藏/display:none 的克隆节点或不可见容器中。
       dbg('[NetClean] readSelection: text 拿到但所有定位失败 (text="' + text.slice(0, 24) + (text.length > 24 ? '…' : '') +
           '", hasEventRect=' + !!evRect + ')，返回 null');
       return null;
@@ -15351,18 +13843,13 @@
       if (!bar || !rect) return;
       const h = bar.offsetHeight;
       const vh = window.innerHeight;
-      // 【B-划词-07 修复】bar 现在是 position:fixed（脱锚 documentElement 顶层，免疫 React Portal 覆盖），
-      //   getBoundingClientRect 返回的 rect 是 viewport 坐标——bar.style.top/left 必须也是 viewport 坐标，
-      //   不能再加 window.scrollY。原 absolute 算法 `sy + rect.bottom + 8` 会让 T 永远落在视口外（页面
-      //   中段选文字时 panel 看不见，仅在第一屏生效）。
+
       let T = rect.bottom + 8;
       if (T + h > vh - 10) T = rect.top - h - 8;
       T = Math.max(10, T);
-      // 来自事件坐标时 width=0，以该点为中心水平对齐
+
       const centerX = rect.width > 0 ? rect.left + rect.width / 2 : rect.left;
-      // 【边界划词修复】原先直接 centerX + translateX(-50%)：选中文字/网址贴近视口左右边缘时，
-      //   半个工具条会被推到屏幕外（左侧最开头的按钮直接看不见）。按工具条实际宽度夹取中心点，
-      //   clientWidth 排除滚动条；offsetWidth 在本函数执行前已 appendChild，可同步量到。
+
       const _vwBar = (document.documentElement && document.documentElement.clientWidth) || window.innerWidth || 0;
       const _cxBar = ncClampBarX(centerX, bar.offsetWidth || 0, _vwBar, 8);
       bar.style.left = _cxBar + 'px';
@@ -15382,7 +13869,7 @@
       bar.id = 'sh-bar';
       const _bsr = shMount(bar, '');
       const frag = document.createDocumentFragment();
-      // 常驻模式下若 open 引擎未出现，强制插到最前
+
       if (getScriptCfg().selSearchAlwaysShowOpenLink && !nodes.some(e => e.id === 'open')) {
         const openEng = ssEngines().find(e => e.id === 'open');
         if (openEng) nodes.unshift(Object.assign({}, openEng, { enabled: true }));
@@ -15390,7 +13877,7 @@
       nodes.forEach(e => {
         const b = document.createElement('div');
         b.className = 'sh-btn'; b.title = e.name;
-        // 键盘可达性：div 默认不可聚焦，补 tabindex/role/aria + Enter/Space 触发
+
         b.setAttribute('tabindex', '0');
         b.setAttribute('role', 'button');
         b.setAttribute('aria-label', e.name);
@@ -15408,9 +13895,7 @@
         tb.setAttribute('role', 'button');
         tb.setAttribute('aria-label', '翻译');
         tb.innerHTML = ICONS.translate;
-        // loading 锁：慢网络下连点会并发多个请求并叠加多张结果卡。
-        // doTranslateAndShow 内部有 transSeq 竞态保护，但无「完成」回调可挂，
-        // 故用 1200ms 视觉/防抖锁作为折中（结果面板出现后自然恢复可点）。
+
         let _transPending = false;
         const _transRun = () => {
           if (_transPending) return;
@@ -15428,17 +13913,7 @@
         frag.appendChild(tb);
       }
       _bsr.appendChild(frag);
-      // 【B-划词-08 SPA 后竖向排列真正修复】百度 SPA 会移除我们注入到 <head> 的 <style>，
-      //   导致 #sh-bar{display:flex;gap:6px;padding:8px;background:rgba(...);border:...;
-      //   border-radius:14px;box-shadow:...;font-size:13px;color:#fff;opacity:0;transform:...
-      //   ...;transition:...;will-change:...;backdrop-filter:...} 全部丢失 —— div 默认回退到
-      //   block 布局，菜单塌成竖向排列，连背景/圆角/阴影都丢了。
-      // 自包含 inline 布局（bar.style.cssText 全量重置）：display:flex + 全部布局值，
-      //   与 head CSS 选择器无关 —— 即使 head <style> 被 wipe，bar 仍保持横排+正确外观。
-      // 注意：cssText 是赋值而非 +=，因为 bar 是新建元素，无任何 inline 属性需要保留。
-      // 布局值里的 var(--sh-*) 以宿主自身声明为准（见 ncApplySelThemeToHost，下方 cssText
-      // 赋值后立即写）；<html> 上的变量只作回落。宿主声明不受 head 清空、站点暗黑
-      // !important 覆盖、跨标签页主题未重跑的影响。
+
       bar.style.cssText =
         'position:fixed;' +
         'z-index:2147483647;' +
@@ -15463,13 +13938,11 @@
         'will-change:opacity,transform;' +
         '-webkit-backdrop-filter:blur(var(--sh-blur));' +
         'backdrop-filter:blur(var(--sh-blur))';
-      // 主题变量写宿主自身（必须在 cssText 赋值之后，cssText 会整段重置 inline style）：
-      // 现读面板设置，工具条只跟它走。
+
       try { ncApplySelThemeToHost(bar); } catch (e) {}
       (document.documentElement || document.body).appendChild(bar);
       placeBar(rect);
-      // 驱动 show 动画：inline opacity/transform 覆盖初始 translateY(6px) scale(.96)，
-      //   与 placeBar 设置的 translateX(-50%) 合并。
+
       requestAnimationFrame(() => {
         bar.classList.add('sh-show');
         bar.style.opacity = '1';
@@ -15477,12 +13950,11 @@
       });
     }
 
-    /* —— 翻译与词典模块 —— */
     const ICON_SPK = '<svg viewBox="0 0 24 24"><path fill="currentColor" d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>';
     let transPanel = null;
     function removeTransPanel() {
       if (!transPanel) return;
-      // 【B-划词-08】inline 驱动 hide 动画（与 removeBar 同因；head CSS 被清空后类规则失效）
+
       transPanel.classList.remove('sh-show');
       transPanel.style.opacity = '0';
       transPanel.style.transform = 'translateX(-50%) translateY(6px)';
@@ -15494,16 +13966,14 @@
       transPanel = document.createElement('div');
       transPanel.id = 'sh-trans';
       const _tsr = shMount(transPanel, html);
-      // 【B-划词-08】同 showBar：自包含 inline 布局，免疫 head <style> 被 SPA 清空。
-      //   #sh-trans{} 里 min-width/max-width/background/border/border-radius/box-shadow/
-      //   color/opacity/transform/transition/backdrop-filter/overflow 全打包进 cssText。
+
       transPanel.style.cssText =
         'position:fixed;' +
         'z-index:2147483646;' +
         'pointer-events:auto;' +
         'top:0;left:0;' +
         'min-width:min(280px,calc(100vw - 16px));max-width:min(420px,calc(100vw - 16px));' +
-        // 翻译面板可独立配色：--tr-* 有值就用它，否则回落到工具栏的 --sh-*
+
         'background:rgba(var(--tr-bg-rgb,var(--sh-bg-rgb)),var(--tr-op,var(--sh-opacity)));' +
         'border:1px solid var(--tr-border,var(--sh-border));' +
         'border-radius:14px;' +
@@ -15515,19 +13985,19 @@
         '-webkit-backdrop-filter:blur(var(--sh-blur));' +
         'backdrop-filter:blur(var(--sh-blur));' +
         'overflow:hidden';
-      // 主题变量写宿主自身（必须在 cssText 赋值之后）：翻译面板与工具条同规则，只跟面板设置走。
+
       try { ncApplySelThemeToHost(transPanel); } catch (e) {}
       (document.documentElement || document.body).appendChild(transPanel);
       const h = transPanel.offsetHeight;
-      // 【B-划词-07】transPanel 现在是 position:fixed，用 viewport 坐标不再加 scrollY
+
       let T = rect.bottom + 4;
       if (T + h > window.innerHeight - 10) T = rect.top - h - 4;
       T = Math.max(10, T);
-      // 【边界划词修复】与工具条同因：贴边划词时翻译卡会溢出屏幕左/右缘。
+
       const _vwTrans = (document.documentElement && document.documentElement.clientWidth) || window.innerWidth || 0;
       transPanel.style.left = ncClampBarX(rect.left + rect.width / 2, transPanel.offsetWidth || 0, _vwTrans, 8) + 'px';
       transPanel.style.top = T + 'px';
-      // 【B-划词-08】inline 驱动 show 动画（与 removeTransPanel 配对；类规则依赖 head CSS）
+
       requestAnimationFrame(() => {
         transPanel.classList.add('sh-show');
         transPanel.style.opacity = '1';
@@ -15539,8 +14009,7 @@
       _tsr.querySelectorAll('.sh-tr-suggest').forEach(el => {
         el.onclick = ev => { ev.stopPropagation(); removeTransPanel(); doTranslateAndShow(el.textContent, rect); };
       });
-      // 长文展开/收起：切换所在块的 .sh-tr-open（原文块 / 译文包），按钮文案随之翻转；
-      // 展开后卡片变高，若底边超出视口就把整卡往上挪一点，避免译文尾巴看不到。
+
       _tsr.querySelectorAll('.sh-tr-more').forEach(el => {
         el.onclick = ev => {
           ev.stopPropagation();
@@ -15559,7 +14028,7 @@
     function repositionTransPanel(rect) {
       if (!transPanel) return;
       const h = transPanel.offsetHeight;
-      // 【B-划词-07】position:fixed → viewport 坐标，不再加 scrollY
+
       let T = rect.bottom + 4;
       if (T + h > window.innerHeight - 10) T = rect.top - h - 4;
       T = Math.max(10, T);
@@ -15582,7 +14051,7 @@
         }
       }
       return new Promise((resolve, reject) => {
-        try { ncNetLog(url, 'translate'); } catch (e) {} // 记最终去向（含用户代理时记代理地址）
+        try { ncNetLog(url, 'translate'); } catch (e) {}
         GM_xmlhttpRequest({
           method: opts.method || 'GET', url,
           headers: opts.headers || {}, data: opts.data, timeout: 15000,
@@ -15595,8 +14064,7 @@
         });
       });
     }
-    /* 【v1.0.5 增强】dt=bd 追加词典块（词性 + 词条 + 反向翻译），兜底卡不再是干巴巴一行；
-       data[0] 仍是逐段译文，data[1] 是 [ [词性, [词条...], [反向...], 分数], ... ] */
+
     async function googleTranslate(text, target) {
       const url = 'https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=' + target + '&dt=t&dt=bd&q=' + encodeURIComponent(text);
       const data = await gmFetch(url);
@@ -15610,10 +14078,7 @@
       });
       return { text: (data[0] || []).map(s => s[0] || '').join(''), from: data[2] || '', families };
     }
-    /* 【v1.0.5 新增】MyMemory 免费翻译兜底（api.mymemory.translated.net）
-       为什么需要它：translate.googleapis.com 在国内被墙，GM_xmlhttpRequest 也翻不过 GFW，
-       导致「iciba 不收录 + Google 不可达」双失败。MyMemory 国内直连可达、免密钥（实测「售价」→ Selling price）。
-       注意免费额度：匿名约 5000 字符/天/IP，超限会返回 MYMEMORY WARNING 文本，须识别为失败 */
+
     async function myMemoryTranslate(text, target) {
       const from = detectLang(text) === 'zh' ? 'zh' : 'en';
       const to = target || (from === 'zh' ? 'en' : 'zh');
@@ -15621,16 +14086,14 @@
       const data = await gmFetch('https://api.mymemory.translated.net/get?q=' + encodeURIComponent(text) + '&langpair=' + from + '|' + to);
       const txt = (data && data.responseData && data.responseData.translatedText) || '';
       if (!txt || /MYMEMORY WARNING/i.test(txt)) throw new Error('MyMemory 无结果（额度或语言对不支持）');
-      /* 全量适配：matches 是多译者候选（translation / match 置信度 / subject / created-by），
-         面板按候选列表渲染，不只甩一行 */
+
       const candidates = (data.matches || [])
         .filter(m => m && m.translation && m.translation !== txt)
         .slice(0, 4)
         .map(m => ({ t: m.translation, q: m.match, by: m['created-by'] || m.createdBy || m.subject || '' }));
       return { text: txt, from: from, candidates };
     }
-    /* 兜底竞速：Google 与 MyMemory 同时发起，谁先成功用谁 ——
-       国内 MyMemory 秒回（Google 要等 15s 超时才放弃），海外 Google 更快，两端体验都不劣化 */
+
     function firstFulfilled(promises) {
       return new Promise((resolve, reject) => {
         const errs = []; let pending = promises.length;
@@ -15654,9 +14117,7 @@
       const query = 'client=6&key=1000006&timestamp=' + now + '&word=' + encodeURIComponent(w) + '&signature=' + signature;
       const apiUrl = 'https://dict.iciba.com/dictionary/word/query/web?' + query;
       let data;
-      /* 【v1.0.5 修复】请求失败必须向上抛，不能吞成 null：
-         吞掉后 icibaErr 为空，面板会误报「词典未收录」，用户被引去怀疑词库而不是网络/TM授权。
-         真正的「未收录」走函数末尾的 result 空守卫返回 null，两种情况从此可区分 */
+
       try { data = await gmFetch(apiUrl); } catch (e) { throw (e || new Error('网络错误')); }
       if (!data || data.status !== 1 || !data.message) return null;
       const msg = data.message;
@@ -15745,9 +14206,7 @@
         const url = 'https://fanyi-api.baidu.com/api/trans/vip/translate?q=' + encodeURIComponent(word)
           + '&from=zh&to=en&appid=' + appId + '&salt=' + salt + '&sign=' + sign + '&action=1';
         const data = await gmFetch(url);
-        /* 【v1.0.5 P0 修复】不再把「密钥错/网络挂」吞成 null：
-           吞掉后用户配了百度密钥却查不到词，永远不知道是密钥错了。
-           error_code 带上 error_msg（如 54001 签名错误）向上抛，由调用方 dbg 记录并按需展示 */
+
         if (!data) throw new Error('百度词典请求失败（网络）');
         if (data.error_code) throw new Error('百度词典错误 ' + data.error_code + (data.error_msg ? '：' + data.error_msg : ''));
         const result = { pinyin: '', en: [], zh: [] };
@@ -15845,14 +14304,8 @@
       if (url) { try { const a = new Audio(url); a.play().catch(() => speak(word, lang)); return; } catch (_) {} }
       if (word) speak(word, lang);
     }
-    /* 划词头统一截断 + 原文块共用：
-       head 只放前 40 字（+…），全文一律走 body 的可收起原文块 ——
-       iciba 句子翻译会把整段原文当 d.word / o.src 塞进 head；上一轮只修了
-       renderTransRich，renderIciba / renderFull / renderDict 仍全文摊开
-       （MIT License 约 1000 字直接把弹窗撑满，Na 2026-12-10 真机反馈）。
-       srcBlock：原文 >120 字才出块（默认收起 3 行 + 展开/收起按钮），
-       短文本返回 ''，不添一块 UI；样式/展开接线与上一轮同一套。 */
-    const TR_HEAD = '<div class="sh-tr-head"><span class="sh-tr-word">'; // 划词翻译头（5 条渲染路径共用）
+
+    const TR_HEAD = '<div class="sh-tr-head"><span class="sh-tr-word">';
     function headWord(s) {
       const t = String(s == null ? '' : s);
       return t.length > 40 ? t.slice(0, 40) + '…' : t;
@@ -15892,16 +14345,13 @@
         + '<div class="sh-tr-body"><div class="sh-tr-trans">' + esc(text) + '</div></div>'
         + '<div class="sh-tr-engine">' + esc(engine) + '</div>';
     }
-    /* 【v1.0.5 新增】兜底翻译富卡片：对齐 iciba 卡的信息密度 ——
-       主译文 + 词性/词条/反向翻译（Google dt=bd）+ 多译者候选（MyMemory matches），
-       不再是干巴巴一行字。所有块可选，缺就跳过 */
+
     function renderTransRich(o) {
       let html = TR_HEAD + esc(headWord(o.src)) + '</span>'
         + '<span class="sh-tr-speak" data-word="' + esc(o.src) + '" data-lang="' + (o.from === 'zh' || detectLang(o.src) === 'zh' ? 'zh-CN' : 'en-US') + '">' + ICON_SPK + '</span>'
         + (o.from ? '<span class="sh-tr-ph"><span class="sh-tr-spk">检测</span>' + esc(o.from) + '</span>' : '')
         + '</div><div class="sh-tr-body">';
-      // 长文本分块：原文超过 120 字时单独成块（默认收起 3 行，可展开看全文）；
-      // 译文超过 600 字默认收起 8 行，可展开。短文本保持原样，不多一块 UI。
+
       html += srcBlock(o.src);
       if (o.text && o.text.length > 600) {
         html += '<div class="sh-tr-trans-wrap"><div class="sh-tr-trans sh-tr-clamp">' + esc(o.text) + '</div>'
@@ -16003,18 +14453,16 @@
     const ENGINE_NAMES = { iciba: 'iciba 词典', mymemory: 'MyMemory', google: 'Google Translate', deepl: 'DeepL', baidu: '百度翻译', custom: '自定义 API' };
     async function translateWith(text, target) {
       const TR = ssTrans();
-      /* 【v1.0.5 P2 修复】未知引擎显式报错，不再静默当 Google 跑——
-         否则配置串损坏/未来新增引擎 id 时，用户看到的是 Google 超时，排查方向全错 */
+
       const KNOWN_ENGINES = ['iciba', 'google', 'mymemory', 'deepl', 'baidu', 'custom'];
       if (TR.engine && !KNOWN_ENGINES.includes(TR.engine)) throw new Error('未知翻译引擎：' + TR.engine + '（请到「划词搜索 → 翻译设置」重新选择）');
       if (TR.engine === 'deepl') return await deepLTranslate(text, target, TR.deeplKey);
       if (TR.engine === 'baidu') return await baiduTranslate(text, target, TR.baiduId, TR.baiduKey);
       if (TR.engine === 'custom') return await customTranslate(text, target, TR.customUrl, TR.customKey);
-      /* 【v1.0.5】显式选择了 google / mymemory 就直连该引擎（用户明确指定，不代做主）；
-         只有 iciba 词典引擎（仅能查词）的兜底才走 Google / MyMemory 竞速 */
+
       if (TR.engine === 'mymemory') return await myMemoryTranslate(text, target);
       if (TR.engine === 'google') return await googleTranslate(text, target);
-      /* 默认（含 iciba）：竞速兜底 —— 国内 MyMemory 快，海外 Google 快 */
+
       return await translateRace(text, target);
     }
     function pickMainEngWord(text) {
@@ -16051,7 +14499,7 @@
         if (TR.forceAutoTarget !== false) { if (srcLang === 'zh') tgt = 'en'; else if (srcLang === 'en') tgt = 'zh'; }
         const r = await translateRace(trimmed, tgt).catch(e => ({ _err: e.message }));
         if (r && !r._err) { showResult(renderTransRich({ src: trimmed, text: r.text, from: r.from, families: r.families || [], candidates: r.candidates || [], engine: '兜底 · Google / MyMemory' })); return; }
-        // iciba 仅查词典；句子/中文需走兜底竞速，Google 在国内常被拦截、MyMemory 免费额度有限
+
         const reason = icibaErr ? ('iciba 请求失败：' + icibaErr) : 'iciba 词典未收录该内容（仅支持单词释义，句子请走翻译引擎）';
         const tip = (!TR.proxyUrl)
           ? '。两条兜底都失败：可在「划词搜索 → 翻译设置」填 CORS 代理前缀，或把引擎改为 DeepL / 百度翻译并填密钥'
@@ -16075,7 +14523,7 @@
           } else {
             const engWord = trans ? pickMainEngWord(trans.text) : '';
             const dict = engWord ? await freeDictLookup(engWord).catch(() => null) : null;
-            /* 【v1.0.5】百度词典错误不再与「无词条」混同：记录错误，全失败时如实展示 */
+
             const baiduDict = (TR.baiduId && TR.baiduKey) ? await baiduDictLookup(trimmed, TR.baiduId, TR.baiduKey).catch(e => { baiduDictErr = (e && e.message) || '请求失败'; dbg('[NetClean] 百度词典查询失败：' + baiduDictErr); return null; }) : null;
             if (baiduDict || dict) { showResult(renderFull({ src: trimmed, srcLang: 'zh', trans: trans ? trans.text : null, dict: dict, baiduDict: baiduDict, engineName })); return; }
           }
@@ -16086,14 +14534,13 @@
         let tgt = TR.target || 'zh';
         if (TR.forceAutoTarget !== false) { if (srcLang === 'zh') tgt = 'en'; else if (srcLang === 'en') tgt = 'zh'; }
         const r = await translateWith(text, tgt);
-        /* 【v1.0.5】短语结果也走富卡片：带出 Google 词典块 / MyMemory 候选列表，与 iciba 卡同信息密度 */
+
         showResult(renderTransRich({ src: String(text).trim(), text: r.text, from: r.from, families: r.families || [], candidates: r.candidates || [], engine: engineName }));
       } catch (e) {
         if (seq === transSeq) showTransPanel(rect, '<div class="sh-tr-err">翻译失败：' + esc(e.message) + '</div>');
       }
     }
 
-    /* —— 注入样式（弹条 / 翻译面板 / toast）—— */
     GM_addStyle(`
 :root{--sh-bg-rgb:42,42,46;--sh-text:#fff;--sh-opacity:1;--sh-blur:0px;--sh-hover-rgb:255,255,255;--sh-hover-op:.18;--sh-border:transparent}
 #sh-bar{position:absolute;z-index:${NC_Z_TOP};display:flex;gap:6px;padding:8px;background:rgba(var(--sh-bg-rgb),var(--sh-opacity));border:1px solid var(--sh-border);border-radius:14px;box-shadow:0 6px 22px rgba(0,0,0,.22);font-size:13px;opacity:0;transform:translateY(6px) scale(.96);transition:opacity .12s ease,transform .16s cubic-bezier(.25,.8,.25,1);will-change:opacity,transform;-webkit-backdrop-filter:blur(var(--sh-blur));backdrop-filter:blur(var(--sh-blur));color:var(--sh-text)}
@@ -16106,7 +14553,6 @@
 @media (prefers-reduced-motion: reduce){#sh-bar,#sh-trans,.sh-toast{transition:none!important}}
 `);
 
-    // 弹条/翻译面板内部样式：注入到各自的 Shadow DOM，隔离站点 CSS 污染
     const SH_INNER_CSS = `
 .sh-btn{width:36px;height:36px;display:flex;align-items:center;justify-content:center;color:var(--sh-text);border-radius:10px;cursor:pointer;transition:background .15s,transform .15s}
 .sh-btn:hover{background:rgba(var(--sh-hover-rgb),var(--sh-hover-op));transform:translateY(-2px)}
@@ -16119,9 +14565,7 @@
 .sh-tr-ph{font-size:14px;opacity:.7;font-family:Consolas,monospace}
 .sh-tr-ph .sh-tr-spk{font-size:11px;opacity:.6;margin-right:2px}
 .sh-tr-phs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:6px}
-/* 长文本可读：正文区可滚动（52vh/380px 取小）、滚动条细且与玻璃风格一致；
-   所有文本块都允许断词换行，长串 URL/无空格长句不再被 overflow:hidden 横向截断；
-   译文保留换行（pre-wrap），多段译文不再挤成一段。 */
+
 .sh-tr-body{padding:0 14px 12px;max-height:min(52vh,380px);overflow-y:auto;scrollbar-width:thin;scrollbar-color:rgba(128,128,128,.45) transparent}
 .sh-tr-body::-webkit-scrollbar{width:6px}
 .sh-tr-body::-webkit-scrollbar-track{background:transparent}
@@ -16136,9 +14580,7 @@
 .sh-tr-ex{margin:4px 0 4px 24px;font-size:12px;font-style:italic;opacity:.7;padding-left:8px;border-left:2px solid currentColor;overflow-wrap:break-word}
 .sh-tr-def-num{display:inline-block;min-width:18px;height:18px;line-height:18px;text-align:center;font-size:11px;font-weight:600;background:#1677ff;color:#fff;border-radius:9px;margin-right:6px;vertical-align:middle}
 .sh-tr-trans{font-size:14px;font-weight:600;margin-top:4px;overflow-wrap:break-word;white-space:pre-wrap;line-height:1.7}
-/* 原文 / 译文分块 + 长文展开收起：原文超过 120 字才出现原文块（默认收起 3 行），
-   译文超过 600 字默认收起 8 行；点「展开」后整块展开，卡片底边若超出视口会自动上移。
-   中性半透明底 + 已有 #1677ff 点缀色，浅/深主题（--tr-*/--sh-*）下都可读。 */
+--sh-*）下都可读。 */
 .sh-tr-src{margin:2px 0 8px;padding:8px 10px;border:1px solid rgba(128,128,128,.22);border-radius:8px;background:rgba(128,128,128,.07)}
 .sh-tr-src-label{font-size:11px;opacity:.55;margin-bottom:4px}
 .sh-tr-src-text{font-size:13px;line-height:1.65;opacity:.85;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:break-word;white-space:pre-wrap}
@@ -16153,20 +14595,14 @@
 @keyframes sh-spin{to{transform:rotate(360deg)}}
 .sh-tr-err{padding:16px 14px;color:#ff6b6b;font-size:13px}`;
 
-    // 安全挂载：优先 Shadow DOM 隔离站点 CSS；不支持时降级为直接挂宿主（旧行为）
     function shMount(host, html) {
       try { const sr = host.attachShadow({ mode: 'open' }); sr.innerHTML = '<style>' + SH_INNER_CSS + '</style>' + html; return sr; }
       catch (e) { host.innerHTML = html; return host; }
     }
 
-    /* —— 启动 —— */
     applyTheme();
     try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { if (ssTheme().mode === 'auto') applyTheme(); }); } catch (_) {}
-    // P0 门控（Lane B 遗留）：划词条 time 模式 60s 轮询只在模式为 time 时注册，
-    //   其它模式取消，不再常驻空转（原先无条件注册，每分钟醒一次只为查模式）。
-    //   与护眼时间表 ncEyeScheduleSync() 同款写法；ncInterval 同 id 先清旧再建新，
-    //   注册即幂等。启动时上面 applyTheme() 内同步一次；面板改模式后 applyTheme()
-    //   再同步，无需刷新（故这里不再单独调一次，避免一次启动注册两次）。
+
     function ncSelThemeTimeSync() {
       try {
         if (ssTheme().mode === 'time') {
@@ -16177,7 +14613,6 @@
       } catch (e) {}
     }
 
-    /* —— 划词监听（捕获模式，不受页面 stopPropagation 影响）—— */
     function isInTextInput(el) {
       if (!el) return false;
       if (el.tagName === 'TEXTAREA') return true;
@@ -16196,28 +14631,19 @@
       if (transPanel && !(e.target.closest && e.target.closest('#sh-trans'))) removeTransPanel();
     }, true);
     document.addEventListener('touchstart', e => {
-      // 移动端点空白处关弹条：部分页面 preventDefault(touchstart) 后不再触发兼容 mousedown，
-      // 只靠 mousedown 关条会导致弹条赖着不走；与 mousedown 同规则（条内触摸不关）。
+
       if (bar && !(e.target.closest && e.target.closest('#sh-bar'))) removeBar();
       if (transPanel && !(e.target.closest && e.target.closest('#sh-trans'))) removeTransPanel();
     }, { capture: true, passive: true });
-    // 触屏调选区手柄时 selectionchange 会连续触发：记下触摸进行中状态，供下方判定
-    // 「只移位、不删除」；pointerdown/pointercancel 覆盖触摸与触控笔，松手复位借用下方
-    // 已有的 pointerup（非鼠标分支），不再单挂 touchstart/touchend/pointerup 三个监听器。
+
     document.addEventListener('pointerdown', e => { if (e.pointerType && e.pointerType !== 'mouse') _ncSelTouching = true; }, true);
     document.addEventListener('pointercancel', e => { if (e.pointerType && e.pointerType !== 'mouse') { _ncSelTouching = false; _ncSelLastTouchEnd = Date.now(); } }, true);
     document.addEventListener('selectionchange', () => {
-      // 展示后短暂宽限：避免页面自身选区 UI（如 B站复制条）误清选区而误删弹条。
-      // 注意：早期版本会在 activeElement 是文本输入框时清空 lastText，
-      // 但同一次 selectionchange 紧接着比较 info.text !== lastText 必然成立（info 来自外部页面 selection），
-      // 导致刚显示的 bar 在 300ms 后被误删（B-划词-01：百度 #kw 里 Ctrl+A+粘贴后划词失效）。
-      // mouseup/keyup 里的 isInTextInput(ae) && info.text === lastText 短路已经处理了"重复显示同一文本"，不需要此处清空。
+
       if (bar && Date.now() - barShownAt > 300) {
         const info = readSelection(null);
         if (!info || info.text !== lastText) {
-          // 触屏调选区手柄：手指未离开时 selectionchange 连续触发且文本一直在变，
-          // 旧逻辑会把弹条删掉；改为只跟随选区移位（不删、不改 lastText），松手后
-          // touchend/pointerup 的 showBarSafe 再用最终文本重建弹条。
+
           if (info && (_ncSelTouching || Date.now() - _ncSelLastTouchEnd < 400)) {
             placeBar(info.rect);
             if (transPanel) repositionTransPanel(info.rect);
@@ -16235,10 +14661,7 @@
         lastRAF = 0;
         const info = readSelection(e);
         if (!info) {
-          // 【B-划词-04 失效诊断】mouseup 命中但 readSelection 拿不到选区：
-          // 可能 ① window.getSelection() 范围为空（百度 SPA 后偶发 selection 被自家脚本重置）；
-          //     ② activeElement 是 INPUT/TEXTAREA 但内部 selectionStart===selectionEnd；
-          //     ③ 选中范围超过 2000 字符被主动拒绝。
+
           dbg('[NetClean] mouseup: readSelection=null, target=' + (e.target && e.target.tagName) +
               ', ae=' + (document.activeElement && document.activeElement.tagName) +
               ', href=' + (typeof HREF === 'function' ? HREF() : HREF));
@@ -16262,7 +14685,7 @@
         if (!info || info.text === lastText) return;
         if (!barEl) showBarSafe(info.text, info.rect);
       } else {
-        // 触屏手柄拖动结束：清掉「触摸进行中」标记（供 selectionchange 判定；400ms 余晖靠 _ncSelLastTouchEnd）。
+
         _ncSelTouching = false; _ncSelLastTouchEnd = Date.now();
         if (e.target.closest && (e.target.closest('#sh-bar') || e.target.closest('#sh-trans'))) return;
         setTimeout(() => {
@@ -16273,7 +14696,7 @@
         }, 100);
       }
     }, true);
-    // 移动端触摸选择（兼容 Kiwi/Yandex 等手机油猴浏览器）
+
     document.addEventListener('touchend', e => {
       if (e.target.closest && (e.target.closest('#sh-bar') || e.target.closest('#sh-trans'))) return;
       setTimeout(() => {
@@ -16303,10 +14726,7 @@
       }, 60);
     }, { passive: true });
     dbg('[NetClean] 划词搜索初始化完成，已挂载 document 全局监听器（mousedown/selectionchange/mouseup/pointerup/touchend/keyup/keydown/scroll）');
-    // 【B-划词-05 真正修复】暴露闭包重置函数，让 SPA hook 在百度 React 重写切换结果页后
-    //   主动 removeBar + 清空 lastText/lastRAF/barShownAt/transPanel 等所有内部状态，
-    //   等价于"重新 init"——用户视角即"刷新就恢复"。scheduleProcess() 只跑 getActiveHandlers()
-    //   （processBaidu 等 DOM 处理器），不重跑 initSelectionSearch，所以必须显式 reset 内部状态。
+
     try {
       window.__NC_RESET_SELECTION = function() {
         try { removeBar(); } catch (e) { dbg('[NetClean] reset removeBar 异常', e); }
@@ -16319,7 +14739,7 @@
       };
       dbg('[NetClean] 已暴露 window.__NC_RESET_SELECTION() —— SPA hook 会在 URL 变化时自动调');
     } catch (e) { dbg('[NetClean] 暴露 __NC_RESET_SELECTION 失败', e); }
-    // 【B-划词-04 手动诊断】失效页面无需自动 dbg，直接在 Console 调 window.__NC_SEL_DEBUG() 查看 selection / activeElement / readSelection 实时状态
+
     try {
       window.__NC_SEL_DEBUG = function() {
         try {
@@ -16332,25 +14752,25 @@
             bar: !!bar,
             lastText: lastText ? lastText.slice(0, 60) : '',
             barShownAtDeltaMs: barShownAt ? (Date.now() - barShownAt) : null,
-            // 当前 selection 状态
+
             sel_rangeCount: sel ? sel.rangeCount : null,
             sel_anchorNode: sel && sel.anchorNode ? (sel.anchorNode.nodeType === 1 ? ('<' + sel.anchorNode.tagName + (sel.anchorNode.id ? '#' + sel.anchorNode.id : '') + '>') : '#text') : null,
             sel_focusNode: sel && sel.focusNode ? (sel.focusNode.nodeType === 1 ? ('<' + sel.focusNode.tagName + (sel.focusNode.id ? '#' + sel.focusNode.id : '') + '>') : '#text') : null,
             sel_collapsed: sel ? sel.isCollapsed : null,
             sel_textLen: sel ? sel.toString().length : 0,
             sel_textPreview: sel ? sel.toString().slice(0, 80) : null,
-            // activeElement 状态
+
             ae_tag: ae ? ae.tagName : null,
             ae_id: ae ? ae.id : null,
             ae_class: ae ? (typeof ae.className === 'string' ? ae.className.slice(0, 60) : '') : null,
             ae_isTextInput: ae ? isInTextInput(ae) : null,
-            // readSelection 输出
+
             readSelection_result: info,
-            // DOM 状态
+
             bodyHasBar: !!document.getElementById('sh-bar'),
             bodyHasTransPanel: !!document.getElementById('sh-trans'),
             hideRules: document.documentElement.className,
-            // 模块健康
+
             shMounts: window.__NC_DEBUG ? '?ncdebug 已开启' : '?ncdebug 未开启，建议加 ?ncdebug=1 重测'
           };
           try { console.log('%c[NetClean __NC_SEL_DEBUG]', 'color:#3b82f6;font-weight:bold'); } catch (_) {}
@@ -16424,7 +14844,7 @@
       </div>
       <style>
         .adc-onboard-backdrop * { box-sizing:border-box; }
-        /* 3B · 液态玻璃：面层走 --nc-pop 同值（rgba .66）+ blur 28；body 级拿不到令牌用字面量，夜间见下方 html.nc-ui-dark 规则。 */
+        
         .adc-onboard-card { width:600px; max-width:100%; max-height:calc(100vh - 40px); background:rgba(255,255,255,.66); backdrop-filter:blur(28px) saturate(1.7); -webkit-backdrop-filter:blur(28px) saturate(1.7); border:1px solid rgba(255,255,255,.55); border-radius:24px; box-shadow:0 32px 100px rgba(0,0,0,.35), 0 0 0 1px rgba(255,255,255,.1); overflow:hidden; display:flex; flex-direction:column; animation:adcOnboardIn .35s cubic-bezier(.34,1.56,.64,1); }
         @keyframes adcOnboardIn { from { opacity:0; transform:translateY(20px) scale(.96); } to { opacity:1; transform:translateY(0) scale(1); } }
         .adc-onboard-header { padding:26px 30px 18px; background:linear-gradient(135deg,rgba(240,249,255,.55) 0%,rgba(224,242,254,.45) 100%); border-bottom:1px solid rgba(15,23,42,.08); display:flex; align-items:center; justify-content:space-between; gap:12px; }
@@ -16453,7 +14873,7 @@
         .adc-onboard-btn-text { background:transparent; color:#94a3b8; border-color:transparent; }
         .adc-onboard-btn-text:hover { color:#64748b; background:transparent; }
         .adc-onboard-btn:disabled { opacity:.6; cursor:not-allowed; transform:none !important; box-shadow:none; }
-        /* 3B · 知晓确认行：独占 footer 第一行，勾选后才解锁两个「同意」按钮（不再等计时器）。 */
+        
         .adc-onboard-ack { display:flex; align-items:flex-start; gap:8px; flex:1 1 100%; font-size:12.5px; color:#475569; line-height:1.6; cursor:pointer; margin-bottom:2px; }
         .adc-onboard-ack input { margin-top:2px; accent-color:#1677ff; width:15px; height:15px; flex:none; cursor:pointer; }
         .adc-onboard-footer { padding:18px 30px 24px; border-top:1px solid rgba(15,23,42,.08); display:flex; flex-wrap:wrap; justify-content:flex-end; gap:12px; background:rgba(255,255,255,.14); }
@@ -16472,7 +14892,7 @@
           .adc-onboard-title { font-size:20px; }
           @media (prefers-reduced-motion: reduce){ .adc-onboard-feature, .adc-onboard-btn, .adc-onboard-card, .adc-onboard-backdrop{transition:none!important;animation:none!important} .adc-onboard-feature:hover{transform:none} }
         }
-        /* 3B · 夜间玻璃：面层 rgba(22,24,34,.78)（与 --nc-pop 夜间值一致）；引导页可能在面板从未打开时弹出，类名由 maybeShowOnboarding 里的 ncSyncUiDarkClass() 同步。 */
+        
         html.nc-ui-dark .adc-onboard-card{background:rgba(22,24,34,.78);border-color:rgba(120,170,225,.2);color:#dbe7f5}
         html.nc-ui-dark .adc-onboard-header{background:linear-gradient(135deg,rgba(96,165,250,.16),rgba(59,130,246,.06));border-bottom-color:rgba(140,175,215,.18)}
         html.nc-ui-dark .adc-onboard-title{color:#eaf2ff}
@@ -16495,7 +14915,7 @@
         html.nc-ui-dark .adc-onboard-btn-text:hover{color:#c2d4e8}
       </style>
     `;
-    // 3B · 引导页可能在面板从未打开时弹出，先同步 html.nc-ui-dark，夜间玻璃规则才能生效。
+
     try { ncSyncUiDarkClass(); } catch (e) {}
     (document.body || document.documentElement).appendChild(card);
     const enableRecommended = () => {
@@ -16503,11 +14923,10 @@
       ['kgbaidued','kggoogleed','kgbinged','kgyoued','kgbilied','kgzhihued','kgdoubaned','kgweiboed','kgweixined','csdnAd','csdnLink'].forEach(k => { if (k in b) b[k] = true; });
       setConfig(cfg);
     };
-    // 同意并启动核心功能（门控放行的唯一入口）
+
     const acceptAndBoot = () => {
       GM_setValue('adc_legal_accepted', '1');
-      // 记录已同意的「免责声明指纹」：以后仅当免责声明正文实质变化（指纹不同）时才重新征询。
-      // v1.2.0 起不再写 legalAcceptedVersion —— 门控判定只依赖指纹，该键从未被任何代码读取（死键）。
+
       try { GM_setValue('legalAcceptedHash', LEGAL_HASH); } catch (e) { dbg('[NetClean] 记录使用条款同意状态失败（下次进入会重复征询）', e); }
       card.remove();
       bootCore();
@@ -16515,10 +14934,7 @@
     const skipBtn = card.querySelector('#adc-ob-cancel');
     const minBtn = card.querySelector('#adc-ob-min');
     const recBtn = card.querySelector('#adc-ob-rec');
-    // 「暂不使用」：
-    //   * 首次安装（从未同意过）→ 只写 sessionStorage（本次会话不重弹），刷新后仍会再问 —— 这是门控，理应如此。
-    //   * 条款更新后的重新征询（用户此前已同意）→ 视为"已阅新条款、沿用旧同意"，同时写入新指纹，
-    //     避免每次开新会话都被反复打扰（否则用户会陷入"每次都弹"的无限提示）。
+
     const dismissForSession = (notifyUser) => {
       card.remove();
       try { sessionStorage.setItem('adc_legal_skipped', VERSION); } catch (e) {}
@@ -16530,30 +14946,19 @@
     skipBtn.onclick = () => dismissForSession(true);
     minBtn.onclick = () => { acceptAndBoot(); };
     recBtn.onclick = () => { enableRecommended(); acceptAndBoot(); };
-    // 点击遮罩等同「暂不使用」（此前静默关闭、不提示，容易被误认为已同意）
+
     card.addEventListener('click', e => { if (e.target === card) dismissForSession(true); });
-    // 3B · 可跳过但须确认：不再强制等 5 秒，「同意」按钮改为由「我已阅读并知晓」勾选框解锁；
-    //   勾选后立即可以点，不挡启动。同意后仍按原路径写 adc_legal_accepted + 指纹并持久化，之后不再弹。
-    //   「暂不使用」始终可点（不启动，语义不变）。
+
     const ackBox = card.querySelector('#adc-ob-ack');
     const syncAgreeState = () => { const on = !!(ackBox && ackBox.checked); minBtn.disabled = !on; recBtn.disabled = !on; };
     if (ackBox) ackBox.addEventListener('change', syncAgreeState);
     syncAgreeState();
   }
 
-  // ===== 移动端常驻面板入口（移动端第一轮 P0-1）=====
-  //   背景：移动端没有可达的页内入口 —— 百度浮动 ⚙️ 3 秒就藏、油猴菜单深埋、
-  //   Ctrl+Shift+A 无键盘、百度桌面顶栏入口被 !IS_MOBILE 禁用。常驻可拖动小浮钮兜底。
-  //   复用验证码齿轮模式：pointer 事件拖动 + 点击开面板 + 长按开小菜单隐藏（刷新恢复）。
-  //   位置：默认右下 200px，避开验证码齿轮（120px）/ 视频悬浮球（92px）/ 视频增强条（150px）；
-  //   可拖动 + 位置持久化（GM 值 nc_float_entry_pos），用户可自行挪开。
-  //   百度那个 3 秒自动隐藏的 ⚙️ 保留不动（两钮功能相同，3 秒后只剩新浮钮，不重叠）。
-  //   隐藏不走油猴菜单：菜单已按用户要求精简到 4 条（verify_menu_labels 锁死），
-  //   故用长按小菜单隐藏，与齿轮的页内菜单同款语义（sessionStorage + 刷新恢复）。
   function mountMobileFloatEntry() {
     try {
       if (typeof sessionStorage !== 'undefined') {
-        // 刷新后恢复显示：sessionStorage 在刷新后仍存活，需显式清理（与验证码齿轮同款）
+
         try {
           var _nav = window.performance && window.performance.getEntriesByType && window.performance.getEntriesByType('navigation')[0];
           if (_nav && _nav.type === 'reload') sessionStorage.removeItem('nc_float_entry_hidden');
@@ -16578,8 +14983,7 @@
       }
     } catch (e) {}
     var longPressed = false;
-    // 拖动复用 11-captcha-selection.js 的 ncMakeDraggable（与验证码齿轮同一实现）；
-    // 长按 600ms 不动 → 小菜单（仅「隐藏浮钮」一项）；一动就取消长按。
+
     ncMakeDraggable(btn, 'nc_float_entry_pos', function () {
       longPressed = true;
       openFloatEntryMenu();
@@ -16590,7 +14994,7 @@
     btn.onclick = function () {
       if (btn._dragged) { btn._dragged = false; return; }
       if (longPressed) { longPressed = false; return; }
-      // 菜单开着时再点浮钮 → 收起菜单（与验证码齿轮同款切换逻辑）
+
       var m = document.getElementById('zk-float-entry-menu');
       if (m) { m.remove(); return; }
       try { openSettings(); } catch (e) {}
@@ -16610,8 +15014,7 @@
       };
       var onDocClick = function (e2) {
         var p = e2.composedPath && e2.composedPath();
-        // 长按松手那下 click 落在浮钮上：不关菜单（否则菜单刚开就被关掉）；
-        // 点浮钮本身走 onclick 的切换逻辑。
+
         if (!p || (p.indexOf(menu) < 0 && p.indexOf(btn) < 0)) closeMenu();
       };
       menu.querySelector('[data-act="hide"]').onclick = function () {
@@ -16628,30 +15031,21 @@
     (document.body || document.documentElement).appendChild(btn);
   }
 
-  // ===== 核心启动逻辑（仅在用户接受使用条款后执行）=====
   function bootCore() {
-    // 幂等守卫：bootCore 有两个入口 —— 引导页「同意」按钮（acceptAndBoot）与
-    // 老用户直通分支（LEGAL_ACCEPTED）。若两条路径在同一页面生命周期内都走到，
-    // 会让 injectCSS/startObserver/initRequestInterceptor 二次执行、GM_registerMenuCommand
-    // 重复注册、监听器泄漏。此处兜底，确保整页只启动一次。
+
     if (window.__NC_BOOTED) { if (window.__NC_DEBUG) try { console.log('[NetClean] bootCore 已启动过，跳过重复调用'); } catch (e) {} return; }
     window.__NC_BOOTED = true;
     if (window.__NC_DEBUG) try { console.log('[NetClean] bootCore 启动，版本 v' + VERSION + '，host=' + HOST); } catch (e) {}
-    // 阶段 1：CSS 注入（document-start，最高优先级）
+
     try {
       injectCSS();
       updateBaiduHotClass();
     } catch (e) { console.error('[NetClean] 阶段 1 CSS 注入失败', e); }
 
-    // 阶段 2：网络层拦截
     try { initRequestInterceptor(); } catch(e) { console.error('[NetClean] 阶段 2 网络拦截初始化失败', e); }
 
-    // 阶段 2b：B站页面世界 hook（2.0.4：画质解锁 / 防自动暂停 / 首页刷新免登录 / 直播最高画质 / WBI 签名桥；
-    //   须在 document-start、播放器发请求前注入；开关在 installBilibiliPageHooks 内按需取用。）
     try { installBilibiliPageHooks(); } catch (e) { console.error('[NetClean] 阶段 2b B站页面 hook 注入失败', e); }
 
-    // 阶段 3：通用功能初始化（逐个模块 try/catch 隔离，任一模块异常只跳过该模块，不影响其余功能）
-    // 【B-划词-03 调试增强】开启 __NC_DEBUG 时输出每个模块的初始化结果，便于诊断"SPA 后划词失效"
     onDomReady(() => {
       [['暗黑模式', applyDarkMode], ['护眼模式', applyEyeCare], ['干净复制', initCleanCopy], ['倍速控制', initVideoSpeedControl], ['验证码识别', initCaptcha], ['划词搜索', initSelectionSearch], ['拦截角标', ncUpdateAdBadge]].forEach(function(pair) {
         try {
@@ -16659,30 +15053,17 @@
           dbg('[NetClean] 模块初始化成功：' + pair[0]);
         } catch (e) {
           console.error('[NetClean] 初始化失败：' + pair[0], e);
-          // 划词初始化失败时输出更详细的栈 + 当前 URL/host，便于排查
+
           if (pair[0] === '划词搜索') {
             try { console.error('[NetClean] 划词初始化失败时的 URL:', HREF(), 'host:', HOST, 'selectionSearch 配置:', getScriptCfg().selectionSearch); } catch (x) {}
           }
         }
       });
 
-      // 【B-划词-03/05 修复说明】百度/360 SPA submit 后用 history.replaceState 推 URL（不刷新页面），
-      // 百度 React 重写搜索结果区，划词搜索闭包状态残留（bar/transPanel 指向旧 DOM、lastText
-      // 不为空会让 mouseup 时 info.text === lastText 短路不创建新 panel 等），用户视角即"刷新
-      // 就恢复、不刷就不行"。scheduleProcess() 仅重跑 getActiveHandlers()（processBaidu 等
-      // DOM 处理器），不动划词闭包变量。修复方案：监听 popstate + 拦截 pushState/replaceState，
-      // 每次 SPA URL 变化后主动：
-      //   1) 调 window.__NC_RESET_SELECTION() 重置划词闭包状态（等价于"重新 init 内部状态"）
-      //   2) 调 scheduleProcess() 让 processBaidu 跑一遍新结果（卡片美化/广告/关键词过滤/favicon）
-      // 监听器仍然只在 initSelectionSearch 阶段挂一次到 document 上（document 在 SPA 后不变），
-      // 所以不需要重新挂监听器；只要 reset 闭包状态就够。
       try {
         const onSpaUrlChange = () => {
           dbg('[NetClean] SPA URL 变化检测：', HREF(), '（host=' + HOST + '）');
-          // 【B-划词-05 真正修复】SPA 切换后百度 React 会重写搜索结果区，划词搜索的闭包状态
-          // 残留（bar/transPanel 引用旧 DOM、lastText 不为空会导致下次操作短路）→ 表现为"刷新
-          // 就恢复、不刷就不行"。scheduleProcess() 只重跑 processBaidu 处理器，不动划词闭包变量，
-          // 所以这里必须显式 reset 划词的内部状态（等价于"重新 init 内部状态"）。
+
           try {
             if (typeof window.__NC_RESET_SELECTION === 'function') {
               window.__NC_RESET_SELECTION();
@@ -16693,9 +15074,7 @@
           try { scheduleProcess(); } catch (e) { dbg('[NetClean] SPA 后 scheduleProcess 失败', e); }
         };
         window.addEventListener('popstate', onSpaUrlChange);
-        // 拦截 pushState/replaceState（Baidu SPA submit 用 replaceState）
-        // 【v1.0.5 P3 修复】幂等守卫：脚本因故重复执行时不再把包装函数再包一层（否则每次 SPA
-        // 跳转会触发 N 次 onSpaUrlChange，处理量随重载次数线性膨胀）
+
         if (!history.replaceState._ncPatched) {
           const origReplace = history.replaceState;
           history.replaceState = function() {
@@ -16717,8 +15096,6 @@
       } catch (e) { console.error('[NetClean] 阶段 3 SPA 监听注册失败', e); }
     });
 
-    // 阶段 4：注册动态处理器（声明式站点表 → 按域名分派，避免无关 handler 空转）
-    // 新增站点只需在此表追加一行，无需再写 registerHandler 调用；顺序保持与原注册一致。
     try {
       const SITE_HANDLERS = [
         { fn: processBaidu,            hosts: ['baidu.com'] },
@@ -16737,9 +15114,9 @@
         { fn: processWeixin,           hosts: ['weixin.qq.com'] },
         { fn: processYouku,            hosts: ['youku.com'] },
         { fn: processTencentVideo,     hosts: ['v.qq.com'] },
-        { fn: processOther },            // 全局兜底（无 hosts）
-        { fn: processAutoUnfold },       // 通用自动展开（站点表内生效）
-        { fn: processLinkBypass },       // 外链直达（link.* 域名）
+        { fn: processOther },
+        { fn: processAutoUnfold },
+        { fn: processLinkBypass },
         { fn: processVideoDownloader },
         { fn: process52pojie },
         { fn: initHaokanPauseAd,       hosts: ['haokan.baidu.com'] },
@@ -16752,21 +15129,12 @@
       SITE_HANDLERS.forEach(function (h) { registerHandler(h.fn, h.hosts || null); });
     } catch (e) { console.error('[NetClean] 阶段 4 处理器注册失败', e); }
 
-    // 阶段 5：启动 DOM 监听引擎
     try { startObserver(); } catch (e) { console.error('[NetClean] 阶段 5 DOM 监听引擎启动失败', e); }
 
-    // 阶段 6：菜单补注册位（已无补注册项 —— 4 条菜单全在「阶段 0」提前注册，
-    //   详见阶段 0 处的注册顺序说明。此处绝不能重复注册 panel/pauseToggle，否则 TM 菜单出现重复项。
-    //   曾经的「暗黑归属」补注册已随菜单精简删除：暗黑按站覆盖改走面板内「仅本站」。）
-
-    // 阶段 6b：全局 Esc 关闭已打开的设置面板 / 欢迎页（单次注册，无 keydown 泄漏）
     try {
       document.addEventListener('keydown', e => {
         if (e.key !== 'Escape') return;
-        // 有我们自己的顶层浮层（主题对话框 / 云备份弹窗 / nc-modal / 配置历史）打开时，Esc 交给浮层自己处理，
-        // 不关闭底下的设置面板 —— 否则按 Esc 会在"引起用户重视"的确认框外把设置面板也关掉。
-        //   3B 补 nc-modal 与 zk-cfg-hist：它俩也有自己的 Esc，之前漏在放行名单外，
-        //   按 Esc 会先关面板、再关浮层（两层一起关）；补上后只关浮层、面板保留。
+
         if (document.getElementById('zk-dlg') || document.getElementById('zk-bk-mgr') || document.getElementById('nc-modal') || document.getElementById('zk-cfg-hist')) return;
         const p = document.getElementById('zk-set-cleaner-settings');
         if (p) { if (typeof p._close === 'function') p._close(); else p.remove(); return; }
@@ -16775,15 +15143,11 @@
       });
     } catch (e) { console.error('[NetClean] 阶段 6b Esc 监听注册失败', e); }
 
-    // 阶段 6c：落盘监听已在配置模块初始化处提前挂载（不依赖本阶段，早退时也能保住改动）。
-
-    // 阶段 6d：全局未捕获错误兜底（仅调试模式输出，避免静默死掉又污染控制台）
     try {
       window.addEventListener('error', e => { if (window.__NC_DEBUG) try { console.error('[NetClean] 未捕获错误：', e.error || e.message, e.filename + ':' + e.lineno); } catch (x) {} });
       window.addEventListener('unhandledrejection', e => { if (window.__NC_DEBUG) try { console.error('[NetClean] 未处理的 Promise 拒绝：', e.reason); } catch (x) {} });
     } catch (e) { console.error('[NetClean] 阶段 6d 全局错误监听失败', e); }
 
-    // 百度页面控制面板入口
     try {
       setTimeout(() => {
         if (inHost('baidu.com') && !IS_MOBILE && getScriptCfg().baidumenu) {
@@ -16801,12 +15165,10 @@
       }, 1000);
     } catch (e) { console.error('[NetClean] 百度顶部入口注册失败', e); }
 
-    // 移动端常驻面板入口（P0-1）：只在移动端挂载；早退站点不进 bootCore，无浮钮（菜单仍可用）
     try {
       if (IS_MOBILE) mountMobileFloatEntry();
     } catch (e) { console.error('[NetClean] 移动端浮钮挂载失败', e); }
 
-    // 首次更新提示
     try {
       if (GM_getValue('adc_version') !== VERSION) {
         GM_setValue('adc_version', VERSION);
@@ -16815,33 +15177,22 @@
         }, 2000);
       }
     } catch (e) { console.error('[NetClean] 更新提示失败', e); }
-  } // bootCore 结束
+  }
 
-  // ===== 早退闸的最终执行点 =====
-  // 启动早退闸（站点级 · 生效范围）在 L2484 附近只置 NC_EARLY_EXIT_HIT 标记，
-  // 真正跳过 bootCore 在这里 —— 此时所有顶层 const/let 均已初始化，
-  // 早退站点上的面板/急救/菜单也能正常工作（不再有 TDZ 崩溃）。
   if (NC_EARLY_EXIT_HIT) {
     if (window.__NC_DEBUG) try { console.log('[NetClean] 命中早退闸（' + (NC_EARLY_EXIT && NC_EARLY_EXIT.gate) + '），跳过 bootCore'); } catch (e) {}
     return;
   }
 
-  // ===== 使用条款门控 =====
-  // 老用户（已看过旧版引导页 adc_onboarded）视为已同意；新用户或未同意者，
-  // 必须先在阅读免责声明后点击「同意」才会执行 bootCore()，否则本次脚本不激活。
-  // 点击「暂不使用」只写 sessionStorage（本次会话不重弹），刷新后仍会再次征询。
   const LEGAL_ACCEPTED = GM_getValue('adc_legal_accepted', false) || GM_getValue('adc_onboarded', false);
-  // 重新征询的条件：**仅当用户此前已同意、且存有指纹、且指纹与当前声明不一致**。
-  //   ⚠ 不可写成"没有指纹就算不一致" —— 本功能上线首日，所有存量用户的 legalAcceptedHash 都是空，
-  //     那样会把全体老用户误判为"条款有更新"而多弹一次，且跳过会无限复弹。
-  //   ⚠ 也不依赖版本号：版本号会因无关改动而变化，它不是"条款是否变更"的可靠信号；指纹才是。
+
   const LEGAL_ACCEPTED_HASH = GM_getValue('legalAcceptedHash', '');
   const LEGAL_NEEDS_RENOTIFY = LEGAL_ACCEPTED && !!LEGAL_ACCEPTED_HASH && LEGAL_ACCEPTED_HASH !== LEGAL_HASH;
   const LEGAL_SKIPPED_THIS_SESSION = (() => { try { return sessionStorage.getItem('adc_legal_skipped') === VERSION; } catch (e) { return false; } })();
   if (LEGAL_ACCEPTED && !LEGAL_NEEDS_RENOTIFY) {
     try { bootCore(); } catch (e) { console.error('[NetClean] bootCore 启动失败，脚本可能部分失效', e); }
   } else if (LEGAL_NEEDS_RENOTIFY && LEGAL_SKIPPED_THIS_SESSION) {
-    // 条款有更新但用户本次会话已选「暂不使用」：按旧版同意状态放行，避免反复打断正常使用。
+
     try { bootCore(); } catch (e) { console.error('[NetClean] bootCore 启动失败，脚本可能部分失效', e); }
   } else {
     onDomReady(maybeShowOnboarding);
