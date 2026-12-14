@@ -4,7 +4,7 @@
 > 配置只存本地浏览器，不上传。
 
 ![license](https://img.shields.io/badge/license-MIT-blue.svg)
-![version](https://img.shields.io/badge/version-3.0.3-brightgreen.svg)
+![version](https://img.shields.io/badge/version-3.0.4-brightgreen.svg)
 ![tampermonkey](https://img.shields.io/badge/Tampermonkey-4.19%2B-orange.svg)
 ![size](https://img.shields.io/badge/size-~908KB-lightgrey.svg)
 
@@ -351,19 +351,16 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 
 完整版本史（含实现细节）见 [CHANGELOG.md](https://github.com/bigoceans/NetClean/blob/main/CHANGELOG.md)。
 
-### v3.0.3（当前版本 · 2026-12-14）
+### v3.0.4（当前版本 · 2026-12-14）
+
+- 控制面板的按钮、开关标签和类目文字改为不可选中，快速点击时不会再把文字选上；输入框仍可正常复制粘贴。
+
+### v3.0.3（2026-12-14）
 
 - 补漏与回归修复：google.com.hk 搜索处理真正生效、下拉浮层滚动不再误关、报错提示不再被撤销提示吞掉、干净复制覆盖日韩文与句末标点。
 - 验证码识别缓存改为按引擎/题型区分并设上限，算术题 Token 不再被误编码；手动添加规则可按 Esc 取消。
 - B站评论加载更稳（切排序不串话、离开视频页不再拉旧评论），直播画质取最高档；YouTube 切视频自动重置旋转/翻转。
 - 一批小修：翻译缓存按目标语言区分、发音不重叠、设置输入格式校验、看板标注统计时间窗、Bing/微信/豆瓣判定收窄。
-
-### v3.0.2（2026-12-14）
-
-- 修了几处可能误删正常内容的站点规则：百度视频、掘金、知乎、360 旅游的广告判定收窄了，不会再把正常文章/按钮/容器一起藏掉或删掉；google.com.hk 的搜索处理补齐。
-- 护眼休息提醒修好了：开着时间表时提醒不再被每分钟清零，也可以单独开启提醒、不必同时开护眼蒙版。
-- 干净复制不再吞中文：链接后面跟的中文标点和汉字不会被卷进 URL，裸域名也不会被擅自改写。
-- 一批小修：360 首页控制面板入口点不开、老配置透明度迁移、云同步自定义文件名找不到、诊断报告经纬度脱敏、体检页云同步状态显示、导出文件名等。
 
 更早版本见 [CHANGELOG.md](https://github.com/bigoceans/NetClean/blob/main/CHANGELOG.md)。
 
@@ -404,5 +401,5 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 ---
 
 **最后更新**：2026-12-14
-**当前版本**：v3.0.3
+**当前版本**：v3.0.4
 **作者**：bigoceans
