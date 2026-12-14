@@ -4,9 +4,9 @@
 > 配置只存本地浏览器，不上传。
 
 ![license](https://img.shields.io/badge/license-MIT-blue.svg)
-![version](https://img.shields.io/badge/version-2.1.0-brightgreen.svg)
+![version](https://img.shields.io/badge/version-2.2.0-brightgreen.svg)
 ![tampermonkey](https://img.shields.io/badge/Tampermonkey-4.19%2B-orange.svg)
-![size](https://img.shields.io/badge/size-~1167KB-lightgrey.svg)
+![size](https://img.shields.io/badge/size-~1179KB-lightgrey.svg)
 
 ---
 
@@ -385,7 +385,15 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 
 完整版本史（含实现细节）见 [CHANGELOG.md](CHANGELOG.md)。
 
-### v2.1.0（当前版本 · 2026-12-13）
+### v2.2.0（当前版本 · 2026-12-14）
+
+- 手机上终于有地方开面板了：多了一个可以拖动的小浮钮，点一下就开控制面板，长按可以把它藏起来（百度那个 3 秒就消失的齿轮还在，新浮钮是兜底）。
+- 手机上划词翻译不撑出屏幕了：工具条和翻译卡片会按屏幕宽度收着，拖选区手柄也不会把弹条弄丢。
+- 验证码那个小齿轮在手机上能拖了，以前长按还会不小心把它藏掉，现在藏只能从菜单里点。
+- 微博手机版（m.weibo.cn）现在也清理时间线、过滤关键词了，跟电脑版一样；时间线之前偶尔会把第一条正常内容误藏，现在不会了。
+- 手机上跑「选择器体检」按手机版的选择器计分，微博那项之前是 0 条，现在能正常出数了。
+
+### v2.1.0（2026-12-13）
 
 - 控制面板多了「本站推荐」：在哪个站打开面板，「净化增强」页右侧就出现这个站最相关的设置（比如 B站视频页优先推未登录评论、画质解锁、防自动暂停），点一行直接跳到那项，栏里的开关不用跳转就能开；手机窄屏时推荐栏挪到这一页顶部。
 - 设置项不再按站名散着放：同一平台的排在一起（B站的连在一起、百度的连在一起）；在哪个站打开面板，那个站的那一坨提到最前面。
@@ -393,10 +401,6 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 - 面板里个别设置项（被动去广告、弹幕过滤词这些带下拉框/输入框的）的标题之前被压成了一字一行，现在恢复正常了。
 - 推荐栏点过去之后，目标那行的蓝框会多停留一会儿（3 秒），不用赶着看了。
 - 左下角明暗切换按钮之前每隔一次点着没反应，现在每次点都切换。
-
-### v2.0.4（2026-12-13）
-
-- B站更顺手了：没登录也能看视频评论（最热/最新、无限加载，只读不发言），播着播着被暂停、弹登录窗的问题拦住了，首页下拉刷新不再被要求登录；直播间自动切最高画质（你手动换过画质后，5 分钟内不再自动干预）；手机网页端去掉了登录催促和下载 App 的横幅，倍速按钮回来了。都在设置面板「视频平台」那组里，默认全关，按需打开。
 
 更早版本见 [CHANGELOG.md](CHANGELOG.md)。
 
@@ -440,6 +444,6 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 
 ---
 
-**最后更新**：2026-12-13
-**当前版本**：v2.1.0
+**最后更新**：2026-12-14
+**当前版本**：v2.2.0
 **作者**：bigoceans

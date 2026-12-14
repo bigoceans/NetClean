@@ -1,9 +1,9 @@
 // ==UserScript==
 // @name         全网净化大师 NetClean — 广告过滤 + 划词搜索 + 搜索美化
 // @namespace    https://github.com/bigoceans
-// @version      2.1.0
+// @version      2.2.0
 // @author       bigoceans
-// @description  全站广告/弹窗屏蔽（百度/Google/Bing/360/知乎/微博/B站/优酷/腾讯视频/微信公号/YouTube 等 19 个站点）+ 搜索结果卡片式美化、关键词网址过滤、干净复制、暗黑护眼模式 + 视频倍速、B站画质解锁、YouTube 旋转/翻转/填充、linux.do 社区增强（楼层号 / 新标签 / 分享）+ 划词搜索（多引擎 + 划词翻译，默认开启）。支持配置导入/导出/WebDAV 同步、零数据外传；详细隐私声明与功能说明见主页 README。
+// @description  全站广告/弹窗屏蔽（百度/Google/Bing/360/知乎/微博/B站/优酷/腾讯视频/微信公号/YouTube 等 20 个站点）+ 搜索结果卡片式美化、关键词网址过滤、干净复制、暗黑护眼模式 + 视频倍速、B站画质解锁、YouTube 旋转/翻转/填充、linux.do 社区增强（楼层号 / 新标签 / 分享）+ 划词搜索（多引擎 + 划词翻译，默认开启）。支持配置导入/导出/WebDAV 同步、零数据外传；详细隐私声明与功能说明见主页 README。
 // @icon64       data:image/png;base64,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
 // @match        *://*.baidu.com/*
 // @match        *://haokan.baidu.com/*
@@ -14,6 +14,7 @@
 // @match        *://*.zhihu.com/*
 // @match        *://*.douban.com/*
 // @match        *://*.weibo.com/*
+// @match        *://*.weibo.cn/*
 // @match        *://twitter.com/*
 // @match        *://x.com/*
 // @match        *://*.youtube.com/*
@@ -73,7 +74,7 @@
   // 导致「#kw 里输入关键词 → 回车 → 进入 /s?wd=... 搜索结果页后脚本整体失效」的恶性 bug（B-划词-02）。
   const HREF = () => location.href;
   const IS_MOBILE = /(phone|pad|pod|iPhone|iPod|ios|iPad|Android|Mobile|BlackBerry|IEMobile|MQQBrowser|JUC|Fennec|wOSBrowser|BrowserNG|WebOS|Symbian|Windows Phone)/i.test(navigator.userAgent);
-  const VERSION = '2.1.0';
+  const VERSION = '2.2.0';
   // 第三方服务文档入口：脚本自身**不内置任何第三方站点**（解析站 / OCR 接口等），
   //   可用清单与填写方法统一写在 README「第三方服务」章节；面板里只放一个跳文档的按钮。
   const NC_DOC = {
@@ -88,6 +89,11 @@
   // 修改免责声明文案时请同步更新此值（改一个字符即可）。
   const LEGAL_HASH = '2026-09-terms-v1';
   const NC_Z_TOP = 0x7FFFFFFF;   // 统一最高层级 z-index（替代散落的 NC_Z_TOP）
+  // 瘦身共享常量（移动端第一轮）：高频重复字面量抽一处，改一处即全改。
+  const NC_JSON = 'application/json';
+  const NC_CFG_PATH = '/netclean/netclean-config-v6.json';
+  // 「跟随时间」主题判定（三处重复实现收敛于此）：6:00 前与 18:00 后为深色。
+  function ncThemeByTime() { const h = new Date().getHours(); return (h < 6 || h >= 18) ? 'dark' : 'light'; }
   // 调试日志开关：默认关闭，避免污染控制台。开启方式：URL 加 ?ncdebug，或在油猴里 GM_setValue('nc_debug', 1)
   window.__NC_DEBUG = /[?&]ncdebug/.test(location.search) || (typeof GM_getValue === 'function' && GM_getValue('nc_debug') === 1);
   function dbg() { if (!window.__NC_DEBUG) return; try { console.log.apply(console, arguments); } catch (e) {} }
@@ -704,7 +710,7 @@
       enabled: false,
       type: 'webdav',  // 云备份/同步 provider 类型：webdav | gist | dropbox | onedrive | gdrive | yandex
       // WebDAV 通用字段（坚果云/Nextcloud/OwnCloud）
-      server: '', username: '', password: '', path: '/netclean/netclean-config-v6.json', protect: false,
+      server: '', username: '', password: '', path: NC_CFG_PATH, protect: false,
       // GitHub Gist：只需 PAT（Personal Access Token）
       gistToken: '', gistDescription: 'NetClean config backup',
       // OAuth 网盘：用户需自行在浏览器完成 OAuth 后，把 Access Token 粘贴进来
@@ -1212,6 +1218,9 @@
     // 菜单精简（6 → 4）：「只暂停当前网站」与「暗黑模式归属」已收进面板，
     //   前者见「名单管理 → ① 站点级 · 生效范围」，后者是暗黑模式行右侧的「仅本站」；
     //   菜单只留面板外真正需要快速触达的项。对应 key 与切换函数已随注册一并删除。
+    // 移动端常驻浮钮（移动端第一轮 P0-1）：点击开面板，长按开隐藏菜单
+    'floatEntry.title':    { 'zh-CN': '控制面板｜拖动调整位置｜长按隐藏（刷新恢复）' },
+    'floatEntry.hidden':   { 'zh-CN': '移动端浮钮已隐藏，刷新页面后恢复' },
     'panel.title':         { 'zh-CN': '⚙️ 控制面板' },
     'panel.search':        { 'zh-CN': '搜索设置' },
     'panel.searchPh':      { 'zh-CN': '搜索设置项…' },
@@ -1807,6 +1816,8 @@
    *  ================================================================ */
   // 网络请求失败文案（3 处共用：WebDAV 与云盘请求 onerror 无状态时提示同一排查方向）
   const NC_NO_RESP = '（服务器无响应：常见于油猴跨域授权被拒——若为自定义域名请在油猴弹窗/设置中允许；或网络不通、地址有误）';
+  // 云盘下载失败前缀（11 处共用），只作标识符引用。
+  const NC_DL_FAIL = '下载失败 HTTP ';
   // 老 XOR 只留解密（xorDecrypt）：旧 enc: 备份能解出；写侧已删，不再产生新 XOR 密文。
   function xorDecrypt(cipher, key) {
     if (!cipher || !key) return cipher;
@@ -2031,7 +2042,7 @@
       if (exportCfg.cloudSync) exportCfg.cloudSync.password = '';
       let body = JSON.stringify(exportCfg, null, 2);
       if (cs.type === 'webdav' && cs.protect && cs.password) body = await ncEncryptConfig(body, cs.password);
-      const mainName = (cs.path || '/netclean/netclean-config-v6.json').split('/').pop() || 'netclean-config-v6.json';
+      const mainName = (cs.path || NC_CFG_PATH).split('/').pop() || 'netclean-config-v6.json';
       const r = await p.create(cfg, body, mainName);
       if (r.ok) {
         const cfgNow = getConfig();
@@ -2064,18 +2075,18 @@
     }
     try {
       // 先列出，找到主配置文件名对应项
-      const mainName = (cs.path || '/netclean/netclean-config-v6.json').split('/').pop() || 'netclean-config-v6.json';
+      const mainName = (cs.path || NC_CFG_PATH).split('/').pop() || 'netclean-config-v6.json';
       let content = '';
       if (cs.type === 'webdav') {
         const r = await webdavRequest({ method: 'GET' });
         if (r.status === 404) return _cloudSyncDownFail(force, '云端暂无配置文件（先用「上传到云端」创建）');
         if (r.status === 401) return _cloudSyncDownFail(force, 'HTTP 401：账号或密码错误（坚果云需用「应用密码」而非登录密码）');
-        if (r.status < 200 || r.status >= 300) return _cloudSyncDownFail(force, '下载失败 HTTP ' + r.status);
+        if (r.status < 200 || r.status >= 300) return _cloudSyncDownFail(force, NC_DL_FAIL + r.status);
         content = ncReadResp(r);
         // 3C：记下本次下载的 ETag（连同路径），供下次上传作 If-Match 条件；服务器不给 ETag 时留空，上传退化为无条件 PUT。
         try {
           const _downTag = ncWebdavStrongEtag(ncRespHeader(r, 'ETag'));
-          if (_downTag) _ncWebdavEtag = { path: (cs.path || '/netclean/netclean-config-v6.json'), tag: _downTag };
+          if (_downTag) _ncWebdavEtag = { path: (cs.path || NC_CFG_PATH), tag: _downTag };
         } catch (e) {}
       } else {
         const listRes = await p.list(cfg);
@@ -2415,7 +2426,7 @@
   function ncCloudRequest(token, opts, auth) {
     return new Promise((resolve, reject) => {
       const headers = Object.assign({}, auth || {}, opts.headers || {});
-      if (opts.json) headers['Content-Type'] = 'application/json';
+      if (opts.json) headers['Content-Type'] = NC_JSON;
       try { ncNetLog(opts.url, 'cloud'); } catch (e) {}
       GM_xmlhttpRequest({
         method: opts.method || 'GET', url: opts.url, headers: headers,
@@ -2429,7 +2440,7 @@
     });
   }
   function ncCloudDownloadBlob(content, filename, type) {
-    const blob = new Blob([content], { type: type || 'application/json' });
+    const blob = new Blob([content], { type: type || NC_JSON });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a'); a.href = url; a.download = filename || 'netclean-backup.json';
     document.body.appendChild(a); a.click(); a.remove();
@@ -2442,7 +2453,7 @@
         { key: 'server', label: '服务器地址', type: 'text', placeholder: 'https://dav.jianguoyun.com/dav/', help: '坚果云固定填 https://dav.jianguoyun.com/dav/' },
         { key: 'username', label: '用户名', type: 'text', placeholder: '坚果云邮箱 / 用户名', help: '' },
         { key: 'password', label: '密码 / 应用密码', type: 'password', placeholder: '坚果云「应用密码」', help: '不是网页登录密码，需在坚果云安全设置里生成' },
-        { key: 'path', label: '远程路径', type: 'text', placeholder: '/netclean/netclean-config-v6.json', help: '主配置文件路径；备份文件会放在其所在目录' },
+        { key: 'path', label: '远程路径', type: 'text', placeholder: NC_CFG_PATH, help: '主配置文件路径；备份文件会放在其所在目录' },
         { key: 'protect', label: '密码保护（AES-GCM 真加密）', type: 'switch', help: '用上方密码对上传内容做 AES-GCM 加密（PBKDF2 派生密钥，浏览器原生 WebCrypto，不引库）' }
       ],
       async test(cfg) {
@@ -2499,7 +2510,7 @@
         const cs = cfg.cloudSync || {};
         try {
           const r = await webdavRequestUrl(item.raw.href, { method: 'GET' });
-          if (r.status < 200 || r.status >= 300) return { ok: false, msg: '下载失败 HTTP ' + r.status };
+          if (r.status < 200 || r.status >= 300) return { ok: false, msg: NC_DL_FAIL + r.status };
           return { ok: true, content: ncReadResp(r) };
         } catch(e) { return { ok: false, msg: e.message }; }
       },
@@ -2513,7 +2524,7 @@
       async downloadItem(cfg, item, filename) {
         try {
           const r = await webdavRequestUrl(item.raw.href, { method: 'GET', responseType: 'arraybuffer' });
-          if (r.status < 200 || r.status >= 300) return { ok: false, msg: '下载失败 HTTP ' + r.status };
+          if (r.status < 200 || r.status >= 300) return { ok: false, msg: NC_DL_FAIL + r.status };
           ncCloudDownloadBlob(r.response, filename, 'application/octet-stream');
           return { ok: true, msg: '已下载到磁盘' };
         } catch(e) { return { ok: false, msg: e.message }; }
@@ -2525,7 +2536,7 @@
         { key: 'gistToken', label: 'GitHub 访问令牌', type: 'password', placeholder: 'ghp_xxxxxxxxxxxxxxxxxxxx', help: '在 GitHub Settings → Developer settings → Personal access tokens 生成，只需 gists 权限' },
         { key: 'gistDescription', label: 'Gist 描述', type: 'text', placeholder: 'NetClean config backup', help: '新建 Gist 时使用的描述，方便在 GitHub 上识别' }
       ],
-            async _request(token, opts) { return ncCloudRequest(token, opts, { 'Authorization': 'token ' + token, 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json' }); },
+            async _request(token, opts) { return ncCloudRequest(token, opts, { 'Authorization': 'token ' + token, 'Accept': 'application/vnd.github+json', 'Content-Type': NC_JSON }); },
       async test(cfg) {
         const cs = cfg.cloudSync || {};
         if (!cs.gistToken) return { ok: false, msg: '请填写 GitHub 访问令牌' };
@@ -2589,7 +2600,7 @@
       async downloadItem(cfg, item, filename) {
         const r = await this.importItem(cfg, item);
         if (!r.ok) return r;
-        ncCloudDownloadBlob(r.content, filename, 'application/json');
+        ncCloudDownloadBlob(r.content, filename, NC_JSON);
         return { ok: true, msg: '已下载到磁盘' };
       }
     },
@@ -2659,7 +2670,7 @@
             method: 'POST',
             headers: { 'Dropbox-API-Arg': JSON.stringify({ path: item.raw.path_lower || item.raw.path_display }) }
           });
-          if (r.status < 200 || r.status >= 300) return { ok: false, msg: '下载失败 HTTP ' + r.status };
+          if (r.status < 200 || r.status >= 300) return { ok: false, msg: NC_DL_FAIL + r.status };
           return { ok: true, content: ncReadResp(r) };
         } catch(e) { return { ok: false, msg: e.message }; }
       },
@@ -2680,8 +2691,8 @@
             headers: { 'Dropbox-API-Arg': JSON.stringify({ path: item.raw.path_lower || item.raw.path_display }) },
             responseType: 'arraybuffer'
           });
-          if (r.status < 200 || r.status >= 300) return { ok: false, msg: '下载失败 HTTP ' + r.status };
-          ncCloudDownloadBlob(r.response, filename, 'application/json');
+          if (r.status < 200 || r.status >= 300) return { ok: false, msg: NC_DL_FAIL + r.status };
+          ncCloudDownloadBlob(r.response, filename, NC_JSON);
           return { ok: true, msg: '已下载到磁盘' };
         } catch(e) { return { ok: false, msg: e.message }; }
       }
@@ -2727,7 +2738,7 @@
         if (!cs.oauthToken) return { ok: false, msg: '请填写 OneDrive 访问令牌' };
         try {
           const url = this._itemUrl(cfg, filename) + ':/content';
-          const r = await this._request(cs.oauthToken, { url, method: 'PUT', headers: { 'Content-Type': 'application/json' }, data: body });
+          const r = await this._request(cs.oauthToken, { url, method: 'PUT', headers: { 'Content-Type': NC_JSON }, data: body });
           if (r.status < 200 || r.status >= 300) return { ok: false, msg: '备份失败 HTTP ' + r.status };
           return { ok: true, msg: '已备份到 OneDrive：' + filename };
         } catch(e) { return { ok: false, msg: e.message }; }
@@ -2736,7 +2747,7 @@
         const cs = cfg.cloudSync || {};
         try {
           const r = await this._request(cs.oauthToken, { url: 'https://graph.microsoft.com/v1.0/me/drive/items/' + item.id + '/content', method: 'GET' });
-          if (r.status < 200 || r.status >= 300) return { ok: false, msg: '下载失败 HTTP ' + r.status };
+          if (r.status < 200 || r.status >= 300) return { ok: false, msg: NC_DL_FAIL + r.status };
           return { ok: true, content: ncReadResp(r) };
         } catch(e) { return { ok: false, msg: e.message }; }
       },
@@ -2752,8 +2763,8 @@
         const cs = cfg.cloudSync || {};
         try {
           const r = await this._request(cs.oauthToken, { url: 'https://graph.microsoft.com/v1.0/me/drive/items/' + item.id + '/content', method: 'GET', responseType: 'arraybuffer' });
-          if (r.status < 200 || r.status >= 300) return { ok: false, msg: '下载失败 HTTP ' + r.status };
-          ncCloudDownloadBlob(r.response, filename, 'application/json');
+          if (r.status < 200 || r.status >= 300) return { ok: false, msg: NC_DL_FAIL + r.status };
+          ncCloudDownloadBlob(r.response, filename, NC_JSON);
           return { ok: true, msg: '已下载到磁盘' };
         } catch(e) { return { ok: false, msg: e.message }; }
       }
@@ -2774,7 +2785,7 @@
         const data = ncSafeJsonParse(r.responseText || '{}');
         if (data.files && data.files.length) return data.files[0].id;
         // 创建文件夹
-        const cr = await this._request(cs.oauthToken, { url: 'https://www.googleapis.com/drive/v3/files', method: 'POST', headers: { 'Content-Type': 'application/json' }, data: JSON.stringify({ name, mimeType: 'application/vnd.google-apps.folder' }) });
+        const cr = await this._request(cs.oauthToken, { url: 'https://www.googleapis.com/drive/v3/files', method: 'POST', headers: { 'Content-Type': NC_JSON }, data: JSON.stringify({ name, mimeType: 'application/vnd.google-apps.folder' }) });
         const c = ncSafeJsonParse(cr.responseText || '{}');
         return c.id;
       },
@@ -2823,7 +2834,7 @@
         const cs = cfg.cloudSync || {};
         try {
           const r = await this._request(cs.oauthToken, { url: 'https://www.googleapis.com/drive/v3/files/' + item.id + '?alt=media', method: 'GET' });
-          if (r.status < 200 || r.status >= 300) return { ok: false, msg: '下载失败 HTTP ' + r.status };
+          if (r.status < 200 || r.status >= 300) return { ok: false, msg: NC_DL_FAIL + r.status };
           return { ok: true, content: ncReadResp(r) };
         } catch(e) { return { ok: false, msg: e.message }; }
       },
@@ -2839,8 +2850,8 @@
         const cs = cfg.cloudSync || {};
         try {
           const r = await this._request(cs.oauthToken, { url: 'https://www.googleapis.com/drive/v3/files/' + item.id + '?alt=media', method: 'GET', responseType: 'arraybuffer' });
-          if (r.status < 200 || r.status >= 300) return { ok: false, msg: '下载失败 HTTP ' + r.status };
-          ncCloudDownloadBlob(r.response, filename, 'application/json');
+          if (r.status < 200 || r.status >= 300) return { ok: false, msg: NC_DL_FAIL + r.status };
+          ncCloudDownloadBlob(r.response, filename, NC_JSON);
           return { ok: true, msg: '已下载到磁盘' };
         } catch(e) { return { ok: false, msg: e.message }; }
       }
@@ -2856,7 +2867,7 @@
         const folder = (cfg.cloudSync || {}).oauthFolder || '/netclean-backups';
         return folder + '/' + filename;
       },
-            async _request(token, opts) { return ncCloudRequest(token, opts, { 'Authorization': 'OAuth ' + token, 'Accept': 'application/json' }); },
+            async _request(token, opts) { return ncCloudRequest(token, opts, { 'Authorization': 'OAuth ' + token, 'Accept': NC_JSON }); },
       async test(cfg) {
         const cs = cfg.cloudSync || {};
         if (!cs.oauthToken) return { ok: false, msg: '请填写 Yandex 访问令牌' };
@@ -2899,7 +2910,7 @@
           const d = JSON.parse(downloadReq.responseText || '{}');
           if (!d.href) return { ok: false, msg: '未获取到下载地址：' + (d.error || downloadReq.status) };
           const r = await this._request(cs.oauthToken, { url: d.href, method: 'GET' });
-          if (r.status < 200 || r.status >= 300) return { ok: false, msg: '下载失败 HTTP ' + r.status };
+          if (r.status < 200 || r.status >= 300) return { ok: false, msg: NC_DL_FAIL + r.status };
           return { ok: true, content: ncReadResp(r) };
         } catch(e) { return { ok: false, msg: e.message }; }
       },
@@ -2918,8 +2929,8 @@
           const d = JSON.parse(downloadReq.responseText || '{}');
           if (!d.href) return { ok: false, msg: '未获取到下载地址：' + (d.error || downloadReq.status) };
           const r = await this._request(cs.oauthToken, { url: d.href, method: 'GET', responseType: 'arraybuffer' });
-          if (r.status < 200 || r.status >= 300) return { ok: false, msg: '下载失败 HTTP ' + r.status };
-          ncCloudDownloadBlob(r.response, filename, 'application/json');
+          if (r.status < 200 || r.status >= 300) return { ok: false, msg: NC_DL_FAIL + r.status };
+          ncCloudDownloadBlob(r.response, filename, NC_JSON);
           return { ok: true, msg: '已下载到磁盘' };
         } catch(e) { return { ok: false, msg: e.message }; }
       }
@@ -6026,21 +6037,29 @@
       return false;
     } catch (e) { return false; }
   }
-  function ncApplyWeiboTimeline(root) {
+  // 桌面 / 移动共用同一套清理逻辑，只换条目与正文选择器：
+  //   桌面 .vue-recycle-scroller__item-view + .wbpro-feed-content，
+  //   移动 .card + .weibo-text（m.weibo.cn 的 Vue 列表卡片；本机出口被新浪访客系统墙挡住、
+  //   且移动页是客户端渲染，无法在本地核对真实 DOM，移动选择器待捞海真机核对）。
+  function ncWeiboTimelinePass(root, itemSel, contentSel) {
     var cfg = getScriptCfg();
     if (!cfg.weiboTimeline) return 0;
     var n = 0;
     try {
-      (root || document).querySelectorAll('.vue-recycle-scroller__item-view').forEach(function (item) {
+      (root || document).querySelectorAll(itemSel).forEach(function (item) {
         if (item.getAttribute('data-nc-wb-hidden')) return;
+        // 已处理过（首条正文的键已记入去重集合）：重复跑直接跳过，否则首条会被
+        // 自己当成「重复」误藏。根因是启动时 processWeibo 会跑两次（阶段 4 分派 +
+        // startObserver 初始 scheduleProcess），移动端第一轮端到端实跑时暴露。
+        if (item.getAttribute('data-nc-wb-seen')) return;
         var hide = false;
         if (cfg.weiboTimelineHidePromo && ncWeiboIsPromo(item)) hide = true;
         if (!hide && cfg.weiboTimelineHideDup) {
-          var content = item.querySelector('.wbpro-feed-content');
+          var content = item.querySelector(contentSel);
           var key = ncWeiboNormText(content ? content.textContent : item.textContent);
           if (key) {
             if (NC_WEIBO_SEEN.has(key)) hide = true;
-            else NC_WEIBO_SEEN.add(key);
+            else { NC_WEIBO_SEEN.add(key); item.setAttribute('data-nc-wb-seen', '1'); }
           }
         }
         if (hide) {
@@ -6052,6 +6071,12 @@
     } catch (e) {}
     return n;
   }
+  function ncApplyWeiboTimeline(root) {
+    return ncWeiboTimelinePass(root, '.vue-recycle-scroller__item-view', '.wbpro-feed-content');
+  }
+  function ncApplyWeiboMobileTimeline(root) {
+    return ncWeiboTimelinePass(root, '.card', '.weibo-text');
+  }
   function ncRestoreWeiboTimeline(root) {
     var n = 0;
     try {
@@ -6059,6 +6084,10 @@
         el.removeAttribute('data-nc-wb-hidden');
         el.style.display = '';
         n++;
+      });
+      // 去重集合已清空，「已处理」标记同步清掉，否则下次 apply 会跳过这些条目。
+      (root || document).querySelectorAll('[data-nc-wb-seen]').forEach(function (el) {
+        el.removeAttribute('data-nc-wb-seen');
       });
       NC_WEIBO_SEEN.clear();
     } catch (e) {}
@@ -6867,8 +6896,26 @@
 
   // --- 微博 ---
   function processWeibo() {
-    if (!inHost('weibo.com')) return;
+    if (!inHost('weibo.com') && !inHost('weibo.cn')) return;
     const cfg = getScriptCfg();
+    // 移动端 m.weibo.cn：时间线清理 + 关键词过滤（移动 DOM 以 .card 卡片为主）。
+    //   关键词命中用 display:none + data-nc-wb-hidden（与时间线清理同一标记，关开关即恢复），
+    //   不直接 remove() —— 移动列表同样是 Vue 渲染，删节点易致虚拟 DOM 错位（CSDN 白屏同款教训）。
+    //   视频下载按钮本轮不做：移动播放器结构与桌面不同，待真机核对后再接。
+    if (inHost('weibo.cn')) {
+      if (cfg.weiboTimeline) ncApplyWeiboMobileTimeline();
+      if (ncContentBlock(cfg)) {
+        $$('.card').forEach(function (item) {
+          if (item.getAttribute('data-nc-wb-hidden')) return;
+          var t = item.querySelector('.weibo-text');
+          if (_kwHit(t ? t.textContent : item.textContent)) {
+            item.setAttribute('data-nc-wb-hidden', '1');
+            item.style.display = 'none';
+          }
+        });
+      }
+      return;
+    }
     // 3A：时间线清理（独立于内容屏蔽总开关与微博视频下载开关）
     if (cfg.weiboTimeline) ncApplyWeiboTimeline();
     if (!ncContentBlock(cfg) && !cfg.kgweibomv) return;
@@ -8479,55 +8526,74 @@
   //   选型原则：只登记脚本「不删除」的结构型选择器（结果卡片 / 信息流 / 正文容器），
   //   命中 0 即可能改版（红），命中 >0 为正常（绿）。广告类选择器不进表 ——
   //   命中 0 可能是「本站无广告」，无法区分失效与干净，会误报。
+  //   移动端字段（移动端第一轮）：mobile = 移动端替代选择器（移动端计分用它，不用桌面 sel）；
+  //   desktopOnly = true 表示该选择器只在桌面端存在，移动端整条跳过、不计入也不报红；
+  //   mobileVerified = 移动选择器最后一次真机核对日期，'' 表示未核对（本机无移动 DOM 可验）。
+  //   无 mobile 且无 desktopOnly 的条目表示桌面/移动同一选择器。
   //   verified：最后一次人工核对该选择器仍在代码中使用 / 站点结构未变的日期。
   const SELECTOR_REGISTRY = [
-    { site: 'baidu.com',    sel: '#content_left',               use: '搜索结果列容器',     verified: '2026-12-08' },
-    { site: 'baidu.com',    sel: '#content_left .c-container', use: 'PC 搜索结果卡片',    verified: '2026-12-08' },
+    { site: 'baidu.com',    sel: '#content_left',               use: '搜索结果列容器',     verified: '2026-12-08', desktopOnly: true },
+    { site: 'baidu.com',    sel: '#content_left .c-container', use: 'PC 搜索结果卡片',    verified: '2026-12-08', mobile: '.c-result', mobileVerified: '' },
     { site: 'baidu.com',    sel: '.c-result-content',           use: '搜索结果正文区',     verified: '2026-12-08' },
     { site: 'google.com',   sel: '#rso',                       use: '搜索结果容器',       verified: '2026-12-08' },
     { site: 'google.com',   sel: '#rso div.g',                 use: '搜索结果卡片',       verified: '2026-12-08' },
-    { site: 'google.com',   sel: '#hdtb-tls',                  use: '搜索工具栏',         verified: '2026-12-08' },
+    { site: 'google.com',   sel: '#hdtb-tls',                  use: '搜索工具栏',         verified: '2026-12-08', desktopOnly: true },
     { site: 'bing.com',     sel: '#b_results',                 use: '搜索结果容器',       verified: '2026-12-08' },
     { site: 'bing.com',     sel: '#b_results > li.b_algo',     use: '搜索结果条目',       verified: '2026-12-08' },
     { site: 'bing.com',     sel: '.b_algo',                     use: '搜索结果条目',       verified: '2026-12-08' },
     { site: 'zhihu.com',    sel: '.List-item',                 use: '信息流条目',         verified: '2026-12-08' },
     { site: 'zhihu.com',    sel: '.RichContent-inner',         use: '回答正文',           verified: '2026-12-08' },
     { site: 'zhihu.com',    sel: '.AuthorInfo-name',           use: '作者名',             verified: '2026-12-08' },
-    { site: 'bilibili.com', sel: '.bili-video-card',           use: '视频卡片',           verified: '2026-12-08' },
-    { site: 'bilibili.com', sel: '.video-list-item > .bili-video-card', use: '播放页推荐视频', verified: '2026-12-08' },
-    { site: 'bilibili.com', sel: '.reply-item',                use: '评论条目',           verified: '2026-12-08' },
-    { site: 'weibo.com',    sel: '.vue-recycle-scroller__item-view', use: '信息流条目',   verified: '2026-12-08' },
-    { site: 'weibo.com',    sel: '.wbpro-feed-content',        use: '微博正文',           verified: '2026-12-08' },
+    { site: 'bilibili.com', sel: '.bili-video-card',           use: '视频卡片',           verified: '2026-12-08', desktopOnly: true },
+    { site: 'bilibili.com', sel: '.video-list-item > .bili-video-card', use: '播放页推荐视频', verified: '2026-12-08', desktopOnly: true },
+    { site: 'bilibili.com', sel: '.reply-item',                use: '评论条目',           verified: '2026-12-08', desktopOnly: true },
+    { site: 'weibo.com',    sel: '.vue-recycle-scroller__item-view', use: '信息流条目',   verified: '2026-12-08', mobile: '.card', mobileVerified: '' },
+    { site: 'weibo.com',    sel: '.wbpro-feed-content',        use: '微博正文',           verified: '2026-12-08', mobile: '.weibo-text', mobileVerified: '' },
     { site: 'youtube.com',  sel: 'ytd-rich-item-renderer',    use: '首页 / 频道视频卡片', verified: '2026-12-08' },
     { site: 'youtube.com',  sel: 'ytd-video-renderer',        use: '搜索结果视频',       verified: '2026-12-08' },
     { site: 'youtube.com',  sel: 'ytd-comment-thread-renderer', use: '评论',             verified: '2026-12-08' },
-    { site: 'csdn.net',     sel: '#content_views',            use: '文章正文',           verified: '2026-12-08' },
-    { site: 'csdn.net',     sel: '.blog-content-box',         use: '博客内容框',         verified: '2026-12-08' },
-    { site: 'csdn.net',     sel: 'div.ad-container',          use: '广告容器',           verified: '2026-12-08' },
-    { site: 'xiaohongshu.com', sel: 'section.note-item',      use: '信息流笔记卡片',     verified: '2026-12-08' },
-    { site: 'xiaohongshu.com', sel: '.login-popup-container', use: '登录弹窗容器',       verified: '2026-12-08' },
-    { site: 'juejin.cn',    sel: '.article-item',             use: '文章条目',           verified: '2026-12-08' },
-    { site: 'juejin.cn',    sel: '.entry-item',               use: '信息流条目',         verified: '2026-12-08' },
-    { site: 'douban.com',   sel: '.result-list .result',      use: '搜索结果条目',       verified: '2026-12-08' },
-    { site: 'douban.com',   sel: 'table.olt tr',             use: '小组列表行',         verified: '2026-12-08' },
+    { site: 'csdn.net',     sel: '#content_views',            use: '文章正文',           verified: '2026-12-08', desktopOnly: true },
+    { site: 'csdn.net',     sel: '.blog-content-box',         use: '博客内容框',         verified: '2026-12-08', desktopOnly: true },
+    { site: 'csdn.net',     sel: 'div.ad-container',          use: '广告容器',           verified: '2026-12-08', desktopOnly: true },
+    { site: 'xiaohongshu.com', sel: 'section.note-item',      use: '信息流笔记卡片',     verified: '2026-12-08', desktopOnly: true },
+    { site: 'xiaohongshu.com', sel: '.login-popup-container', use: '登录弹窗容器',       verified: '2026-12-08', desktopOnly: true },
+    { site: 'juejin.cn',    sel: '.article-item',             use: '文章条目',           verified: '2026-12-08', desktopOnly: true },
+    { site: 'juejin.cn',    sel: '.entry-item',               use: '信息流条目',         verified: '2026-12-08', desktopOnly: true },
+    { site: 'douban.com',   sel: '.result-list .result',      use: '搜索结果条目',       verified: '2026-12-08', desktopOnly: true },
+    { site: 'douban.com',   sel: 'table.olt tr',             use: '小组列表行',         verified: '2026-12-08', desktopOnly: true },
     { site: 'mp.weixin.qq.com', sel: '.rich_media_content',   use: '文章正文',           verified: '2026-12-08' },
     { site: 'mp.weixin.qq.com', sel: '.rich_media_area_extra', use: '正文尾部信息区',   verified: '2026-12-08' },
     { site: 'twitter.com',  sel: 'article',                  use: '推文条目',           verified: '2026-12-08' },
     { site: 'twitter.com',  sel: 'div[role="group"][id^="id"]', use: '推文操作区',       verified: '2026-12-08' }
   ];
   // 同站别名：google.com.hk 与 google.com 共用同一套选择器。
-  const NC_SEL_SITE_ALIAS = { 'google.com.hk': 'google.com', 'x.com': 'twitter.com' };
+  const NC_SEL_SITE_ALIAS = { 'google.com.hk': 'google.com', 'x.com': 'twitter.com', 'weibo.cn': 'weibo.com' };
   // 跑当前站已注册选择器：返回 [{ site, sel, use, verified, hits }]；
   //   hits 为命中数，-1 表示选择器语法异常（querySelectorAll 抛错）。
-  function ncSelectorHealthForHost(host) {
+  //   移动端（isMobile 省略时读模块级 IS_MOBILE）：有 mobile 字段的用移动选择器计分
+  //   （行里的 sel 即实际查的选择器，mobileVerified 附在其后）；desktopOnly 的条目跳过不计分，
+  //   避免移动端把「桌面端才有的结构」误报成改版。
+  function ncSelectorHealthForHost(host, isMobile) {
     var h = String(host || '').toLowerCase();
     var site = NC_SEL_SITE_ALIAS[h] || h;
+    if (site === h) {
+      // 子域名也走别名：m.weibo.cn → weibo.cn → weibo.com（裸域名别名只覆盖精确 host，
+      // 移动端主站 m.weibo.cn 否则匹配不到 weibo.com 的登记条目）。
+      for (var ak in NC_SEL_SITE_ALIAS) {
+        if (h.slice(-(ak.length + 1)) === '.' + ak) { site = NC_SEL_SITE_ALIAS[ak]; break; }
+      }
+    }
+    var mob = (typeof isMobile === 'boolean') ? isMobile : (typeof IS_MOBILE !== 'undefined' && IS_MOBILE);
     return SELECTOR_REGISTRY.filter(function (e) {
+      if (mob && e.desktopOnly) return false;
       return site === e.site || site.slice(-(e.site.length + 1)) === '.' + e.site;
     }).map(function (e) {
+      var sel = (mob && e.mobile) ? e.mobile : e.sel;
       var n = -1;
-      try { n = document.querySelectorAll(e.sel).length; } catch (err) { n = -1; }
-      return { site: e.site, sel: e.sel, use: e.use, verified: e.verified, hits: n };
+      try { n = document.querySelectorAll(sel).length; } catch (err) { n = -1; }
+      var row = { site: e.site, sel: sel, use: e.use, verified: e.verified, hits: n };
+      if (mob && e.mobile) row.mobileVerified = e.mobileVerified || '';
+      return row;
     });
   }
   // 诊断信息文本（供「复制诊断信息」按钮）：只含站点、去 query 的 URL、脚本版本、
@@ -9238,7 +9304,7 @@
       var ctx = cv.getContext('2d');
       ctx.drawImage(v, 0, 0, cv.width, cv.height);
       cv.toBlob(function (blob) {
-        if (!blob) { try { notify(t('videoEnh.shotFail') || '截图失败：该视频不允许跨域读取画面'); } catch (e) {} return; }
+        if (!blob) { try { notify(t('videoEnh.shotFail')); } catch (e) {} return; }
         try {
           var url = URL.createObjectURL(blob);
           var a = document.createElement('a');
@@ -9247,9 +9313,9 @@
           a.click(); a.remove();
           setTimeout(function () { try { URL.revokeObjectURL(url); } catch (e) {} }, 5000);
           try { notify(t('videoEnh.shotOk') || '截图已下载'); } catch (e) {}
-        } catch (e) { try { notify(t('videoEnh.shotFail') || '截图失败：该视频不允许跨域读取画面'); } catch (e2) {} }
+        } catch (e) { try { notify(t('videoEnh.shotFail')); } catch (e2) {} }
       }, 'image/png');
-    } catch (e) { try { notify(t('videoEnh.shotFail') || '截图失败：该视频不允许跨域读取画面'); } catch (e2) {} }
+    } catch (e) { try { notify(t('videoEnh.shotFail')); } catch (e2) {} }
     });
   }
   function ncInitVideoEnhance() {
@@ -9277,9 +9343,9 @@
           var v = null;
           for (var i = 0; i < vs.length; i++) { if (!vs[i].paused) { v = vs[i]; break; } }
           if (!v) v = vs[0];
-          if (!v || typeof v.requestPictureInPicture !== 'function') { notify(t('videoEnh.pipFail') || '画中画失败：该视频不支持画中画'); return; }
-          v.requestPictureInPicture().catch(function () { try { notify(t('videoEnh.pipFail') || '画中画失败：该视频不支持画中画'); } catch (e) {} });
-        } catch (e) { try { notify(t('videoEnh.pipFail') || '画中画失败：该视频不支持画中画'); } catch (e2) {} }
+          if (!v || typeof v.requestPictureInPicture !== 'function') { notify(t('videoEnh.pipFail')); return; }
+          v.requestPictureInPicture().catch(function () { try { notify(t('videoEnh.pipFail')); } catch (e) {} });
+        } catch (e) { try { notify(t('videoEnh.pipFail')); } catch (e2) {} }
       });
       wrap.appendChild(pipBtn);
     }
@@ -9355,6 +9421,8 @@
    *  7. 内置设置面板 v6.1（自动保存 + 高效排版）
    * ================================================================ */
 
+  // 下拉框选中态字面量（18 处共用），只作标识符引用。
+  const NC_SEL = ' selected';
   // 设置项帮助说明：作用 / 实现原理 / 失效维护 / 开关风险
   // P0 懒加载：HELP 字典（~58KB 对象字面量）只在面板渲染/帮助弹窗时构建，
   //   启动期不再建表。字面量行保持原样（verify_help_coverage 按 `_HELP = {` 切片），
@@ -11364,7 +11432,7 @@
           const t = getConfig().selSearchTheme || {};
           const m = t.mode || 'dark';
           if (m === 'auto') return matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-          if (m === 'time') { const h = new Date().getHours(); return (h < 6 || h >= 18) ? 'dark' : 'light'; }
+          if (m === 'time') return ncThemeByTime();
           return m === 'light' ? 'light' : 'dark';
         } catch (e) { return 'dark'; }
       }
@@ -11542,7 +11610,7 @@
             try { if (this.checked) ncApplyZhihuLowQuality(); else ncRestoreZhihuLowQuality(); } catch (e) {}
           }
           if (key === 'weiboTimeline') {
-            try { if (this.checked) ncApplyWeiboTimeline(); else ncRestoreWeiboTimeline(); } catch (e) {}
+            try { if (this.checked) { if (inHost('weibo.cn')) ncApplyWeiboMobileTimeline(); else ncApplyWeiboTimeline(); } else ncRestoreWeiboTimeline(); } catch (e) {}
           }
           if (key === 'videoPip' || key === 'videoShot') {
             try { ncSetVideoEnhance(!!(getScriptCfg().videoPip || getScriptCfg().videoShot)); } catch (e) {}
@@ -11802,7 +11870,7 @@
     // ===== 云端同步自定义面板（WebDAV）=====
     function buildCloudSyncUI(root) {
       const cfg = getConfig();
-      const cs = cfg.cloudSync || { enabled: false, type: 'webdav', server: '', username: '', password: '', path: '/netclean/netclean-config-v6.json', protect: false, gistToken: '', gistDescription: 'NetClean config backup', oauthToken: '', oauthFolder: '/netclean-backups', lastSync: 0 };
+      const cs = cfg.cloudSync || { enabled: false, type: 'webdav', server: '', username: '', password: '', path: NC_CFG_PATH, protect: false, gistToken: '', gistDescription: 'NetClean config backup', oauthToken: '', oauthFolder: '/netclean-backups', lastSync: 0 };
       function persist() { setConfig(getConfig()); }
       function fmtTime(ts) {
         if (!ts) return '未同步';
@@ -11879,7 +11947,7 @@
         root.querySelectorAll('.zkcs-inp[data-cskey]').forEach(inp => {
           const key = inp.getAttribute('data-cskey');
           let v = inp.value;
-          if (key === 'path') { v = v.trim() || '/netclean/netclean-config-v6.json'; if (!v.startsWith('/')) v = '/' + v; }
+          if (key === 'path') { v = v.trim() || NC_CFG_PATH; if (!v.startsWith('/')) v = '/' + v; }
           cs[key] = v;
         });
         // 开关字段在各自的 onclick 里维护，这里汇总一下
@@ -12791,7 +12859,7 @@
       }
       function applyThemeLive(t) {
         const P = { dark: { bg: '42,42,46', text: '#fff', hover: '255,255,255', hop: '.18', border: 'transparent' }, light: { bg: '255,255,255', text: '#333', hover: '0,0,0', hop: '.06', border: 'rgba(0,0,0,.08)' } };
-        let m = t.mode; if (m === 'auto') m = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; else if (m === 'time') { const h = new Date().getHours(); m = (h < 6 || h >= 18) ? 'dark' : 'light'; }
+        let m = t.mode; if (m === 'auto') m = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; else if (m === 'time') m = ncThemeByTime();
         const p = P[m] || P.dark; const r = document.documentElement;
         r.style.setProperty('--sh-bg-rgb', p.bg); r.style.setProperty('--sh-text', p.text); r.style.setProperty('--sh-hover-rgb', p.hover); r.style.setProperty('--sh-hover-op', p.hop);
         // 存的透明度 → CSS alpha（applyThemeLive 里这一行同时负责 blur / border，不能拆断）
@@ -12854,18 +12922,18 @@
         +   '</div>'
         +   '<div class="zkss-subline">划词工具条</div>'
         +   '<div class="zkss-field"><label>主题<span class="zk-set-help" data-help="selTheme">?</span></label><select class="zkss-mode">'
-        +     '<option value="dark"' + (theme.mode === 'dark' ? ' selected' : '') + '>深色</option>'
-        +     '<option value="light"' + (theme.mode === 'light' ? ' selected' : '') + '>浅色</option>'
-        +     '<option value="auto"' + (theme.mode === 'auto' ? ' selected' : '') + '>跟随系统</option>'
-        +     '<option value="time"' + (theme.mode === 'time' ? ' selected' : '') + '>跟随时间</option>'
+        +     '<option value="dark"' + (theme.mode === 'dark' ? NC_SEL : '') + '>深色</option>'
+        +     '<option value="light"' + (theme.mode === 'light' ? NC_SEL : '') + '>浅色</option>'
+        +     '<option value="auto"' + (theme.mode === 'auto' ? NC_SEL : '') + '>跟随系统</option>'
+        +     '<option value="time"' + (theme.mode === 'time' ? NC_SEL : '') + '>跟随时间</option>'
         +   '</select></div>'
         +   '<div class="zkss-field"><label>透明度<span class="zk-set-help" data-help="selOpacity">?</span> <span class="zkss-val">' + ncAlphaToTrans(theme.opacity) + '%</span></label><input type="range" class="zkss-opacity" min="0" max="100" step="1" value="' + ncAlphaToTrans(theme.opacity) + '"></div>'
         +   '<div class="zkss-field zkss-inline"><label>毛玻璃效果<span class="zk-set-help" data-help="selGlass">?</span></label><div class="zkss-sw ' + (theme.glass ? 'on' : '') + '" id="zkss-glass"><i></i></div><span class="zkss-tip">低端设备可能卡顿</span></div>'
         +   '<div class="zkss-subline">翻译面板外观（可与工具栏不同）</div>'
         +   '<div class="zkss-field"><label>主题</label><select class="zkss-trmode">'
-        +     '<option value="follow"' + (look.mode === 'follow' ? ' selected' : '') + '>跟随工具栏</option>'
-        +     '<option value="dark"' + (look.mode === 'dark' ? ' selected' : '') + '>固定深色</option>'
-        +     '<option value="light"' + (look.mode === 'light' ? ' selected' : '') + '>固定浅色</option>'
+        +     '<option value="follow"' + (look.mode === 'follow' ? NC_SEL : '') + '>跟随工具栏</option>'
+        +     '<option value="dark"' + (look.mode === 'dark' ? NC_SEL : '') + '>固定深色</option>'
+        +     '<option value="light"' + (look.mode === 'light' ? NC_SEL : '') + '>固定浅色</option>'
         +   '</select></div>'
         +   '<div class="zkss-field"><label>透明度 <span class="zkss-trval">' + ncAlphaToTrans(look.opacity) + '%</span></label><input type="range" class="zkss-tropacity" min="0" max="100" step="1" value="' + ncAlphaToTrans(look.opacity) + '"></div>'
         +   '<div class="zkss-field zkss-inline"><label>毛玻璃效果</label><div class="zkss-sw ' + (look.glass ? 'on' : '') + '" id="zkss-trglass"><i></i></div><span class="zkss-tip zkss-trfollow">选「跟随工具栏」时，以下两项随工具栏走</span></div>'
@@ -12873,20 +12941,20 @@
         + '<div class="zk-set-group">'
         +   '<div class="zk-set-group-title"><svg class="zk-set-gicon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg> 划词翻译设置</div>'
         +   '<div class="zkss-field"><label>翻译引擎<span class="zk-set-help" data-help="selTransEngine">?</span></label><select class="zkss-trengine">'
-        +     '<option value="iciba"' + (tr.engine === 'iciba' ? ' selected' : '') + '>iciba 词典（免费免密钥，推荐）</option>'
-        +     '<option value="mymemory"' + (tr.engine === 'mymemory' ? ' selected' : '') + '>MyMemory 翻译（免费免密钥，国内可达）</option>'
-        +     '<option value="google"' + (tr.engine === 'google' ? ' selected' : '') + '>Google 翻译（免费免密钥，海外推荐）</option>'
-        +     '<option value="deepl"' + (tr.engine === 'deepl' ? ' selected' : '') + '>DeepL（需密钥）</option>'
-        +     '<option value="baidu"' + (tr.engine === 'baidu' ? ' selected' : '') + '>百度翻译（需 AppID+密钥）</option>'
-        +     '<option value="custom"' + (tr.engine === 'custom' ? ' selected' : '') + '>自定义 API</option>'
+        +     '<option value="iciba"' + (tr.engine === 'iciba' ? NC_SEL : '') + '>iciba 词典（免费免密钥，推荐）</option>'
+        +     '<option value="mymemory"' + (tr.engine === 'mymemory' ? NC_SEL : '') + '>MyMemory 翻译（免费免密钥，国内可达）</option>'
+        +     '<option value="google"' + (tr.engine === 'google' ? NC_SEL : '') + '>Google 翻译（免费免密钥，海外推荐）</option>'
+        +     '<option value="deepl"' + (tr.engine === 'deepl' ? NC_SEL : '') + '>DeepL（需密钥）</option>'
+        +     '<option value="baidu"' + (tr.engine === 'baidu' ? NC_SEL : '') + '>百度翻译（需 AppID+密钥）</option>'
+        +     '<option value="custom"' + (tr.engine === 'custom' ? NC_SEL : '') + '>自定义 API</option>'
         +   '</select></div>'
         +   '<div class="zkss-field zkss-inline"><label>自动翻译<span class="zk-set-help" data-help="selTransAuto">?</span></label><div class="zkss-sw ' + (tr.auto ? 'on' : '') + '" id="zkss-auto"><i></i></div></div>'
         +   '<div class="zkss-field"><label>目标语言（关闭自动目标时生效）<span class="zk-set-help" data-help="selTransTarget">?</span></label><select class="zkss-trtarget">'
-        +     '<option value="zh"' + (tr.target === 'zh' ? ' selected' : '') + '>中文</option>'
-        +     '<option value="en"' + (tr.target === 'en' ? ' selected' : '') + '>英文</option>'
-        +     '<option value="ja"' + (tr.target === 'ja' ? ' selected' : '') + '>日文</option>'
-        +     '<option value="ko"' + (tr.target === 'ko' ? ' selected' : '') + '>韩文</option>'
-        +     '<option value="fr"' + (tr.target === 'fr' ? ' selected' : '') + '>法文</option>'
+        +     '<option value="zh"' + (tr.target === 'zh' ? NC_SEL : '') + '>中文</option>'
+        +     '<option value="en"' + (tr.target === 'en' ? NC_SEL : '') + '>英文</option>'
+        +     '<option value="ja"' + (tr.target === 'ja' ? NC_SEL : '') + '>日文</option>'
+        +     '<option value="ko"' + (tr.target === 'ko' ? NC_SEL : '') + '>韩文</option>'
+        +     '<option value="fr"' + (tr.target === 'fr' ? NC_SEL : '') + '>法文</option>'
         +   '</select></div>'
         +   '<div class="zkss-field zkss-inline"><label>自动目标语言<span class="zk-set-help" data-help="selForceAutoTarget">?</span></label><div class="zkss-sw ' + (tr.forceAutoTarget !== false ? 'on' : '') + '" id="zkss-forceauto"><i></i></div><span class="zkss-tip">中→英/英→中 自动判断</span></div>'
         +   '<div class="zkss-keys" id="zkss-keys">' + trKeysHtml(tr) + '</div>'
@@ -12978,7 +13046,7 @@
       // —— 翻译面板独立外观 ——
       function pvResolve(mode) {
         if (mode === 'auto') return matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-        if (mode === 'time') { const h = new Date().getHours(); return (h < 6 || h >= 18) ? 'dark' : 'light'; }
+        if (mode === 'time') return ncThemeByTime();
         return mode === 'light' ? 'light' : 'dark';
       }
       // bd 是预览里的描边：深色浮层在深色模拟背景上必须靠一圈浅描边分层，否则糊成一块
@@ -13807,7 +13875,7 @@
     function doExport() {
       // 导出带 _nc 信封：旧版本读到 schema 更高时会提示「新增字段保留但不生效」，而不是静默吃掉
       const payload = ncBuildExportPayload(cfg);
-      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: NC_JSON });
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url; a.download = 'ad-cleaner-config-v6.json'; a.click();
@@ -14213,7 +14281,7 @@
           if (!base) { dbg('[NetClean:recFast] 未填写极速接口地址，已跳过（脚本不内置第三方打码平台）'); resolve(''); return; }
           try { ncNetLog(base + '/identify_GeneralCAPTCHA', 'captcha'); } catch (e) {}
           GM_xmlhttpRequest({ method: 'POST', url: base + '/identify_GeneralCAPTCHA', data: JSON.stringify({ ImageBase64: String(code) }),
-            headers: { 'Content-Type': 'application/json' }, responseType: 'json', timeout: 15000,
+            headers: { 'Content-Type': NC_JSON }, responseType: 'json', timeout: 15000,
             onload: (r) => {
               dbg('[NetClean:recFast] recFast onload status=' + r.status + ' response=', r.response);
               if (r.status === 200 && r.response && r.response.result) resolve(r.response.result);
@@ -14280,7 +14348,7 @@
           if (yunmaDev) yunmaData.developer_tag = yunmaDev;
           try { ncNetLog(api, 'captcha'); } catch (e) {}
           GM_xmlhttpRequest({ method: 'POST', url: api, data: JSON.stringify(yunmaData),
-            headers: { 'Content-Type': 'application/json' }, responseType: 'json', timeout: 15000,
+            headers: { 'Content-Type': NC_JSON }, responseType: 'json', timeout: 15000,
             onload: (r) => { const d = r.response || {}; if (d.msg === '识别成功' && d.data && d.data.data) resolve(String(d.data.data));
               else if (d.msg === '余额不足') { topNotice('识别服务余额不足，请自行充值'); resolve(''); } else { topNotice('请检查服务 Token 是否正确'); resolve(''); } },
             onerror: () => resolve(''), ontimeout: () => { topNotice('识别接口超时，请稍后重试'); resolve(''); } });
@@ -14719,33 +14787,7 @@
           if (list.indexOf(z) === -1) { list.push(z); const cfg = getConfig(); cfg.captchaBlacklist = list; setConfig(cfg); render(); topNotice('已添加，刷新页面生效'); } else topNotice('已在黑名单中');
         };
       }
-      function makeDraggable(el) {
-        let startX, startY, startR, startB, dragging = false;
-        el.addEventListener('mousedown', (e) => {
-          if (e.button !== 0) return;
-          dragging = false;
-          startX = e.clientX; startY = e.clientY;
-          const rect = el.getBoundingClientRect();
-          const winW = window.innerWidth, winH = window.innerHeight;
-          startR = winW - rect.right; startB = winH - rect.bottom;
-          const onMove = (ev) => {
-            const dx = ev.clientX - startX, dy = ev.clientY - startY;
-            if (Math.abs(dx) + Math.abs(dy) > 3) dragging = true;
-            el.style.right = Math.max(0, Math.min(winW - 44, startR - dx)) + 'px';
-            el.style.bottom = Math.max(0, Math.min(winH - 44, startB - dy)) + 'px';
-          };
-          const onUp = () => {
-            window.removeEventListener('mousemove', onMove);
-            window.removeEventListener('mouseup', onUp);
-            if (dragging) {
-              el._dragged = true;
-              try { GM_setValue('cat_gear_pos', { right: parseInt(el.style.right, 10), bottom: parseInt(el.style.bottom, 10) }); } catch(e) {}
-            }
-          };
-          window.addEventListener('mousemove', onMove);
-          window.addEventListener('mouseup', onUp);
-        });
-      }
+      // 拖动复用顶层 ncMakeDraggable（见本文件顶部；验证码齿轮与移动端浮钮共用）。
       function mountButton() {
         if (typeof sessionStorage !== 'undefined') {
           try { if (sessionStorage.getItem('cat_gear_hidden') === '1') return; } catch(e) {}
@@ -14753,7 +14795,7 @@
         const gear = document.createElement('div');
         gear.id = 'cat_gear';
         gear.textContent = '识';
-        gear.title = '拖动调整位置｜左键打开菜单｜右键隐藏（刷新恢复）';
+        gear.title = '拖动调整位置｜左键打开菜单｜菜单里可隐藏（刷新恢复）';
         // 键盘可达性：div 默认不可聚焦；补 tabindex/role/aria 后可 Tab 到并按 Enter/Space 打开菜单
         gear.setAttribute('tabindex', '0');
         gear.setAttribute('role', 'button');
@@ -14767,7 +14809,7 @@
             gear.style.bottom = pos.bottom + 'px';
           }
         } catch(e) {}
-        makeDraggable(gear);
+        ncMakeDraggable(gear, 'cat_gear_pos');
         gear.addEventListener('keydown', (ev) => {
           if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); gear.click(); }
         });
@@ -14814,14 +14856,7 @@
             document.addEventListener('click', _catBd, true);
           }, 0);
         };
-        // 右键隐藏（刷新恢复）
-        gear.addEventListener('contextmenu', (e) => {
-          e.preventDefault();
-          gear.remove();
-          const m = document.getElementById('cat_menu'); if (m) m.remove();
-          topNotice('验证码按钮已隐藏，刷新页面后恢复', 3000);
-          try { sessionStorage.setItem('cat_gear_hidden', '1'); } catch(e) {}
-        });
+        // 隐藏只留菜单内「🙈 隐藏按钮」一项（移动端无右键，长按会误触隐藏，故删右键隐藏）
         (document.body || document.documentElement).appendChild(gear);
       }
 
@@ -14861,6 +14896,40 @@
    *  首次安装图形化引导页
    *  仅在首次运行（无 adc_onboarded 标记）弹出；介绍核心功能并给一键开启推荐。
    * ================================================================ */
+  // 浮钮拖动（验证码齿轮与移动端面板入口共用）：pointer 事件统一鼠标/触摸，
+  // touch-action:none（元素 style 里已有）保证触摸拖动时页面不滚动；拖动后位置
+  // 持久化到 saveKey；onHold 供长按菜单（移动端浮钮）复用，拖动中不触发。
+  function ncMakeDraggable(el, saveKey, onHold) {
+    let startX, startY, startR, startB, dragging = false, holdTimer = 0;
+    el.addEventListener('pointerdown', (e) => {
+      if (e.pointerType === 'mouse' && e.button !== 0) return;
+      dragging = false;
+      startX = e.clientX; startY = e.clientY;
+      const rect = el.getBoundingClientRect();
+      const winW = window.innerWidth, winH = window.innerHeight;
+      startR = winW - rect.right; startB = winH - rect.bottom;
+      const onMove = (ev) => {
+        const dx = ev.clientX - startX, dy = ev.clientY - startY;
+        if (Math.abs(dx) + Math.abs(dy) > 3) { dragging = true; if (holdTimer) { clearTimeout(holdTimer); holdTimer = 0; } }
+        el.style.right = Math.max(0, Math.min(winW - 44, startR - dx)) + 'px';
+        el.style.bottom = Math.max(0, Math.min(winH - 44, startB - dy)) + 'px';
+      };
+      const onUp = () => {
+        window.removeEventListener('pointermove', onMove);
+        window.removeEventListener('pointerup', onUp);
+        window.removeEventListener('pointercancel', onUp);
+        if (holdTimer) { clearTimeout(holdTimer); holdTimer = 0; }
+        if (dragging) {
+          el._dragged = true;
+          try { GM_setValue(saveKey, { right: parseInt(el.style.right, 10), bottom: parseInt(el.style.bottom, 10) }); } catch (err) {}
+        }
+      };
+      window.addEventListener('pointermove', onMove);
+      window.addEventListener('pointerup', onUp);
+      window.addEventListener('pointercancel', onUp);
+      if (onHold) holdTimer = setTimeout(() => { holdTimer = 0; if (!dragging) onHold(); }, 600);
+    });
+  }
   /* ================================================================
    *  划词搜索模块（移植自 [BIGOceana]划词搜索助手 Pro）
    *  - 选中网页文字弹出工具条，多引擎搜索 + 划词翻译
@@ -14991,7 +15060,7 @@
     };
     function resolveTheme(mode) {
       if (mode === 'auto') return matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-      if (mode === 'time') { const h = new Date().getHours(); return (h < 6 || h >= 18) ? 'dark' : 'light'; }
+      if (mode === 'time') return ncThemeByTime();
       return THEME_PRESETS[mode] ? mode : 'dark';
     }
     // 划词条主题只跟面板里的「划词工具栏主题」设置走（ssTheme()，每次现读现算）：
@@ -15027,6 +15096,7 @@
 
     /* —— 工具 —— */
     let bar = null, lastText = '', lastRAF = 0, barShownAt = 0;
+    let _ncSelTouching = false, _ncSelLastTouchEnd = 0; // 触屏调选区手柄的状态（见 selectionchange）
     const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
     const removeBar = () => {
       if (!bar) return;
@@ -15310,6 +15380,10 @@
         'pointer-events:auto;' +
         'top:0;left:0;' +
         'display:flex;align-items:center;' +
+        'flex-wrap:wrap;' +
+        'max-width:min(420px,calc(100vw - 16px));' +
+        '-webkit-touch-callout:none;' +
+        'user-select:none;' +
         'gap:6px;' +
         'padding:8px;' +
         'background:rgba(var(--sh-bg-rgb),var(--sh-opacity));' +
@@ -15363,7 +15437,7 @@
         'z-index:2147483646;' +
         'pointer-events:auto;' +
         'top:0;left:0;' +
-        'min-width:280px;max-width:420px;' +
+        'min-width:min(280px,calc(100vw - 16px));max-width:min(420px,calc(100vw - 16px));' +
         // 翻译面板可独立配色：--tr-* 有值就用它，否则回落到工具栏的 --sh-*
         'background:rgba(var(--tr-bg-rgb,var(--sh-bg-rgb)),var(--tr-op,var(--sh-opacity)));' +
         'border:1px solid var(--tr-border,var(--sh-border));' +
@@ -15583,7 +15657,7 @@
       if (!key) throw new Error('请在设置中填写 DeepL API 密钥');
       const data = await gmFetch('https://api-free.deepl.com/v2/translate', {
         method: 'POST',
-        headers: { 'Authorization': 'DeepL-Auth-Key ' + key, 'Content-Type': 'application/json' },
+        headers: { 'Authorization': 'DeepL-Auth-Key ' + key, 'Content-Type': NC_JSON },
         data: JSON.stringify({ text: [text], target_lang: (target || 'zh').toUpperCase() })
       });
       return { text: (data && data.translations && data.translations[0] && data.translations[0].text) || '', from: (data && data.translations && data.translations[0] && data.translations[0].detected_source_language) || '' };
@@ -16056,6 +16130,17 @@
       if (bar && !(e.target.closest && e.target.closest('#sh-bar'))) removeBar();
       if (transPanel && !(e.target.closest && e.target.closest('#sh-trans'))) removeTransPanel();
     }, true);
+    document.addEventListener('touchstart', e => {
+      // 移动端点空白处关弹条：部分页面 preventDefault(touchstart) 后不再触发兼容 mousedown，
+      // 只靠 mousedown 关条会导致弹条赖着不走；与 mousedown 同规则（条内触摸不关）。
+      if (bar && !(e.target.closest && e.target.closest('#sh-bar'))) removeBar();
+      if (transPanel && !(e.target.closest && e.target.closest('#sh-trans'))) removeTransPanel();
+    }, { capture: true, passive: true });
+    // 触屏调选区手柄时 selectionchange 会连续触发：记下触摸进行中状态，供下方判定
+    // 「只移位、不删除」；pointerdown/pointercancel 覆盖触摸与触控笔，松手复位借用下方
+    // 已有的 pointerup（非鼠标分支），不再单挂 touchstart/touchend/pointerup 三个监听器。
+    document.addEventListener('pointerdown', e => { if (e.pointerType && e.pointerType !== 'mouse') _ncSelTouching = true; }, true);
+    document.addEventListener('pointercancel', e => { if (e.pointerType && e.pointerType !== 'mouse') { _ncSelTouching = false; _ncSelLastTouchEnd = Date.now(); } }, true);
     document.addEventListener('selectionchange', () => {
       // 展示后短暂宽限：避免页面自身选区 UI（如 B站复制条）误清选区而误删弹条。
       // 注意：早期版本会在 activeElement 是文本输入框时清空 lastText，
@@ -16064,7 +16149,17 @@
       // mouseup/keyup 里的 isInTextInput(ae) && info.text === lastText 短路已经处理了"重复显示同一文本"，不需要此处清空。
       if (bar && Date.now() - barShownAt > 300) {
         const info = readSelection(null);
-        if (!info || info.text !== lastText) { removeBar(); removeTransPanel(); }
+        if (!info || info.text !== lastText) {
+          // 触屏调选区手柄：手指未离开时 selectionchange 连续触发且文本一直在变，
+          // 旧逻辑会把弹条删掉；改为只跟随选区移位（不删、不改 lastText），松手后
+          // touchend/pointerup 的 showBarSafe 再用最终文本重建弹条。
+          if (info && (_ncSelTouching || Date.now() - _ncSelLastTouchEnd < 400)) {
+            placeBar(info.rect);
+            if (transPanel) repositionTransPanel(info.rect);
+            return;
+          }
+          removeBar(); removeTransPanel();
+        }
       }
     });
     document.addEventListener('mouseup', e => {
@@ -16102,6 +16197,8 @@
         if (!info || info.text === lastText) return;
         if (!barEl) showBarSafe(info.text, info.rect);
       } else {
+        // 触屏手柄拖动结束：清掉「触摸进行中」标记（供 selectionchange 判定；400ms 余晖靠 _ncSelLastTouchEnd）。
+        _ncSelTouching = false; _ncSelLastTouchEnd = Date.now();
         if (e.target.closest && (e.target.closest('#sh-bar') || e.target.closest('#sh-trans'))) return;
         setTimeout(() => {
           const info = readSelection(e);
@@ -16211,7 +16308,7 @@
     card.style.cssText = 'position:fixed;inset:0;background:rgba(15,23,42,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);z-index:' + NC_Z_TOP + ';display:flex;align-items:center;justify-content:center;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;padding:20px;';
     const features = [
       { icon: '🔍', t: '搜索美化', badge: '已开启', d: '百度 / Google / Bing 结果改为卡片式布局，安装即生效（可在「净化增强」页的搜索引擎分区调整）。' },
-      { icon: '🛡', t: '净化增强', badge: '按需开启', d: '覆盖百度、Google、B站、YouTube、知乎等 19 个站点广告与推广，可在「净化增强」页逐项开关。' },
+      { icon: '🛡', t: '净化增强', badge: '按需开启', d: '覆盖百度、Google、B站、YouTube、知乎等 20 个站点广告与推广，可在「净化增强」页逐项开关。' },
       { icon: '🎬', t: '视频下载', badge: '按需开启', d: 'B站画质解锁、YouTube 旋转/翻转、好看视频暂停广告屏蔽等，可在「视频下载」页配置下载站点。' },
       { icon: '🔑', t: '验证码识别', badge: '可选', d: '独立可选模块，默认关闭；可在「验证码识别」页开启并按站点触发。' },
       { icon: '⚡', t: '性能与高级', badge: '按需开启', d: '默认仅美化开启；其余功能默认关闭，可在「性能与高级」页按域名精细控制。' }
@@ -16379,6 +16476,93 @@
     syncAgreeState();
   }
 
+  // ===== 移动端常驻面板入口（移动端第一轮 P0-1）=====
+  //   背景：移动端没有可达的页内入口 —— 百度浮动 ⚙️ 3 秒就藏、油猴菜单深埋、
+  //   Ctrl+Shift+A 无键盘、百度桌面顶栏入口被 !IS_MOBILE 禁用。常驻可拖动小浮钮兜底。
+  //   复用验证码齿轮模式：pointer 事件拖动 + 点击开面板 + 长按开小菜单隐藏（刷新恢复）。
+  //   位置：默认右下 200px，避开验证码齿轮（120px）/ 视频悬浮球（92px）/ 视频增强条（150px）；
+  //   可拖动 + 位置持久化（GM 值 nc_float_entry_pos），用户可自行挪开。
+  //   百度那个 3 秒自动隐藏的 ⚙️ 保留不动（两钮功能相同，3 秒后只剩新浮钮，不重叠）。
+  //   隐藏不走油猴菜单：菜单已按用户要求精简到 4 条（verify_menu_labels 锁死），
+  //   故用长按小菜单隐藏，与齿轮的页内菜单同款语义（sessionStorage + 刷新恢复）。
+  function mountMobileFloatEntry() {
+    try {
+      if (typeof sessionStorage !== 'undefined') {
+        // 刷新后恢复显示：sessionStorage 在刷新后仍存活，需显式清理（与验证码齿轮同款）
+        try {
+          var _nav = window.performance && window.performance.getEntriesByType && window.performance.getEntriesByType('navigation')[0];
+          if (_nav && _nav.type === 'reload') sessionStorage.removeItem('nc_float_entry_hidden');
+        } catch (e) {}
+        if (sessionStorage.getItem('nc_float_entry_hidden') === '1') return;
+      }
+    } catch (e) {}
+    if (document.getElementById('zk-float-entry')) return;
+    var btn = document.createElement('div');
+    btn.id = 'zk-float-entry';
+    btn.textContent = '⚙️';
+    btn.title = t('floatEntry.title');
+    btn.setAttribute('tabindex', '0');
+    btn.setAttribute('role', 'button');
+    btn.setAttribute('aria-label', t('floatEntry.title'));
+    btn.style.cssText = 'position:fixed;right:calc(12px + env(safe-area-inset-right));bottom:calc(200px + env(safe-area-inset-bottom));width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#1677ff,#38bdf8);color:#fff;font-size:20px;line-height:44px;text-align:center;cursor:pointer;z-index:2147483646;box-shadow:0 6px 20px rgba(22,119,255,.35);user-select:none;touch-action:none;';
+    try {
+      var pos = GM_getValue('nc_float_entry_pos');
+      if (pos && typeof pos === 'object' && pos.right != null && pos.bottom != null) {
+        btn.style.right = pos.right + 'px';
+        btn.style.bottom = pos.bottom + 'px';
+      }
+    } catch (e) {}
+    var longPressed = false;
+    // 拖动复用 11-captcha-selection.js 的 ncMakeDraggable（与验证码齿轮同一实现）；
+    // 长按 600ms 不动 → 小菜单（仅「隐藏浮钮」一项）；一动就取消长按。
+    ncMakeDraggable(btn, 'nc_float_entry_pos', function () {
+      longPressed = true;
+      openFloatEntryMenu();
+    });
+    btn.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); btn.click(); }
+    });
+    btn.onclick = function () {
+      if (btn._dragged) { btn._dragged = false; return; }
+      if (longPressed) { longPressed = false; return; }
+      // 菜单开着时再点浮钮 → 收起菜单（与验证码齿轮同款切换逻辑）
+      var m = document.getElementById('zk-float-entry-menu');
+      if (m) { m.remove(); return; }
+      try { openSettings(); } catch (e) {}
+    };
+    function openFloatEntryMenu() {
+      var old = document.getElementById('zk-float-entry-menu');
+      if (old) old.remove();
+      var rect = btn.getBoundingClientRect();
+      var menu = document.createElement('div');
+      menu.id = 'zk-float-entry-menu';
+      menu.style.cssText = 'position:fixed;right:' + Math.max(8, window.innerWidth - rect.left - 8) + 'px;bottom:' + Math.max(8, window.innerHeight - rect.top - 8) + 'px;width:168px;background:#fff;border:1px solid rgba(15,23,42,.06);border-radius:14px;z-index:2147483647;box-shadow:0 12px 36px rgba(15,23,42,.16);font-family:"Microsoft YaHei";font-size:13px;overflow:hidden;';
+      menu.innerHTML = '<div style="padding:9px 12px;cursor:pointer;color:#c33;" data-act="hide">🙈 隐藏浮钮（刷新恢复）</div>';
+      (document.body || document.documentElement).appendChild(menu);
+      var closeMenu = function () {
+        try { document.removeEventListener('click', onDocClick, true); } catch (e) {}
+        if (menu.parentNode) menu.remove();
+      };
+      var onDocClick = function (e2) {
+        var p = e2.composedPath && e2.composedPath();
+        // 长按松手那下 click 落在浮钮上：不关菜单（否则菜单刚开就被关掉）；
+        // 点浮钮本身走 onclick 的切换逻辑。
+        if (!p || (p.indexOf(menu) < 0 && p.indexOf(btn) < 0)) closeMenu();
+      };
+      menu.querySelector('[data-act="hide"]').onclick = function () {
+        closeMenu();
+        btn.remove();
+        try { sessionStorage.setItem('nc_float_entry_hidden', '1'); } catch (e) {}
+        try { zkToast(t('floatEntry.hidden'), { type: 'ok', dur: 3000 }); } catch (e) {}
+      };
+      setTimeout(function () {
+        if (!document.body.contains(menu)) return;
+        document.addEventListener('click', onDocClick, true);
+      }, 0);
+    }
+    (document.body || document.documentElement).appendChild(btn);
+  }
+
   // ===== 核心启动逻辑（仅在用户接受使用条款后执行）=====
   function bootCore() {
     // 幂等守卫：bootCore 有两个入口 —— 引导页「同意」按钮（acceptAndBoot）与
@@ -16479,7 +16663,7 @@
         { fn: processZhihu,            hosts: ['zhihu.com'] },
         { fn: processBilibili,         hosts: ['bilibili.com'] },
         { fn: processDouban,           hosts: ['douban.com'] },
-        { fn: processWeibo,            hosts: ['weibo.com'] },
+        { fn: processWeibo,            hosts: ['weibo.com', 'weibo.cn'] },
         { fn: processYoutube,          hosts: ['youtube.com'] },
         { fn: initYoutubeRotate,       hosts: ['youtube.com'] },
         { fn: processTwitter,          hosts: ['twitter.com', 'x.com'] },
@@ -16551,6 +16735,11 @@
         }
       }, 1000);
     } catch (e) { console.error('[NetClean] 百度顶部入口注册失败', e); }
+
+    // 移动端常驻面板入口（P0-1）：只在移动端挂载；早退站点不进 bootCore，无浮钮（菜单仍可用）
+    try {
+      if (IS_MOBILE) mountMobileFloatEntry();
+    } catch (e) { console.error('[NetClean] 移动端浮钮挂载失败', e); }
 
     // 首次更新提示
     try {

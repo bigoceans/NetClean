@@ -9,7 +9,20 @@
 
 ---
 
-### v2.1.0（当前版本 · 2026-12-13）
+### v2.2.0（当前版本 · 2026-12-14）
+
+移动端优化第一轮（P0-1 / P0-6 / P0-7 / P0-8 / P0-3）：手机上终于有常驻面板入口，划词工具条与验证码齿轮触屏可用，微博手机版与选择器体检补齐移动覆盖。
+
+**🔧 变更**
+- **移动端常驻面板入口**：`#zk-float-entry`（`src/12-boot.js`），仅 `IS_MOBILE` 下挂载，44px，默认 bottom 200px，与验证码齿轮 120px / 视频小球 92px / 视频增强条 150px 错开。拖动复用 `ncMakeDraggable`（与齿轮同一实现），位置持久化到 `nc_float_entry_pos`；点按开面板；长按 600ms 出小菜单（仅「隐藏浮钮」一项），隐藏写 sessionStorage、刷新恢复。百度移动端 3 秒自动隐藏的浮动 ⚙️ 保留（新浮钮兜底）。
+- **划词工具条移动端**：`#sh-bar` / `#sh-trans` 加 `max-width:min(420px,calc(100vw-16px))`；补 `touchstart` 关闭路径（部分页面 `preventDefault(touchstart)` 后兼容 `mousedown` 不触发）；触屏调选区手柄时 `selectionchange` 只移位、不删除，松手后 `pointerup` 用最终文本重建。长按系统选词菜单无法从油猴脚本层面禁掉（会遮挡弹条），缓解措施：弹条自身 `-webkit-touch-callout:none` + `user-select:none`、视口夹取、100/120ms 延迟弹出。
+- **验证码齿轮触屏**：拖动改 pointer 事件（`ncMakeDraggable`）；隐藏只留菜单内「隐藏按钮」入口，取消长按/`contextmenu` 误触隐藏。
+- **选择器体检注册表移动字段**：`mobile`（移动端替代选择器）、`desktopOnly`（桌面端独有，移动端跳过不计分）、`mobileVerified`（移动选择器真机核对日期，`''` = 未核对）；`m.weibo.cn` 走后缀别名匹配到 `weibo.com`；桌面端 33 条计分不受影响。
+- **微博移动端 m.weibo.cn**：`@match` 补 `*://*.weibo.cn/*`；移动版时间线清理 + 关键词过滤（`.card` + `.weibo-text`），隐藏用 `display:none`（不 remove，避免 Vue 错位）；与桌面共用 `ncWeiboTimelinePass`；重复跑不误藏首条（`data-nc-wb-seen` 标记）。
+- **顺手修的 3 个 bug**：① 浮钮长按菜单刚开就关（菜单挂载时序问题）；② `m.weibo.cn` 体检 0 条（后缀别名没走到 weibo.com 登记表）；③ 微博去重重复跑误藏首条（`data-nc-wb-seen` 标记缺失时二次清理把首条当重复藏掉）。
+- **验证**：新 guard `verify/verify_mobile_round1.js`（P0-1 浮钮挂载/拖动/点开/长按菜单、P0-6 翻译卡宽度夹取与 touchstart 关闭、P0-7 齿轮 pointer 拖动、P0-8 移动计分、P0-3 微博移动过滤；变异测试按预期失败）；全量回归 88 文件 0 失败；体积 +12,463 字节（单轮 2% 红线 22,414 字节以内）。
+
+### v2.1.0（2026-12-13）
 
 控制面板加了「本站推荐」栏，并把各组里被隔开的同平台设置项聚成一坨；面板搜索支持英文名/俗称/缩写。
 
