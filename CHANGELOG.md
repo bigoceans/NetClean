@@ -9,7 +9,18 @@
 
 ---
 
-### v2.2.0（当前版本 · 2026-12-14）
+### v2.3.0（当前版本 · 2026-12-14）
+
+移动端优化第二轮（P0-2 / P0-4 / P0-5）：移动搜索美化、移动暗黑精修、优酷/腾讯视频移动端补齐。
+
+**🔧 变更**
+- **搜索结果美化移动端（P0-2）**：`NC_SERP_ENGINES` 每引擎加 mobile 规格；`ncTagResultUnits` / `injectSearchBeautifyCSS` 不再遇 `IS_MOBILE` 早退；移动卡片样式 `ncMobileCardCss` 收紧 padding/margin/圆角并禁 hover 上浮。移动选择器来源：百度 `#results` / `.c-result`（`.c-result.result` 已在 processBaidu 移动分支用过）、Google `#rso` + h3 收敛、Bing `#b_results` / `li.b_algo`、360 `[class^="g-card res-list"]`（process360 移动分支用过）、Yandex 同桌面；除百度/Google/Bing/360 外均为已知结构、未真机核对。
+- **暗黑移动端（P0-4）**：精修分支补移动规则（`#results` / `.c-result` 等；Google/Bing 移动端仍用 `#rso` / `#b_results`，桌面规则已覆盖）；`ncForceDarkScan` 移动端上限 1200（桌面 4000）、重扫间隔 800ms（桌面 400ms）；通用 invert 兜底保留，其 fixed 吸顶随页滚动的残留已在代码注释写明（CSS 层面无解）。
+- **优酷/腾讯视频移动端（P0-5）**：播放页判定放宽（优酷 `/v_show/` | `m.youku.com/video` | `/m/play`；腾讯 `/x/cover` | `/x/page` | `/play.html`）；`@match` 补 `*.v.qq.com`，具体站点数 20 → 21；移动广告容器 `.yk-ad` / `.video-ad`（未真机核对）。
+- **瘦身**：精修暗黑卡片选择器组抽成 `NC_DK_CARD_SEL` 常量（3 处 `:is()` 共用）。
+- **验证**：新 guard `verify/verify_mobile_round2.js`；全量回归 89 文件 0 失败；体积 +5,160 字节（较 2.2.0）。
+
+### v2.2.0（2026-12-14）
 
 移动端优化第一轮（P0-1 / P0-6 / P0-7 / P0-8 / P0-3）：手机上终于有常驻面板入口，划词工具条与验证码齿轮触屏可用，微博手机版与选择器体检补齐移动覆盖。
 
