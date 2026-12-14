@@ -9,7 +9,21 @@
 
 ---
 
-### v3.0.0（当前版本 · 2026-12-14）
+### v3.0.1（当前版本 · 2026-12-14）
+
+外部审查（Gemini 两轮）核实后全修：硬 Bug 8、安全 5、架构 4、性能 5、工程文档 7。文件 922,758 字节（瘦身后）。
+
+**🔧 变更**
+- **硬 Bug**：`countBlockedAds` Set 当 Array（计数从未工作）→ `Array.from`；精准验证码未定义常量 `LIKE996_API_VERSION` → `OCR_API_VERSION`；`passiveAdBlock` jQuery `:visible` 选择器抛错；划词 CSS 注释 `--tr-*/` 提前结束吃掉 `.sh-tr-src`；`gmFetch` 代理 `{url}` 不替换；YouTube 按钮点击现查当前 `<video>`（SPA 切视频不再失效）；域名全线改后缀边界匹配（inHost/KNOWN_DOMAINS/siteScope/handlerRegistry/验证码白名单/急救面板），dropbox/netflix 不再误认 x.com；KNOWN_DOMAINS 补 yandex/小红书/掘金/SegmentFault/linux.do/微博移动版。
+- **安全**：云同步明文渠道（非 WebDAV 加密）上传前清空全部密钥字段（gistToken/oauthToken/翻译 key/验证码 token 等 9 类），下载合并保留本地非空密钥；面板文本框/下拉 `escAttr`/`escHtml`；SVG 净化 href 三式引号 + 实体解码后判协议，图标集去重（删 11 模块副本，复用 SS_*）；B站签名桥 postMessage 校验 `ev.source === window` + targetOrigin 改 `location.origin`；console.error/warn 覆写仅调试模式。
+- **架构**：主配置同步覆盖更新（Gist PATCH / Dropbox mode=overwrite / Drive PATCH media，备份仍新建）；通用广告 CSS 与网络拦截绑定 `kgpingbis !== 'off'`；CSDN 复制解除仅任一 CSDN 功能开启时介入；BFCache pageshow(persisted) 按规格重启周期定时器。
+- **性能**：`ncAllVideos` shadow 全扫描节流（有结果 5s/空结果 300ms 缓存）；`ncForceDarkScan` 读写分离防 layout thrashing；favicon GM 整表内存缓存 + 1s 防抖落盘；`s2t` 建 Map；微博去重集合 2000 上限、B站评论 scroll 只绑一次、划词 pointerup/mouseup 去重。
+- **瘦身**：S2T 字库 2741→488 对（按 src 实际用字裁剪，全表存 verify/s2t_full_table.json 供覆盖守卫）；i18n 扁平化（436 条去 zh-CN 壳）+ sec.* 重复 125 条 + item.t/d 与 groups 重复 168 条删除；icon64 512→128px 压图（12.4KB→2.3KB）。974,864→922,758 字节。新增 verify_slimming.js（8 项）+ verify/size_audit.js 体积审计。@resource 方案否决（国内安装时拉取风险）。
+- **文档**：默认值表对齐代码（被动去广告默认仅已知站点、关键词过滤默认开名单空）；linux.do 功能表 + 站点列表补行；加密写明 AES-GCM+PBKDF2；favicon 服务商写明 favicon.yandex.net；仓库链接大小写统一 NetClean；i18n/新手引导 XOR 旧文案清除；云盘类型切换后下拉重新增强。
+- **未做（已评估）**：通用网络拦截在 content 世界对页面请求无效（架构问题单独定方案）；MD5 两套跨世界无法共享；默认值产品决策（站点过滤默认开/首次引导）待定。
+- **验证**：新增 `verify_gemini_fixes.js` 35 项 + 变异测试；bili 守卫假签名桥改带 source 的 MessageEvent；v110 shadow 识别时序适配节流。
+
+### v3.0.0（2026-12-14）
 
 移动端面板大改 + 构建瘦身：底部悬浮液态玻璃胶囊菜单、面板显示/滚动/尺寸三修、成品剥注释从 1.21MB 降到 951KB。
 

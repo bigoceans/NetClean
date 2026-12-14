@@ -1,10 +1,10 @@
 // ==UserScript==
 // @name         全网净化大师 NetClean — 广告过滤 + 划词搜索 + 搜索美化
 // @namespace    https://github.com/bigoceans
-// @version      3.0.0
+// @version      3.0.1
 // @author       bigoceans
 // @description  全站广告/弹窗屏蔽（百度/Google/Bing/360/知乎/微博/B站/优酷/腾讯视频/微信公号/YouTube 等 21 个站点）+ 搜索结果卡片式美化、关键词网址过滤、干净复制、暗黑护眼模式 + 视频倍速、B站画质解锁、YouTube 旋转/翻转/填充、linux.do 社区增强（楼层号 / 新标签 / 分享）+ 划词搜索（多引擎 + 划词翻译，默认开启）。支持配置导入/导出/WebDAV 同步、零数据外传；详细隐私声明与功能说明见主页 README。
-// @icon64       data:image/png;base64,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
+// @icon64       data:image/png;base64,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
 // @match        *://*.baidu.com/*
 // @match        *://haokan.baidu.com/*
 // @match        *://*.google.com/*
@@ -69,7 +69,7 @@
 
   const HREF = () => location.href;
   const IS_MOBILE = /(phone|pad|pod|iPhone|iPod|ios|iPad|Android|Mobile|BlackBerry|IEMobile|MQQBrowser|JUC|Fennec|wOSBrowser|BrowserNG|WebOS|Symbian|Windows Phone)/i.test(navigator.userAgent);
-  const VERSION = '3.0.0';
+  const VERSION = '3.0.1';
 
   const NC_DOC = {
     readme: 'https://github.com/bigoceans/netclean/blob/main/README.md',
@@ -149,21 +149,22 @@
   function ncInterval(fn, ms, id) {
     if (id != null) {
       const old = _ncTimers.get(id);
-      if (old != null) { try { _nativeClearInterval(old); } catch (e) {} _ncTimers.delete(id); }
+      if (old != null) { try { _nativeClearInterval(old.h); } catch (e) {} _ncTimers.delete(id); }
     }
     const h = _nativeSetInterval(fn, ms);
-    _ncTimers.set(id != null ? id : h, h);
+
+    _ncTimers.set(id != null ? id : h, { h: h, fn: fn, ms: ms });
     return h;
   }
   function ncClearInterval(h) {
     try { _nativeClearInterval(h); } catch (e) {}
-    for (const k of _ncTimers.keys()) { if (_ncTimers.get(k) === h) { _ncTimers.delete(k); break; } }
+    for (const k of _ncTimers.keys()) { if (_ncTimers.get(k).h === h) { _ncTimers.delete(k); break; } }
   }
 
   function ncClearIntervalById(id) {
     if (id == null) return;
-    const h = _ncTimers.get(id);
-    if (h != null) { try { _nativeClearInterval(h); } catch (e) {} _ncTimers.delete(id); }
+    const rec = _ncTimers.get(id);
+    if (rec != null) { try { _nativeClearInterval(rec.h); } catch (e) {} _ncTimers.delete(id); }
   }
   function ncTimeout(fn, ms, id) {
     if (id != null) {
@@ -184,11 +185,18 @@
     try { _nativeClearTimeout(h); } catch (e) {}
     for (const k of _ncTimeouts.keys()) { if (_ncTimeouts.get(k) === h) { _ncTimeouts.delete(k); break; } }
   }
-  window.addEventListener('pagehide', function () {
-    _ncTimers.forEach(function (h) { try { _nativeClearInterval(h); } catch (e) {} });
-    _ncTimers.clear();
-    _ncTimeouts.forEach(function (h) { try { _nativeClearTimeout(h); } catch (e) {} });
+  window.addEventListener('pagehide', function (e) {
+
+    _ncTimers.forEach(function (rec) { try { _nativeClearInterval(rec.h); } catch (e2) {} });
+    if (!e || !e.persisted) _ncTimers.clear();
+    _ncTimeouts.forEach(function (h) { try { _nativeClearTimeout(h); } catch (e2) {} });
     _ncTimeouts.clear();
+  });
+  window.addEventListener('pageshow', function (e) {
+    if (!e || !e.persisted) return;
+    _ncTimers.forEach(function (rec, k) {
+      try { rec.h = _nativeSetInterval(rec.fn, rec.ms); } catch (e2) {}
+    });
   });
 
   const setInterval = ncInterval;
@@ -198,9 +206,9 @@
   const PROCESSED = 'data-adc-v6';
   const DARK_CLASS = 'adc-dark-mode';
 
-  const KNOWN_DOMAINS = ['baidu.com','google.com','google.com.hk','bing.com','so.com','zhihu.com','douban.com','weibo.com','twitter.com','x.com','youtube.com','bilibili.com','csdn.net','mp.weixin.qq.com','weixin.qq.com','youku.com','v.qq.com','52pojie.cn','haokan.baidu.com'];
+  const KNOWN_DOMAINS = ['baidu.com','google.com','google.com.hk','bing.com','so.com','yandex.com','zhihu.com','douban.com','weibo.com','weibo.cn','twitter.com','x.com','youtube.com','bilibili.com','csdn.net','mp.weixin.qq.com','weixin.qq.com','youku.com','v.qq.com','52pojie.cn','haokan.baidu.com','xiaohongshu.com','juejin.cn','segmentfault.com','linux.do'];
   function inKnownDomain() {
-    return KNOWN_DOMAINS.some(d => HOST === d || HOST.endsWith('.' + d) || HOST.indexOf(d) !== -1);
+    return KNOWN_DOMAINS.some(d => HOST === d || HOST.endsWith('.' + d));
   }
 
   function escHtml(s) {
@@ -368,8 +376,9 @@
     let added = 0;
 
     const BATCH = 30;
-    for (let i = 0; i < BLOCKED_SELECTORS.length; i += BATCH) {
-      const batch = BLOCKED_SELECTORS.slice(i, i + BATCH);
+    const _selArr = Array.from(BLOCKED_SELECTORS);
+    for (let i = 0; i < _selArr.length; i += BATCH) {
+      const batch = _selArr.slice(i, i + BATCH);
       let nodes = null;
       try { nodes = document.querySelectorAll(batch.join(',')); } catch (e) { nodes = null; }
       if (nodes) {
@@ -429,19 +438,24 @@
   const SS_SVG_SAFE_TAGS = new Set(['svg','path','rect','circle','ellipse','line','polyline','polygon','text','g','defs','use','linearGradient','radialGradient','stop','title','desc']);
   const SS_SVG_SAFE_ATTRS = new Set(['viewBox','d','cx','cy','r','rx','ry','x','y','x1','y1','x2','y2','width','height','fill','stroke','stroke-width','stroke-linecap','stroke-linejoin','stroke-dasharray','opacity','transform','points','text-anchor','font-size','font-family','font-weight','fill-opacity','stroke-opacity','gradientUnits','offset','stop-color','stop-opacity','xmlns','href','xlink:href']);
   function ssSanitizeSvg(html) {
+
+    const badHref = (raw) => {
+      const v = String(raw || '').replace(/&#x([0-9a-f]+);?/gi, (m, h) => String.fromCharCode(parseInt(h, 16)))
+        .replace(/&#(\d+);?/g, (m, d) => String.fromCharCode(+d)).replace(/[\u0000-\u0020]/g, '');
+      return /^(javascript|data|vbscript):/i.test(v);
+    };
+    const attrCheck = (m, name, val) => {
+      const n = name.toLowerCase();
+      if (n.startsWith('on') || !SS_SVG_SAFE_ATTRS.has(n)) return '';
+      if ((n === 'href' || n === 'xlink:href') && badHref(val)) return '';
+      return m;
+    };
     return html.replace(/<\/?(\w+)([^>]*)>/g, (match, tag, attrs) => {
       if (!SS_SVG_SAFE_TAGS.has(tag.toLowerCase())) return '';
-      const cleanAttrs = attrs.replace(/\s([\w:-]+)\s*=\s*"[^"]*"/g, (m, name) => {
-        const n = name.toLowerCase();
-        if (n.startsWith('on')) return '';
-        if (n === 'href' || n === 'xlink:href') { const v = m.match(/=\s*"([^"]*)"/); if (v && /^\s*javascript:/i.test(v[1])) return ''; }
-        if (!SS_SVG_SAFE_ATTRS.has(n)) return '';
-        return m;
-      }).replace(/\s([\w:-]+)\s*=\s*'[^']*'/g, (m, name) => {
-        const n = name.toLowerCase(); if (n.startsWith('on') || !SS_SVG_SAFE_ATTRS.has(n)) return ''; return m;
-      }).replace(/\s([\w:-]+)\s*=\s*[^\s>]+/g, (m, name) => {
-        const n = name.toLowerCase(); if (n.startsWith('on') || !SS_SVG_SAFE_ATTRS.has(n)) return ''; return m;
-      });
+      const cleanAttrs = attrs
+        .replace(/\s([\w:-]+)\s*=\s*"([^"]*)"/g, (m, name, val) => attrCheck(m, name, val))
+        .replace(/\s([\w:-]+)\s*=\s*'([^']*)'/g, (m, name, val) => attrCheck(m, name, val))
+        .replace(/\s([\w:-]+)\s*=\s*([^\s>]+)/g, (m, name, val) => attrCheck(m, name, val));
       return '<' + tag + cleanAttrs + (match.endsWith('/>') ? '/>' : '>');
     });
   }
@@ -631,15 +645,27 @@
       return (o && typeof o === 'object') ? o : {};
     } catch (e) { return {}; }
   }
+
+  let _ncFaviconStore = null, _ncFaviconSaveTimer = null;
+  function _ncFaviconStoreGet() {
+    if (!_ncFaviconStore) _ncFaviconStore = _ncFaviconCacheLoad();
+    return _ncFaviconStore;
+  }
   function _ncFaviconCacheSave(store) {
-    try {
-      const keys = Object.keys(store);
-      if (keys.length > NC_FAVICON_CACHE_MAX) {
-        keys.sort(function (a, b) { return (store[a].ts || 0) - (store[b].ts || 0); });
-        for (let i = 0; i < keys.length - NC_FAVICON_CACHE_MAX; i++) delete store[keys[i]];
-      }
-      if (typeof GM_setValue === 'function') GM_setValue(NC_FAVICON_CACHE_KEY, JSON.stringify(store));
-    } catch (e) {}
+    _ncFaviconStore = store;
+    if (_ncFaviconSaveTimer) return;
+    _ncFaviconSaveTimer = setTimeout(function () {
+      _ncFaviconSaveTimer = null;
+      try {
+        const st = _ncFaviconStore || {};
+        const keys = Object.keys(st);
+        if (keys.length > NC_FAVICON_CACHE_MAX) {
+          keys.sort(function (a, b) { return (st[a].ts || 0) - (st[b].ts || 0); });
+          for (let i = 0; i < keys.length - NC_FAVICON_CACHE_MAX; i++) delete st[keys[i]];
+        }
+        if (typeof GM_setValue === 'function') GM_setValue(NC_FAVICON_CACHE_KEY, JSON.stringify(st));
+      } catch (e) {}
+    }, 1000);
   }
   function _ncFaviconCacheGet(domain) {
     const now = Date.now();
@@ -648,7 +674,7 @@
       if (m.neg ? (now - m.ts < NC_FAVICON_NEG_TTL) : (now - m.ts < NC_FAVICON_TTL)) return m;
       _ncFaviconMem.delete(domain);
     }
-    const store = _ncFaviconCacheLoad();
+    const store = _ncFaviconStoreGet();
     const e = store[domain];
     if (e) {
       if (e.neg ? (now - e.ts < NC_FAVICON_NEG_TTL) : (now - e.ts < NC_FAVICON_TTL)) {
@@ -663,7 +689,7 @@
   function _ncFaviconCachePut(domain, entry) {
     _ncFaviconMem.set(domain, entry);
     try {
-      const store = _ncFaviconCacheLoad();
+      const store = _ncFaviconStoreGet();
       store[domain] = entry;
       _ncFaviconCacheSave(store);
     } catch (e) {}
@@ -994,454 +1020,161 @@
     if (_I18N) return _I18N;
   _I18N = {
 
-    'menu.panel':          { 'zh-CN': '⚙️ 打开控制面板' },
-    'menu.rescue':         { 'zh-CN': '🔍 本页为什么没净化？' },
-    'menu.feedbackCopy':   { 'zh-CN': '🐞 复制诊断报告' },
+    'menu.panel':          '⚙️ 打开控制面板',
+    'menu.rescue':         '🔍 本页为什么没净化？',
+    'menu.feedbackCopy':   '🐞 复制诊断报告',
 
-    'menu.pauseOn':        { 'zh-CN': '⏸️ 暂停全部网站净化' },
-    'menu.pauseOff':       { 'zh-CN': '▶️ 恢复全部网站净化' },
+    'menu.pauseOn':        '⏸️ 暂停全部网站净化',
+    'menu.pauseOff':       '▶️ 恢复全部网站净化',
 
-    'floatEntry.title':    { 'zh-CN': '控制面板｜拖动调整位置｜长按隐藏（刷新恢复）' },
-    'floatEntry.hidden':   { 'zh-CN': '移动端浮钮已隐藏，刷新页面后恢复' },
-    'panel.title':         { 'zh-CN': '⚙️ 控制面板' },
-    'panel.search':        { 'zh-CN': '搜索设置' },
-    'panel.searchPh':      { 'zh-CN': '搜索设置项…' },
-    'panel.clear':         { 'zh-CN': '清除' },
-    'panel.clearAria':     { 'zh-CN': '清除搜索' },
-    'panel.autoSaveTip':   { 'zh-CN': '所有开关和输入修改后自动保存，无需手动点击' },
-    'panel.allOn':         { 'zh-CN': '全部开启' },
-    'panel.helpTip':       { 'zh-CN': '功能说明' },
-    'panel.langTip':       { 'zh-CN': '切换面板与提示文字的语言（油猴菜单项需刷新页面后生效）' },
+    'floatEntry.title':    '控制面板｜拖动调整位置｜长按隐藏（刷新恢复）',
+    'floatEntry.hidden':   '移动端浮钮已隐藏，刷新页面后恢复',
+    'panel.title':         '⚙️ 控制面板',
+    'panel.search':        '搜索设置',
+    'panel.searchPh':      '搜索设置项…',
+    'panel.clear':         '清除',
+    'panel.clearAria':     '清除搜索',
+    'panel.autoSaveTip':   '所有开关和输入修改后自动保存，无需手动点击',
+    'panel.allOn':         '全部开启',
+    'panel.helpTip':       '功能说明',
+    'panel.langTip':       '切换面板与提示文字的语言（油猴菜单项需刷新页面后生效）',
 
-    'ui.lang':             { 'zh-CN': '语言' },
-    'ui.theme':            { 'zh-CN': '主题' },
-    'ui.themeTip':         { 'zh-CN': '切换控制面板配色：白天 ⇄ 夜间' },
-    'ui.themeNow':         { 'zh-CN': '（当前：{v}）' },
-    'ui.themeLight':       { 'zh-CN': '白天' },
-    'ui.themeDark':        { 'zh-CN': '夜间' },
-    'ui.themeAuto':        { 'zh-CN': '跟随系统' },
+    'ui.lang':             '语言',
+    'ui.theme':            '主题',
+    'ui.themeTip':         '切换控制面板配色：白天 ⇄ 夜间',
+    'ui.themeNow':         '（当前：{v}）',
+    'ui.themeLight':       '白天',
+    'ui.themeDark':        '夜间',
+    'ui.themeAuto':        '跟随系统',
 
-    'panel.closeTip':      { 'zh-CN': '关闭面板（Esc）' },
-    'panel.toTop':         { 'zh-CN': '回到顶部' },
-    'panel.kbdHint':       { 'zh-CN': 'Tab 在面板内移动焦点 · Esc 关闭面板 · Ctrl+Shift+A 打开面板' },
-    'legal.ack':           { 'zh-CN': '我已阅读并知晓上述使用条款与免责声明' },
-    'legal.readTitle':     { 'zh-CN': '⚠ 使用条款与免责声明（请阅读后勾选确认）' },
-    'ui.followTitle':      { 'zh-CN': '划词搜索条要跟着变吗？' },
-    'ui.followDesc':       { 'zh-CN': '控制面板已切换配色。划词工具条和翻译面板目前保持原样，可以让它跟着一起变。' },
-    'ui.followDescDark':   { 'zh-CN': '控制面板已切换到「夜间」。划词工具条和翻译面板目前仍是浅色，要不要一起变深？' },
-    'ui.followDescLight':  { 'zh-CN': '控制面板已切换到「白天」。划词工具条和翻译面板目前仍是深色，要不要一起变浅？' },
-    'ui.followNever':      { 'zh-CN': '不再提示（以后自动跟随控制面板）' },
-    'ui.followNo':         { 'zh-CN': '保持原样' },
-    'ui.followYes':        { 'zh-CN': '一起跟随' },
+    'panel.closeTip':      '关闭面板（Esc）',
+    'panel.toTop':         '回到顶部',
+    'panel.kbdHint':       'Tab 在面板内移动焦点 · Esc 关闭面板 · Ctrl+Shift+A 打开面板',
+    'legal.ack':           '我已阅读并知晓上述使用条款与免责声明',
+    'legal.readTitle':     '⚠ 使用条款与免责声明（请阅读后勾选确认）',
+    'ui.followTitle':      '划词搜索条要跟着变吗？',
+    'ui.followDesc':       '控制面板已切换配色。划词工具条和翻译面板目前保持原样，可以让它跟着一起变。',
+    'ui.followDescDark':   '控制面板已切换到「夜间」。划词工具条和翻译面板目前仍是浅色，要不要一起变深？',
+    'ui.followDescLight':  '控制面板已切换到「白天」。划词工具条和翻译面板目前仍是深色，要不要一起变浅？',
+    'ui.followNever':      '不再提示（以后自动跟随控制面板）',
+    'ui.followNo':         '保持原样',
+    'ui.followYes':        '一起跟随',
 
-    'sel.srcLabel':        { 'zh-CN': '原文' },
-    'sel.expandSrc':      { 'zh-CN': '展开原文' },
-    'sel.collapseSrc':    { 'zh-CN': '收起原文' },
-    'sel.expandTrans':    { 'zh-CN': '展开译文' },
-    'sel.collapseTrans':  { 'zh-CN': '收起译文' },
-    'toast.needReload':    { 'zh-CN': '，刷新后生效' },
-    'toast.opening':       { 'zh-CN': '正在打开云备份管理…' },
-    'toast.openFailed':    { 'zh-CN': '打开失败：' },
-    'toast.notAccepted':   { 'zh-CN': '脚本本次未启用；刷新页面可重新查看并同意使用条款' },
-    'toast.updated':       { 'zh-CN': '✨ 全网净化大师已更新至 v{ver}（控制面板 → 关于 查看新功能）' },
-    'toast.langSwitched':  { 'zh-CN': '界面语言已切换，油猴菜单项需刷新页面后生效' },
-    'diag.selTitle':        { 'zh-CN': '选择器体检' },
-    'diag.selEmpty':        { 'zh-CN': '本站暂无注册选择器（当前站不在体检覆盖内）' },
-    'diag.selNote':         { 'zh-CN': '0 命中不一定是失效，也可能本页没有这类元素，仅供排查参考。' },
-    'diag.selHits':         { 'zh-CN': '命中 {n} 个' },
-    'diag.selMiss':         { 'zh-CN': '0 个（可能失效）' },
-    'diag.selCopy':         { 'zh-CN': '复制诊断信息' },
-    'diag.selCopied':       { 'zh-CN': '诊断信息已复制' },
+    'sel.srcLabel':        '原文',
+    'sel.expandSrc':      '展开原文',
+    'sel.collapseSrc':    '收起原文',
+    'sel.expandTrans':    '展开译文',
+    'sel.collapseTrans':  '收起译文',
+    'toast.needReload':    '，刷新后生效',
+    'toast.opening':       '正在打开云备份管理…',
+    'toast.openFailed':    '打开失败：',
+    'toast.notAccepted':   '脚本本次未启用；刷新页面可重新查看并同意使用条款',
+    'toast.updated':       '✨ 全网净化大师已更新至 v{ver}（控制面板 → 关于 查看新功能）',
+    'toast.langSwitched':  '界面语言已切换，油猴菜单项需刷新页面后生效',
+    'diag.selTitle':        '选择器体检',
+    'diag.selEmpty':        '本站暂无注册选择器（当前站不在体检覆盖内）',
+    'diag.selNote':         '0 命中不一定是失效，也可能本页没有这类元素，仅供排查参考。',
+    'diag.selHits':         '命中 {n} 个',
+    'diag.selMiss':         '0 个（可能失效）',
+    'diag.selCopy':         '复制诊断信息',
+    'diag.selCopied':       '诊断信息已复制',
 
-    'netlog.title':         { 'zh-CN': '外部请求（本次会话）' },
-    'netlog.empty':         { 'zh-CN': '本次会话尚未对外发过请求' },
-    'netlog.note':          { 'zh-CN': '仅记录本次会话、不落盘；只记去向域名与次数，不含请求内容。' },
-    'netlog.on':            { 'zh-CN': '开启' },
-    'netlog.off':           { 'zh-CN': '关闭' },
-    'netlog.configured':    { 'zh-CN': '已配置' },
-    'netlog.unconfigured':  { 'zh-CN': '未配置' },
-    'netlog.manual':        { 'zh-CN': '手动触发' },
-    'netlog.tag.favicon':   { 'zh-CN': '网站图标' },
-    'netlog.tag.baiduLink': { 'zh-CN': '百度跳转解析' },
-    'netlog.tag.translate': { 'zh-CN': '翻译/词典' },
-    'netlog.tag.captcha':   { 'zh-CN': '验证码识别' },
-    'netlog.tag.cloud':     { 'zh-CN': '云同步/备份' },
-    'netlog.tag.icon':      { 'zh-CN': '图标本地化' }
+    'netlog.title':         '外部请求（本次会话）',
+    'netlog.empty':         '本次会话尚未对外发过请求',
+    'netlog.note':          '仅记录本次会话、不落盘；只记去向域名与次数，不含请求内容。',
+    'netlog.on':            '开启',
+    'netlog.off':           '关闭',
+    'netlog.configured':    '已配置',
+    'netlog.unconfigured':  '未配置',
+    'netlog.manual':        '手动触发',
+    'netlog.tag.favicon':   '网站图标',
+    'netlog.tag.baiduLink': '百度跳转解析',
+    'netlog.tag.translate': '翻译/词典',
+    'netlog.tag.captcha':   '验证码识别',
+    'netlog.tag.cloud':     '云同步/备份',
+    'netlog.tag.icon':      '图标本地化'
 ,
-    'panel.add': { 'zh-CN': '添加' },
-    'panel.apiGuide': { 'zh-CN': '如何获取' },
-    'panel.reset1x': { 'zh-CN': '恢复 1x 正常倍速' },
-    'panel.recommended': { 'zh-CN': '本站推荐' },
-    'panel.recGeneric': { 'zh-CN': '本站暂无专属功能，先看看通用项' },
-    'panel.recHint': { 'zh-CN': '点一行跳到对应设置，开关可直接切换' },
-    'cat.adblock': { 'zh-CN': '净化增强' },
-    'cat.captcha': { 'zh-CN': '验证码识别' },
-    'cat.selsearch': { 'zh-CN': '划词搜索' },
-    'cat.videodl': { 'zh-CN': '视频下载' },
-    'cat.perf': { 'zh-CN': '性能与高级' },
-    'cat.lists': { 'zh-CN': '名单管理' },
-    'cat.shortcuts': { 'zh-CN': '快捷键' },
-    'cat.cloud': { 'zh-CN': '配置同步' },
-    'cat.about': { 'zh-CN': '关于' },
-    'cat.server': { 'zh-CN': '服务器地址' },
-    'cat.username': { 'zh-CN': '用户名' },
-    'cat.password': { 'zh-CN': '密码 / 应用密码' },
-    'cat.path': { 'zh-CN': '远程路径' },
-    'cat.protect': { 'zh-CN': '密码保护（XOR 加密）' },
-    'item.t.kgpingbis': { 'zh-CN': '被动去广告' },
-    'item.t.contentBlock': { 'zh-CN': '关键词/网址内容屏蔽' },
-    'item.t.customSelectors': { 'zh-CN': '自定义选择器规则' },
-    'item.d.customSelectors': { 'zh-CN': '补充要隐藏的元素选择器（分号或换行分隔，也可写完整 CSS 规则）' },
-    'item.t.kgpingbiiframe': { 'zh-CN': '禁用第三方 iframe' },
-    'item.t.kgbaidued': { 'zh-CN': '百度广告过滤' },
-    'item.t.kggoogleed': { 'zh-CN': 'Google 广告过滤' },
-    'item.t.kg360ed': { 'zh-CN': '360 广告过滤' },
-    'item.t.kgbinged': { 'zh-CN': 'Bing 广告过滤' },
-    'item.t.kgyandexed': { 'zh-CN': 'Yandex 广告过滤' },
-    'item.t.baiducss': { 'zh-CN': '百度卡片式美化' },
-    'item.t.googlecss': { 'zh-CN': 'Google 卡片美化' },
-    'item.t.bingcss': { 'zh-CN': 'Bing 卡片美化' },
-    'item.t.yandexcss': { 'zh-CN': 'Yandex 卡片美化' },
-    'item.t.so360css': { 'zh-CN': '360 卡片美化' },
-    'item.t.baidulogo': { 'zh-CN': '搜索结果网站图标' },
-    'item.t.baidulianjie': { 'zh-CN': '链接直达优化' },
-    'item.t.baiduhot': { 'zh-CN': '隐藏热搜 / AI 栏' },
-    'item.t.googleAI': { 'zh-CN': '隐藏 AI 概述' },
-    'item.t.bingAI': { 'zh-CN': '隐藏 Bing Copilot' },
-    'item.t.baidueye': { 'zh-CN': '护眼模式' },
-    'item.t.baidueyecolor': { 'zh-CN': '护眼色' },
-    'item.t.baidueyestrength': { 'zh-CN': '护眼强度' },
-    'item.t.baidueyeScheduleEnabled': { 'zh-CN': '护眼时间表' },
-    'item.t.baidueyeScheduleOn': { 'zh-CN': '开始时间' },
-    'item.t.baidueyeScheduleOff': { 'zh-CN': '结束时间' },
+    'panel.add': '添加',
+    'panel.apiGuide': '如何获取',
+    'panel.reset1x': '恢复 1x 正常倍速',
+    'panel.recommended': '本站推荐',
+    'panel.recGeneric': '本站暂无专属功能，先看看通用项',
+    'panel.recHint': '点一行跳到对应设置，开关可直接切换',
+    'cat.adblock': '净化增强',
+    'cat.captcha': '验证码识别',
+    'cat.selsearch': '划词搜索',
+    'cat.videodl': '视频下载',
+    'cat.perf': '性能与高级',
+    'cat.lists': '名单管理',
+    'cat.shortcuts': '快捷键',
+    'cat.cloud': '配置同步',
+    'cat.about': '关于',
+    'cat.server': '服务器地址',
+    'cat.username': '用户名',
+    'cat.password': '密码 / 应用密码',
+    'cat.path': '远程路径',
+    'cat.protect': '密码保护（AES-GCM 加密）',
+    'item.d.customSelectors': '补充要隐藏的元素选择器（分号或换行分隔，也可写完整 CSS 规则）',
+    'item.t.baidueyecolor': '护眼色',
 
-    'item.t.baidueyeSunAuto': { 'zh-CN': '日出日落自动开关' },
-    'item.t.baidueyeLat': { 'zh-CN': '纬度（日出日落）' },
-    'item.t.baidueyeLon': { 'zh-CN': '经度（日出日落）' },
-    'item.t.baidueyeFade': { 'zh-CN': '渐变过渡' },
-    'item.t.biliDanmaku': { 'zh-CN': 'B站弹幕过滤' },
-    'item.t.biliDanmakuKeywords': { 'zh-CN': '弹幕过滤词' },
-    'item.t.zhihuLowQuality': { 'zh-CN': '知乎低质量回答过滤' },
-    'item.t.zhihuLQMinLen': { 'zh-CN': '最短字数' },
-    'item.t.zhihuLQMinUpvotes': { 'zh-CN': '最少赞同' },
-    'item.t.zhihuLQHideFolded': { 'zh-CN': '隐藏已折叠回答' },
-    'item.t.zhihuLQWhitelist': { 'zh-CN': '保留名单（作者/关键词）' },
-    'item.t.weiboTimeline': { 'zh-CN': '微博时间线清理' },
-    'item.t.weiboTimelineHidePromo': { 'zh-CN': '过滤推广/广告' },
-    'item.t.weiboTimelineHideDup': { 'zh-CN': '过滤重复推荐' },
-    'item.t.videoPip': { 'zh-CN': '视频画中画' },
-    'item.t.videoLoop': { 'zh-CN': '视频循环播放' },
-    'item.t.videoShot': { 'zh-CN': '视频截图' },
-    'item.t.videoVolMemory': { 'zh-CN': '音量记忆' },
-    'item.t.baidumenu': { 'zh-CN': '页面快捷入口' },
-    'item.t.kgyoued': { 'zh-CN': 'YouTube / 优酷 / 腾讯 广告过滤' },
-    'item.t.kgbilied': { 'zh-CN': 'B站广告过滤' },
-    'item.t.haokanPauseAd': { 'zh-CN': '好看视频暂停广告' },
-    'item.t.kgtwied': { 'zh-CN': 'Twitter / X 推广过滤' },
-    'item.t.ytpRotate': { 'zh-CN': 'YouTube 旋转 / 翻转' },
-    'item.t.kgbiliQuality': { 'zh-CN': 'B站画质解锁' },
-    'item.t.kgbiliLogin': { 'zh-CN': 'B站绕过登录' },
-    'item.t.biliComments': { 'zh-CN': 'B站未登录评论' },
-    'item.t.biliNoPause': { 'zh-CN': 'B站防自动暂停' },
-    'item.t.biliHomeRefresh': { 'zh-CN': 'B站首页刷新免登录' },
-    'item.t.biliLiveQuality': { 'zh-CN': 'B站直播最高画质' },
-    'item.t.biliMobile': { 'zh-CN': 'B站移动端优化' },
-    'item.t.kgyoumv': { 'zh-CN': 'YouTube 视频下载' },
-    'item.t.kgtwimv': { 'zh-CN': 'Twitter / X 视频下载' },
-    'item.t.kgzhihued': { 'zh-CN': '知乎广告 + 登录弹窗' },
-    'item.t.kgdoubaned': { 'zh-CN': '豆瓣广告 + 登录墙' },
-    'item.t.kgweiboed': { 'zh-CN': '微博广告过滤' },
-    'item.t.kgweixined': { 'zh-CN': '微信公号广告过滤' },
-    'item.t.csdnAd': { 'zh-CN': 'CSDN 广告过滤' },
-    'item.t.xhsclean': { 'zh-CN': '小红书广告清理' },
-    'item.t.juejinclean': { 'zh-CN': '掘金广告清理' },
-    'item.t.sfclean': { 'zh-CN': '思否广告清理' },
-    'item.t.csdnLink': { 'zh-CN': 'CSDN 外链直达' },
-    'item.t.csdnExpand': { 'zh-CN': 'CSDN 自动展开' },
-    'item.t.csdnClean': { 'zh-CN': 'CSDN 纯净阅读' },
-    'item.t.kgweibomv': { 'zh-CN': '微博视频下载' },
-    'item.t.pojieSignIn': { 'zh-CN': '吾爱破解自动签到' },
-    'item.t.captchaEnabled': { 'zh-CN': '启用验证码识别' },
-    'item.t.captchaTrigger': { 'zh-CN': '触发方式' },
-    'item.t.captchaEngine': { 'zh-CN': '识别引擎' },
-    'item.t.captchaApiFast': { 'zh-CN': '极速接口地址' },
-    'item.t.captchaApiPrecise': { 'zh-CN': '精准接口地址' },
-    'item.t.captchaPreciseId': { 'zh-CN': '精准引擎识别码' },
-    'item.t.captchaYunmaToken': { 'zh-CN': '算术验证码 Token' },
-    'item.t.captchaYunmaDev': { 'zh-CN': '开发者标识（可选）' },
-    'item.t.captchaAutoFind': { 'zh-CN': '自动查找验证码' },
-    'item.t.captchaShowHint': { 'zh-CN': '显示提示条' },
-    'item.t.captchaSlide': { 'zh-CN': '滑动验证码' },
-    'item.t.selectionSearch': { 'zh-CN': '启用划词搜索' },
-    'item.t.selSearchShowTranslate': { 'zh-CN': '显示翻译按钮' },
-    'item.t.selSearchTransAuto': { 'zh-CN': '自动翻译' },
-    'item.t.selSearchAlwaysShowOpenLink': { 'zh-CN': '打开链接按钮常驻' },
+    'item.t.kgyoumv': 'YouTube 视频下载',
+    'item.t.kgtwimv': 'Twitter / X 视频下载',
 
-    'item.t.siteScopeMode': { 'zh-CN': '生效范围' },
-    'item.t.darkMode': { 'zh-CN': '暗黑模式' },
-    'item.t.cleanCopy': { 'zh-CN': '干净复制' },
-    'item.t.adStats': { 'zh-CN': '广告拦截统计' },
-    'item.t.adBadge': { 'zh-CN': '右下角拦截计数角标' },
-    'item.t.shortcutPanel': { 'zh-CN': '打开控制面板' },
-    'item.t.shortcutPause': { 'zh-CN': '暂停/恢复净化' },
-    'item.t.shortcutYtp': { 'zh-CN': '旋转快捷键' },
-    'item.d.kgpingbis': { 'zh-CN': '通用算法扫描悬浮/弹窗牛皮癣广告；作用范围可选：仅已知站点（默认，轻）/ 全站（更重，慎开）/ 关闭' },
-    'item.d.contentBlock': { 'zh-CN': '按你设定的关键词/网址统一屏蔽搜索结果与社区内容（覆盖范围随版本补充，清单见更新日志）。' },
-    'item.d.kgpingbiiframe': { 'zh-CN': '屏蔽来自其他域名的内嵌框架，阻断联盟广告与跟踪' },
-    'item.d.kgbaidued': { 'zh-CN': '过滤百度搜索系全站广告（含知道 / 百科 / 文库 / 贴吧）' },
-    'item.d.kggoogleed': { 'zh-CN': '过滤 Google 搜索广告' },
-    'item.d.kg360ed': { 'zh-CN': '过滤 360 搜索及子站广告' },
-    'item.d.kgbinged': { 'zh-CN': '过滤 Bing 搜索广告' },
-    'item.d.kgyandexed': { 'zh-CN': '过滤 Yandex 搜索广告' },
-    'item.d.baiducss': { 'zh-CN': '百度搜索结果现代卡片式布局' },
-    'item.d.googlecss': { 'zh-CN': 'Google 搜索结果现代卡片式布局' },
-    'item.d.bingcss': { 'zh-CN': 'Bing 搜索结果现代卡片式布局' },
-    'item.d.yandexcss': { 'zh-CN': 'Yandex 搜索结果现代卡片式布局' },
-    'item.d.so360css': { 'zh-CN': '360 搜索结果现代卡片式布局' },
-    'item.d.baidulogo': { 'zh-CN': '在搜索结果中显示网站 favicon' },
-    'item.d.baidulianjie': { 'zh-CN': '跳过百度跳转链接，直达原始网页' },
-    'item.d.baiduhot': { 'zh-CN': '隐藏百度热搜推荐和 AI 辅助侧边栏' },
-    'item.d.googleAI': { 'zh-CN': '隐藏 Google AI Overview' },
-    'item.d.bingAI': { 'zh-CN': '隐藏 Bing 搜索页的 AI / Copilot 侧边栏与深度搜索区' },
-    'item.d.baidueye': { 'zh-CN': '全站护眼蒙版（视觉柔和）+ 20-20-20 休息提醒' },
-    'item.d.baidueyecolor': { 'zh-CN': '选预设暖色调（Kindle/Night Shift 风格）或用取色器自定义' },
-    'item.d.baidueyestrength': { 'zh-CN': '护眼蒙版深浅：柔和不刺眼，增强更暖画面（视觉柔和更强）' },
-    'item.d.baidueyeScheduleEnabled': { 'zh-CN': '按起止时间自动开关护眼模式（如 07:00–22:00 日间开、夜间关），开启后时间表接管手动开关' },
-    'item.d.baidueyeScheduleOn': { 'zh-CN': '护眼模式自动开启时间（HH:MM，24 小时制）' },
-    'item.d.baidueyeScheduleOff': { 'zh-CN': '护眼模式自动关闭时间（HH:MM，24 小时制）' },
+    'item.d.kgpingbis': '通用算法扫描悬浮/弹窗牛皮癣广告；作用范围可选：仅已知站点（默认，轻）/ 全站（更重，慎开）/ 关闭',
+    'item.d.contentBlock': '按你设定的关键词/网址统一屏蔽搜索结果与社区内容（覆盖范围随版本补充，清单见更新日志）。',
+    'item.d.baidueye': '全站护眼蒙版（视觉柔和）+ 20-20-20 休息提醒',
+    'item.d.baidueyecolor': '选预设暖色调（Kindle/Night Shift 风格）或用取色器自定义',
+    'item.d.baidueyestrength': '护眼蒙版深浅：柔和不刺眼，增强更暖画面（视觉柔和更强）',
 
-    'item.d.baidueyeSunAuto': { 'zh-CN': '按日出日落自动开关护眼模式：日落后自动开、日出后自动关；经纬度留空时按本机时区估算' },
-    'item.d.baidueyeLat': { 'zh-CN': '纬度（-90 ~ 90，如 31.23）；留空则按本机时区估算日出日落' },
-    'item.d.baidueyeLon': { 'zh-CN': '经度（-180 ~ 180，如 121.47）；留空则按本机时区估算日出日落' },
-    'item.d.baidueyeFade': { 'zh-CN': '护眼开关时色温/透明度 0.6 秒平滑过渡，不刺眼' },
-    'item.d.biliDanmaku': { 'zh-CN': '按关键词/正则过滤 B站弹幕（仅 DOM 渲染的弹幕行；Canvas 弹幕请配合 B站自带屏蔽词）' },
-    'item.d.biliDanmakuKeywords': { 'zh-CN': '弹幕过滤词：换行/分号/逗号分隔；/正则/ 或 /正则/i 为正则匹配' },
-    'item.d.zhihuLowQuality': { 'zh-CN': '隐藏低质量回答：短回答且低赞，或已折叠且低赞；顶部有恢复条，可一键恢复' },
-    'item.d.zhihuLQMinLen': { 'zh-CN': '正文少于该字数才算短回答（默认 30 字）' },
-    'item.d.zhihuLQMinUpvotes': { 'zh-CN': '赞同少于该数才算低赞（默认 5；支持 1.2万 / 1.2k 换算）' },
-    'item.d.zhihuLQHideFolded': { 'zh-CN': '已被知乎折叠且低赞的回答也隐藏（默认关）' },
-    'item.d.zhihuLQWhitelist': { 'zh-CN': '保留名单：作者名或正文命中即永不隐藏；换行/分号/逗号分隔，支持 /正则/' },
-    'item.d.weiboTimeline': { 'zh-CN': '清理微博时间线：过滤推广/广告与重复推荐内容' },
-    'item.d.weiboTimelineHidePromo': { 'zh-CN': '隐藏带「推广 / 广告 / 热推」徽章或广告容器的微博' },
-    'item.d.weiboTimelineHideDup': { 'zh-CN': '隐藏与前面已出现微博正文相同的重复推荐（首条保留）' },
-    'item.d.videoPip': { 'zh-CN': '页面有视频时在角落显示「画中画」按钮，点按切入/退出画中画' },
-    'item.d.videoLoop': { 'zh-CN': '全站视频循环播放（新加载的视频也自动循环）' },
-    'item.d.videoShot': { 'zh-CN': '页面有视频时在角落显示「截图」按钮，点按把当前帧存为 PNG' },
-    'item.d.videoVolMemory': { 'zh-CN': '跨页记住上次音量：打开新页面视频时自动恢复上次音量' },
+    'item.d.baidueyeLat': '纬度（-90 ~ 90，如 31.23）；留空则按本机时区估算日出日落',
+    'item.d.baidueyeLon': '经度（-180 ~ 180，如 121.47）；留空则按本机时区估算日出日落',
+    'item.d.zhihuLQMinUpvotes': '赞同少于该数才算低赞（默认 5；支持 1.2万 / 1.2k 换算）',
 
-    'videoEnh.pip': { 'zh-CN': '画中画' },
-    'videoEnh.shot': { 'zh-CN': '截图' },
-    'videoEnh.shotOk': { 'zh-CN': '截图已下载' },
-    'videoEnh.shotFail': { 'zh-CN': '截图失败：该视频不允许跨域读取画面' },
-    'videoEnh.pipFail': { 'zh-CN': '画中画失败：该视频不支持画中画' },
-    'videoEnh.noVideo': { 'zh-CN': '当前页面没有可截图的视频' },
-    'item.d.baidumenu': { 'zh-CN': '在百度页面显示控制面板入口' },
-    'item.d.kgyoued': { 'zh-CN': '自动跳过三家平台的贴片广告（同一开关，同时覆盖三家）' },
-    'item.d.kgbilied': { 'zh-CN': '过滤 B站推广卡片、直播广告、小火箭广告' },
-    'item.d.haokanPauseAd': { 'zh-CN': '自动关闭好看视频暂停时弹出的联盟暂停广告' },
-    'item.d.kgtwied': { 'zh-CN': '隐藏推广推文' },
-    'item.d.ytpRotate': { 'zh-CN': '嵌入旋转 / 翻转 / 填充工具栏（普通视频 + Shorts）' },
-    'item.d.kgbiliQuality': { 'zh-CN': '未登录状态解锁 1080P 画质选项' },
-    'item.d.kgbiliLogin': { 'zh-CN': '关闭登录弹窗和"请登录后观看"提示' },
-    'item.d.biliComments': { 'zh-CN': '未登录也能看视频评论：最热/最新，无限加载，只读不发言' },
-    'item.d.biliNoPause': { 'zh-CN': '拦住未登录自动暂停和登录弹窗；自己点的暂停照常生效' },
-    'item.d.biliHomeRefresh': { 'zh-CN': '未登录时首页下拉刷新不再要求登录' },
-    'item.d.biliLiveQuality': { 'zh-CN': '进直播间自动切最高画质；手动换后 5 分钟内不干预' },
-    'item.d.biliMobile': { 'zh-CN': '手机网页端：去掉登录催促和下载横幅，恢复倍速按钮' },
-    'item.d.kgyoumv': { 'zh-CN': '播放器工具栏添加下载按钮，跳转设置页所选站点并预填链接' },
-    'item.d.kgtwimv': { 'zh-CN': '在推文视频旁添加下载按钮' },
-    'item.d.kgzhihued': { 'zh-CN': '过滤知乎广告、关闭登录弹窗并重定向登录页' },
-    'item.d.kgdoubaned': { 'zh-CN': '过滤广告并关闭登录弹窗' },
-    'item.d.kgweiboed': { 'zh-CN': '过滤微博信息流广告' },
-    'item.d.kgweixined': { 'zh-CN': '过滤微信公众文章里插入的广告和推广' },
-    'item.d.csdnAd': { 'zh-CN': '去除 CSDN 广告和登录弹窗' },
-    'item.d.xhsclean': { 'zh-CN': '清理信息流推广、侧栏广告与登录墙' },
-    'item.d.juejinclean': { 'zh-CN': '清理掘金信息流与侧栏广告' },
-    'item.d.sfclean': { 'zh-CN': '清理思否广告位与登录墙' },
-    'item.d.csdnLink': { 'zh-CN': '跳过 CSDN 外链重定向' },
-    'item.d.csdnExpand': { 'zh-CN': '自动展开全文和代码块' },
-    'item.d.csdnClean': { 'zh-CN': '隐藏侧边栏，文章居中显示' },
-    'item.d.kgweibomv': { 'zh-CN': '在微博视频旁添加下载按钮' },
-    'item.d.pojieSignIn': { 'zh-CN': '进入吾爱破解论坛后自动完成每日签到' },
-    'item.d.captchaEnabled': { 'zh-CN': '总开关。默认关闭，按需开启；关闭后本页所有设置均不生效。⚠ 免责声明：本分组所接 OCR / 验证码识别服务（含极速 / 精准 / 云码）均为第三方提供，与本脚本无隶属或合作关系；填写接口后，验证码图片与识别码会发送至你所填写的服务器，请仅使用你信任的服务并自行保管账号凭证；脚本不内置任何接口、不收取任何费用，亦不对第三方服务做任何担保。' },
-    'item.d.captchaTrigger': { 'zh-CN': '手动：点悬浮「识」按钮才扫描（零常驻开销，推荐）；白名单：仅下方名单站点自动扫描；全局：全站常驻扫描（最耗性能，不推荐）。' },
-    'item.d.captchaEngine': { 'zh-CN': '自动：极速接口优先，失败后回退精准；极速：免识别码，但需填写下方接口地址（数英/算术）；精准：需下方识别码（支持滑块）。' },
-    'item.d.captchaApiFast': { 'zh-CN': '「极速」引擎调用的服务地址。留空 = 极速引擎直接跳过，不向任何外部服务器发送数据。请自行搭建或选用可信 OCR 服务后填写；验证码图片将上传至该地址。脚本不内置任何服务商，点右侧「如何获取」查看可选服务与填写方式。' },
-    'item.d.captchaApiPrecise': { 'zh-CN': '「精准」引擎（含滑块）调用的服务地址。留空 = 精准引擎直接跳过。填写后验证码图片、识别码与当前网页网址会发送给该服务器；脚本不内置任何服务商，点右侧「如何获取」可在文档里挑一个可用接口。' },
-    'item.d.captchaPreciseId': { 'zh-CN': '仅「精准 / 自动」模式需要，由你所填写的接口服务方提供（位数见该服务说明）。留空则精准模式跳过识别。' },
-    'item.d.captchaYunmaToken': { 'zh-CN': '仅「算术验证码」需要（如「3+5=?」图片）。需你自备支持算术图的 OCR 服务 Token（多为按次计费），脚本不内置任何服务商；点右侧「如何获取」查看可选服务。留空则算术图跳过识别。' },
-    'item.d.captchaYunmaDev': { 'zh-CN': '你所选识别服务后台的「开发者标识」，用于把调用归属到你的账号。可选，留空则请求不带该标识（由服务方自行归属），不影响识别功能。具体字段名见文档里对应服务的说明。' },
-    'item.d.captchaAutoFind': { 'zh-CN': '无手动规则时，按属性关键词（code/captcha/yzm…）自动定位验证码与输入框并填充。' },
-    'item.d.captchaShowHint': { 'zh-CN': '顶部灰条显示识别状态（识别中 / 完成 / 错误）。' },
-    'item.d.captchaSlide': { 'zh-CN': '启用滑动拼图 / 滑块行为验证码的自动识别与拖拽。需「精准引擎 + 识别码」。' },
-    'item.d.selectionSearch': { 'zh-CN': '选中网页文字弹出搜索工具条（默认开启，修改后刷新页面生效）' },
-    'item.d.selSearchShowTranslate': { 'zh-CN': '工具条末尾显示「译」按钮，点按划词翻译' },
-    'item.d.selSearchTransAuto': { 'zh-CN': '划词后立即自动翻译（默认关闭，避免打扰）' },
-    'item.d.selSearchAlwaysShowOpenLink': { 'zh-CN': '无论选中内容是否像地址，都显示「打开网站」按钮（默认关闭）' },
-    'item.d.siteScopeMode': { 'zh-CN': '决定脚本在哪些站点运行。全部站点 = 不限；仅名单内生效 = 只在下方名单内的站点运行，其余站点注入后秒退（近零开销）；名单内不生效 = 名单内站点整站暂停（不注入任何净化/美化/划词/验证码）。改动需刷新页面生效。' },
-    'item.d.darkMode': { 'zh-CN': '跟随系统自动切换暗黑模式' },
-    'item.d.cleanCopy': { 'zh-CN': '复制链接时自动去除追踪参数' },
-    'item.d.adStats': { 'zh-CN': '统计并显示本次/累计/当前站点拦截数量，并在「关于」页顶部生成数据看板（来源占比扇形图 + 近 7/30/90 天趋势折线图，按天数据保留 90 天）。关闭后不再扫描 DOM 统计，面板显示「统计已关闭」，历史数据仍保留' },
-    'item.d.adBadge': { 'zh-CN': '在页面右下角常驻一个小盾牌，显示本次已拦截的广告数量，点击可查看明细（本次/累计/当前站点）。默认关闭，避免遮挡页面内容。' },
-    'item.d.shortcutPanel': { 'zh-CN': 'Ctrl+Shift+A 一键打开设置面板' },
-    'item.d.shortcutPause': { 'zh-CN': 'Ctrl+Shift+P 全局暂停或恢复广告净化' },
-    'item.d.shortcutYtp': { 'zh-CN': 'Alt+Shift+R/F/H/V 旋转/填充/翻转视频' },
-    'ph.坚果云邮箱_用户名': { 'zh-CN': '坚果云邮箱 / 用户名' },
-    'ph.坚果云_应用密码_': { 'zh-CN': '坚果云「应用密码」' },
-    'ph.输入网址关键词': { 'zh-CN': '输入网址关键词' },
-    'ph.输入关键词_至少2个字_': { 'zh-CN': '输入关键词（至少2个字）' },
-    'ph.如_example_com': { 'zh-CN': '如 example.com' },
-    'ph.输入网址片段': { 'zh-CN': '输入网址片段' },
-    'ph.输入域名': { 'zh-CN': '输入域名' },
-    'ph.如_baidu_com': { 'zh-CN': '如 baidu.com' },
-    'ph.如_icbc_com_cn': { 'zh-CN': '如 icbc.com.cn' },
+    'videoEnh.pip': '画中画',
+    'videoEnh.shot': '截图',
+    'videoEnh.shotOk': '截图已下载',
+    'videoEnh.shotFail': '截图失败：该视频不允许跨域读取画面',
+    'videoEnh.pipFail': '画中画失败：该视频不支持画中画',
+    'videoEnh.noVideo': '当前页面没有可截图的视频',
+    'item.d.biliComments': '未登录也能看视频评论：最热/最新，无限加载，只读不发言',
+    'item.d.kgyoumv': '播放器工具栏添加下载按钮，跳转设置页所选站点并预填链接',
+    'item.d.captchaApiPrecise': '「精准」引擎（含滑块）调用的服务地址。留空 = 精准引擎直接跳过。填写后验证码图片、识别码与当前网页网址会发送给该服务器；脚本不内置任何服务商，点右侧「如何获取」可在文档里挑一个可用接口。',
+    'item.d.captchaYunmaDev': '你所选识别服务后台的「开发者标识」，用于把调用归属到你的账号。可选，留空则请求不带该标识（由服务方自行归属），不影响识别功能。具体字段名见文档里对应服务的说明。',
+    'item.d.siteScopeMode': '决定脚本在哪些站点运行。全部站点 = 不限；仅名单内生效 = 只在下方名单内的站点运行，其余站点注入后秒退（近零开销）；名单内不生效 = 名单内站点整站暂停（不注入任何净化/美化/划词/验证码）。改动需刷新页面生效。',
+    'item.d.darkMode': '跟随系统自动切换暗黑模式',
+    'item.d.cleanCopy': '复制链接时自动去除追踪参数',
+    'item.d.adStats': '统计并显示本次/累计/当前站点拦截数量，并在「关于」页顶部生成数据看板（来源占比扇形图 + 近 7/30/90 天趋势折线图，按天数据保留 90 天）。关闭后不再扫描 DOM 统计，面板显示「统计已关闭」，历史数据仍保留',
+    'ph.坚果云邮箱_用户名': '坚果云邮箱 / 用户名',
+    'ph.坚果云_应用密码_': '坚果云「应用密码」',
+    'ph.输入网址关键词': '输入网址关键词',
+    'ph.输入关键词_至少2个字_': '输入关键词（至少2个字）',
+    'ph.如_example_com': '如 example.com',
+    'ph.输入网址片段': '输入网址片段',
+    'ph.输入域名': '输入域名',
+    'ph.如_baidu_com': '如 baidu.com',
+    'ph.如_icbc_com_cn': '如 icbc.com.cn',
 
-    'ls.title.siteScope': { 'zh-CN': '① 站点级 · 生效范围' },
-    'ls.desc.siteScope': { 'zh-CN': '决定脚本在哪些站点运行：上方选模式，下方填名单。名单匹配规则为「当前域名包含该条目」（填 baidu.com 即覆盖其全部子域），填主域名即可。也可点油猴菜单「🚫 只暂停当前网站」一键增减本站，无需手输域名。' },
-    'ls.ph.siteScope': { 'zh-CN': '如 icbc.com.cn（填主域名即可）' },
-    'ls.title.captchaWhitelist': { 'zh-CN': '② 验证码级 · 自动扫描站点' },
-    'ls.desc.captchaWhitelist': { 'zh-CN': '只在「验证码识别」模块内生效：触发方式选「白名单站点」时，仅这些站点会自动扫描识别。填完整 URL 或 *.example.com 亦可（脚本会自动提取域名主体）。不影响广告净化等其他功能。' },
-    'ls.ph.captchaWhitelist': { 'zh-CN': '如 example.com' },
-    'ls.title.captchaBlacklist': { 'zh-CN': '② 验证码级 · 跳过识别站点' },
-    'ls.desc.captchaBlacklist': { 'zh-CN': '只在「验证码识别」模块内生效：URL 含其中字符串的页面会跳过验证码识别，避免在与验证码无关的页面反复出错打扰。不影响广告净化等其他功能。' },
-    'ls.ph.captchaBlacklist': { 'zh-CN': '输入网址片段' },
-    'ls.title.pingbiurl': { 'zh-CN': '③ 内容级 · 内容屏蔽（网址 / 关键词）' },
-    'ls.desc.pingbiurl': { 'zh-CN': '只在搜索结果里生效：命中即移除该结果条目（百度 / Google / Bing / 360 / Yandex 等），不影响整站运行。上方开关总控下方两份名单。建议填有区分度的条目；过短的条目（如 com、通用词）会误伤大量结果。' },
-    'ls.sub.pingbiurl': { 'zh-CN': '屏蔽这些网址' },
-    'ls.ph.pingbiurl': { 'zh-CN': '输入网址关键词' },
-    'ls.sub.pingbikw': { 'zh-CN': '屏蔽这些关键词' },
-    'ls.ph.pingbikw': { 'zh-CN': '输入关键词（至少2个字）' },
-    'title.关闭': { 'zh-CN': '关闭' },
-    'title.NetClean：本站已暂停，点击管理': { 'zh-CN': 'NetClean：本站已暂停，点击管理' },
-    'title.关闭提示': { 'zh-CN': '关闭提示' },
-    'title.盐选内容（可在控制面板关闭此效果）': { 'zh-CN': '盐选内容（可在控制面板关闭此效果）' },
-    'title.拖动调整位置｜左键打开菜单｜右键隐藏（刷新恢复）': { 'zh-CN': '拖动调整位置｜左键打开菜单｜右键隐藏（刷新恢复）' },
-    'title.翻译': { 'zh-CN': '翻译' },
-    'sec.百度广告过滤': { 'zh-CN': '百度广告过滤' },
-    'sec.关键词过滤': { 'zh-CN': '关键词过滤' },
-    'sec.链接优化': { 'zh-CN': '链接优化' },
-    'sec.网站图标': { 'zh-CN': '网站图标' },
-    'sec.卡片式美化': { 'zh-CN': '卡片式美化' },
-    'sec.隐藏热搜/AI栏': { 'zh-CN': '隐藏热搜/AI栏' },
-    'sec.护眼模式': { 'zh-CN': '护眼模式' },
-    'sec.快捷入口': { 'zh-CN': '快捷入口' },
-    'sec.Google 广告过滤': { 'zh-CN': 'Google 广告过滤' },
-    'sec.Google 关键词过滤': { 'zh-CN': 'Google 关键词过滤' },
-    'sec.隐藏 AI 概述': { 'zh-CN': '隐藏 AI 概述' },
-    'sec.Google 美化': { 'zh-CN': 'Google 美化' },
-    'sec.360 广告过滤': { 'zh-CN': '360 广告过滤' },
-    'sec.360 关键词过滤': { 'zh-CN': '360 关键词过滤' },
-    'sec.360 卡片美化': { 'zh-CN': '360 卡片美化' },
-    'sec.Yandex 广告过滤': { 'zh-CN': 'Yandex 广告过滤' },
-    'sec.Yandex 卡片美化': { 'zh-CN': 'Yandex 卡片美化' },
-    'sec.Bing 广告过滤': { 'zh-CN': 'Bing 广告过滤' },
-    'sec.隐藏 Bing Copilot': { 'zh-CN': '隐藏 Bing Copilot' },
-    'sec.Bing 关键词过滤': { 'zh-CN': 'Bing 关键词过滤' },
-    'sec.Bing 美化': { 'zh-CN': 'Bing 美化' },
-    'sec.知乎广告 + 登录弹窗': { 'zh-CN': '知乎广告 + 登录弹窗' },
-    'sec.知乎关键词过滤': { 'zh-CN': '知乎关键词过滤' },
-    'sec.B站广告过滤': { 'zh-CN': 'B站广告过滤' },
-    'sec.B站关键词过滤': { 'zh-CN': 'B站关键词过滤' },
-    'sec.绕过登录限制': { 'zh-CN': '绕过登录限制' },
-    'sec.画质解锁': { 'zh-CN': '画质解锁' },
-    'sec.豆瓣广告 + 登录墙': { 'zh-CN': '豆瓣广告 + 登录墙' },
-    'sec.豆瓣关键词过滤': { 'zh-CN': '豆瓣关键词过滤' },
-    'sec.微博广告过滤': { 'zh-CN': '微博广告过滤' },
-    'sec.微博关键词过滤': { 'zh-CN': '微博关键词过滤' },
-    'sec.微博视频下载': { 'zh-CN': '微博视频下载' },
-    'sec.YouTube 视频旋转/翻转': { 'zh-CN': 'YouTube 视频旋转/翻转' },
-    'sec.YouTube 广告过滤': { 'zh-CN': 'YouTube 广告过滤' },
-    'sec.YouTube 关键词过滤': { 'zh-CN': 'YouTube 关键词过滤' },
-    'sec.YouTube 视频下载': { 'zh-CN': 'YouTube 视频下载' },
-    'sec.Twitter 广告过滤': { 'zh-CN': 'Twitter 广告过滤' },
-    'sec.Twitter 视频下载': { 'zh-CN': 'Twitter 视频下载' },
-    'sec.CSDN 广告过滤': { 'zh-CN': 'CSDN 广告过滤' },
-    'sec.CSDN 外链直达': { 'zh-CN': 'CSDN 外链直达' },
-    'sec.CSDN 自动展开': { 'zh-CN': 'CSDN 自动展开' },
-    'sec.CSDN 纯净阅读': { 'zh-CN': 'CSDN 纯净阅读' },
-    'sec.小红书广告清理': { 'zh-CN': '小红书广告清理' },
-    'sec.掘金广告清理': { 'zh-CN': '掘金广告清理' },
-    'sec.思否广告清理': { 'zh-CN': '思否广告清理' },
-    'sec.微信公号广告过滤': { 'zh-CN': '微信公号广告过滤' },
-    'sec.微信公号关键词过滤': { 'zh-CN': '微信公号关键词过滤' },
-    'sec.吾爱破解自动签到': { 'zh-CN': '吾爱破解自动签到' },
-    'sec.暗黑模式': { 'zh-CN': '暗黑模式' },
-    'sec.干净复制': { 'zh-CN': '干净复制' },
-    'sec.被动去广告': { 'zh-CN': '被动去广告' },
-    'sec.禁用第三方 iframe': { 'zh-CN': '禁用第三方 iframe' },
-    'sec.护眼色': { 'zh-CN': '护眼色' },
-    'sec.网址过滤列表': { 'zh-CN': '网址过滤列表' },
-    'sec.关键词过滤列表': { 'zh-CN': '关键词过滤列表' },
-    'sec.打开控制面板快捷键': { 'zh-CN': '打开控制面板快捷键' },
-    'sec.暂停/恢复快捷键': { 'zh-CN': '暂停/恢复快捷键' },
-    'sec.YouTube 旋转快捷键': { 'zh-CN': 'YouTube 旋转快捷键' },
-    'sec.好看视频暂停广告屏蔽': { 'zh-CN': '好看视频暂停广告屏蔽' },
-    'sec.仅白名单域名启用': { 'zh-CN': '仅白名单域名启用' },
-    'sec.被动扫描全局化': { 'zh-CN': '被动扫描全局化' },
-    'sec.启用域名（内部白名单）': { 'zh-CN': '启用域名（内部白名单）' },
-    'sec.启用验证码识别': { 'zh-CN': '启用验证码识别' },
-    'sec.验证码触发方式': { 'zh-CN': '验证码触发方式' },
-    'sec.识别引擎': { 'zh-CN': '识别引擎' },
-    'sec.极速接口地址': { 'zh-CN': '极速接口地址' },
-    'sec.精准接口地址': { 'zh-CN': '精准接口地址' },
-    'sec.自动查找验证码': { 'zh-CN': '自动查找验证码' },
-    'sec.显示提示条': { 'zh-CN': '显示提示条' },
-    'sec.滑动验证码': { 'zh-CN': '滑动验证码' },
-    'sec.精准引擎识别码': { 'zh-CN': '精准引擎识别码' },
-    'sec.云码 Token': { 'zh-CN': '云码 Token' },
-    'sec.验证码自动启用站点': { 'zh-CN': '验证码自动启用站点' },
-    'sec.验证码识别黑名单': { 'zh-CN': '验证码识别黑名单' },
-    'sec.脚本启用站点黑名单': { 'zh-CN': '脚本启用站点黑名单' },
-    'sec.黑名单站点': { 'zh-CN': '黑名单站点' },
-    'sec.白名单域名': { 'zh-CN': '白名单域名' },
-    'sec.广告拦截统计': { 'zh-CN': '广告拦截统计' },
-    'sec.划词搜索总开关': { 'zh-CN': '划词搜索总开关' },
-    'sec.显示翻译按钮': { 'zh-CN': '显示翻译按钮' },
-    'sec.自动翻译': { 'zh-CN': '自动翻译' },
-    'sec.打开链接按钮常驻': { 'zh-CN': '打开链接按钮常驻' },
-    'sec.工具栏主题': { 'zh-CN': '工具栏主题' },
-    'sec.工具栏透明度': { 'zh-CN': '工具栏透明度' },
-    'sec.毛玻璃效果': { 'zh-CN': '毛玻璃效果' },
-    'sec.翻译引擎': { 'zh-CN': '翻译引擎' },
-    'sec.自动翻译（翻译设置）': { 'zh-CN': '自动翻译（翻译设置）' },
-    'sec.目标语言': { 'zh-CN': '目标语言' },
-    'sec.自动目标语言': { 'zh-CN': '自动目标语言' },
-    'sec.CORS 代理前缀（兜底）': { 'zh-CN': 'CORS 代理前缀（兜底）' },
-    'sec.① 通用防护（全站生效）': { 'zh-CN': '① 通用防护（全站生效）' },
-    'sec.② 搜索引擎 · 广告过滤': { 'zh-CN': '② 搜索引擎 · 广告过滤' },
-    'sec.③ 搜索引擎 · 美化与增强': { 'zh-CN': '③ 搜索引擎 · 美化与增强' },
-    'sec.④ 视频平台 · 广告过滤': { 'zh-CN': '④ 视频平台 · 广告过滤' },
-    'sec.⑤ 视频平台 · 增强与下载': { 'zh-CN': '⑤ 视频平台 · 增强与下载' },
-    'sec.⑥ 社区内容 · 广告与登录墙': { 'zh-CN': '⑥ 社区内容 · 广告与登录墙' },
-    'sec.⑦ 社区内容 · 增强': { 'zh-CN': '⑦ 社区内容 · 增强' },
-    'sec.⑧ 内容屏蔽（关键词 / 网址 · 各站统一）': { 'zh-CN': '⑧ 内容屏蔽（关键词 / 网址 · 各站统一）' },
-    'sec.① 基础开关': { 'zh-CN': '① 基础开关' },
-    'sec.② 识别引擎与凭证': { 'zh-CN': '② 识别引擎与凭证' },
-    'sec.③ 智能与防护': { 'zh-CN': '③ 智能与防护' },
-    'sec.总开关': { 'zh-CN': '总开关' },
-    'sec.性能模式': { 'zh-CN': '性能模式' },
-    'sec.全局增强': { 'zh-CN': '全局增强' },
-    'sec.统计与显示': { 'zh-CN': '统计与显示' },
-    'sec.全局快捷键': { 'zh-CN': '全局快捷键' },
-    'sec.YouTube 视频旋转': { 'zh-CN': 'YouTube 视频旋转' },
-    'sec.从云端下载': { 'zh-CN': '从云端下载' },
-    'sec.无法添加': { 'zh-CN': '无法添加' },
-    'sec.删除搜索引擎': { 'zh-CN': '删除搜索引擎' },
-    'sec.恢复默认引擎': { 'zh-CN': '恢复默认引擎' },
-    'sec.删除条目': { 'zh-CN': '删除条目' },
-    'sec.导入预设站点': { 'zh-CN': '导入预设站点' },
-    'sec.清空黑名单': { 'zh-CN': '清空黑名单' },
-    'sec.过短条目确认': { 'zh-CN': '过短条目确认' },
-    'sec.致命条目确认': { 'zh-CN': '致命条目确认' },
-    'sec.导入配置': { 'zh-CN': '导入配置' },
-    'sec.恢复默认设置': { 'zh-CN': '恢复默认设置' },
-    'sec.验证码类型': { 'zh-CN': '验证码类型' },
-    'sec.验证码子类': { 'zh-CN': '验证码子类' },
-    'sec.导入云备份': { 'zh-CN': '导入云备份' },
-    'sec.导入成功': { 'zh-CN': '导入成功' },
-    'sec.下载失败': { 'zh-CN': '下载失败' },
-    'sec.删除云备份': { 'zh-CN': '删除云备份' },
-    'sec.打开失败': { 'zh-CN': '打开失败' },
+    'ls.title.siteScope': '① 站点级 · 生效范围',
+    'ls.desc.siteScope': '决定脚本在哪些站点运行：上方选模式，下方填名单。名单匹配规则为「当前域名包含该条目」（填 baidu.com 即覆盖其全部子域），填主域名即可。也可点油猴菜单「🚫 只暂停当前网站」一键增减本站，无需手输域名。',
+    'ls.ph.siteScope': '如 icbc.com.cn（填主域名即可）',
+    'ls.title.captchaWhitelist': '② 验证码级 · 自动扫描站点',
+    'ls.desc.captchaWhitelist': '只在「验证码识别」模块内生效：触发方式选「白名单站点」时，仅这些站点会自动扫描识别。填完整 URL 或 *.example.com 亦可（脚本会自动提取域名主体）。不影响广告净化等其他功能。',
+    'ls.ph.captchaWhitelist': '如 example.com',
+    'ls.title.captchaBlacklist': '② 验证码级 · 跳过识别站点',
+    'ls.desc.captchaBlacklist': '只在「验证码识别」模块内生效：URL 含其中字符串的页面会跳过验证码识别，避免在与验证码无关的页面反复出错打扰。不影响广告净化等其他功能。',
+    'ls.ph.captchaBlacklist': '输入网址片段',
+    'ls.title.pingbiurl': '③ 内容级 · 内容屏蔽（网址 / 关键词）',
+    'ls.desc.pingbiurl': '只在搜索结果里生效：命中即移除该结果条目（百度 / Google / Bing / 360 / Yandex 等），不影响整站运行。上方开关总控下方两份名单。建议填有区分度的条目；过短的条目（如 com、通用词）会误伤大量结果。',
+    'ls.sub.pingbiurl': '屏蔽这些网址',
+    'ls.ph.pingbiurl': '输入网址关键词',
+    'ls.sub.pingbikw': '屏蔽这些关键词',
+    'ls.ph.pingbikw': '输入关键词（至少2个字）',
+    'title.关闭': '关闭',
+    'title.NetClean：本站已暂停，点击管理': 'NetClean：本站已暂停，点击管理',
+    'title.关闭提示': '关闭提示',
+    'title.盐选内容（可在控制面板关闭此效果）': '盐选内容（可在控制面板关闭此效果）',
+    'title.拖动调整位置｜左键打开菜单｜右键隐藏（刷新恢复）': '拖动调整位置｜左键打开菜单｜右键隐藏（刷新恢复）',
+    'title.翻译': '翻译',
 
   };
     return _I18N;
@@ -1450,23 +1183,25 @@
   let _s2tData = null;
   function getS2TData() {
     if (_s2tData) return _s2tData;
-  const S2T_FROM = '㐷㐹㐽㑇㑈㑔㑩㓥㓰㔉㖊㖞㘎㚯㛀㛣㛤㟆㟥㡎㤘㤽㥪㧏㧐㧑㧟㧰㨫㭎㭏㭤㭴㱩㱮㲿㳔㳕㳠㳡㳽㴋㶉㶶㶽㺍㻅䀥䁖䂵䃅䅉䅟䇲䉤䌶䌷䌸䌹䌺䌻䌼䌽䌾䌿䍀䍁䍠䎬䏝䓓䓕䓖䓨䗖䙌䙓䜣䜤䜧䜩䝙䞍䞐䟢䥺䥽䥾䦂䦃䦅䦆䦶䦷䩄䯄䯅䲝䲟䲠䲡䲢䲣䴓䴔䴕䴖䴗䴘䴙䶮万与丑专业丛东丝丢两严丧个丰临为丽举么义乌乐乔习乡书买乱争于亏云亘亚产亩亲亵亸亿仅仆从仑仓仪们价众优伙会伛伞伟传伡伣伤伥伦伧伪伫体余佣佥侠侣侥侦侧侨侩侪侬侭俣俦俨俩俪俫俭债倾偬偻偾偿傤傥傧储傩僞儿兑兖党兰关兴兹养兽冁内冈册写军农冯冲决况冻净凄准凉减凑凛几凤凫凭凯凶击凿刍划刘则刚创删别刬刭刹刽刾刿剀剂剐剑剥剧劝办务劢动励劲劳势勋勚匀匦匮区医华协单卖占卢卤卧卫却卺厂厅历厉压厌厍厐厕厘厢厣厦厨厩厮县叁参叆叇双发变叙叠台叶号叹叽吁后吓吕吗吨听启吴呐呒呓呕呖呗员呙呛呜咏咙咛咝咤咨咸响哑哒哓哔哕哗哙哜哝哟唛唝唠唡唢唤啓啧啬啭啮啯啰啴啸喫喷喽喾嗫嗳嘘嘤嘱噜嚣团园囱围囵国图圆圣圹场坏块坚坛坜坝坞坟坠垄垅垆垒垦垩垫垭垯垱垲垴埘埙埚堑堕塆墙壮声壳壶壸处备复够头夸夹夺奁奂奋奖奥妆妇妈妩妪妫姗姹娄娅娆娇娈娱娲娴婳婴婵婶媪媭嫒嫔嫱嫺嬀嬷孙学孪宁宝实宠审宪宫宽宾寝对寻导寿将尔尘尝尧尴尸尽层屃屉届属屡屦屿岁岂岖岗岘岚岛岩岭岳岽岿峃峄峡峣峤峥峦峯崂崃崄崭嵘嵚嵝巅巩巯币帅师帏帐帘帜带帧帮帱帻帼幂干并幺广庄庆庐庑库应庙庞废庼廪开异弃弑张弥弪弯弹强归当录彟彦彨彻征径徕忆忏忧忾怀态怂怃怄怅怆怜总怼怿恋恒恳恶恸恹恺恻恼恽悦悫悬悭悮悯惊惧惨惩惫惬惭惮惯愠愤愦愿慑慭懑懒懔戆戋戏戗战戬戯户扑执扩扪扫扬扰抚抛抟抠抡抢护报担拟拢拣拥拦拧拨择挂挚挛挜挝挞挟挠挡挢挣挤挥挦捝捞损捡换捣据掳掴掷掸掺掼揽揾揿搀搁搂搄搅携摄摅摆摇摈摊撄撑撵撷撸撺擜擞攒敌敚敛敩数斋斓斗斩断无旧时旷旸昙昵昼昽显晋晒晓晔晕晖暂暧术朴机杀杂权杠条来杨杩杰极构枞枢枣枥枧枨枪枫枭柜柠柽栀栅标栈栉栊栋栌栎栏树栖样栾桠桡桢档桤桥桦桧桨桩桪梦梼梾梿检棁棂棱椁椝椟椠椢椤椫椭椮楼榄榅榇榈榉榝槚槛槟槠樑横樯樱橥橱橹橼檐檩欢欤欧歼殁殇残殒殓殚殡殴毁毂毕毙毡毵氇气氢氩氲汇汉污汤汹沄沟没沣沤沥沦沧沨沩沪泄泞泪泶泷泸泺泻泼泽泾洁洒洼浃浅浆浇浈浉浊测浍济浏浐浑浒浓浔浕涂涌涚涛涝涞涟涠涡涢涣涤润涧涨涩淀渊渌渍渎渐渑渔渖渗温游湾湿溁溃溅溆溇滗滚滞滟滠满滢滤滥滦滨滩滪潆潇潋潍潙潜潨潴澛澜濑濒灏灭灯灵灾灿炀炉炖炜炝点炼炽烁烂烃烛烟烦烧烨烩烫烬热焕焖焘煴熏爱爲爷牀牍牦牵牺犊状犷犸犹狈狝狞独狭狮狯狰狱狲猃猎猕猡猪猫猬献獭玑玙玚玛玮环现玱玺珐珑珰珲琎琏琐琼瑶瑷瑸璎瓒瓮瓯电画畅畴疖疗疟疠疡疬疭疮疯疱疴痈痉痒痖痨痪痫痹瘅瘆瘗瘘瘪瘫瘾瘿癞癡癣癫皁皑皱皲盏盐监盖盗盘眍眦眬着睁睐睑睾瞆瞒瞩矫矶矾矿砀码砖砗砚砜砺砻砾础硁硕硖硗硙硚确硵碍碛碜碱礼祃祎祕祢祯祷祸禀禄禅离秃秆种积称秽秾稆税稣稳穑穞穷窃窍窎窑窜窝窥窦窭竈竖竞笃笋笔笕笺笼笾筑筚筛筜筝筹筼签筿简箓箦箧箨箩箪箫篑篓篮篯篱簖籁籴类籼粜粝粤粪粮糁糇糉糍紧絷緼縆繮纔纟纠纡红纣纤纥约级纨纩纪纫纬纭纮纯纰纱纲纳纴纵纶纷纸纹纺纻纼纽纾线绀绁绂练组绅细织终绉绊绋绌绍绎经绐绑绒结绔绕绖绗绘给绚绛络绝绞统绠绡绢绣绤绥绦继绨绩绪绫绬续绮绯绰绱绲绳维绵绶绷绸绹绺绻综绽绾绿缀缁缂缃缄缅缆缇缈缉缊缋缌缍缎缏缐缑缒缓缔缕编缗缘缙缚缛缜缝缞缟缠缡缢缣缤缥缦缧缨缩缪缫缬缭缮缯缰缱缲缳缴缵罂网罗罚罢罴羁羟羡羣翘翙翚耢耧耸耻聂聋职聍联聩聪肃肠肤肮肴肾肿胀胁胆胜胧胨胪胫胶脉脍脏脐脑脓脔脚脣脱脶脸腊腌腘腭腻腼腽腾膑膻臜舆舣舰舱舻艰艳艺节芈芗芜芦苁苇苈苋苌苍苎苏苧苹范茎茏茑茔茕茧荆荐荙荚荛荜荝荞荟荠荡荣荤荥荦荧荨荩荪荫荬荭荮药莅莱莲莳莴莶获莸莹莺莼萚萝萤营萦萧萨葱蒀蒇蒉蒋蒌蒏蓝蓟蓠蓣蓥蓦蔂蔘蔷蔹蔺蔼蔿蕰蕲蕴薮藓藴蘖虏虑虚虫虬虮虱虽虾虿蚀蚁蚂蚃蚕蚝蚬蛊蛎蛏蛮蛰蛱蛲蛳蛴蜕蜗蜡蝇蝈蝉蝎蝼蝾螀螨蟏衅衆衔补衬衮袄袅袆袜袭袯装裆裈裏裢裣裤裥褛褴襕覈见观觃规觅视觇览觉觊觋觌觍觎觏觐觑觞触觯訚詟誉誊讠计订讣认讥讦讧讨让讪讫讬训议讯记讱讲讳讴讵讶讷许讹论讻讼讽设访诀证诂诃评诅识诇诈诉诊诋诌词诎诏诐译诒诓诔试诖诗诘诙诚诛诜话诞诟诠诡询诣诤该详诧诨诩诪诫诬语诮误诰诱诲诳说诵诶请诸诹诺读诼诽课诿谀谁谂调谄谅谆谇谈谉谊谋谌谍谎谏谐谑谒谓谔谕谖谗谘谙谚谛谜谝谞谟谠谡谢谣谤谥谦谧谨谩谪谫谬谭谮谯谰谱谲谳谴谵谶豮贝贞负贠贡财责贤败账货质贩贪贫贬购贮贯贰贱贲贳贴贵贶贷贸费贺贻贼贽贾贿赀赁赂赃资赅赆赇赈赉赊赋赌赍赎赏赐赑赒赓赔赕赖赗赘赙赚赛赜赝赞赟赠赡赢赣赪赵赶趋趱趸跃跄跖跞践跶跷跸跹跻踊踌踪踬踯蹑蹒蹰蹿躏躜躯輼车轧轨轩轪轫转轭轮软轰轱轲轳轴轵轶轷轸轹轺轻轼载轾轿辀辁辂较辄辅辆辇辈辉辊辋辌辍辎辏辐辑辒输辔辕辖辗辘辙辚辞辟辩辫边辽达迁过迈运还这进远违连迟迩迳迹适选逊递逦逻遗遥邓邝邬邮邹邺邻郁郏郐郑郓郦郧郸酂酝酦酱酽酾酿醖采释里鉢鉴銮錾鍼钅钆钇针钉钊钋钌钍钎钏钐钑钒钓钔钕钖钗钘钙钚钛钜钝钞钟钠钡钢钣钤钥钦钧钨钩钪钫钬钭钮钯钰钱钲钳钴钵钶钷钸钹钺钻钼钽钾钿铀铁铂铃铄铅铆铇铈铉铊铋铌铍铎铏铐铑铒铓铔铕铖铗铘铙铚铛铜铝铞铟铠铡铢铣铤铥铦铧铨铩铪铫铬铭铮铯铰铱铲铳铴铵银铷铸铹铺铻铼铽链铿销锁锂锃锄锅锆锇锈锉锊锋锌锍锎锏锐锑锒锓锔锕锖锗锘错锚锛锜锝锞锟锠锡锢锣锤锥锦锧锨锩锪锫锬锭键锯锰锱锲锳锴锵锶锷锸锹锺锻锼锽锾锿镀镁镂镃镄镅镆镇镈镉镊镋镌镍镎镏镐镑镒镓镔镕镖镗镘镙镚镛镜镝镞镟镠镡镢镣镤镥镦镧镨镩镪镫镬镭镮镯镰镱镲镳镴镵镶长门闩闪闫闬闭问闯闰闱闲闳间闵闶闷闸闹闺闻闼闽闾闿阀阁阂阃阄阅阆阇阈阉阊阋阌阍阎阏阐阑阒阓阔阕阖阗阘阙阚阛队阳阴阵阶际陆陇陈陉陕陦陧陨险随隐隶隽难雇雏雠雳雾霁霉霡霭靓靔静靥鞑鞒鞯鞲韦韧韨韩韪韫韬韵页顶顷顸项顺须顼顽顾顿颀颁颂颃预颅领颇颈颉颊颋颌颍颎颏颐频颒颓颔颕颖颗题颙颚颛颜额颞颟颠颡颢颣颤颥颦颧风飏飐飑飒飓飔飕飖飗飘飙飚飞飨餍饣饤饥饦饧饨饩饪饫饬饭饮饯饰饱饲饳饴饵饶饷饸饹饺饻饼饽饾饿馀馁馂馃馄馅馆馇馈馉馊馋馌馍馎馏馐馑馒馓馔馕马驭驮驯驰驱驲驳驴驵驶驷驸驹驺驻驼驽驾驿骀骁骂骃骄骅骆骇骈骉骊骋验骍骎骏骐骑骒骓骔骕骖骗骘骙骚骛骜骝骞骟骠骡骢骣骤骥骦骧髅髋髌鬓鬶魇魉鮎鱼鱽鱾鱿鲀鲁鲂鲃鲄鲅鲆鲇鲈鲉鲊鲋鲌鲍鲎鲏鲐鲑鲒鲓鲔鲕鲖鲗鲘鲙鲚鲛鲜鲝鲞鲟鲠鲡鲢鲣鲤鲥鲦鲧鲨鲩鲪鲫鲬鲭鲮鲯鲰鲱鲲鲳鲴鲵鲶鲷鲸鲹鲺鲻鲼鲽鲾鲿鳀鳁鳂鳃鳄鳅鳆鳇鳈鳉鳊鳋鳌鳍鳎鳏鳐鳑鳒鳓鳔鳕鳖鳗鳘鳙鳚鳛鳜鳝鳞鳟鳠鳡鳢鳣鳤鸟鸠鸡鸢鸣鸤鸥鸦鸧鸨鸩鸪鸫鸬鸭鸮鸯鸰鸱鸲鸳鸴鸵鸶鸷鸸鸹鸺鸻鸼鸽鸾鸿鹀鹁鹂鹃鹄鹅鹆鹇鹈鹉鹊鹋鹌鹍鹎鹏鹐鹑鹒鹓鹔鹕鹖鹗鹘鹙鹚鹛鹜鹝鹞鹟鹠鹡鹢鹣鹤鹥鹦鹧鹨鹩鹪鹫鹬鹭鹮鹯鹰鹱鹲鹳鹴鹾麦麪麸麹麺麽黄黉黡黩黪黾鼋鼌鼍鼹齐齑齶齿龀龁龂龃龄龅龆龇龈龉龊龋龌龙龚龛龟鿎鿏鿒鿔';
-  const S2T_TO   = '傌㑶偑㑳倲㑯儸劏劃劚噚喎㘚㜄媰㜏孋㠏嵾幓㥮懤慺掆㩳撝擓擽㩜棡椲樢樫殰殨瀇濧灡澾濄瀰潚鸂燶煱獱璯䁻瞜碽磾稏穇筴籔䊷紬縳絅䋙䋚綐綵䋻䋹繿繸䍦䎱膞薵薳藭罃螮䙡襬訢鿁䜀讌貙䝼賰躎釾鏺䥱䥇鐯鐥钁䦛䦟靦騧䯀䱽鮣鰆鰌鰧䱷鳾鵁鴷鶄鶪鷉鸊龑萬與醜專業叢東絲丟兩嚴喪個豐臨為麗舉麼義烏樂喬習鄉書買亂爭於虧雲亙亞產畝親褻嚲億僅僕從侖倉儀們價眾優夥會傴傘偉傳俥俔傷倀倫傖偽佇體餘傭僉俠侶僥偵側僑儈儕儂儘俁儔儼倆儷倈儉債傾傯僂僨償儎儻儐儲儺偽兒兌兗黨蘭關興茲養獸囅內岡冊寫軍農馮衝決況凍淨悽準涼減湊凜幾鳳鳧憑凱兇擊鑿芻劃劉則剛創刪別剗剄剎劊㓨劌剴劑剮劍剝劇勸辦務勱動勵勁勞勢勳勩勻匭匱區醫華協單賣佔盧滷臥衛卻巹廠廳歷厲壓厭厙龎廁釐廂厴廈廚廄廝縣叄參靉靆雙發變敘疊臺葉號嘆嘰籲後嚇呂嗎噸聽啟吳吶嘸囈嘔嚦唄員咼嗆嗚詠嚨嚀噝吒諮鹹響啞噠嘵嗶噦譁噲嚌噥喲嘜嗊嘮啢嗩喚啟嘖嗇囀齧嘓囉嘽嘯吃噴嘍嚳囁噯噓嚶囑嚕囂團園囪圍圇國圖圓聖壙場壞塊堅壇壢壩塢墳墜壟壠壚壘墾堊墊埡墶壋塏堖塒壎堝塹墮壪牆壯聲殼壺壼處備復夠頭誇夾奪奩奐奮獎奧妝婦媽嫵嫗媯姍奼婁婭嬈嬌孌娛媧嫻嫿嬰嬋嬸媼嬃嬡嬪嬙嫻媯嬤孫學孿寧寶實寵審憲宮寬賓寢對尋導壽將爾塵嘗堯尷屍盡層屓屜屆屬屢屨嶼歲豈嶇崗峴嵐島巖嶺嶽崬巋嶨嶧峽嶢嶠崢巒峰嶗崍嶮嶄嶸嶔嶁巔鞏巰幣帥師幃帳簾幟帶幀幫幬幘幗冪幹並么廣莊慶廬廡庫應廟龐廢廎廩開異棄弒張彌弳彎彈強歸當錄彠彥彲徹徵徑徠憶懺憂愾懷態慫憮慪悵愴憐總懟懌戀恆懇惡慟懨愷惻惱惲悅愨懸慳悞憫驚懼慘懲憊愜慚憚慣慍憤憒願懾憖懣懶懍戇戔戲戧戰戩戱戶撲執擴捫掃揚擾撫拋摶摳掄搶護報擔擬攏揀擁攔擰撥擇掛摯攣掗撾撻挾撓擋撟掙擠揮撏挩撈損撿換搗據擄摑擲撣摻摜攬搵撳攙擱摟揯攪攜攝攄擺搖擯攤攖撐攆擷擼攛㩵擻攢敵敓斂斆數齋斕鬥斬斷無舊時曠暘曇暱晝曨顯晉曬曉曄暈暉暫曖術樸機殺雜權槓條來楊榪傑極構樅樞棗櫪梘棖槍楓梟櫃檸檉梔柵標棧櫛櫳棟櫨櫟欄樹棲樣欒椏橈楨檔榿橋樺檜槳樁樳夢檮棶槤檢梲欞稜槨槼櫝槧槶欏樿橢槮樓欖榲櫬櫚櫸樧檟檻檳櫧梁橫檣櫻櫫櫥櫓櫞簷檁歡歟歐殲歿殤殘殞殮殫殯毆毀轂畢斃氈毿氌氣氫氬氳匯漢汙湯洶澐溝沒灃漚瀝淪滄渢溈滬洩濘淚澩瀧瀘濼瀉潑澤涇潔灑窪浹淺漿澆湞溮濁測澮濟瀏滻渾滸濃潯濜塗湧涗濤澇淶漣潿渦溳渙滌潤澗漲澀澱淵淥漬瀆漸澠漁瀋滲溫遊灣溼濚潰濺漵漊潷滾滯灩灄滿瀅濾濫灤濱灘澦瀠瀟瀲濰溈潛潀瀦瀂瀾瀨瀕灝滅燈靈災燦煬爐燉煒熗點煉熾爍爛烴燭煙煩燒燁燴燙燼熱煥燜燾熅燻愛為爺床牘犛牽犧犢狀獷獁猶狽獮獰獨狹獅獪猙獄猻獫獵獼玀豬貓蝟獻獺璣璵瑒瑪瑋環現瑲璽琺瓏璫琿璡璉瑣瓊瑤璦璸瓔瓚甕甌電畫暢疇癤療瘧癘瘍癧瘲瘡瘋皰痾癰痙癢瘂癆瘓癇痺癉瘮瘞瘻癟癱癮癭癩痴癬癲皂皚皺皸盞鹽監蓋盜盤瞘眥矓著睜睞瞼睪瞶瞞矚矯磯礬礦碭碼磚硨硯碸礪礱礫礎硜碩硤磽磑礄確磠礙磧磣鹼禮禡禕秘禰禎禱禍稟祿禪離禿稈種積稱穢穠穭稅穌穩穡穭窮竊竅窵窯竄窩窺竇窶灶豎競篤筍筆筧箋籠籩築篳篩簹箏籌篔籤篠簡籙簀篋籜籮簞簫簣簍籃籛籬籪籟糴類秈糶糲粵糞糧糝餱粽餈緊縶縕緪韁才糹糾紆紅紂纖紇約級紈纊紀紉緯紜紘純紕紗綱納紝縱綸紛紙紋紡紵紖紐紓線紺紲紱練組紳細織終縐絆紼絀紹繹經紿綁絨結絝繞絰絎繪給絢絳絡絕絞統綆綃絹繡綌綏絛繼綈績緒綾緓續綺緋綽鞝緄繩維綿綬繃綢綯綹綣綜綻綰綠綴緇緙緗緘緬纜緹緲緝縕繢緦綞緞緶線緱縋緩締縷編緡緣縉縛縟縝縫縗縞纏縭縊縑繽縹縵縲纓縮繆繅纈繚繕繒韁繾繰繯繳纘罌網羅罰罷羆羈羥羨群翹翽翬耮耬聳恥聶聾職聹聯聵聰肅腸膚骯餚腎腫脹脅膽勝朧腖臚脛膠脈膾髒臍腦膿臠腳唇脫腡臉臘醃膕顎膩靦膃騰臏羶臢輿艤艦艙艫艱豔藝節羋薌蕪蘆蓯葦藶莧萇蒼苧蘇薴蘋範莖蘢蔦塋煢繭荊薦薘莢蕘蓽萴蕎薈薺蕩榮葷滎犖熒蕁藎蓀蔭蕒葒葤藥蒞萊蓮蒔萵薟獲蕕瑩鶯蓴蘀蘿螢營縈蕭薩蔥蒕蕆蕢蔣蔞醟藍薊蘺蕷鎣驀虆參薔蘞藺藹蒍薀蘄蘊藪蘚蘊櫱虜慮虛蟲虯蟣蝨雖蝦蠆蝕蟻螞蠁蠶蠔蜆蠱蠣蟶蠻蟄蛺蟯螄蠐蛻蝸蠟蠅蟈蟬蠍螻蠑螿蟎蠨釁眾銜補襯袞襖嫋褘襪襲襏裝襠褌裡褳襝褲襉褸襤襴核見觀覎規覓視覘覽覺覬覡覿覥覦覯覲覷觴觸觶誾讋譽謄訁計訂訃認譏訐訌討讓訕訖託訓議訊記訒講諱謳詎訝訥許訛論訩訟諷設訪訣證詁訶評詛識詗詐訴診詆謅詞詘詔詖譯詒誆誄試詿詩詰詼誠誅詵話誕詬詮詭詢詣諍該詳詫諢詡譸誡誣語誚誤誥誘誨誑說誦誒請諸諏諾讀諑誹課諉諛誰諗調諂諒諄誶談讅誼謀諶諜謊諫諧謔謁謂諤諭諼讒諮諳諺諦謎諞諝謨讜謖謝謠謗諡謙謐謹謾謫譾謬譚譖譙讕譜譎讞譴譫讖豶貝貞負貟貢財責賢敗賬貨質販貪貧貶購貯貫貳賤賁貰貼貴貺貸貿費賀貽賊贄賈賄貲賃賂贓資賅贐賕賑賚賒賦賭齎贖賞賜贔賙賡賠賧賴賵贅賻賺賽賾贗贊贇贈贍贏贛赬趙趕趨趲躉躍蹌蹠躒踐躂蹺蹕躚躋踴躊蹤躓躑躡蹣躕躥躪躦軀轀車軋軌軒軑軔轉軛輪軟轟軲軻轤軸軹軼軤軫轢軺輕軾載輊轎輈輇輅較輒輔輛輦輩輝輥輞輬輟輜輳輻輯轀輸轡轅轄輾轆轍轔辭闢辯辮邊遼達遷過邁運還這進遠違連遲邇逕跡適選遜遞邐邏遺遙鄧鄺鄔郵鄒鄴鄰鬱郟鄶鄭鄆酈鄖鄲酇醞醱醬釅釃釀醞採釋裡缽鑑鑾鏨針釒釓釔針釘釗釙釕釷釺釧釤鈒釩釣鍆釹鍚釵鈃鈣鈈鈦鉅鈍鈔鍾鈉鋇鋼鈑鈐鑰欽鈞鎢鉤鈧鈁鈥鈄鈕鈀鈺錢鉦鉗鈷缽鈳鉕鈽鈸鉞鑽鉬鉭鉀鈿鈾鐵鉑鈴鑠鉛鉚鉋鈰鉉鉈鉍鈮鈹鐸鉶銬銠鉺鋩錏銪鋮鋏鋣鐃銍鐺銅鋁銱銦鎧鍘銖銑鋌銩銛鏵銓鎩鉿銚鉻銘錚銫鉸銥鏟銃鐋銨銀銣鑄鐒鋪鋙錸鋱鏈鏗銷鎖鋰鋥鋤鍋鋯鋨鏽銼鋝鋒鋅鋶鐦鐧銳銻鋃鋟鋦錒錆鍺鍩錯錨錛錡鍀錁錕錩錫錮鑼錘錐錦鑕鍁錈鍃錇錟錠鍵鋸錳錙鍥鍈鍇鏘鍶鍔鍤鍬鍾鍛鎪鍠鍰鎄鍍鎂鏤鎡鐨鎇鏌鎮鎛鎘鑷钂鐫鎳鎿鎦鎬鎊鎰鎵鑌鎔鏢鏜鏝鏍鏰鏞鏡鏑鏃鏇鏐鐔钁鐐鏷鑥鐓鑭鐠鑹鏹鐙鑊鐳鐶鐲鐮鐿鑔鑣鑞鑱鑲長門閂閃閆閈閉問闖閏闈閒閎間閔閌悶閘鬧閨聞闥閩閭闓閥閣閡閫鬮閱閬闍閾閹閶鬩閿閽閻閼闡闌闃闠闊闋闔闐闒闕闞闤隊陽陰陣階際陸隴陳陘陝隯隉隕險隨隱隸雋難僱雛讎靂霧霽黴霢靄靚靝靜靨韃鞽韉韝韋韌韍韓韙韞韜韻頁頂頃頇項順須頊頑顧頓頎頒頌頏預顱領頗頸頡頰頲頜潁熲頦頤頻頮頹頷頴穎顆題顒顎顓顏額顳顢顛顙顥纇顫顬顰顴風颺颭颮颯颶颸颼颻飀飄飆飈飛饗饜飠飣飢飥餳飩餼飪飫飭飯飲餞飾飽飼飿飴餌饒餉餄餎餃餏餅餑餖餓餘餒餕餜餛餡館餷饋餶餿饞饁饃餺餾饈饉饅饊饌饢馬馭馱馴馳驅馹駁驢駔駛駟駙駒騶駐駝駑駕驛駘驍罵駰驕驊駱駭駢驫驪騁驗騂駸駿騏騎騍騅騌驌驂騙騭騤騷騖驁騮騫騸驃騾驄驏驟驥驦驤髏髖髕鬢鬹魘魎鯰魚魛魢魷魨魯魴䰾魺鮁鮃鯰鱸鮋鮓鮒鮊鮑鱟鮍鮐鮭鮚鮳鮪鮞鮦鰂鮜鱠鱭鮫鮮鮺鯗鱘鯁鱺鰱鰹鯉鰣鰷鯀鯊鯇鮶鯽鯒鯖鯪鯕鯫鯡鯤鯧鯝鯢鯰鯛鯨鰺鯴鯔鱝鰈鰏鱨鯷鰮鰃鰓鱷鰍鰒鰉鰁鱂鯿鰠鰲鰭鰨鰥鰩鰟鰜鰳鰾鱈鱉鰻鰵鱅䲁鰼鱖鱔鱗鱒鱯鱤鱧鱣䲘鳥鳩雞鳶鳴鳲鷗鴉鶬鴇鴆鴣鶇鸕鴨鴞鴦鴒鴟鴝鴛鷽鴕鷥鷙鴯鴰鵂鴴鵃鴿鸞鴻鵐鵓鸝鵑鵠鵝鵒鷳鵜鵡鵲鶓鵪鵾鵯鵬鵮鶉鶊鵷鷫鶘鶡鶚鶻鶖鷀鶥鶩鷊鷂鶲鶹鶺鷁鶼鶴鷖鸚鷓鷚鷯鷦鷲鷸鷺䴉鸇鷹鸌鸏鸛鸘鹺麥麵麩麴麵麼黃黌黶黷黲黽黿鼂鼉鼴齊齏顎齒齔齕齗齟齡齙齠齜齦齬齪齲齷龍龔龕龜䃮䥑鿓鎶';
+  const S2T_FROM = '万与专业东丝丢两严个临为举么义乐习书乱于云产亲仅从仓们价众优会传伤体余侧俩储关内册写冲决况冻净准减几凭凶击划则刚创删别剧务动劲劳势匀区协单占卫却历压厌参双发变叠台叶号后吗听启员响哔唤团围国图圆场坏块坚坛墙声壳处备复够头夸夹夺学宁实审宽对导将尔尝尽层属师带帧帮幂干并广库应废开异弃张弹强归当录彻征径忆怀态总恒恶悬惯懒战户扑执扩扫扰抛抢护报担拟拢拦拨择挂挡挤捞损换据携摊撑攒敛数断无旧时昼显晓晖暂术机杀杂权杠条来极构标栈栏树样档桥检楼榄槛横欢残毕汇污没泄浅测浏浓渐温游溃滚滞满滤灯点炼烁烂热爱状独环现电画癣盐监盖盘着码础确碍离种积称稳竖竞笔签简类紧红约级纬纯纳纵纸纹线组细终绍经绑结绕绘给络绝统继续维绿缀缓编缘缝缩网职联肿胀胜胶脉脏脑脚脱腾节范荐获营蓝虚虽补装见观规视览觉触计认讨让训议讯记许论设访证评识诊词译试诚话询该详语误说请诺读课谁调谓谨负责败账质购贴贵费资赋赖赞赶趋踪车轨转轮软轴轻载较辅辑输辖辞边达迁过运还这进远违连迟迹适选递逻遗邮邻采释里鉴针钉钟钥钩钮钳银铺链销锁错锚键镜长门闪闭问闲间闸阅阈队阳阴阶际陈险随隐隶难静韩页顶项顺须顾顿预领频题颜额风飘飞饼馈马驱驻验黄齐齿';
+  const S2T_TO   = '萬與專業東絲丟兩嚴個臨為舉麼義樂習書亂於雲產親僅從倉們價眾優會傳傷體餘側倆儲關內冊寫衝決況凍淨準減幾憑兇擊劃則剛創刪別劇務動勁勞勢勻區協單佔衛卻歷壓厭參雙發變疊臺葉號後嗎聽啟員響嗶喚團圍國圖圓場壞塊堅壇牆聲殼處備復夠頭誇夾奪學寧實審寬對導將爾嘗盡層屬師帶幀幫冪幹並廣庫應廢開異棄張彈強歸當錄徹徵徑憶懷態總恆惡懸慣懶戰戶撲執擴掃擾拋搶護報擔擬攏攔撥擇掛擋擠撈損換據攜攤撐攢斂數斷無舊時晝顯曉暉暫術機殺雜權槓條來極構標棧欄樹樣檔橋檢樓欖檻橫歡殘畢匯汙沒洩淺測瀏濃漸溫遊潰滾滯滿濾燈點煉爍爛熱愛狀獨環現電畫癬鹽監蓋盤著碼礎確礙離種積稱穩豎競筆籤簡類緊紅約級緯純納縱紙紋線組細終紹經綁結繞繪給絡絕統繼續維綠綴緩編緣縫縮網職聯腫脹勝膠脈髒腦腳脫騰節範薦獲營藍虛雖補裝見觀規視覽覺觸計認討讓訓議訊記許論設訪證評識診詞譯試誠話詢該詳語誤說請諾讀課誰調謂謹負責敗賬質購貼貴費資賦賴贊趕趨蹤車軌轉輪軟軸輕載較輔輯輸轄辭邊達遷過運還這進遠違連遲跡適選遞邏遺郵鄰採釋裡鑑針釘鍾鑰鉤鈕鉗銀鋪鏈銷鎖錯錨鍵鏡長門閃閉問閒間閘閱閾隊陽陰階際陳險隨隱隸難靜韓頁頂項順須顧頓預領頻題顏額風飄飛餅饋馬驅駐驗黃齊齒';
 
   const S2T_WORDS = [['复制', '複製'], ['重复', '重複'], ['复选', '複選'], ['回复', '回覆'], ['复杂', '複雜'], ['干净', '乾淨'], ['签名', '簽名'], ['软件', '軟體'], ['硬件', '硬體'], ['鼠标', '滑鼠'], ['内存', '記憶體'], ['视频', '視頻']];
     _s2tData = { FROM: S2T_FROM, TO: S2T_TO, WORDS: S2T_WORDS };
     return _s2tData;
   }
+  let _s2tMap = null;
   function s2t(s) {
     if (!s) return s;
     const d = getS2TData();
+    if (!_s2tMap) {
+      _s2tMap = {};
+      for (let i = 0; i < d.FROM.length; i++) if (!_s2tMap[d.FROM[i]]) _s2tMap[d.FROM[i]] = d.TO[i];
+    }
     let out = String(s);
     for (let i = 0; i < d.WORDS.length; i++) out = out.split(d.WORDS[i][0]).join(d.WORDS[i][1]);
     let r = '';
-    for (let i = 0; i < out.length; i++) {
-      const p = d.FROM.indexOf(out[i]);
-      r += p >= 0 ? d.TO[p] : out[i];
-    }
+    for (let i = 0; i < out.length; i++) r += _s2tMap[out[i]] || out[i];
     return r;
   }
 
@@ -1521,10 +1256,11 @@
     const e = getI18N()[key];
     if (!e) { dbg('[NetClean] i18n 未收录的 key：' + key); return key; }
     const cur = uiLang();
-    let s = e[cur] != null ? e[cur] : e['zh-CN'];
+
+    let s = typeof e === 'string' ? e : (e[cur] != null ? e[cur] : e['zh-CN']);
     if (s == null) s = '';
 
-    if (cur === 'zh-TW' && e['zh-TW'] == null) s = s2t(s);
+    if (cur === 'zh-TW' && (typeof e === 'string' || e['zh-TW'] == null)) s = s2t(s);
     if (vars) s = s.replace(/\{(\w+)\}/g, function (m, k) { return vars[k] != null ? vars[k] : m; });
     return s;
   }
@@ -1749,6 +1485,24 @@
     _handleCloudSyncFailure('down', msg, force === true);
     return { ok: false, msg: msg };
   }
+
+  const NC_SECRET_KEYS = ['password', 'gistToken', 'oauthToken', 'deeplKey', 'baiduId', 'baiduKey', 'customKey', 'captchaPreciseId', 'captchaYunmaToken'];
+  function ncStripSecrets(obj) {
+    if (!obj || typeof obj !== 'object') return obj;
+    for (const k of Object.keys(obj)) {
+      if (NC_SECRET_KEYS.indexOf(k) !== -1 && typeof obj[k] === 'string') obj[k] = '';
+      else if (obj[k] && typeof obj[k] === 'object') ncStripSecrets(obj[k]);
+    }
+    return obj;
+  }
+  function ncPreserveLocalSecrets(merged, local) {
+    if (!merged || !local || typeof merged !== 'object' || typeof local !== 'object') return merged;
+    for (const k of Object.keys(local)) {
+      if (NC_SECRET_KEYS.indexOf(k) !== -1 && typeof local[k] === 'string' && local[k] && !merged[k]) merged[k] = local[k];
+      else if (local[k] && typeof local[k] === 'object' && merged[k] && typeof merged[k] === 'object') ncPreserveLocalSecrets(merged[k], local[k]);
+    }
+    return merged;
+  }
   async function cloudSyncUp(force) {
     const cfg = getConfig();
     const cs = cfg.cloudSync || {};
@@ -1764,10 +1518,12 @@
     try {
       const exportCfg = JSON.parse(JSON.stringify(cfg));
       if (exportCfg.cloudSync) exportCfg.cloudSync.password = '';
+      const _willEncrypt = (cs.type === 'webdav' && cs.protect && cs.password);
+      if (!_willEncrypt) ncStripSecrets(exportCfg);
       let body = JSON.stringify(exportCfg, null, 2);
-      if (cs.type === 'webdav' && cs.protect && cs.password) body = await ncEncryptConfig(body, cs.password);
+      if (_willEncrypt) body = await ncEncryptConfig(body, cs.password);
       const mainName = (cs.path || NC_CFG_PATH).split('/').pop() || 'netclean-config-v6.json';
-      const r = await p.create(cfg, body, mainName);
+      const r = await p.create(cfg, body, mainName, { overwrite: true });
       if (r.ok) {
         const cfgNow = getConfig();
         if (!cfgNow.cloudSync) cfgNow.cloudSync = {};
@@ -1850,7 +1606,7 @@
       }
       const localSync = JSON.parse(JSON.stringify(localCfg.cloudSync || {}));
       const downed = Object.assign({}, cloudCfg, { cloudSync: Object.assign({}, localSync, cloudCfg.cloudSync || {}, { password: localSync.password }) });
-      const merged = ncParseImported(downed).cfg;
+      const merged = ncPreserveLocalSecrets(ncParseImported(downed).cfg, localCfg);
       if (!cloudCfg.ui && localCfg.ui) merged.ui = JSON.parse(JSON.stringify(localCfg.ui));
       merged.cloudSync.lastSync = Date.now();
 
@@ -2259,10 +2015,20 @@
           return { ok: true, files, mainName: null };
         } catch(e) { return { ok: false, msg: e.message }; }
       },
-      async create(cfg, body, filename) {
+      async create(cfg, body, filename, opts) {
         const cs = cfg.cloudSync || {};
         if (!cs.gistToken) return { ok: false, msg: '请填写 GitHub 访问令牌' };
         try {
+
+          if (opts && opts.overwrite) {
+            const lr = await this.list(cfg);
+            const hit = lr.ok && (lr.files || []).find(f => f.name === filename);
+            if (hit) {
+              const pr = await this._request(cs.gistToken, { url: 'https://api.github.com/gists/' + hit.id, method: 'PATCH', data: JSON.stringify({ files: { [filename]: { content: body } } }) });
+              if (pr.status >= 200 && pr.status < 300) return { ok: true, msg: '已更新 Gist：' + hit.id, id: hit.id };
+              return { ok: false, msg: '更新 Gist 失败 HTTP ' + pr.status };
+            }
+          }
           const payload = JSON.stringify({ description: cs.gistDescription || 'NetClean config backup', public: false, files: { [filename]: { content: body } } });
           const r = await this._request(cs.gistToken, { url: 'https://api.github.com/gists', method: 'POST', data: payload });
           if (r.status < 200 || r.status >= 300) return { ok: false, msg: '创建 Gist 失败 HTTP ' + r.status };
@@ -2328,15 +2094,16 @@
           return { ok: true, files, mainName: null };
         } catch(e) { return { ok: false, msg: e.message }; }
       },
-      async create(cfg, body, filename) {
+      async create(cfg, body, filename, opts) {
         const cs = cfg.cloudSync || {};
         if (!cs.oauthToken) return { ok: false, msg: '请填写 Dropbox 访问令牌' };
+        const _arg = JSON.stringify({ path: this._path(cfg, filename), mode: (opts && opts.overwrite) ? 'overwrite' : 'add', autorename: !(opts && opts.overwrite), mute: true });
         try {
 
           const r = await this._request(cs.oauthToken, {
             url: 'https://content.dropboxapi.com/2/files/upload',
             method: 'POST',
-            headers: { 'Dropbox-API-Arg': JSON.stringify({ path: this._path(cfg, filename), mode: 'add', autorename: true, mute: true }) },
+            headers: { 'Dropbox-API-Arg': _arg },
             data: body
           });
           if (r.status === 409) {
@@ -2345,7 +2112,7 @@
             const r2 = await this._request(cs.oauthToken, {
               url: 'https://content.dropboxapi.com/2/files/upload',
               method: 'POST',
-              headers: { 'Dropbox-API-Arg': JSON.stringify({ path: this._path(cfg, filename), mode: 'add', autorename: true, mute: true }) },
+              headers: { 'Dropbox-API-Arg': _arg },
               data: body
             });
             if (r2.status < 200 || r2.status >= 300) return { ok: false, msg: '备份失败 HTTP ' + r2.status };
@@ -2505,11 +2272,22 @@
           return { ok: true, files, mainName: null };
         } catch(e) { return { ok: false, msg: e.message }; }
       },
-      async create(cfg, body, filename) {
+      async create(cfg, body, filename, opts) {
         const cs = cfg.cloudSync || {};
         if (!cs.oauthToken) return { ok: false, msg: '请填写 Google Drive 访问令牌' };
         try {
           const folderId = await this._ensureFolder(cfg);
+
+          if (opts && opts.overwrite) {
+            const q = "'" + folderId + "' in parents and name='" + filename.replace(/'/g, "\\'") + "' and trashed=false";
+            const qr = await this._request(cs.oauthToken, { url: 'https://www.googleapis.com/drive/v3/files?q=' + encodeURIComponent(q) + '&spaces=drive', method: 'GET' });
+            const qd = ncSafeJsonParse(qr.responseText || '{}');
+            if (qd.files && qd.files.length) {
+              const pr = await this._request(cs.oauthToken, { url: 'https://www.googleapis.com/upload/drive/v3/files/' + qd.files[0].id + '?uploadType=media', method: 'PATCH', headers: { 'Content-Type': NC_JSON }, data: body });
+              if (pr.status >= 200 && pr.status < 300) return { ok: true, msg: '已更新 Google Drive：' + filename, id: qd.files[0].id };
+              return { ok: false, msg: '更新 Google Drive 失败 HTTP ' + pr.status };
+            }
+          }
           const metadata = JSON.stringify({ name: filename, parents: [folderId] });
           const boundary = '-------314159265358979323846';
           const data = '--' + boundary + '\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n' + metadata + '\r\n--' + boundary + '\r\nContent-Type: application/json\r\n\r\n' + body + '\r\n--' + boundary + '--';
@@ -2642,6 +2420,7 @@
     const p = getCloudProvider(cs.type);
     const exportCfg = JSON.parse(JSON.stringify(cfg));
     if (exportCfg.cloudSync) exportCfg.cloudSync.password = '';
+    if (!((cs.type === 'webdav') && cs.protect && cs.password)) ncStripSecrets(exportCfg);
     let body = JSON.stringify(exportCfg, null, 2);
     if ((cs.type === 'webdav') && cs.protect && cs.password) {
       try { body = await ncEncryptConfig(body, cs.password); }
@@ -2673,7 +2452,7 @@
       const localCfg = getConfig();
       const localSync = JSON.parse(JSON.stringify(localCfg.cloudSync || {}));
       const downed = Object.assign({}, cloudCfg, { cloudSync: Object.assign({}, localSync, cloudCfg.cloudSync || {}, { password: localSync.password }) });
-      const merged = ncParseImported(downed).cfg;
+      const merged = ncPreserveLocalSecrets(ncParseImported(downed).cfg, localCfg);
       if (!cloudCfg.ui && localCfg.ui) merged.ui = JSON.parse(JSON.stringify(localCfg.ui));
       merged.cloudSync.lastSync = Date.now();
       merged.modifiedAt = cloudCfg.modifiedAt || Date.now();
@@ -2716,7 +2495,7 @@
     if (!h) return '';
     for (var i = 0; i < list.length; i++) {
       var e = String(list[i] == null ? '' : list[i]).trim().toLowerCase();
-      if (e && h.indexOf(e) !== -1) return String(list[i]);
+      if (e && (h === e || h.endsWith('.' + e))) return String(list[i]);
     }
     return '';
   }
@@ -2803,9 +2582,12 @@
         return parts.join(' ');
       } catch (e) { return ''; }
     }
-    const _ncCE = console.error, _ncCW = console.warn;
-    console.error = function () { try { ncErrPush('console.error', ncErrArgs(arguments)); } catch (e) {} return _ncCE.apply(console, arguments); };
-    console.warn = function () { try { ncErrPush('console.warn', ncErrArgs(arguments)); } catch (e) {} return _ncCW.apply(console, arguments); };
+
+    if (window.__NC_DEBUG) {
+      const _ncCE = console.error, _ncCW = console.warn;
+      console.error = function () { try { ncErrPush('console.error', ncErrArgs(arguments)); } catch (e) {} return _ncCE.apply(console, arguments); };
+      console.warn = function () { try { ncErrPush('console.warn', ncErrArgs(arguments)); } catch (e) {} return _ncCW.apply(console, arguments); };
+    }
   } catch (e) {}
 
   function ncSafeCfgSnapshot(cfg) {
@@ -3231,7 +3013,7 @@
 
   function ncMatchOf(listKey) {
     const arr = getConfig()[listKey] || [];
-    for (let i = 0; i < arr.length; i++) { if (arr[i] && HOST.includes(arr[i])) return String(arr[i]); }
+    for (let i = 0; i < arr.length; i++) { var _e = String(arr[i] || '').trim().toLowerCase(); if (_e && (HOST === _e || HOST.endsWith('.' + _e))) return String(arr[i]); }
     return '';
   }
   function ncMarkEarlyExit(gate, list, title, hint) {
@@ -3318,7 +3100,7 @@
       if (!Array.isArray(cfg[GATE.list])) cfg[GATE.list] = [];
       if (GATE.fix === 'remove') {
         const before = cfg[GATE.list].length;
-        cfg[GATE.list] = cfg[GATE.list].filter(function (u) { return !u || HOST.indexOf(u) === -1; });
+        cfg[GATE.list] = cfg[GATE.list].filter(function (u) { var _u = String(u || '').trim().toLowerCase(); return !_u || !(HOST === _u || HOST.endsWith('.' + _u)); });
         if (cfg[GATE.list].length === before) {
           statusEl.style.color = '#f59e0b';
           statusEl.textContent = '名单中没有匹配本站的条目，请改用下面的方式。';
@@ -3639,7 +3421,7 @@
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn);
     else fn();
   };
-  function inHost(h) { return HOST.includes(h); }
+  function inHost(h) { return HOST === h || HOST.endsWith('.' + h); }
   function inHref(h) { return HREF().includes(h); }
 
   function zkToast(msg, opts) {
@@ -3803,7 +3585,7 @@
       sf:     inHost('segmentfault.com')
     };
 
-    rules.push(
+    if (cfg.kgpingbis && cfg.kgpingbis !== 'off') rules.push(
       '.adsbygoogle,[id*="google_ads"],[data-google-query-id],[data-ad-status],script[src*="adsbygoogle.js"],script[src*="g.doubleclick.net"]{display:none!important}',
       'script[src*="pos.baidu.com"],iframe[src*="pos.baidu.com"]{display:none!important}',
       'iframe[src*="//googleads"],iframe[src*="mediav.com"]{display:none!important}',
@@ -4243,11 +4025,13 @@
       const list = document.body ? document.body.querySelectorAll('*') : [];
 
       const max = Math.min(list.length, IS_MOBILE ? 1200 : 4000);
+
+      const _toMark = [], _toFlag = [], _toUnmark = [];
       for (let i = 0; i < max; i++) {
         const el = list[i];
         if (el.dataset && el.dataset[NC_SCAN_FLAG] === NC_SCAN_VER) continue;
         if (!(el instanceof window.HTMLElement)) continue;
-        if (el.dataset) el.dataset[NC_SCAN_FLAG] = NC_SCAN_VER;
+        if (el.dataset) _toFlag.push(el);
         const tag = el.tagName.toLowerCase();
         if (tag === 'script' || tag === 'style' || tag === 'svg' || tag === 'img' ||
             tag === 'video' || tag === 'canvas' || tag === 'iframe' || tag === 'br' || tag === 'hr') continue;
@@ -4262,7 +4046,7 @@
             (el.tagName || '').toLowerCase() === 'textarea' ||
             el.getAttribute('role') === 'textbox') continue;
 
-        if (el.classList.contains(NC_FORCED_DARK)) el.classList.remove(NC_FORCED_DARK);
+        if (el.classList.contains(NC_FORCED_DARK)) _toUnmark.push(el);
 
         const idAttr = el.id || '';
         if (idAttr && /^(zk-|nc-|sh-|adc-)/.test(idAttr)) continue;
@@ -4279,8 +4063,11 @@
         if (lum < 235) continue;
         const r = el.getBoundingClientRect();
         if (r.width * r.height < 4000) continue;
-        el.classList.add(NC_FORCED_DARK);
+        _toMark.push(el);
       }
+      _toFlag.forEach(el => { try { el.dataset[NC_SCAN_FLAG] = NC_SCAN_VER; } catch (e) {} });
+      _toUnmark.forEach(el => { try { el.classList.remove(NC_FORCED_DARK); } catch (e) {} });
+      _toMark.forEach(el => { try { el.classList.add(NC_FORCED_DARK); } catch (e) {} });
     } catch (e) {}
   }
   function ncScheduleForceScan(delay) {
@@ -4451,6 +4238,7 @@
 
     if (ncSkip('net') || inHost('csdn.net')) return;
     const cfg = getScriptCfg();
+    if (!cfg.kgpingbis || cfg.kgpingbis === 'off') return;
     const adDomains = [
       'doubleclick.net', 'googlesyndication.com', 'googleadservices.com',
       'pos.baidu.com', 'cpro.baidu.com', 'eiv.baidu.com', 'mobads.baidu.com',
@@ -4522,7 +4310,7 @@
     if (_activeHandlersCache !== null) return _activeHandlersCache;
     const all = handlerRegistry._all.slice();
     for (const host in handlerRegistry) {
-      if (host !== '_all' && HOST.includes(host)) all.push(...handlerRegistry[host]);
+      if (host !== '_all' && (HOST === host || HOST.endsWith('.' + host))) all.push(...handlerRegistry[host]);
     }
     _activeHandlersCache = all;
     return all;
@@ -4756,7 +4544,7 @@
 
     if (allow && !_passiveLoginChecked) {
       _passiveLoginChecked = true;
-      const inputs = $$('input:visible, [type="password"], [type="email"]');
+      const inputs = $$('input, [type="password"], [type="email"]');
       for (const inp of inputs) {
         const ph = inp.placeholder || '';
         const nm = (inp.name || '').toLowerCase();
@@ -5340,7 +5128,11 @@
           var key = ncWeiboNormText(content ? content.textContent : item.textContent);
           if (key) {
             if (NC_WEIBO_SEEN.has(key)) hide = true;
-            else { NC_WEIBO_SEEN.add(key); item.setAttribute('data-nc-wb-seen', '1'); }
+            else {
+              NC_WEIBO_SEEN.add(key);
+              if (NC_WEIBO_SEEN.size > 2000) NC_WEIBO_SEEN.delete(NC_WEIBO_SEEN.values().next().value);
+              item.setAttribute('data-nc-wb-seen', '1');
+            }
           }
         }
         if (hide) {
@@ -5545,12 +5337,13 @@
       var done = false;
       var finish = function (fn, arg) { if (done) return; done = true; window.removeEventListener('message', onMsg); fn(arg); };
       var onMsg = function (ev) {
-        var d = ev && ev.data;
+        if (!ev || ev.source !== window) return;
+        var d = ev.data;
         if (!d || d.id !== id) return;
         if (d.__ncBili === 'sign-ok') finish(resolve, d.qs); else if (d.__ncBili === 'sign-err') finish(reject, new Error('sign failed'));
       };
       window.addEventListener('message', onMsg);
-      window.postMessage({ __ncBili: 'sign', id: id, params: params }, '*');
+      window.postMessage({ __ncBili: 'sign', id: id, params: params }, location.origin);
       setTimeout(function () { finish(reject, new Error('sign timeout')); }, 8000);
     });
   }
@@ -5694,10 +5487,14 @@
         var t = ev.target;
         if (t && t.classList && t.classList.contains('nc-bili-cmt-more')) ncBiliLoadSubReplies(t.getAttribute('data-rpid'), t);
       });
-      window.addEventListener('scroll', function () {
-        if (st.loading || st.done) return;
-        if (window.innerHeight + window.scrollY > document.body.scrollHeight - 800) ncBiliLoadComments(false);
-      }, { passive: true });
+      if (!ncBiliCommentsState._scrollBound) {
+        ncBiliCommentsState._scrollBound = true;
+        window.addEventListener('scroll', function () {
+          var s = ncBiliCommentsState;
+          if (s.loading || s.done || !s.loaded) return;
+          if (window.innerHeight + window.scrollY > document.body.scrollHeight - 800) ncBiliLoadComments(false);
+        }, { passive: true });
+      }
     }
     fetch('https://api.bilibili.com/x/web-interface/view?bvid=' + encodeURIComponent(bvid), { credentials: 'include' })
       .then(function (res) { return res.json(); })
@@ -5989,13 +5786,14 @@
   // —— 2.0.4：WBI 签名桥（供内容世界评论模块调 x/v2/reply/wbi/main 用；只签名，不读 cookie 以外数据）——
   if (NC_FLAGS.comments && !NC_LOGGED_IN) {
     window.addEventListener('message', function (ev) {
-      var d = ev && ev.data;
+      if (!ev || ev.source !== window) return;
+      var d = ev.data;
       if (!d || d.__ncBili !== 'sign') return;
       var id = d.id;
       signQuery(d.params || {}).then(function (qs) {
-        window.postMessage({ __ncBili: 'sign-ok', id: id, qs: qs }, '*');
+        window.postMessage({ __ncBili: 'sign-ok', id: id, qs: qs }, location.origin);
       }).catch(function () {
-        window.postMessage({ __ncBili: 'sign-err', id: id }, '*');
+        window.postMessage({ __ncBili: 'sign-err', id: id }, location.origin);
       });
     });
   }
@@ -6390,16 +6188,22 @@
       }
     }
 
-    if (!processCSDN._copyBound) {
-      processCSDN._copyBound = true;
-      document.addEventListener('copy', function(e) {
-        e.stopPropagation();
-      }, true);
+    if (cfg.csdnAd === true || cfg.csdnExpand === true || cfg.csdnClean === true || cfg.csdnLink === true) {
+      if (!processCSDN._copyBound) {
+        processCSDN._copyBound = true;
+        document.addEventListener('copy', function(e) {
+          if (!processCSDN._copyOn) return;
+          e.stopPropagation();
+        }, true);
+      }
+      processCSDN._copyOn = true;
+      $$('pre code, .hljs').forEach(el => {
+        el.style.userSelect = 'text';
+        el.style.webkitUserSelect = 'text';
+      });
+    } else {
+      processCSDN._copyOn = false;
     }
-    $$('pre code, .hljs').forEach(el => {
-      el.style.userSelect = 'text';
-      el.style.webkitUserSelect = 'text';
-    });
   }
 
   function processWeixin() {
@@ -6993,12 +6797,14 @@
         return;
       }
       const btns = [];
+
+      const curV = () => $player.querySelector(SELECTORS.VIDEO) || $v;
       if (ytpRotateEnabled) {
         btns.push(
-          { key: null,    icon: SVG.rotate(), title: T.rotate, handler: () => { doRotate($v, $player); updatePressed($player); } },
-          { key: "cover", icon: SVG.cover(),  title: T.cover,  handler: () => { doCover($v, $player);  updatePressed($player); }, pressed: R.cover },
-          { key: "flipH", icon: SVG.flipH(),  title: T.flipH,  handler: () => { doFlipH($v, $player);  updatePressed($player); }, pressed: R.flipH },
-          { key: "flipV", icon: SVG.flipV(),  title: T.flipV,  handler: () => { doFlipV($v, $player);  updatePressed($player); }, pressed: R.flipV }
+          { key: null,    icon: SVG.rotate(), title: T.rotate, handler: () => { doRotate(curV(), $player); updatePressed($player); } },
+          { key: "cover", icon: SVG.cover(),  title: T.cover,  handler: () => { doCover(curV(), $player);  updatePressed($player); }, pressed: R.cover },
+          { key: "flipH", icon: SVG.flipH(),  title: T.flipH,  handler: () => { doFlipH(curV(), $player);  updatePressed($player); }, pressed: R.flipH },
+          { key: "flipV", icon: SVG.flipV(),  title: T.flipV,  handler: () => { doFlipV(curV(), $player);  updatePressed($player); }, pressed: R.flipV }
         );
       }
       if (ytpDownloadEnabled) {
@@ -7027,7 +6833,7 @@
       if (ytpRotateEnabled) {
         $v.classList.add(CLS_VID);
         setupContextMenu($player, $v);
-        if (window.ResizeObserver) { const ro = new ResizeObserver(() => requestUpdate($v, $player)); ro.observe($player); }
+        if (window.ResizeObserver) { const ro = new ResizeObserver(() => { if (!$player.isConnected) { ro.disconnect(); return; } requestUpdate(curV(), $player); }); ro.observe($player); }
         requestUpdate($v, $player);
         const $vContainer = $player.querySelector(".html5-video-container");
         ncObserve($vContainer || $player, function () {
@@ -7036,14 +6842,6 @@
             $v.classList.remove(CLS_VID);
             newV.classList.add(CLS_VID);
             requestUpdate(newV, $player);
-            const rb = btns.find(b => b.key === null);
-            const cb = btns.find(b => b.key === "cover");
-            const hb = btns.find(b => b.key === "flipH");
-            const vb = btns.find(b => b.key === "flipV");
-            if (rb) rb.handler = () => { doRotate(newV, $player); updatePressed($player); };
-            if (cb) cb.handler = () => { doCover(newV, $player);  updatePressed($player); };
-            if (hb) hb.handler = () => { doFlipH(newV, $player);  updatePressed($player); };
-            if (vb) vb.handler = () => { doFlipV(newV, $player);  updatePressed($player); };
           }
         }, { childList: true, subtree: true });
       }
@@ -8003,18 +7801,26 @@
     if (NC_VIDEO_CACHE.list.length && now - NC_VIDEO_CACHE.t < 600) return NC_VIDEO_CACHE.list;
     var out = [];
     try { $$('video').forEach(function (v) { if (!ncIsOwnUI(v)) out.push(v); }); } catch (e) {}
-    try {
-      var all = document.querySelectorAll('*');
-      for (var i = 0; i < all.length; i++) {
-        var h = all[i];
-        if (ncIsOwnUI(h)) continue;
-        var sr = h.shadowRoot;
-        if (!sr || !sr.querySelectorAll) continue;
-        var vs = sr.querySelectorAll('video');
-        for (var j = 0; j < vs.length; j++) out.push(vs[j]);
-      }
-    } catch (e) {}
-    NC_VIDEO_CACHE = { t: now, list: out };
+
+    if (now - (NC_VIDEO_CACHE.shadowT || 0) >= ((NC_VIDEO_CACHE.shadowList && NC_VIDEO_CACHE.shadowList.length) ? 5000 : 300)) {
+      var shadow = [];
+      try {
+        var all = document.querySelectorAll('*');
+        for (var i = 0; i < all.length; i++) {
+          var h = all[i];
+          if (ncIsOwnUI(h)) continue;
+          var sr = h.shadowRoot;
+          if (!sr || !sr.querySelectorAll) continue;
+          var vs = sr.querySelectorAll('video');
+          for (var j = 0; j < vs.length; j++) shadow.push(vs[j]);
+        }
+      } catch (e) {}
+      NC_VIDEO_CACHE.shadowList = shadow;
+      NC_VIDEO_CACHE.shadowT = now;
+    }
+    (NC_VIDEO_CACHE.shadowList || []).forEach(function (v) { if (v.isConnected && out.indexOf(v) === -1) out.push(v); });
+    NC_VIDEO_CACHE.t = now;
+    NC_VIDEO_CACHE.list = out;
     return out;
   }
   function ncHasVideo() { return ncAllVideos().length > 0; }
@@ -9488,10 +9294,10 @@
       let ctrl = '';
       if (item.type === 'select') {
         ctrl = `<select class="zk-set-select" data-key="${item.k}">` +
-          (item.opts || []).map(o => `<option value="${o[0]}" ${(val === o[0]) ? 'selected' : ''}>${o[1]}</option>`).join('') +
+          (item.opts || []).map(o => `<option value="${escAttr(o[0])}" ${(val === o[0]) ? 'selected' : ''}>${escHtml(o[1])}</option>`).join('') +
           `</select>`;
       } else if (item.type === 'text') {
-        ctrl = `<input type="text" class="zk-set-text" data-key="${item.k}" placeholder="${tp('ph.' + item.k, item.tip || '')}" value="${val || ''}">`;
+        ctrl = `<input type="text" class="zk-set-text" data-key="${item.k}" placeholder="${escAttr(tp('ph.' + item.k, item.tip || ''))}" value="${escAttr(val || '')}">`;
 
         if (item.preset) {
           const ph = PRESET_HINTS[item.k];
@@ -10750,6 +10556,12 @@
       root.querySelectorAll('.zk-set-help').forEach(function (icon) {
         icon.addEventListener('click', function (e) { e.stopPropagation(); openHelp(this.getAttribute('data-help')); });
       });
+
+      try {
+        const _sr = root.getRootNode && root.getRootNode();
+        const _box = root.closest && root.closest('#zk-set-settings-box');
+        if (_sr && _box) ncEnhanceSelects(_sr, _box);
+      } catch (e) {}
 
       function ncAsyncBtn(btn, busyText, fn) {
         if (!btn) return;
@@ -12073,7 +11885,7 @@
           if (!(await zkConfirm('「' + v + '」太短：名单按「当前域名包含该字符串」匹配，过短的条目可能命中大量站点。确定添加？', { title: '过短条目确认', okText: '仍然添加', danger: true }))) return;
         }
 
-        if (listKey === 'siteScopeList' && HOST && HOST.includes(v)) {
+        if (listKey === 'siteScopeList' && HOST && (HOST === v.toLowerCase() || HOST.endsWith('.' + v.toLowerCase()))) {
           const swOn = ncSiteScopeMode() === 'except';
           const tip = swOn
             ? '「' + v + '」会命中当前站点 ' + HOST + '，保存并刷新后脚本将在本站暂停。\n（仍可通过油猴菜单「🔍 本页为什么没净化？」一键解封）确定添加？'
@@ -12258,7 +12070,7 @@
         if (!pool.length) { toast('已跳过全部条目，名单未改动', 'warn'); return; }
 
         if (listKey === 'siteScopeList') {
-          const selfHits = pool.filter(v => HOST && HOST.indexOf(v.toLowerCase()) !== -1);
+          const selfHits = pool.filter(v => HOST && (HOST === v.toLowerCase() || HOST.endsWith('.' + v.toLowerCase())));
           if (selfHits.length) {
             const swOn = ncSiteScopeMode() === 'except';
             const head = selfHits.length === 1
@@ -12913,7 +12725,7 @@
 
           if (!base) { dbg('[NetClean:recPrecise] 未填写精准接口地址，已跳过（脚本不内置第三方打码平台）'); resolve(null); return; }
           postData.idCard = cap().captchaPreciseId || '';
-          postData.version = LIKE996_API_VERSION;
+          postData.version = OCR_API_VERSION;
 
           try { ncNetLog(base + '/hello', 'captcha'); } catch (e) {}
           GM_xmlhttpRequest({ method: 'POST', url: base + '/hello', data: JSON.stringify(postData),
@@ -13481,7 +13293,7 @@
         const m = s.match(/[a-z0-9-]+(\.[a-z0-9-]+)+/i);
         return m ? m[0] : s;
       };
-      const inCapWl = (getConfig().captchaWhitelist || []).some(u => { const t = wlToken(u); return t && HOST.toLowerCase().indexOf(t) !== -1; });
+      const inCapWl = (getConfig().captchaWhitelist || []).some(u => { const t = wlToken(u); return t && (HOST.toLowerCase() === t || HOST.toLowerCase().endsWith('.' + t)); });
 
       const shouldShowButton = trigger === 'manual' || trigger === 'global' || (trigger === 'whitelist' && inCapWl);
       if (shouldShowButton) mountButton();
@@ -13574,54 +13386,8 @@
       return ssEngines().filter(e => e && e.enabled).sort((a, b) => (a.order || 0) - (b.order || 0));
     }
 
-    const ICONS = {
-      link:        '<svg viewBox="0 0 24 24"><path fill="currentColor" d="M10.6 13.4a1 1 0 0 1 0-1.4l3-3a3 3 0 1 1 4.2 4.2l-1.5 1.5a1 1 0 1 1-1.4-1.4l1.5-1.5a1 1 0 0 0-1.4-1.4l-3 3a1 1 0 0 1-1.4 0Zm2.8-2.8a1 1 0 0 1 0 1.4l-3 3a3 3 0 0 0 4.2 4.2l1.5-1.5a1 1 0 1 1 1.4 1.4l-1.5 1.5a5 5 0 1 1-7.1-7.1l3-3a1 1 0 0 1 1.4 0Z"/></svg>',
-      copy:        '<svg viewBox="0 0 24 24"><path fill="currentColor" d="M16 1H4v2h12V1Zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2Zm0 16H8V7h11v14Z"/></svg>',
-      baidu:       '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#2932e1"/><text x="12" y="17" text-anchor="middle" font-size="14" fill="#fff" font-family="sans-serif" font-weight="bold">百</text></svg>',
-      google:      '<svg viewBox="0 0 24 24"><text x="12" y="18" text-anchor="middle" font-size="18" font-weight="bold" fill="#4285F4" font-family="sans-serif">G</text></svg>',
-      bing:        '<svg viewBox="0 0 24 24"><path fill="#008373" d="M6 2v14l8 5 5-3-7-4V8L9 6v8l4 2-5 3V2z"/></svg>',
-      bilibili:    '<svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="15" rx="4" fill="#00aeec"/><text x="12" y="16" text-anchor="middle" font-size="9" fill="#fff" font-family="sans-serif" font-weight="bold">B</text></svg>',
-      youtube:     '<svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="4" fill="#ff0000"/><polygon points="10,9 16,12 10,15" fill="#fff"/></svg>',
-      weibo:       '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#e6162d"/><text x="12" y="16" text-anchor="middle" font-size="10" fill="#fff" font-family="sans-serif" font-weight="bold">微</text></svg>',
-      wiki:        '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#fff" stroke="#666" stroke-width="1"/><text x="12" y="17" text-anchor="middle" font-size="13" fill="#000" font-family="serif" font-weight="bold">W</text></svg>',
-      translate:   '<svg viewBox="0 0 24 24"><rect width="24" height="24" rx="4" fill="#1677ff"/><text x="12" y="17" text-anchor="middle" font-size="12" fill="#fff" font-family="sans-serif">译</text></svg>',
-      xiaohongshu: '<svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" fill="#ff2442"/><text x="12" y="16" text-anchor="middle" font-size="9" fill="#fff" font-family="sans-serif" font-weight="bold">红</text></svg>'
-    };
-    const SVG_SAFE_TAGS = new Set(['svg','path','rect','circle','ellipse','line','polyline','polygon','text','g','defs','use','linearGradient','radialGradient','stop','title','desc']);
-    const SVG_SAFE_ATTRS = new Set(['viewBox','d','cx','cy','r','rx','ry','x','y','x1','y1','x2','y2','width','height','fill','stroke','stroke-width','stroke-linecap','stroke-linejoin','stroke-dasharray','opacity','transform','points','text-anchor','font-size','font-family','font-weight','fill-opacity','stroke-opacity','gradientUnits','offset','stop-color','stop-opacity','xmlns','href','xlink:href']);
-    function sanitizeSvg(html) {
-      return html.replace(/<\/?(\w+)([^>]*)>/g, (match, tag, attrs) => {
-        if (!SVG_SAFE_TAGS.has(tag.toLowerCase())) return '';
-        const cleanAttrs = attrs.replace(/\s([\w:-]+)\s*=\s*"[^"]*"/g, (m, name) => {
-          const n = name.toLowerCase();
-          if (n.startsWith('on')) return '';
-          if (n === 'href' || n === 'xlink:href') {
-            const v = m.match(/=\s*"([^"]*)"/);
-            if (v && /^\s*javascript:/i.test(v[1])) return '';
-          }
-          if (!SVG_SAFE_ATTRS.has(n)) return '';
-          return m;
-        }).replace(/\s([\w:-]+)\s*=\s*'[^']*'/g, (m, name) => {
-          const n = name.toLowerCase();
-          if (n.startsWith('on')) return '';
-          if (!SVG_SAFE_ATTRS.has(n)) return '';
-          return m;
-        }).replace(/\s([\w:-]+)\s*=\s*[^\s>]+/g, (m, name) => {
-          const n = name.toLowerCase();
-          if (n.startsWith('on')) return '';
-          if (!SVG_SAFE_ATTRS.has(n)) return '';
-          return m;
-        });
-        return '<' + tag + cleanAttrs + (match.endsWith('/>') ? '/>' : '>');
-      });
-    }
-    function renderIcon(val) {
-      if (!val) return ICONS.copy;
-      if (ICONS[val]) return ICONS[val];
-      if (/<svg[\s>]/i.test(val)) return sanitizeSvg(val);
-      if (/^https?:\/\//i.test(val) || /^data:image\//i.test(val)) return '<img src="' + val.replace(/"/g, '&quot;') + '" style="width:22px;height:22px;border-radius:6px;object-fit:cover"/>';
-      return ICONS.copy;
-    }
+    const ICONS = SS_ICONS;
+    const renderIcon = ssRenderIcon;
 
     const looksLikeURL = s => {
       if (typeof s !== 'string') return false;
@@ -14043,7 +13809,7 @@
       const TR = ssTrans();
       if (TR.proxyUrl) {
         if (/\{url\}|\{u\}/.test(TR.proxyUrl)) {
-          url = TR.proxyUrl.replace(/\{u\}/g, encodeURIComponent(url));
+          url = TR.proxyUrl.replace(/\{url\}|\{u\}/g, encodeURIComponent(url));
         } else if (/[?&]url=($|&)/.test(TR.proxyUrl)) {
           url = TR.proxyUrl + encodeURIComponent(url);
         } else {
@@ -14580,7 +14346,7 @@
 .sh-tr-ex{margin:4px 0 4px 24px;font-size:12px;font-style:italic;opacity:.7;padding-left:8px;border-left:2px solid currentColor;overflow-wrap:break-word}
 .sh-tr-def-num{display:inline-block;min-width:18px;height:18px;line-height:18px;text-align:center;font-size:11px;font-weight:600;background:#1677ff;color:#fff;border-radius:9px;margin-right:6px;vertical-align:middle}
 .sh-tr-trans{font-size:14px;font-weight:600;margin-top:4px;overflow-wrap:break-word;white-space:pre-wrap;line-height:1.7}
---sh-*）下都可读。 */
+
 .sh-tr-src{margin:2px 0 8px;padding:8px 10px;border:1px solid rgba(128,128,128,.22);border-radius:8px;background:rgba(128,128,128,.07)}
 .sh-tr-src-label{font-size:11px;opacity:.55;margin-bottom:4px}
 .sh-tr-src-text{font-size:13px;line-height:1.65;opacity:.85;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:break-word;white-space:pre-wrap}
@@ -14677,6 +14443,7 @@
     }, true);
     document.addEventListener('pointerup', e => {
       if (e.pointerType === 'mouse') {
+        if (lastRAF) return;
         const barEl = document.getElementById('sh-bar');
         if (barEl && barEl.contains(e.target)) return;
         const trans = document.getElementById('sh-trans');
@@ -14830,7 +14597,7 @@
               <li><strong>广告 / 弹窗过滤</strong>会改变部分网站的展示与营收模式，请知悉并自行评估对网站的影响。</li>
               <li><strong>视频下载</strong>通过跳转至你选择的第三方站点实现，相关下载行为须遵守该站点与内容方的服务条款与版权规定。</li>
               <li><strong>验证码识别</strong>为独立可选模块、默认关闭；开启后自动识别可能<strong>违反部分网站的服务条款</strong>，由此产生的账号限制等后果由你自行承担。</li>
-              <li><strong>配置同步（WebDAV）</strong>的服务器与密码仅保存在你本地，上传前以 XOR 方式加密，不会回传作者服务器。</li>
+              <li><strong>配置同步（WebDAV）</strong>的服务器与密码仅保存在你本地，开启密码保护后上传前以 AES-GCM 加密，不会回传作者服务器。</li>
               <li>使用本脚本即表示你已了解上述风险，并承诺遵守所在地法律法规与目标网站规定；作者不对任何使用后果承担责任。</li>
             </ul>
           </div>

@@ -4,9 +4,9 @@
 > 配置只存本地浏览器，不上传。
 
 ![license](https://img.shields.io/badge/license-MIT-blue.svg)
-![version](https://img.shields.io/badge/version-3.0.0-brightgreen.svg)
+![version](https://img.shields.io/badge/version-3.0.1-brightgreen.svg)
 ![tampermonkey](https://img.shields.io/badge/Tampermonkey-4.19%2B-orange.svg)
-![size](https://img.shields.io/badge/size-~951KB-lightgrey.svg)
+![size](https://img.shields.io/badge/size-~901KB-lightgrey.svg)
 
 ---
 
@@ -64,9 +64,9 @@
 | **搜索美化** | 百度 / Google / Bing / Yandex / 360 搜索结果卡片式布局 | ✅ 开 |
 | **划词搜索** | 选中文字弹工具条，9 个搜索/翻译引擎 + 打开网站 / 复制 | ✅ 开 |
 | **站点广告过滤** | 搜索结果页广告位；知乎 / B站 / 微博 / CSDN / 微信公号 横幅、弹窗、视频前贴片 | ⚪ 关 |
-| **被动去广告** | 通用算法扫描悬浮 / 弹窗广告 | ⚪ 关 |
+| **被动去广告** | 通用算法扫描悬浮 / 弹窗广告 | ✅ 仅已知站点 |
 | **禁用第三方 iframe** | 屏蔽跨域嵌入框架 | ⚪ 关 |
-| **关键词 / 网址过滤** | 命中黑名单的搜索结果整条移除 | ⚪ 关 |
+| **关键词 / 网址过滤** | 命中黑名单的搜索结果整条移除 | ✅ 开（名单默认空） |
 | **干净复制** | 去除链接中的 `utm_*` / `spm` / `from` 等追踪参数 | ⚪ 关 |
 | **护眼模式** | 全屏 multiply 暖色蒙版 + 7 种色板 + 三档强度 + 日出日落自动开关 | ⚪ 关 |
 | **20-20-20 休息提醒** | 每 20 分钟提醒远眺（随护眼） | ⚪ 随护眼 |
@@ -78,6 +78,7 @@
 | **微博时间线清理** | 去掉推广和重复内容 | ⚪ 关 |
 | **B站画质解锁** | 未登录解锁 1080P | ⚪ 关 |
 | **YouTube 旋转 / 翻转 / 填充** | 90°/180°/270° 旋转、水平/垂直翻转、自定义宽高比 | ⚪ 关 |
+| **linux.do 社区增强** | 楼层号 / 标题新标签 / 快捷分享 | ⚪ 关 |
 | **吾爱破解自动签到** | 访问 52pojie.cn 自动签到 | ⚪ 关 |
 | **验证码识别** | 自填接口，默认留空、不发请求 | ⚪ 留空 |
 | **WebDAV 加密同步** | 配置加密后同步到自己的 WebDAV | ⚪ 关 |
@@ -90,7 +91,7 @@
 脚本用油猴 `@match` 匹配下列站点；未列出的站点启动后立即早退，几乎无开销。
 
 - **搜索引擎**：`*.baidu.com`、`*.google.com`、`*.bing.com`、`*.so.com`（360）、`*.yandex.com`
-- **内容社区**：`*.zhihu.com`、`*.douban.com`、`*.weibo.com`、`*.bilibili.com`、`*.csdn.net`、`mp.weixin.qq.com`、`www.52pojie.cn`
+- **内容社区**：`*.zhihu.com`、`*.douban.com`、`*.weibo.com`、`*.bilibili.com`、`*.csdn.net`、`mp.weixin.qq.com`、`www.52pojie.cn`、`linux.do`
 - **视频**：`*.youtube.com`、`*.youku.com`、`v.qq.com`、`*.bilibili.com`
 - **社交**：`twitter.com`、`x.com`
 - **兜底**：`*://*/*`（配合早退机制；Yandex 支持与「仅名单内生效」依赖它）
@@ -209,7 +210,7 @@ shadow-DOM 容器（`#zk-set-cleaner-settings`），不污染页面 DOM。左栏
 1. 设置 → 配置同步 → 填服务器地址（如 `https://dav.jianguoyun.com/dav/`）、用户名、密码。
 2. 测试连接 → 上传 / 下载。
 
-配置在本地用你的 WebDAV 密码加密后上传；换了密码、以前同步上去的备份就打不开了——换密码前先把配置下载备份一份。
+配置在本地用 AES-GCM 加密（PBKDF2 从你的 WebDAV 密码派生密钥，浏览器原生 WebCrypto）后上传；换了密码、以前同步上去的备份就打不开了——换密码前先把配置下载备份一份。
 
 ---
 
@@ -343,7 +344,7 @@ shadow-DOM 容器（`#zk-set-cleaner-settings`），不污染页面 DOM。左栏
 | 情况 | 目的地 | 触发条件 |
 |---|---|---|
 | 划词搜索 / 翻译 | 你配置的引擎 | 选中文字后点击 |
-| 搜索 favicon | 第三方 favicon API | 浏览搜索结果页 |
+| 搜索 favicon | favicon.yandex.net | 浏览搜索结果页 |
 | 百度链接直达 | 真实目标 URL | 点击搜索结果 |
 | WebDAV 同步 | 你自己的 WebDAV | 你主动点击 |
 | 验证码识别 | 你填的接口 | 触发验证码时（默认关） |
@@ -359,7 +360,7 @@ WebDAV 密码仅用于本地加密与远程 Basic Auth；翻译密钥只发对�
 检查油猴是否启用、是否允许私密窗口、设置 → ① 组「通用防护」是否开启、刷新页面。
 
 **Q：某站点拦截失效？**
-多为站点改版。到 [GitHub Issues](https://github.com/bigoceans/netclean/issues) 反馈，附站点 URL、失效元素截图、控制台报错。
+多为站点改版。到 [GitHub Issues](https://github.com/bigoceans/NetClean/issues) 反馈，附站点 URL、失效元素截图、控制台报错。
 
 **Q：护眼模式没有滤蓝光效果？**
 multiply 蒙版不改变蓝光发射量，需配合 OS 级护眼模式。
@@ -385,17 +386,19 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 
 完整版本史（含实现细节）见 [CHANGELOG.md](CHANGELOG.md)。
 
-### v3.0.0（当前版本 · 2026-12-14）
+### v3.0.1（当前版本 · 2026-12-14）
+
+- 修了一批藏得深的毛病：精准验证码之前点了就崩、CSS 广告拦截计数一直没数上、YouTube 切视频后旋转按钮失灵、域名判断会把 dropbox 这类站误认成 x.com、划词长文本的原文框样式被一段坏注释吃掉，现在都修好了。
+- 云同步更稳了：主配置同步改为覆盖更新，不再每次同步刷一个新文件（Gist / Dropbox / Google Drive 都一样）；没开加密时，访问令牌和翻译密钥不会再明文传上云，下载也不会把本地密钥冲掉。
+- 几个性能小修：找视频、暗黑扫描、站点图标缓存都调轻了，大页面上更顺；浏览器后退回来（BFCache）定时器也不会再集体失效。
+- 文档对齐：默认值表按真实代码改准，补上 linux.do 社区增强，加密算法写明是 AES-GCM。
+- 脚本又瘦了一圈：约 952KB 降到约 901KB（简繁字库按实际用字裁剪、面板文案去重、图标压缩），功能和外观都没变。
+
+### v3.0.0（2026-12-14）
 
 - 手机上的控制面板换了个样子：类目菜单改成底部悬浮的液态玻璃胶囊条，图标在上、文字在下，手指在胶囊里左右滑就能选类目；简繁切换和明暗切换挪到了顶栏右侧，不用再去底部翻。
 - 修了手机面板的几个毛病：分组标题之前会被裁得只剩一条线，现在完整显示；面板内部能正常上下滑了，不会再把背后的页面带着滚；内容少的类目面板也不再缩水，各个尺寸（直屏、折叠展开）都是统一大小。
 - 脚本明显瘦了：从约 1.2MB 降到约 951KB，功能一个没少，安装和更新都更快。
-
-### v2.3.0（2026-12-14）
-
-- 手机上搜东西也有卡片式美化了：百度、谷歌、必应、360、Yandex 的移动搜索结果跟电脑版一样排成卡片，间距和圆角按手机屏幕收过，不再是挤成一坨的原样。
-- 手机上开暗黑模式更精细了：百度、谷歌等搜索页按移动版结构单独适配，不再一律整页反色；后台扫描也调轻了，低端机不容易掉帧。
-- 优酷、腾讯视频的手机播放页也纳入净化了，播放页的广告位会一并清掉，跟电脑版一个待遇。
 
 更早版本见 [CHANGELOG.md](CHANGELOG.md)。
 
@@ -408,7 +411,7 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 - **远期**：云端黑名单订阅（可选）。
 - **永不计划**：追踪 / 收集浏览数据、广告变现、强制服务端依赖。
 
-有需求请在 [GitHub Issues](https://github.com/bigoceans/netclean/issues) 提。
+有需求请在 [GitHub Issues](https://github.com/bigoceans/NetClean/issues) 提。
 
 ---
 
@@ -418,14 +421,14 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 - 配色参考：[Ant Design](https://ant.design/)
 - 护眼灵感：[f.lux](https://justgetflux.com/) / Windows Night Light / macOS Night Shift
 - 翻译：[百度翻译开放平台](https://api.fanyi.baidu.com/) / [DeepL](https://www.deepl.com/)
-- 站点图标：[Google Favicon Service](https://www.google.com/s2/favicons)
+- 站点图标：[Yandex favicon 接口](https://favicon.yandex.net/)
 - 所有提交 issue、PR 的贡献者
 
 ---
 
 ## 👤 作者
 
-**bigoceans** · [GitHub](https://github.com/bigoceans) · [仓库](https://github.com/bigoceans/netclean) · [反馈](https://github.com/bigoceans/netclean/issues)
+**bigoceans** · [GitHub](https://github.com/bigoceans) · [仓库](https://github.com/bigoceans/NetClean) · [反馈](https://github.com/bigoceans/NetClean/issues)
 
 ---
 
@@ -435,10 +438,10 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 
 ---
 
-[![Star History Chart](https://api.star-history.com/svg?repos=bigoceans/netclean&type=Date)](https://star-history.com/#bigoceans/netclean)
+[![Star History Chart](https://api.star-history.com/svg?repos=bigoceans/NetClean&type=Date)](https://star-history.com/#bigoceans/NetClean)
 
 ---
 
 **最后更新**：2026-12-14
-**当前版本**：v3.0.0
+**当前版本**：v3.0.1
 **作者**：bigoceans
