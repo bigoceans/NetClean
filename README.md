@@ -4,7 +4,7 @@
 > 配置只存本地浏览器，不上传。
 
 ![license](https://img.shields.io/badge/license-MIT-blue.svg)
-![version](https://img.shields.io/badge/version-3.1.7-brightgreen.svg)
+![version](https://img.shields.io/badge/version-3.1.8-brightgreen.svg)
 ![tampermonkey](https://img.shields.io/badge/Tampermonkey-4.19%2B-orange.svg)
 ![size](https://img.shields.io/badge/size-~841KB-lightgrey.svg)
 
@@ -386,7 +386,7 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 
 完整版本史（含实现细节）见 [CHANGELOG.md](CHANGELOG.md)。
 
-### v3.1.7（当前版本 · 2026-12-18）
+### v3.1.8（当前版本 · 2026-12-18）
 
 - 面板精简：帮助入口收进问题反馈页，护眼时间表一行搞定，体积继续减小。
 
