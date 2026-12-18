@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         全网净化大师 NetClean — 广告过滤 + 划词搜索 + 搜索美化
 // @namespace    https://github.com/bigoceans
-// @version      3.0.6
+// @version      3.1.0
 // @author       bigoceans
 // @description  全站广告/弹窗屏蔽（百度/Google/Bing/360/知乎/微博/B站/优酷/腾讯视频/微信公号/YouTube 等 21 个站点）+ 搜索结果卡片式美化、关键词网址过滤、干净复制、暗黑护眼模式 + 视频倍速、B站画质解锁、YouTube 旋转/翻转/填充、linux.do 社区增强（楼层号 / 新标签 / 分享）+ 划词搜索（多引擎 + 划词翻译，默认开启）。支持配置导入/导出/WebDAV 同步、零数据外传；详细隐私声明与功能说明见主页 README。
 // @icon64       data:image/png;base64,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
@@ -69,7 +69,7 @@
 
   const HREF = () => location.href;
   const IS_MOBILE = /(phone|pad|pod|iPhone|iPod|ios|iPad|Android|Mobile|BlackBerry|IEMobile|MQQBrowser|JUC|Fennec|wOSBrowser|BrowserNG|WebOS|Symbian|Windows Phone)/i.test(navigator.userAgent);
-  const VERSION = '3.0.6';
+  const VERSION = '3.1.0';
 
   const NC_DOC = {
     readme: 'https://github.com/bigoceans/NetClean/blob/main/README.md',
@@ -531,7 +531,7 @@
   const DEFAULT_CONFIG = {
     baidu: {
 
-      baiducss: true, googlecss: true, bingcss: true, yandexcss: true, so360css: true,
+      serpCard: true, serpColumns: 'single', serpAlign: 'left',
 
       kgbaidued: false, baidulogo: false, baidulianjie: false,
       baiduhot: false, baidueye: false,
@@ -3084,7 +3084,7 @@
       fix: isOnly ? 'add' : 'remove',
       fixLabel: isOnly ? '把本站加入「生效范围」名单' : '把本站从「生效范围」名单移除',
       hint: isOnly
-        ? '「生效范围」当前为「仅名单内生效」，而本站既不在名单内、也不是内置已知站点。'
+        ? '「生效范围」当前为「仅名单内生效」，而本站不在名单内。'
         : '本站命中「生效范围」名单，且当前模式为「名单内不生效」。'
     };
   }
@@ -3364,7 +3364,7 @@
       return { title: '站点级 · 名单内不生效', hint: '本站命中「名单管理 → ① 站点级 · 生效范围」的名单，且当前模式为「名单内不生效」。' };
     }
     if (hit) return null;
-    return { title: '站点级 · 仅名单内生效', hint: '「生效范围」当前为「仅名单内生效」，而本站既不在名单内、也不是内置已知站点。' };
+    return { title: '站点级 · 仅名单内生效', hint: '「生效范围」当前为「仅名单内生效」，而本站不在名单内。' };
   }
   (function ncRunSiteScopeGate() {
     const d = ncSiteScopeGate();
@@ -4028,22 +4028,83 @@
     `;
   }
 
+  function ncSerpLayoutCss(roots, columns, align) {
+    roots = roots.split(',').map(r => 'html body ' + r.trim()).join(',');
+    const ml = align === 'left' ? '0' : 'auto';
+    const mr = align === 'right' ? '0' : 'auto';
+    if (columns !== 'double') return `
+      @media (min-width:1100px){
+        #wrapper,#container,#center_col,#rcnt{max-width:none!important;width:auto!important;margin-left:0!important;margin-right:0!important;padding-left:16px!important;padding-right:16px!important}
+        ${roots}{width:min(860px,100%)!important;max-width:860px!important;margin-left:${ml}!important;margin-right:${mr}!important;float:none!important;flex:none!important;position:relative!important;left:auto!important;right:auto!important}
+      }`;
+    const kids = roots.split(',').map(r => r + '>*').join(',');
+    const cards = roots.split(',').map(r => r + ' .nc-result-card').join(',');
+    return `
+      @media (min-width:1280px){
+        #wrapper,#container,#center_col,#rcnt{max-width:none!important;width:auto!important;margin-left:0!important;margin-right:0!important;padding-left:16px!important;padding-right:16px!important}
+        #content_right{display:none!important}
+        #rso>*{display:contents!important}
+        ${roots}{column-count:2!important;column-gap:16px!important;width:min(1180px,100%)!important;max-width:1180px!important;margin-left:${ml}!important;margin-right:${mr}!important;float:none!important;flex:none!important;position:relative!important;left:auto!important;right:auto!important}
+        ${kids}{column-span:all!important;min-width:0!important}
+        ${cards}{column-span:none!important;break-inside:avoid!important;margin:0 0 16px 0!important;width:auto!important}
+      }`;
+  }
+
   function injectSearchBeautifyCSS() {
     const cfg = getScriptCfg();
     const scopes = [];
-    if (cfg.baiducss && inHost('baidu.com') && /(\/s\?|&wd=|\?wd=|&word=)/.test(HREF()) && !inHref('&rtt=')) {
+    if (cfg.serpCard !== false && inHost('baidu.com') && /(\/s\?|&wd=|\?wd=|&word=)/.test(HREF()) && !inHref('&rtt=')) {
       scopes.push(IS_MOBILE ? '#results' : '#content_left');
       if (!IS_MOBILE) GM_addStyle('#container,#wrapper{background:#fff!important}');
     }
-    if (cfg.googlecss && (inHost('google.com') || inHost('google.com.hk')) && inHref('/search?')) scopes.push('#rso');
-    if (cfg.bingcss && inHost('bing.com') && inHref('/search?') && inHref('q=')) scopes.push('#b_results');
-    if (cfg.so360css && inHost('so.com') && inHref('so.com/s')) scopes.push(IS_MOBILE ? '[class^="g-card res-list"].' + NC_CARD_CLS : '#container');
-    if (cfg.yandexcss && inHost('yandex.com') && inHref('/search/') && inHref('text=')) scopes.push('#search-result');
-    if (!scopes.length) return;
+    if (cfg.serpCard !== false && (inHost('google.com') || inHost('google.com.hk')) && inHref('/search?')) scopes.push('#rso');
+    if (cfg.serpCard !== false && inHost('bing.com') && inHref('/search?') && inHref('q=')) scopes.push('#b_results');
+    if (cfg.serpCard !== false && inHost('so.com') && inHref('so.com/s')) scopes.push(IS_MOBILE ? '[class^="g-card res-list"].' + NC_CARD_CLS : '#container');
+    if (cfg.serpCard !== false && inHost('yandex.com') && inHref('/search/') && inHref('text=')) scopes.push('#search-result');
+
+    if (!window.__ncSerpWatch && /baidu\.com|google\.com|bing\.com|so\.com|yandex\.com/.test(HOST)) {
+      window.__ncSerpWatch = setInterval(() => {
+        try {
+          window.__ncSerpHref = HREF(); injectSearchBeautifyCSS();
+          ncTagResultUnits();
+
+          try {
+            const _c = getScriptCfg();
+            if (!IS_MOBILE && (_c.serpColumns === 'double' || _c.serpAlign === 'center' || _c.serpAlign === 'right')) {
+              const _root = document.querySelector('#content_left,#rso,#b_results,#search-result,#container');
+              if (_root) {
+                const _w = _c.serpColumns === 'double' ? '1180px' : '860px';
+                _root.style.setProperty('width', 'min(' + _w + ',100%)', 'important');
+                _root.style.setProperty('margin-left', _c.serpAlign === 'left' ? '0' : 'auto', 'important');
+                _root.style.setProperty('margin-right', _c.serpAlign === 'right' ? '0' : 'auto', 'important');
+                _root.style.setProperty('float', 'none', 'important');
+                _root.style.setProperty('flex', 'none', 'important');
+                if (_root.parentElement) _root.parentElement.style.setProperty('display', 'block', 'important');
+              }
+            }
+          } catch (e) {}
+        } catch (e) {}
+      }, 300);
+    }
+    if (!scopes.length) {
+      const _st = document.getElementById('nc-serp-style');
+      if (_st) _st.textContent = '';
+      document.querySelectorAll('.' + NC_CARD_CLS).forEach(el => el.classList.remove(NC_CARD_CLS));
+      const _r = document.querySelector('#content_left,#rso,#b_results,#search-result,#container');
+      if (_r) ['width','margin-left','margin-right','float','flex'].forEach(k => _r.style.removeProperty(k));
+      return;
+    }
 
     const cardSel = scopes.map(s => s.indexOf(NC_CARD_CLS) >= 0 ? s : s + ' .' + NC_CARD_CLS).join(', ');
-    GM_addStyle(ncCardCss(cardSel));
-    if (IS_MOBILE) GM_addStyle(ncMobileCardCss(cardSel));
+    let css = ncCardCss(cardSel);
+    if (IS_MOBILE) css += ncMobileCardCss(cardSel);
+    else if (cfg.serpColumns === 'double' || cfg.serpAlign === 'center' || cfg.serpAlign === 'right') {
+      const roots = scopes.filter(s => s.indexOf(NC_CARD_CLS) < 0).join(',');
+      if (roots) css += ncSerpLayoutCss(roots, cfg.serpColumns, cfg.serpAlign);
+    }
+    let st = document.getElementById('nc-serp-style');
+    if (!st) { st = document.createElement('style'); st.id = 'nc-serp-style'; (document.head || document.documentElement).appendChild(st); }
+    if (st.textContent !== css) st.textContent = css;
   }
 
   const NC_FORCED_DARK = 'nc-forced-dark';
@@ -8251,6 +8312,9 @@
     baidulianjie: { title: '链接优化', effect: '跳过百度结果跳转链接（baidu.com/link?），直达真实网址，避免中间页跟踪。', impl: 'processBaiduResults 对 baidu.com/link? 链接发 GM_xmlhttpRequest 解析真实 URL，重写 a.href。', maintain: '若跳转解析失败，检查 GM_xmlhttpRequest 是否被 CSP 拦截，或真实地址提取正则 /URL=\'([^\']*)\'/。', risk: '个别站点真实 URL 含登录态参数，直链可能导致无法直接打开，关闭即可回退。' },
     baidulogo: { title: '网站图标', effect: '在每个搜索结果标题前显示来源站点的 favicon 小图标，便于识别站点。', impl: 'insertFavicon() 用 inline-flex 容器插入 yandex favicon 接口返回的 16px 图标，不破坏标题布局。', maintain: '图标来自 favicon.yandex.net，若该接口失效可替换为 Google favicon 服务；逻辑见 insertFavicon()。', risk: '仅视觉增强，关闭不影响屏蔽；依赖第三方 favicon 服务，偶发个别站点图标缺失属正常。' },
     baiducss: { title: '卡片式美化', effect: '把百度搜索结果改为白底圆角卡片，hover 上浮高亮，阅读更清爽。', impl: 'injectSearchBeautifyCSS() 仅向结果容器注入背景/边框/圆角/阴影，零 padding 侵入，绝不改动内部标题摘要布局。', maintain: '若新版百度改了结果容器 class，在 injectSearchBeautifyCSS() 百度分支的选择器处追加新容器名。', risk: '纯视觉层，关闭即恢复原生样式；不影响任何屏蔽功能。' },
+    serpCard: { title: '搜索卡片美化', effect: '百度 / Google / Bing / 360 / Yandex 搜索结果统一卡片式布局。', impl: '给单条结果打标后注入同一份卡片 CSS；翻页与自动翻页追加时守望补打标。', maintain: '引擎改版时调整结果根容器与单条选择器。', risk: '纯视觉，关闭恢复原生。' },
+    serpColumns: { title: '搜索结果列数', effect: '单列或双列瀑布流排版。', impl: 'CSS 多列布局，非结果块跨整行；双列仅桌面宽屏。', maintain: '窄屏自动回单列。', risk: '双列时阅读顺序为先左列后右列。' },
+    serpAlign: { title: '搜索结果对齐', effect: '结果区居左、居中或居右。', impl: '限制结果区最大宽度后按对齐方式设置外边距；仅桌面宽屏。', maintain: '与列数独立组合。', risk: '纯视觉。' },
     baiduhot: { title: '隐藏热搜/AI栏', effect: '隐藏百度首页与结果页右侧热搜榜、AI 辅助侧边栏等干扰内容。', impl: 'updateBaiduHotClass() 在 html 上切换 adc-hide-baiduhot 类，CSS 隐藏 .hot-news-wrapper 等右侧栏元素；可实时开关无需刷新。', maintain: '失效时检查 injectCSS() 中 adc-hide-baiduhot 规则对应的选择器是否随百度改版变动。', risk: '关闭后右侧热搜榜恢复显示；若你更想看热搜，关闭此项即可。' },
     baidueye: { title: '护眼模式', effect: '全站护眼蒙版 + 20-20-20 休息提醒：multiply 暖色层覆盖整页让画面柔和（缓解纯白刺眼与高对比度疲劳），并每 20 分钟提醒你远眺一次。诚实说明：multiply 是「颜色相乘」视觉变换，不改变屏幕蓝光发射量——真正减少蓝光需 OS 级护眼模式（Windows Night Light / macOS Night Shift / 屏幕硬件护眼）；本脚本的真实作用是「视觉柔和 + 定时休息」——后者是科学共识最有效的护眼手段。', impl: 'bootCore 阶段3 调 applyEyeCare() 注入 <div id=nc-eye-overlay>（position:fixed;inset:0;z-index:2147483640;mix-blend-mode:multiply;），颜色=baidueyecolor、深浅=baidueyestrength；并启动 setInterval 每 20 分钟 zkToast 提示远眺（20-20-20 法则）。', maintain: '颜色「护眼色」、深浅「护眼强度」均在①组调整，即时生效、刷新无需重开；推荐同时开启 OS 级护眼模式（互补）。', risk: 'multiply 不反色（白×暖=暖、黑×任意=黑），视频仅变暖；休息提醒为非阻塞 toast，不打扰操作；本功能绝不声称「降蓝光」。' },
     baidueyeScheduleEnabled: { title: '护眼时间表', effect: '按固定时间段自动开关护眼模式：到「开始时间」自动开、到「结束时间」自动关（例：07:00 开、22:00 关，白天柔和些、睡前关掉不影响观感）。开启后由时间表接管，手动开关仍可临时覆盖，下一次跨过时间点会按表执行。', impl: 'applyEyeCare() 每次评估时先看 baidueyeScheduleEnabled：为真则取当前时:分与 baidueyeScheduleOn/Off 比较（支持跨零点，如 22:00 → 07:00），落在区间内即视为开启；时间表窗口与手动开关并联判定，不改写 baidueye 本身。', maintain: '时间按本机 24 小时制 HH:MM 解析，填错格式会退化为「不自动」。跨零点场景（如 20:00–06:00）直接按起止填即可，无需分两段。', risk: '纯自动化开关，不改变护眼效果本身；若发现夜里仍开着，检查起止时间是否写成反序（应 开始 < 结束，跨零点除外）。' },
@@ -8797,7 +8861,10 @@
     
     .zk-rec-wrap{display:flex;gap:16px;align-items:flex-start}
     .zk-rec-main{flex:1;min-width:0}
-    .zk-rec-rail{flex:0 0 248px;position:sticky;top:0;background:var(--nc-card);border:1px solid var(--nc-card-bd);border-radius:14px;padding:12px 12px 8px;box-shadow:0 8px 24px var(--nc-shadow)}
+    .zk-rec-rail{flex:0 0 248px;position:sticky;top:0;max-height:min(620px,calc(100vh - 210px));overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--nc-card-bd) transparent;background:var(--nc-card);border:1px solid var(--nc-card-bd);border-radius:14px;padding:12px 12px 8px;box-shadow:0 8px 24px var(--nc-shadow)}
+    .zk-rec-rail::-webkit-scrollbar{width:6px}
+    .zk-rec-rail::-webkit-scrollbar-track{background:transparent}
+    .zk-rec-rail::-webkit-scrollbar-thumb{background:var(--nc-card-bd);border-radius:3px}
     .zk-rec-head{display:flex;align-items:baseline;gap:8px;margin-bottom:4px}
     .zk-rec-title{font-size:13px;font-weight:700;color:var(--nc-ink)}
     .zk-rec-site{font-size:11px;color:var(--nc-ink3)}
@@ -8808,7 +8875,7 @@
     .zk-rec-info{flex:1;min-width:0}
     .zk-rec-name{font-size:13px;font-weight:600;color:var(--nc-ink)}
     .zk-rec-desc{font-size:11.5px;color:var(--nc-ink2);line-height:1.55;margin-top:1px}
-    .zk-rec-switch{flex:none}
+    .zk-rec-switch{flex:none}.zk-rec-row-select{flex-direction:column;align-items:stretch;gap:6px}.zk-rec-row-select .zk-rec-info{min-width:0}.zk-rec-select,.zk-rec-row-select .zk-sel{flex:none;width:100%;max-width:none;padding:5px 6px;border-radius:8px;border:1px solid var(--nc-card-bd);background:var(--nc-card);color:var(--nc-ink);font-size:12.5px}
     .zk-rec-foot{font-size:11px;color:var(--nc-ink4);line-height:1.6;padding:8px 4px 4px}
     .zk-set-alias{display:none!important}
     .zk-rec-flash{animation:zkRecFlash 3s ease both}
@@ -9104,11 +9171,9 @@
             { k: 'kggoogleed', p:'google', t: 'Google 广告过滤', d: '过滤 Google 搜索广告' },
             { k: 'kg360ed', p:'360', t: '360 广告过滤', d: '过滤 360 搜索及子站广告' },
             { k: 'kgbinged', p:'bing', t: 'Bing 广告过滤', d: '过滤 Bing 搜索广告' },
-            { k: 'kgyandexed', p:'yandex', t: 'Yandex 广告过滤', d: '过滤 Yandex 搜索广告' },            { k: 'baiducss', p:'baidu', t: '百度卡片式美化', d: '百度搜索结果现代卡片式布局' },
-            { k: 'googlecss', p:'google', t: 'Google 卡片美化', d: 'Google 搜索结果现代卡片式布局' },
-            { k: 'bingcss', p:'bing', t: 'Bing 卡片美化', d: 'Bing 搜索结果现代卡片式布局' },
-            { k: 'yandexcss', p:'yandex', t: 'Yandex 卡片美化', d: 'Yandex 搜索结果现代卡片式布局' },
-            { k: 'so360css', p:'360', t: '360 卡片美化', d: '360 搜索结果现代卡片式布局' },
+            { k: 'kgyandexed', p:'yandex', t: 'Yandex 广告过滤', d: '过滤 Yandex 搜索广告' },            { k: 'serpCard', p:'serp', al:'card 美化 卡片 baidu google bing 360 yandex', t: '搜索卡片美化', d: '百度 / Google / Bing / 360 / Yandex 搜索结果统一卡片式布局' },
+            { k: 'serpColumns', p:'serp', al:'layout 双列 排版 columns', t: '搜索结果列数', d: '五大搜索引擎结果页列数（双列仅桌面宽屏，窄屏自动回单列）', type: 'select', opts: [['single','单列'],['double','双列']] },
+            { k: 'serpAlign', p:'serp', al:'align 居中 居左 居右 对齐', t: '搜索结果对齐', d: '结果区在页面中的位置：居左（原生）/ 居中 / 居右，仅桌面宽屏', type: 'select', opts: [['left','居左'],['center','居中'],['right','居右']] },
             { k: 'baidulogo', p:'baidu', t: '搜索结果网站图标', d: '在搜索结果中显示网站 favicon' },
             { k: 'baidulianjie', p:'baidu', t: '链接直达优化', d: '跳过百度跳转链接，直达原始网页' },
             { k: 'baiduhot', p:'baidu', t: '隐藏热搜 / AI 栏', d: '隐藏百度热搜推荐和 AI 辅助侧边栏' },
@@ -9299,7 +9364,7 @@
       csdn: 'csdn', xiaohongshu: 'xiaohongshu 小红书 xhs', juejin: 'juejin 掘金',
       segmentfault: 'segmentfault 思否 sf', pojie: '52pojie 吾爱破解 pojie',
       linuxdo: 'linux.do linuxdo', captcha: 'captcha 验证码',
-      selsearch: 'selection search 划词', eyecare: 'eye care 护眼'
+      selsearch: 'selection search 划词', eyecare: 'eye care 护眼', serp: 'search layout 搜索 排版 美化'
     };
 
     const NC_REC_MAP = [
@@ -9308,13 +9373,13 @@
         [['/video/', ['biliComments', 'kgbiliQuality', 'biliNoPause', 'kgbiliLogin', 'biliDanmaku']],
          ['live', ['biliLiveQuality', 'kgbilied', 'kgbiliQuality']]]],
       ['haokan', '好看视频', 'haokan.baidu.com', ['haokanPauseAd']],
-      ['baidu', '百度', 'baidu.com', ['kgbaidued', 'baiducss', 'baidulianjie', 'baiduhot', 'baidumenu', 'baidulogo']],
+      ['baidu', '百度', 'baidu.com', ['kgbaidued', 'serpCard', 'serpColumns', 'serpAlign', 'baidulianjie', 'baiduhot', 'baidumenu', 'baidulogo']],
       ['zhihu', '知乎', 'zhihu.com', ['kgzhihued', 'zhihuLowQuality', 'autoUnfold', 'linkBypass']],
       ['weibo', '微博', 'weibo.com', ['kgweiboed', 'weiboTimeline', 'kgweibomv']],
-      ['google', '谷歌', 'google.com', ['kggoogleed', 'googlecss', 'googleAI']],
-      ['bing', '必应', 'bing.com', ['kgbinged', 'bingcss', 'bingAI']],
-      ['360', '360 搜索', 'so.com', ['kg360ed', 'so360css']],
-      ['yandex', 'Yandex', 'yandex', ['kgyandexed', 'yandexcss']],
+      ['google', '谷歌', 'google.com', ['kggoogleed', 'serpCard', 'serpColumns', 'serpAlign', 'googleAI']],
+      ['bing', '必应', 'bing.com', ['kgbinged', 'serpCard', 'serpColumns', 'serpAlign', 'bingAI']],
+      ['360', '360 搜索', 'so.com', ['kg360ed', 'serpCard', 'serpColumns', 'serpAlign']],
+      ['yandex', 'Yandex', 'yandex', ['kgyandexed', 'serpCard', 'serpColumns', 'serpAlign']],
       ['yt', 'YouTube', 'youtube.com', ['kgyoued', 'ytpRotate', 'kgyoumv']],
       ['yt', 'YouTube', 'youtu.be', ['kgyoued', 'ytpRotate', 'kgyoumv']],
       ['youku', '优酷', 'youku.com', ['kgyoued']],
@@ -9368,10 +9433,12 @@
       const rows = keys.map(k => {
         const it = ITEM_BY_KEY[k];
         if (!it) return '';
-        return '<div class="zk-rec-row" data-key="' + k + '" tabindex="0" role="button">'
+        return '<div class="zk-rec-row' + (it.type === 'select' ? ' zk-rec-row-select' : '') + '" data-key="' + k + '" tabindex="0" role="button">'
           + '<div class="zk-rec-info"><div class="zk-rec-name">' + escHtml(tp('item.t.' + k, it.t)) + '</div>'
           + '<div class="zk-rec-desc">' + escHtml(tp('item.d.' + k, it.d)) + '</div></div>'
-          + '<label class="zk-set-switch zk-rec-switch"><input type="checkbox"' + (baidu[k] ? ' checked' : '') + '><span class="zk-set-slider"></span></label></div>';
+          + (it.type === 'select'
+            ? '<select class="zk-rec-select" data-key="' + k + '">' + (it.opts || []).map(o => '<option value="' + escAttr(o[0]) + '"' + (baidu[k] === o[0] ? ' selected' : '') + '>' + escHtml(o[1]) + '</option>').join('') + '</select>'
+            : '<label class="zk-set-switch zk-rec-switch"><input type="checkbox"' + (baidu[k] ? ' checked' : '') + '><span class="zk-set-slider"></span></label>') + '</div>';
       }).join('');
       return '<aside class="zk-rec-rail">'
         + '<div class="zk-rec-head"><span class="zk-rec-title">' + escHtml(tp('panel.recommended', '本站推荐')) + '</span>'
@@ -9968,7 +10035,7 @@
       <div id="zk-set-settings-box"${uiTheme() === 'dark' ? ' class="zk-nc-dark"' : ''}>
         <div class="zk-glass-blobs" aria-hidden="true"><i class="g1"></i><i class="g2"></i><i class="g3"></i><i class="g4"></i><i class="g5"></i></div>
         <div id="zk-set-settings-sidebar">
-          <div class="zk-set-logo">${zkIconSvg('gear')}${t('panel.title').replace(/^[^\u4e00-\u9fa5A-Za-z0-9]+/u, '')}<span class="zk-set-ver">v${VERSION}</span></div>
+          <div class="zk-set-logo">${zkIconSvg('gear')}${t('panel.title').replace(/^[^\u4e00-\u9fa5A-Za-z0-9]+/u, '')}<span class="zk-set-ver" title="点击检查更新" style="cursor:pointer">v${VERSION}</span></div>
           ${groups.map(g => `<div class="zk-set-cat" data-cat="${g.key}">${zkIconSvg(g.key)}${tp('cat.' + g.key, g.label)}</div>`).join('')}
           
           <div class="zk-ui-dock" title="${t('panel.autoSaveTip')}">
@@ -10253,6 +10320,28 @@
       return `rgba(${parseInt(hexBody.substring(0, 2), 16)},${parseInt(hexBody.substring(2, 4), 16)},${parseInt(hexBody.substring(4, 6), 16)},${alpha})`;
     }
 
+    const _verEl = sr.querySelector('.zk-set-ver');
+    if (_verEl) _verEl.addEventListener('click', function () {
+      toast('正在检查更新…');
+      try {
+        GM_xmlhttpRequest({
+          method: 'GET',
+          url: 'https://greasyfork.org/scripts/594888-netclean/code/netclean.meta.js',
+          timeout: 10000,
+          onload: function (r) {
+            const m = String(r.responseText || '').match(/@version\s+([0-9.]+)/);
+            if (!m) { toast('检查更新失败，请稍后再试', 'warn'); return; }
+            const cmp = (a, b) => { const x = a.split('.').map(Number), y = b.split('.').map(Number); for (let i = 0; i < 3; i++) { if ((x[i]||0) !== (y[i]||0)) return (x[i]||0) - (y[i]||0); } return 0; };
+            if (cmp(m[1], VERSION) > 0) {
+              if (confirm('发现新版本 v' + m[1] + '（当前 v' + VERSION + '），前往更新？')) window.open('https://greasyfork.org/zh-CN/scripts/594888', '_blank', 'noopener');
+            } else toast('已是最新版本 v' + VERSION, 'ok');
+          },
+          onerror: function () { toast('检查更新失败，请稍后再试', 'warn'); },
+          ontimeout: function () { toast('检查更新超时，请稍后再试', 'warn'); }
+        });
+      } catch (e) { toast('检查更新失败，请稍后再试', 'warn'); }
+    });
+
     sr.querySelectorAll('.zk-set-row .zk-set-switch input[type="checkbox"]').forEach(cb => {
       cb.addEventListener('change', function() {
         const row = this.closest('.zk-set-row');
@@ -10280,7 +10369,7 @@
               toast('已关闭右下角拦截计数角标');
             }
           }
-          if (['baiducss','googlecss','bingcss','yandexcss','so360css'].includes(key)) {
+          if (['serpCard','serpColumns','serpAlign'].includes(key)) {
             toast('搜索美化设置已保存，刷新页面后生效');
           }
 
@@ -10337,16 +10426,25 @@
         setTimeout(() => { try { row.classList.remove('zk-rec-flash'); } catch (e) {} }, 3200);
       }
       rail.addEventListener('click', e => {
-        if (e.target.closest('.zk-rec-switch')) return;
+        if (e.target.closest('.zk-rec-switch,.zk-rec-select')) return;
         const row = e.target.closest('.zk-rec-row');
         if (row) jumpToSetting(row.getAttribute('data-key'));
       });
       rail.addEventListener('keydown', e => {
         if (e.key !== 'Enter' && e.key !== ' ') return;
         const row = e.target.closest('.zk-rec-row');
-        if (!row || e.target.closest('.zk-rec-switch')) return;
+        if (!row || e.target.closest('.zk-rec-switch,.zk-rec-select')) return;
         e.preventDefault();
         jumpToSetting(row.getAttribute('data-key'));
+      });
+      rail.querySelectorAll('.zk-rec-select').forEach(sel => {
+        sel.addEventListener('change', function () {
+          const key = this.getAttribute('data-key');
+          const mainSel = sr.querySelector('.zk-set-row[data-key="' + key + '"] select');
+          if (mainSel) { mainSel.value = this.value; if (mainSel._ncSync) mainSel._ncSync(); mainSel.dispatchEvent(new window.Event('change', { bubbles: true })); }
+          else autoSave(key, this.value, true);
+          toast('搜索美化设置已保存，刷新页面后生效');
+        });
       });
       rail.querySelectorAll('.zk-rec-switch input[type="checkbox"]').forEach(cb => {
         cb.addEventListener('change', function () {
@@ -10388,6 +10486,8 @@
         const key = this.getAttribute('data-key');
         if (key) {
           autoSave(key, this.value, true);
+          try { const _rs = sr.querySelector('.zk-rec-select[data-key="' + key + '"]'); if (_rs) _rs.value = this.value; } catch (e) {}
+          if (key === 'serpColumns' || key === 'serpAlign') toast('搜索美化设置已保存，刷新页面后生效');
 
           if (key === 'uiLang') {
             try { toast(t('toast.langSwitched')); } catch (e) {}

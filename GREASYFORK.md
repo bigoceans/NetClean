@@ -4,9 +4,9 @@
 > 配置只存本地浏览器，不上传。
 
 ![license](https://img.shields.io/badge/license-MIT-blue.svg)
-![version](https://img.shields.io/badge/version-3.0.6-brightgreen.svg)
+![version](https://img.shields.io/badge/version-3.1.0-brightgreen.svg)
 ![tampermonkey](https://img.shields.io/badge/Tampermonkey-4.19%2B-orange.svg)
-![size](https://img.shields.io/badge/size-~912KB-lightgrey.svg)
+![size](https://img.shields.io/badge/size-~920KB-lightgrey.svg)
 
 ---
 
@@ -351,19 +351,19 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 
 完整版本史（含实现细节）见 [CHANGELOG.md](https://github.com/bigoceans/NetClean/blob/main/CHANGELOG.md)。
 
-### v3.0.6（当前版本 · 2026-12-18）
+### v3.1.0（当前版本 · 2026-12-18）
+
+- 搜索结果排版：新增列数（单列 / 双列）与对齐（居左 / 居中 / 居右）选项，五大搜索引擎统一卡片美化开关。感谢反馈。
+- 翻页、无刷新换页与自动翻页追加后，美化与排版自动跟上，不再丢失。
+- 本站推荐栏支持下拉项、独立滚动，滚动条与面板统一；点面板左上角版本号可检查更新。
+
+### v3.0.6（2026-12-18）
 
 - 干净复制真正生效；「仅本站」逐站覆盖接通内容屏蔽、干净复制、护眼与验证码。
 - 云同步首次开启先读表单再拉云端，不再抹本地时间戳；退出时上传去重。
 - 微博关键词过滤不再误删虚拟列表节点；翻译失败不再缓存，非词典引擎不再外发划词到词典站。
 - B站评论分页与切视频竞态修复；验证码去重、背景图验证码与滑块缓存修复；旧备份导入真跑迁移。
 
-### v3.0.5（2026-12-18）
-
-- 修复云同步几个隐患：新设备首次开启自动同步先拉云端，不再用空白配置覆盖；导入/下载不再改同步目标；本地与云端一致时不再反复上传。
-- 网址屏蔽名单在各搜索引擎恢复生效；百度链接解析只在相关开关开启时发请求。
-- 自定义图标消毒改走解析重建，堵住绕过写法；划词设置页空值不再崩面板，下拉浮层关闭更可靠。
-- 验证码失败不再缓存、B站评论排序切换即时生效、YouTube 广告加速后恢复原倍速。
 
 更早版本见 [CHANGELOG.md](https://github.com/bigoceans/NetClean/blob/main/CHANGELOG.md)。
 
@@ -404,5 +404,5 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 ---
 
 **最后更新**：2026-12-18
-**当前版本**：v3.0.6
+**当前版本**：v3.1.0
 **作者**：bigoceans
