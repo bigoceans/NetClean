@@ -4,9 +4,9 @@
 > 配置只存本地浏览器，不上传。
 
 ![license](https://img.shields.io/badge/license-MIT-blue.svg)
-![version](https://img.shields.io/badge/version-3.2.3-brightgreen.svg)
+![version](https://img.shields.io/badge/version-3.2.4-brightgreen.svg)
 ![tampermonkey](https://img.shields.io/badge/Tampermonkey-4.19%2B-orange.svg)
-![size](https://img.shields.io/badge/size-~841KB-lightgrey.svg)
+![size](https://img.shields.io/badge/size-~786KB-lightgrey.svg)
 
 ---
 
@@ -351,13 +351,13 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 
 完整版本史（含实现细节）见 [CHANGELOG.md](https://github.com/bigoceans/NetClean/blob/main/CHANGELOG.md)。
 
-### v3.2.3（当前版本 · 2026-12-18）
+### v3.2.4（当前版本 · 2026-12-18）
 
-- 面板精简：帮助入口收进问题反馈页，护眼时间表一行搞定，体积继续减小。
+- 修复 B站未登录评论加载更多、展开子回复在部分浏览器环境下无反应的问题；面板在 YouTube 等站点的打开兼容一并补齐。
 
-### v3.1.5（2026-12-18）
+### v3.2.3（2026-12-18）
 
-- 帮助说明完整版移至仓库 HELP.md，脚本体积减小；修复微博槽位复用等问题。
+- 修复 YouTube 等站点控制面板打不开。
 
 ## 🗓️ Roadmap
 
@@ -394,5 +394,5 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 ---
 
 **最后更新**：2026-12-18
-**当前版本**：v3.1.6
+**当前版本**：v3.2.4
 **作者**：bigoceans
