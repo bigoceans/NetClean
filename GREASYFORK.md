@@ -4,9 +4,9 @@
 > 配置只存本地浏览器，不上传。
 
 ![license](https://img.shields.io/badge/license-MIT-blue.svg)
-![version](https://img.shields.io/badge/version-3.1.5-brightgreen.svg)
+![version](https://img.shields.io/badge/version-3.1.6-brightgreen.svg)
 ![tampermonkey](https://img.shields.io/badge/Tampermonkey-4.19%2B-orange.svg)
-![size](https://img.shields.io/badge/size-~886KB-lightgrey.svg)
+![size](https://img.shields.io/badge/size-~841KB-lightgrey.svg)
 
 ---
 
@@ -351,13 +351,13 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 
 完整版本史（含实现细节）见 [CHANGELOG.md](https://github.com/bigoceans/NetClean/blob/main/CHANGELOG.md)。
 
-### v3.1.5（当前版本 · 2026-12-18）
+### v3.1.6（当前版本 · 2026-12-18）
+
+- 面板精简：帮助入口收进问题反馈页，护眼时间表一行搞定，体积继续减小。
+
+### v3.1.5（2026-12-18）
 
 - 帮助说明完整版移至仓库 HELP.md，脚本体积减小；修复微博槽位复用等问题。
-
-### v3.1.4（2026-12-18）
-
-- 修复上一版回归：微博过滤误贴、云盘跨源与导入密钥保留等问题。
 
 ## 🗓️ Roadmap
 
@@ -394,5 +394,5 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 ---
 
 **最后更新**：2026-12-18
-**当前版本**：v3.1.5
+**当前版本**：v3.1.6
 **作者**：bigoceans

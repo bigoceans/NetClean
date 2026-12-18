@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         全网净化大师 NetClean — 广告过滤 + 划词搜索 + 搜索美化
 // @namespace    https://github.com/bigoceans
-// @version      3.1.5
+// @version      3.1.6
 // @author       bigoceans
 // @description  全站广告/弹窗屏蔽（百度/Google/Bing/360/知乎/微博/B站/优酷/腾讯视频/微信公号/YouTube 等 21 个站点）+ 搜索结果卡片式美化、关键词网址过滤、干净复制、暗黑护眼模式 + 视频倍速、B站画质解锁、YouTube 旋转/翻转/填充、linux.do 社区增强（楼层号 / 新标签 / 分享）+ 划词搜索（多引擎 + 划词翻译，默认开启）。支持配置导入/导出/WebDAV 同步、零数据外传；详细隐私声明与功能说明见主页 README。
 // @icon64       data:image/png;base64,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
@@ -75,7 +75,7 @@
 
 	const HREF = () => location.href;
 	const IS_MOBILE = /(phone|pad|pod|iPhone|iPod|ios|iPad|Android|Mobile|BlackBerry|IEMobile|MQQBrowser|JUC|Fennec|wOSBrowser|BrowserNG|WebOS|Symbian|Windows Phone)/i.test(navigator.userAgent);
-	const VERSION = '3.1.5';
+	const VERSION = '3.1.6';
 
 	const NC_DOC = {
 		readme: 'https://github.com/bigoceans/NetClean/blob/main/README.md',
@@ -9174,9 +9174,7 @@
 						{ k: 'kgpingbiiframe', al:'iframe', t: '禁用第三方 iframe', d: '屏蔽来自其他域名的内嵌框架，阻断联盟广告与跟踪' },
 
 						{ k: 'baidueye', p:'eyecare', t: '护眼模式', d: '全站护眼蒙版（视觉柔和）+ 20-20-20 休息提醒，覆盖全站、视频不反色' },
-						{ k: 'baidueyeScheduleEnabled', p:'eyecare', t: '护眼时间表', d: '按起止时间自动开关护眼模式（如 07:00–22:00 日间开、夜间关），开启后时间表接管手动开关' },
-						{ k: 'baidueyeScheduleOn', p:'eyecare', t: '开始时间', d: '护眼模式自动开启时间（HH:MM，24 小时制）', type: 'text', tip: 'HH:MM' },
-						{ k: 'baidueyeScheduleOff', p:'eyecare', t: '结束时间', d: '护眼模式自动关闭时间（HH:MM，24 小时制）', type: 'text', tip: 'HH:MM' },
+						{ k: 'baidueyeScheduleEnabled', p:'eyecare', t: '护眼时间表', d: '按起止时间自动开关护眼模式，开启后时间表接管手动开关', type: 'schedule' },
 						{ k: 'baidueyecolor', p:'eyecare', t: '护眼色', d: '选预设暖色调（Kindle/Night Shift 风格）或用取色器自定义', type: 'color',
 
 							presets: [
@@ -9495,9 +9493,15 @@
 		}
 
 		function buildSwitch(item, val) {
-			const help = getHELP()[item.k] ? `<span class="zk-set-help" data-help="${item.k}" title="${t('panel.helpTip')}">?</span>` : '';
+			const help = '';
 			let ctrl = '';
-			if (item.type === 'select') {
+			if (item.type === 'schedule') {
+				const _cfgAll = getConfig().baidu;
+				ctrl = '<div class="zk-sched"><label class="zk-set-switch"><input type="checkbox" data-sched-on ' + (val ? 'checked' : '') + '><span class="zk-set-slider"></span></label>'
+					+ '<input type="time" class="zk-sched-time" data-key="baidueyeScheduleOn" value="' + escAttr(_cfgAll.baidueyeScheduleOn || '07:00') + '">'
+					+ '<span class="zk-sched-sep">→</span>'
+					+ '<input type="time" class="zk-sched-time" data-key="baidueyeScheduleOff" value="' + escAttr(_cfgAll.baidueyeScheduleOff || '22:00') + '"></div>';
+			} else if (item.type === 'select') {
 				ctrl = `<select class="zk-set-select" data-key="${item.k}">` +
 					(item.opts || []).map(o => `<option value="${escAttr(o[0])}" ${(val === o[0]) ? 'selected' : ''}>${escHtml(o[1])}</option>`).join('') +
 					`</select>`;
@@ -9594,7 +9598,7 @@
 				}
 
 				if (sec.note) {
-					const helps = (sec.noteHelp || []).map(k => `<span class="zk-set-help" data-help="${k}" title="${t('panel.helpTip')}">?</span>`).join('');
+					const helps = '';
 					h += `<div class="zk-set-note">${tp('panel.kbdHint', sec.note)}${helps}</div>`;
 				}
 				h += '</div>';
@@ -9616,7 +9620,7 @@
 			}
 			let h = '';
 			for (const ls of listSections) {
-				const help = getHELP()[ls.key] ? `<span class="zk-set-help" data-help="${ls.key}" title="${t('panel.helpTip')}">?</span>` : '';
+				const help = '';
 				const actions = ls.actions ? `<div class="zk-set-list-actions">` + ls.actions.map(a => `<button type="button" class="zk-set-list-action-btn" data-action="${a.id}">${a.label}</button>`).join('') + `</div>` : '';
 				const swRow = ls.switch ? buildSwitch(ls.switch, PROXY_SWITCH[ls.switch.k] ? readProxy(PROXY_SWITCH[ls.switch.k]) : baidu[ls.switch.k]) : '';
 
@@ -9807,7 +9811,7 @@
 			.zk-set-section{display:none;animation:zkSetSectionIn .25s ease}
 			.zk-set-section.active{display:block}
 			@keyframes zkSetSectionIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
-			.zk-set-help{display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:linear-gradient(135deg,#1677ff,#38bdf8);color:#fff;font-size:10px;font-weight:700;font-family:Georgia,serif;cursor:pointer;margin-left:6px;flex-shrink:0;vertical-align:middle;transition:all .2s;box-shadow:0 2px 5px rgba(22,119,255,.2)}
+			.zk-sched{display:flex;align-items:center;gap:8px;flex:none}.zk-set-row:has(.zk-sched){flex-wrap:wrap}.zk-set-row:has(.zk-sched) .zk-set-row-info{min-width:220px;flex:1}.zk-sched-time{padding:7px 10px;border:1px solid var(--nc-field-bd);border-radius:10px;background:var(--nc-field);color:var(--nc-field-ink);font-size:13px}.zk-sched-sep{color:var(--nc-ink3)}.zk-fb-help{float:right;font-size:12px}.zk-fb-step{font-weight:700;margin:14px 0 6px;color:var(--nc-ink)}.zk-set-help{display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:linear-gradient(135deg,#1677ff,#38bdf8);color:#fff;font-size:10px;font-weight:700;font-family:Georgia,serif;cursor:pointer;margin-left:6px;flex-shrink:0;vertical-align:middle;transition:all .2s;box-shadow:0 2px 5px rgba(22,119,255,.2)}
 			.zk-set-help:hover{transform:scale(1.1);box-shadow:0 3px 8px rgba(22,119,255,.3)}
       
 			#zk-set-help-backdrop{position:fixed;inset:0;background:rgba(15,23,42,.45);z-index:${NC_Z_TOP};display:none;align-items:center;justify-content:center;padding:20px;backdrop-filter:blur(14px) saturate(1.3);pointer-events:auto;border-radius:20px;overflow:hidden}
@@ -10518,7 +10522,7 @@
 			});
 		});
 
-		sr.querySelectorAll('.zk-set-select,.zk-set-text').forEach(el => {
+		sr.querySelectorAll('.zk-set-select,.zk-set-text,.zk-sched-time').forEach(el => {
 			el.addEventListener('change', function () {
 				const k = this.getAttribute('data-key'), v = String(this.value || '').trim();
 				if (!v) return;
@@ -11477,9 +11481,9 @@
 						</div>
 						<div class="zk-aw-pane" data-aw-pane="feedback">
 							<div class="zk-fb" id="zk-fb">
-								<p class="zk-fb-desc">遇到问题？填一句现象，点「生成报告」。报告只在本机生成、不会自动上传；密码 / Token / 名单内容会自动脱敏，确认后再发到反馈渠道。</p>
+								<p class="zk-fb-desc">遇到问题？先看看<a class="zk-fb-help" href="https://github.com/bigoceans/NetClean/blob/main/HELP.md" target="_blank" rel="noopener">📖 功能说明</a>，还解决不了再反馈。报告只在本机生成、不会自动上传，敏感内容自动脱敏。</p><div class="zk-fb-step">① 描述现象</div>
 								<textarea class="zk-fb-input" id="zk-fb-input" placeholder="简单描述发生了什么：哪个页面、点了什么、期望 vs 实际"></textarea>
-								<div class="zk-fb-opts">
+								<div class="zk-fb-step">② 生成报告</div><div class="zk-fb-opts">
 									<label><input type="checkbox" id="zk-fb-opt-url"> 包含完整 URL（默认去掉 ? 参数与 # 片段）</label>
 									<label><input type="checkbox" id="zk-fb-opt-cfg" checked> 包含开关快照（敏感项脱敏）</label>
 									<label><input type="checkbox" id="zk-fb-opt-err" checked> 包含最近错误日志</label>
@@ -11492,7 +11496,7 @@
 									<button class="zkss-btn" id="zk-fb-form">📝 精简报告 → 问卷</button>
 									<button class="zkss-btn" id="zk-fb-github">GitHub（海外）</button>
 								</div>
-								<p class="zk-fb-tip">Gitee：完整报告 + 截图都能直接 Ctrl+V；问卷：短字段自动带上，精简报告粘贴到「诊断报告」，截图上传到「截图」题。</p>
+								<div class="zk-fb-step">③ 发送到任一渠道</div><p class="zk-fb-tip">Gitee：完整报告 + 截图都能直接 Ctrl+V；问卷：短字段自动带上，精简报告粘贴到「诊断报告」，截图上传到「截图」题。</p>
 								<textarea class="zk-fb-out" id="zk-fb-out" readonly placeholder="生成的报告会出现在这里"></textarea>
 								<div class="zk-fb-shot" id="zk-fb-shot" tabindex="0">
 									<div class="zk-fb-shot-hint">📷 <b>截图</b>：按 <b>Win+Shift+S</b>（Windows）或 <b>Cmd+Shift+4</b>（Mac）截图，然后点这里按 <b>Ctrl+V</b> 粘贴预览。脚本无法读取你的屏幕，截图需你手动附到反馈里。</div>
