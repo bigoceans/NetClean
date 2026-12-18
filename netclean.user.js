@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         全网净化大师 NetClean — 广告过滤 + 划词搜索 + 搜索美化
 // @namespace    https://github.com/bigoceans
-// @version      3.1.9
+// @version      3.2.0
 // @author       bigoceans
 // @description  全站广告/弹窗屏蔽（百度/Google/Bing/360/知乎/微博/B站/优酷/腾讯视频/微信公号/YouTube 等 21 个站点）+ 搜索结果卡片式美化、关键词网址过滤、干净复制、暗黑护眼模式 + 视频倍速、B站画质解锁、YouTube 旋转/翻转/填充、linux.do 社区增强（楼层号 / 新标签 / 分享）+ 划词搜索（多引擎 + 划词翻译，默认开启）。支持配置导入/导出/WebDAV 同步、零数据外传；详细隐私声明与功能说明见主页 README。
 // @icon64       data:image/png;base64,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
@@ -75,7 +75,7 @@ const HOST = location.hostname;
 
 const HREF = () => location.href;
 const IS_MOBILE = /(phone|pad|pod|iPhone|iPod|ios|iPad|Android|Mobile|BlackBerry|IEMobile|MQQBrowser|JUC|Fennec|wOSBrowser|BrowserNG|WebOS|Symbian|Windows Phone)/i.test(navigator.userAgent);
-const VERSION = '3.1.9';
+const VERSION = '3.2.0';
 
 const NC_DOC = {
 	readme: 'https://github.com/bigoceans/NetClean/blob/main/README.md',
@@ -95,6 +95,13 @@ const NC_CFG_PATH = '/netclean/netclean-config-v6.json';
 function ncThemeByTime() { const h = new Date().getHours(); return (h < 6 || h >= 18) ? 'dark' : 'light'; }
 
 window.__NC_DEBUG = /[?&]ncdebug/.test(location.search) || (typeof GM_getValue === 'function' && GM_getValue('nc_debug') === 1);
+function ncSetHTML(el, html) {
+	try { el.innerHTML = html; return; } catch (e) {}
+	try {
+		const doc = new DOMParser().parseFromString(String(html), 'text/html');
+		el.replaceChildren.apply(el, Array.prototype.slice.call(doc.body.childNodes));
+	} catch (e) {}
+}
 function dbg() { if (!window.__NC_DEBUG) return; try { console.log.apply(console, arguments); } catch (e) {} }
 
 const _ncNetLog = [];
@@ -1757,9 +1764,9 @@ function openCloudBackupManager() {
 	box.setAttribute('aria-label', '管理云备份');
 
 	box.style.cssText = 'background:rgba(255,255,255,.66);backdrop-filter:blur(28px) saturate(1.7);-webkit-backdrop-filter:blur(28px) saturate(1.7);border:1px solid rgba(255,255,255,.55);border-radius:16px;width:680px;max-width:94vw;max-height:86vh;display:flex;flex-direction:column;box-shadow:0 20px 60px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.55);overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;color:#1f2937;';
-	box.innerHTML = '<div class="zk-bk-mgr-head"><h3>📋 管理 ' + escHtml(provName) + ' 备份</h3><button class="zk-bk-mgr-close" title="关闭">×</button></div>'
+	ncSetHTML(box, '<div class="zk-bk-mgr-head"><h3>📋 管理 ' + escHtml(provName) + ' 备份</h3><button class="zk-bk-mgr-close" title="关闭">×</button></div>'
 		+ '<div class="zk-bk-mgr-body"><div class="zk-bk-mgr-status">正在加载云端文件列表…</div></div>'
-		+ '<div class="zk-bk-mgr-foot">备份文件命名规则为 netclean-backup-YYYYMMDD-HHMMSS.json；「导入」会覆盖当前本地配置。</div>';
+		+ '<div class="zk-bk-mgr-foot">备份文件命名规则为 netclean-backup-YYYYMMDD-HHMMSS.json；「导入」会覆盖当前本地配置。</div>');
 	wrap.appendChild(box);
 	document.body.appendChild(wrap);
 	dbg('[openCloudBackupManager] mounted #zk-bk-mgr:', !!document.getElementById('zk-bk-mgr'), '| parent:', wrap.parentElement && wrap.parentElement.tagName);
@@ -1773,7 +1780,7 @@ function openCloudBackupManager() {
 	wrap.addEventListener('click', (e) => { if (e.target === wrap) closeMgr(); });
 	const body = wrap.querySelector('.zk-bk-mgr-body');
 	function setStatus(msg, type) {
-		body.innerHTML = '<div class="zk-bk-mgr-status" style="color:' + (type === 'err' ? '#ef4444' : '#64748b') + '">' + escHtml(msg) + '</div>';
+		ncSetHTML(body, '<div class="zk-bk-mgr-status" style="color:' + (type === 'err' ? '#ef4444' : '#64748b') + '">' + escHtml(msg) + '</div>');
 	}
 	function fmtSize(n) {
 		if (!n) return '0 B';
@@ -1800,7 +1807,7 @@ function openCloudBackupManager() {
 		renderList(res.files, res.mainName);
 	}
 	function renderList(files, mainName) {
-		body.innerHTML = '<div class="zk-bk-mgr-list">'
+		ncSetHTML(body, '<div class="zk-bk-mgr-list">'
 			+ files.map(f => {
 				const name = f.name || decodeURIComponent((String(f.raw && f.raw.href || f.id || '').split('/').pop() || f.id || ''));
 				const isMain = mainName && name === mainName;
@@ -1815,7 +1822,7 @@ function openCloudBackupManager() {
 			+ '<div class="zk-bk-mgr-foot-row" style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:10px;border:1px dashed rgba(148,163,184,.45);border-radius:10px;background:transparent">'
 			+   '<button class="zk-bk-mgr-btn zk-bk-mgr-refresh">🔄 刷新列表</button>'
 			+   '<button class="zk-bk-mgr-btn zk-bk-create">➕ 立即备份当前配置</button>'
-			+ '</div></div>';
+			+ '</div></div>');
 
 		function wrapBtn(btn, busyText, restoreText, fn) {
 			if (!btn) return;
@@ -3275,7 +3282,7 @@ function ncUpdateAdBadge() {
 			(document.body || document.documentElement).appendChild(_adBadgeEl);
 		}
 		const n = STATS.skippedAds;
-		_adBadgeEl.innerHTML = '<span style="font-size:13px">\u{1F6E1}</span><span>' + (n > 9999 ? '9999+' : n) + '</span>';
+		ncSetHTML(_adBadgeEl, '<span style="font-size:13px">\u{1F6E1}</span><span>' + (n > 9999 ? '9999+' : n) + '</span>');
 
 		if (n > 0 && !_adBadgeFirstToastDone) {
 			_adBadgeFirstToastDone = true;
@@ -3302,7 +3309,7 @@ function ncShowAdBadgeDetail() {
 		const row = (k, v) => '<div style="display:flex;justify-content:space-between;gap:18px"><span style="color:#64748b">' + k + '</span><b style="color:#0f172a">' + v + '</b></div>';
 		const todayRec = ncStatsDaily[ncTodayKey()];
 		const today = (todayRec && todayRec.n) || 0;
-		d.innerHTML = ''
+		ncSetHTML(d, ''
 			+ '<div style="font-size:13px;font-weight:700;margin-bottom:8px;color:#0f172a">\u{1F6E1} 广告拦截明细</div>'
 			+ row('本次访问', sess)
 			+ row('今日拦截', today)
@@ -3312,7 +3319,7 @@ function ncShowAdBadgeDetail() {
 			+ '<div style="display:flex;gap:8px;margin-top:12px">'
 			+   '<button type="button" data-act="open" style="flex:1;padding:7px 10px;border:none;border-radius:8px;background:#1677ff;color:#fff;font-size:12px;font-weight:600;cursor:pointer">打开设置</button>'
 			+   '<button type="button" data-act="close" style="padding:7px 12px;border:1px solid #e2e8f0;border-radius:8px;background:#fff;color:#475569;font-size:12px;font-weight:600;cursor:pointer">关闭</button>'
-			+ '</div>';
+			+ '</div>');
 		(document.body || document.documentElement).appendChild(d);
 		const dismiss = (e) => {
 			if (d.contains(e.target)) return;
@@ -3510,7 +3517,7 @@ function zkToast(msg, opts) {
 			: (isWarn ? 'linear-gradient(135deg,#faad14,#fbbf24)' : 'linear-gradient(135deg,#1677ff,#38bdf8)');
 		const ring = isErr ? 'rgba(255,82,82,.35)' : (isWarn ? 'rgba(250,173,20,.35)' : 'rgba(22,119,255,.35)');
 		const glyph = isErr ? '\u2715' : (isWarn ? '\u26a0' : '\u2713');
-		el.innerHTML = '';
+		ncSetHTML(el, '');
 		const ic = document.createElement('span');
 		ic.textContent = glyph;
 		ic.style.cssText = 'display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;margin-right:8px;border-radius:50%;background:rgba(255,255,255,.22);font-size:11px;font-weight:700;line-height:18px;flex:0 0 auto';
@@ -3583,7 +3590,7 @@ function zkDialog(opts) {
 		const dismissHint = dismissable
 			? '<div style="font-size:11.5px;color:#94a3b8;margin-top:8px;line-height:1.5">提示：可按 Esc 或点击此区域外部关闭</div>'
 			: '<div style="font-size:11.5px;color:#94a3b8;margin-top:8px;line-height:1.5">请使用下方按钮完成操作</div>';
-		box.innerHTML = ''
+		ncSetHTML(box, ''
 			+ '<div style="padding:18px 20px 0;display:flex;align-items:center;gap:10px">'
 			+   '<span style="width:28px;height:28px;border-radius:50%;background:' + accent + '1f;color:' + accent + ';font-size:16px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto">' + (danger ? '!' : 'i') + '</span>'
 			+   '<div style="font-size:15px;font-weight:700;color:#0f172a">' + escHtml(title) + '</div>'
@@ -3592,7 +3599,7 @@ function zkDialog(opts) {
 			+ '<div style="display:flex;justify-content:flex-end;gap:10px;padding:14px 20px 18px;border-top:1px solid rgba(15,23,42,.08)">'
 			+   (showCancel ? '<button data-act="cancel" style="' + cancelBtn + '">' + escHtml(cancelText) + '</button>' : '')
 			+   '<button data-act="ok" style="' + okBtn + '">' + escHtml(okText) + '</button>'
-			+ '</div>';
+			+ '</div>');
 		dlg.appendChild(box);
 		(document.body || document.documentElement).appendChild(dlg);
 
@@ -4917,7 +4924,7 @@ function processBing() {
 			span.id = 'bingconfig_btn';
 			span.className = 'cbtn';
 			span.style.cssText = 'line-height:45px;margin-left:20px;margin-right:20px';
-			span.innerHTML = `<input type="button" value="⚙️ 控制面板" class="zk-open-settings" style="cursor:pointer">`;
+			ncSetHTML(span, `<input type="button" value="⚙️ 控制面板" class="zk-open-settings" style="cursor:pointer">`);
 			span.querySelector('.zk-open-settings').addEventListener('click', () => openSettings());
 			sc.parentElement.insertBefore(span, sc);
 		}
@@ -5526,11 +5533,11 @@ function ncBiliCommentsContainer() {
 	box = document.createElement('div');
 	box.id = 'nc-bili-comments';
 	box.className = 'nc-bili-comments';
-	box.innerHTML = '<div class="nc-bili-cmt-head2"><span class="nc-bili-cmt-title">评论</span>' +
+	ncSetHTML(box, '<div class="nc-bili-cmt-head2"><span class="nc-bili-cmt-title">评论</span>' +
 		'<span class="nc-bili-cmt-sort"><button data-sort="2" class="on">最热</button><button data-sort="0">最新</button></span>' +
 		'<span class="nc-bili-cmt-note">未登录只读 · NetClean 加载</span></div>' +
 		'<div class="nc-bili-cmt-list"></div>' +
-		'<div class="nc-bili-cmt-status">加载中…</div>';
+		'<div class="nc-bili-cmt-status">加载中…</div>');
 	host.parentNode.insertBefore(box, host);
 	return box;
 }
@@ -5543,7 +5550,7 @@ function ncBiliLoadComments(reset) {
 	if (!box) return;
 	var list = box.querySelector('.nc-bili-cmt-list');
 	var status = box.querySelector('.nc-bili-cmt-status');
-	if (reset) { st.nextOffset = ''; st.done = false; list.innerHTML = ''; }
+	if (reset) { st.nextOffset = ''; st.done = false; ncSetHTML(list, ''); }
 	var seq = (st._seq = (st._seq || 0) + 1);
 	st.loading = true;
 	if (status) status.textContent = '加载中…';
@@ -5578,7 +5585,7 @@ function ncBiliLoadComments(reset) {
 	}).catch(function () {
 		if (seq !== st._seq) return;
 		st.loading = false; st._errUntil = Date.now() + 30000;
-		if (status) status.innerHTML = '评论加载失败，请刷新页面后重试 <button class="nc-bili-cmt-retry">重试</button>';
+		if (status) ncSetHTML(status, '评论加载失败，请刷新页面后重试 <button class="nc-bili-cmt-retry">重试</button>');
 		var btn = box.querySelector('.nc-bili-cmt-retry');
 		if (btn) btn.addEventListener('click', function () { ncBiliLoadComments(true); });
 	});
@@ -5592,7 +5599,7 @@ function ncBiliLoadSubReplies(rpid, btn) {
 		if (!json || json.code !== 0 || !json.data || !json.data.replies) { fail(); return; }
 		var html = json.data.replies.map(ncBiliSubItem).join('');
 		var wrap = btn.previousElementSibling;
-		if (wrap && wrap.classList.contains('nc-bili-cmt-sub')) wrap.innerHTML = html; else btn.insertAdjacentHTML('beforebegin', '<div class="nc-bili-cmt-sub">' + html + '</div>');
+		if (wrap && wrap.classList.contains('nc-bili-cmt-sub')) ncSetHTML(wrap, html); else btn.insertAdjacentHTML('beforebegin', '<div class="nc-bili-cmt-sub">' + html + '</div>');
 		btn.remove();
 	}).catch(fail);
 }
@@ -6124,7 +6131,7 @@ function processWeibo() {
 				const div = document.createElement('div');
 				div.className = 'woo-box-flex woo-box-alignCenter Detail_opt_2w8oi';
 
-				div.innerHTML = '<i class="star-font star-font--retweet"></i>';
+				ncSetHTML(div, '<i class="star-font star-font--retweet"></i>');
 				const dlLink = document.createElement('a');
 				dlLink.className = 'star-f12';
 				dlLink.style.color = '#009688';
@@ -6233,8 +6240,8 @@ function processTwitter() {
 						const dlDiv = document.createElement('div');
 						dlDiv.setAttribute('downdown', '1');
 						dlDiv.style.cssText = 'margin:8px 0';
-						dlDiv.innerHTML = `
-							<a data-url="${videoUrl}" style="color:#009688;font-size:12px;text-decoration:none;cursor:pointer">📥 下载视频</a>`;
+						ncSetHTML(dlDiv, `
+							<a data-url="${videoUrl}" style="color:#009688;font-size:12px;text-decoration:none;cursor:pointer">📥 下载视频</a>`);
 						group.parentElement.insertBefore(dlDiv, group);
 						dlDiv.querySelector('a').addEventListener('click', function() {
 							openVideoDownloader(videoUrl);
@@ -8025,11 +8032,11 @@ function ncInitVideoFloat() {
 	var st = document.createElement('style'); st.textContent = css; wrap.appendChild(st);
 	var ball = document.createElement('button'); ball.type = 'button'; ball.className = 'ncvf-ball'; ball.title = '视频倍速 / 静默播放'; ball.textContent = '⚡';
 	var panel = document.createElement('div'); panel.className = 'ncvf-panel';
-	panel.innerHTML = '<div class="ncvf-row"><span class="ncvf-label">播放倍速</span><span class="ncvf-val" data-role="val"></span></div>'
+	ncSetHTML(panel, '<div class="ncvf-row"><span class="ncvf-label">播放倍速</span><span class="ncvf-val" data-role="val"></span></div>'
 		+ '<input type="range" class="ncvf-slider" min="0" max="100" step="1" aria-label="播放倍速">'
 		+ '<div class="ncvf-row"><span class="ncvf-label">静默播放</span><div class="ncvf-sw" data-role="mute"><i></i></div></div>'
 		+ '<button type="button" class="ncvf-reset">恢复 1x</button>'
-		+ '<div class="ncvf-hint" data-role="hint">本页未检测到视频，仍可正常使用</div>';
+		+ '<div class="ncvf-hint" data-role="hint">本页未检测到视频，仍可正常使用</div>');
 	wrap.appendChild(ball); wrap.appendChild(panel);
 	(document.body || document.documentElement).appendChild(wrap);
 
@@ -8762,8 +8769,8 @@ function ncEnhanceSelects(sr, box) {
 		face.type = 'button';
 		face.className = 'zk-sel-face';
 		face.setAttribute('aria-haspopup', 'listbox');
-		face.innerHTML = '<span class="zk-sel-txt"></span>'
-			+ '<svg class="zk-sel-arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>';
+		ncSetHTML(face, '<span class="zk-sel-txt"></span>'
+			+ '<svg class="zk-sel-arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>');
 		wrap.appendChild(face);
 		try {
 			sel.setAttribute('data-nc-sel', '1');
@@ -8793,9 +8800,9 @@ function ncEnhanceSelects(sr, box) {
 			pop = document.createElement('div');
 			pop.className = 'zk-sel-pop';
 			pop.setAttribute('role', 'listbox');
-			pop.innerHTML = Array.prototype.map.call(sel.options, function (o, i) {
+			ncSetHTML(pop, Array.prototype.map.call(sel.options, function (o, i) {
 				return '<button type="button" class="zk-sel-opt' + (i === sel.selectedIndex ? ' on' : '') + '" data-i="' + i + '" role="option">' + escHtml(o.textContent) + '</button>';
-			}).join('');
+			}).join(''));
 			sr.appendChild(pop);
 			const r = face.getBoundingClientRect(), hr = box.getBoundingClientRect();
 			pop.style.minWidth = Math.max(120, r.width) + 'px';
@@ -9828,7 +9835,7 @@ to{opacity:1;transform:translateY(0)}
 		else if (!e.shiftKey && sr.activeElement === last) { e.preventDefault(); first.focus(); }
 	});
 	setTimeout(() => { const c = sr.querySelector('#zk-set-settings-close'); if (c) c.focus(); }, 30);
-	sr.innerHTML = '<style>' + PANEL_CSS + '</style>' + `
+	ncSetHTML(sr, '<style>' + PANEL_CSS + '</style>' + `
 		<div id="zk-set-settings-box"${uiTheme() === 'dark' ? ' class="zk-nc-dark"' : ''}>
 			<div class="zk-glass-blobs" aria-hidden="true"><i class="g1"></i><i class="g2"></i><i class="g3"></i><i class="g4"></i><i class="g5"></i></div>
 			<div id="zk-set-settings-sidebar">
@@ -9877,7 +9884,7 @@ to{opacity:1;transform:translateY(0)}
 				</div>
 			</div>
 		</div>
-	`;
+	`);
 	try {
 		const _glass = document.createElement('style');
 		_glass.id = 'zk-glass-skin';
@@ -10097,7 +10104,7 @@ to{opacity:1;transform:translateY(0)}
 			g.querySelectorAll(':scope > *:not(.zk-set-group-title)').forEach(el => inner.appendChild(el));
 			body.appendChild(inner); g.appendChild(body);
 			const chev = document.createElement('span'); chev.className = 'zk-set-chevron';
-			chev.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>';
+			ncSetHTML(chev, '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>');
 			title.insertBefore(chev, title.firstChild);
 			title.addEventListener('click', e => {
 				if (e.target.closest('.zk-set-group-toggle')) return;
@@ -10500,7 +10507,7 @@ to{opacity:1;transform:translateY(0)}
 		const oauthNotice = isOAuth
 			? '<div class="zkcs-notice">该方式需要你先获取访问令牌：在对应云盘的开发者后台创建应用 → 完成授权 → 把回调网址里的 <code>access_token=...</code>（或后台生成的令牌）粘贴到上方。</div>'
 			: '';
-		root.innerHTML = ''
+		ncSetHTML(root, ''
 			+ '<div class="zk-set-group">'
 			+   '<div class="zk-set-group-title"><svg class="zk-set-gicon" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg> 云端配置同步 </div>'
 			+   '<div class="zk-set-row-desc zkcs-note">选择一个云端存储方式后填写对应凭证。开启自动同步后，配置变更会自动上传到云端，启动时按「本地修改时间」自动拉取（本地较新则保留本地）。<b>WebDAV（推荐国内）</b>：坚果云 / Nextcloud 直接可用；<b>GitHub Gist</b>：只需一个 GitHub 访问令牌；<b>Dropbox / OneDrive / Google Drive / Yandex</b>：需要自行获取访问令牌。</div>'
@@ -10523,7 +10530,7 @@ to{opacity:1;transform:translateY(0)}
 			+     '<button class="zkss-btn zkcs-resetorder" title="仅恢复左侧菜单分类的默认顺序，不影响其他设置">↕ 恢复菜单顺序</button>'
 			+     '<button class="zkss-btn zkcs-reset danger" title="恢复全部默认设置（自定义列表 / 白名单也会被清空；操作后可在「配置历史」中回滚）">🔄 重置</button>'
 			+   '</div>'
-			+ '</div>';
+			+ '</div>');
 
 		function readForm() {
 
@@ -10705,7 +10712,7 @@ to{opacity:1;transform:translateY(0)}
 			}).join('');
 		}
 		function render() {
-			root.innerHTML = '<style>' + VD_STYLE + '</style>'
+			ncSetHTML(root, '<style>' + VD_STYLE + '</style>'
 				+ '<div class="zk-set-group">'
 				+   '<div class="zk-set-group-title"><svg class="zk-set-gicon" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg> 视频下载站点</div>'
 				+   '<div class="zk-set-row-desc zkvd-note">点击播放器上的「下载」按钮会<b>直接跳转到这里选中的站点</b>，并把当前视频链接拼入地址（模板里的 <code>{url}</code> 会被替换为编码后的视频链接）。跳转后脚本会自动把链接填入站点输入框并点击解析/下载，无需回原页面复制粘贴。<br>若某站点不支持地址栏预填，脚本仍会记住链接并在站点页面自动填入。可添加自定义站点，模板中保留 <code>{url}</code> 即可。</div>'
@@ -10720,7 +10727,7 @@ to{opacity:1;transform:translateY(0)}
 				+     '<button class="zkvd-add-btn">＋ 添加站点</button>'
 				+     '<button class="zkvd-reset">清空全部</button>'
 				+   '</div>'
-				+ '</div>';
+				+ '</div>');
 			bind();
 		}
 		function bind() {
@@ -10855,12 +10862,12 @@ to{opacity:1;transform:translateY(0)}
 		const host = root.querySelector('#zk-about-dash');
 		if (!host) return;
 		if (getScriptCfg().adStats === false) {
-			host.innerHTML = '<div class="zk-dash"><div class="zk-dash-head"><div class="zk-dash-title">' +
+			ncSetHTML(host, '<div class="zk-dash"><div class="zk-dash-head"><div class="zk-dash-title">' +
 				'\u{1F4CA} 拦截数据看板<span>已关闭</span></div></div>' +
 				'<div class="zk-dash-empty"><div class="zk-dash-empty-icon">\u{1F4A4}</div>' +
 				'<div class="zk-dash-empty-t">统计功能当前处于关闭状态</div>' +
 				'<div class="zk-dash-empty-d">在左侧「性能与高级 → 统计与显示」中重新开启「广告拦截统计」后，这里会重新开始记录数据（历史累计不受影响）。</div>' +
-				'</div></div>';
+				'</div></div>');
 			return;
 		}
 		const kindTotals = ncStatsKindTotals();
@@ -10873,14 +10880,14 @@ to{opacity:1;transform:translateY(0)}
 		const hasData = segTotal > 0 || totalBlocked > 0;
 
 		if (!hasData) {
-			host.innerHTML = '<div class="zk-dash">' +
+			ncSetHTML(host, '<div class="zk-dash">' +
 				'<div class="zk-dash-head"><div class="zk-dash-title">\u{1F4CA} 拦截数据看板<span>等待数据填充</span></div></div>' +
 				'<div class="zk-dash-empty">' +
 				'<div class="zk-dash-empty-icon">\u{1F4C8}</div>' +
 				'<div class="zk-dash-empty-t">还没有可展示的数据</div>' +
 				'<div class="zk-dash-empty-d">正常浏览一段时间后，这里会自动出现：累计拦截条数、按来源划分的占比扇形图、以及最近 7 / 30 / 90 天的拦截趋势折线图。' +
 				'<br>所有统计都只保存在你本机（油猴存储），不会上传到任何服务器。</div>' +
-				'</div></div>';
+				'</div></div>');
 			return;
 		}
 
@@ -10912,7 +10919,7 @@ to{opacity:1;transform:translateY(0)}
 			return '<button type="button" data-range="' + d + '"' + (d === _zkDashRange ? ' class="on"' : '') + '>近 ' + d + ' 天</button>';
 		}).join('');
 
-		host.innerHTML = '<div class="zk-dash">' +
+		ncSetHTML(host, '<div class="zk-dash">' +
 			'<div class="zk-dash-head">' +
 			'<div class="zk-dash-title">\u{1F4CA} 拦截数据看板<span>仅统计本机 · 不上传</span></div>' +
 			'<div class="zk-dash-range">' + rangeBtns + '</div>' +
@@ -10926,7 +10933,7 @@ to{opacity:1;transform:translateY(0)}
 			'</div>' +
 			'<p class="zk-dash-note">「节省时间」为估算值：按每条广告 ' + NC_SEC_PER_AD + ' 秒计算（业界对「被打断后重新聚焦」的成本常引用 2~4 秒区间），' +
 			'仅供参考，不代表精确测量。按天数据仅保留最近 ' + NC_STATS_KEEP_DAYS + ' 天。</p>' +
-			'</div>';
+			'</div>');
 
 		host.querySelectorAll('.zk-dash-range button').forEach(function (b) {
 			b.addEventListener('click', function () {
@@ -10975,7 +10982,7 @@ to{opacity:1;transform:translateY(0)}
 			const stDesc = ee
 				? escHtml(ee.hint || '') + (ee.match ? '<br>命中条目：<b>' + escHtml(ee.match) + '</b>' : '')
 				: '广告过滤 / 外观增强等已按左侧开关生效；改动即时保存。';
-			box.innerHTML = ''
+			ncSetHTML(box, ''
 				+ '<div class="zk-aw-diag-st ' + stCls + '">'
 				+   '<span class="zk-aw-diag-dot"></span>'
 				+   '<div><div class="zk-aw-diag-st-t">' + stTitle + '</div><div class="zk-aw-diag-st-d">' + stDesc + '</div></div>'
@@ -11033,7 +11040,7 @@ to{opacity:1;transform:translateY(0)}
 				+   (ee ? '<button class="zk-aw-back zk-aw-diag-fix" type="button">一键解除本站暂停</button>' : '')
 				+   '<button class="zk-aw-back zk-aw-diag-copy" type="button">复制诊断报告</button>'
 				+   '<button class="zk-aw-back zk-aw-diag-copy-sel" type="button">' + escHtml(t('diag.selCopy')) + '</button>'
-				+ '</div>';
+				+ '</div>');
 			const copyBtn = box.querySelector('.zk-aw-diag-copy');
 			if (copyBtn) copyBtn.addEventListener('click', function () {
 
@@ -11099,7 +11106,7 @@ to{opacity:1;transform:translateY(0)}
 				+ '</g>';
 		}).join('');
 
-		root.innerHTML = `
+		ncSetHTML(root, `
 			<style>
 				.zk-aw{position:relative;padding:2px 0 18px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;color:#0f172a}
 				.zk-aw *{box-sizing:border-box}
@@ -11299,7 +11306,7 @@ to{opacity:1;transform:translateY(0)}
 					</div>
 				</div>
 
-			</div>`;
+			</div>`);
 
 		buildAboutDash(root);
 		ncWireFeedback(root);
@@ -11332,7 +11339,7 @@ to{opacity:1;transform:translateY(0)}
 		}
 		function showPreview(key, e) {
 			const m = meta[key]; if (!m) return;
-			preview.innerHTML = '<b><i style="background:' + m.accent + '"></i>' + escHtml(m.title) + '</b><p>' + escHtml(m.desc) + '</p><span>查看详情 →</span>';
+			ncSetHTML(preview, '<b><i style="background:' + m.accent + '"></i>' + escHtml(m.title) + '</b><p>' + escHtml(m.desc) + '</p><span>查看详情 →</span>');
 			preview.classList.add('show');
 			placePreview(e);
 		}
@@ -11455,7 +11462,7 @@ to{opacity:1;transform:translateY(0)}
 			}).join('');
 		}
 
-		root.innerHTML = ''
+		ncSetHTML(root, ''
 			+ '<div class="zk-set-group">'
 			+   '<div class="zk-set-group-title"><svg class="zk-set-gicon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg> 搜索引擎管理<span class="zkss-hint-inline">选中文字弹条中显示的引擎</span></div>'
 			+   '<div class="zkss-actions"><button class="zkss-btn zkss-add">＋ 添加搜索</button><button class="zkss-btn zkss-reset">恢复默认</button></div>'
@@ -11522,10 +11529,10 @@ to{opacity:1;transform:translateY(0)}
 			+   '<div class="zkss-keys" id="zkss-keys">' + trKeysHtml(tr) + '</div>'
 			+   '<div class="zkss-field"><label>CORS 代理前缀（可选，兜底）</label><input type="text" class="zkss-proxy" value="' + escAttr(tr.proxyUrl || '') + '" placeholder="留空即可"></div>'
 			+   '<div class="zk-set-row-desc zkss-note">引擎说明：iciba 免费免密钥，单词给音标/发音/释义，句子自动翻译；Google 免费；DeepL 句子质量最高（需密钥）；百度翻译中英互译好（需 AppID+密钥）；自定义支持 <code>{q}</code> <code>{tl}</code> <code>{key}</code> 占位符。</div>'
-			+ '</div>';
+			+ '</div>');
 
 		const elist = root.querySelector('.zkss-elist');
-		function rerenderElist() { elist.innerHTML = engineRowsHtml(); try { tTree(elist); } catch (e) {} }
+		function rerenderElist() { ncSetHTML(elist, engineRowsHtml()); try { tTree(elist); } catch (e) {} }
 		function move(id, dir) {
 			const sorted = [...engines].sort((a, b) => (a.order || 0) - (b.order || 0));
 			const i = sorted.findIndex(x => x.id === id); if (i < 0) return;
@@ -11559,14 +11566,14 @@ to{opacity:1;transform:translateY(0)}
 				if (res.ok) {
 					engine.icon = res.data;
 					if (icoInput) icoInput.value = res.data;
-					if (prev) prev.innerHTML = ssRenderIcon(res.data);
+					if (prev) ncSetHTML(prev, ssRenderIcon(res.data));
 					persist();
 					toast('图标已本地化（32px PNG 内联）');
 				} else {
 
 					engine.icon = url;
 					if (icoInput) icoInput.value = url;
-					if (prev) prev.innerHTML = ssRenderIcon(url);
+					if (prev) ncSetHTML(prev, ssRenderIcon(url));
 					persist();
 					toast('无法本地化（' + res.reason + '），已保留图片网址');
 				}
@@ -11577,7 +11584,7 @@ to{opacity:1;transform:translateY(0)}
 			const id = row.dataset.id; const engine = engines.find(x => x.id === id); if (!engine) return;
 			if (e.target.classList.contains('zkss-n')) engine.name = e.target.value;
 			else if (e.target.classList.contains('zkss-u')) engine.url = e.target.value;
-			else if (e.target.classList.contains('zkss-ico')) { engine.icon = e.target.value; row.querySelector('.zkss-ico-prev').innerHTML = ssRenderIcon(e.target.value); }
+			else if (e.target.classList.contains('zkss-ico')) { engine.icon = e.target.value; ncSetHTML(row.querySelector('.zkss-ico-prev'), ssRenderIcon(e.target.value)); }
 			persistLater();
 		});
 		root.querySelector('.zkss-add').onclick = () => {
@@ -11730,7 +11737,7 @@ to{opacity:1;transform:translateY(0)}
 		pvRender();
 		const keysDiv = root.querySelector('#zkss-keys');
 		function bindKeys(div) { div.querySelectorAll('input').forEach(inp => { inp.onchange = function () { if (inp.classList.contains('zkss-deepl')) tr.deeplKey = inp.value; else if (inp.classList.contains('zkss-bid')) tr.baiduId = inp.value; else if (inp.classList.contains('zkss-bkey')) tr.baiduKey = inp.value; else if (inp.classList.contains('zkss-curl')) tr.customUrl = inp.value; else if (inp.classList.contains('zkss-ckey')) tr.customKey = inp.value; persist(); }; }); }
-		root.querySelector('.zkss-trengine').onchange = function () { tr.engine = this.value; persist(); keysDiv.innerHTML = trKeysHtml(tr); bindKeys(keysDiv); };
+		root.querySelector('.zkss-trengine').onchange = function () { tr.engine = this.value; persist(); ncSetHTML(keysDiv, trKeysHtml(tr)); bindKeys(keysDiv); };
 		root.querySelector('#zkss-auto').onclick = function () { tr.auto = !tr.auto; this.classList.toggle('on', tr.auto); persist(); };
 		root.querySelector('.zkss-trtarget').onchange = function () { tr.target = this.value; persist(); };
 		root.querySelector('#zkss-forceauto').onclick = function () { tr.forceAutoTarget = !this.classList.contains('on'); this.classList.toggle('on', tr.forceAutoTarget); persist(); };
@@ -11749,11 +11756,11 @@ to{opacity:1;transform:translateY(0)}
 		if (!container) return;
 		const arr = cfg[listKey] || [];
 		if (!arr.length) {
-			container.innerHTML = '<div class="zk-set-list-empty">（暂无条目）</div>';
+			ncSetHTML(container, '<div class="zk-set-list-empty">（暂无条目）</div>');
 			try { tTree(container); } catch (e) {}
 			return;
 		}
-		container.innerHTML = arr.map((val, idx) =>
+		ncSetHTML(container, arr.map((val, idx) =>
 			`<div class="zk-set-list-item" data-idx="${idx}">` +
 				`<span class="zk-set-list-val">${escListVal(val)}</span>` +
 				`<span class="zk-set-list-ops">` +
@@ -11763,7 +11770,7 @@ to{opacity:1;transform:translateY(0)}
 					`<button type="button" class="zk-set-list-btn danger" data-act="del" title="删除">删除</button>` +
 				`</span>` +
 			`</div>`
-		).join('');
+		).join(''));
 		try { tTree(container); } catch (e) {}
 		container.querySelectorAll('.zk-set-list-btn').forEach(btn => {
 			btn.addEventListener('click', async () => {
@@ -11999,7 +12006,7 @@ to{opacity:1;transform:translateY(0)}
 			if (res.entries.length - freshN) extra.push((res.entries.length - freshN) + ' 条已在名单中');
 			if (res.normCount) extra.push(res.normCount + ' 条已归一化');
 			if (res.headerSkipped) extra.push('已跳过表头行');
-			countEl.innerHTML = '已识别 <b>' + freshN + '</b> 条' + (extra.length ? '（' + extra.join('，') + '）' : '') + ' · ' + typeHint;
+			ncSetHTML(countEl, '已识别 <b>' + freshN + '</b> 条' + (extra.length ? '（' + extra.join('，') + '）' : '') + ' · ' + typeHint);
 		}
 		function closePanel() { panel.hidden = true; batchBtn.classList.remove('active'); }
 
@@ -12408,7 +12415,7 @@ to{opacity:1;transform:translateY(0)}
 				}).join('')
 			: '<div style="padding:34px 14px;text-align:center;color:#94a3b8;font-size:13px">暂无历史记录<br><span style="font-size:12px">修改任意设置后会自动生成快照</span></div>';
 
-		card.innerHTML = ''
+		ncSetHTML(card, ''
 			+ '<div style="padding:18px 20px 14px;border-bottom:1px solid #eef2f7;display:flex;align-items:center;justify-content:space-between">'
 			+   '<div><div style="font-size:15px;font-weight:700;color:#0f172a">🕘 配置历史</div>'
 			+   '<div style="font-size:11.5px;color:#94a3b8;margin-top:3px">保留最近 ' + CONFIG_HISTORY_MAX + ' 次改动前的配置，可随时回滚</div></div>'
@@ -12418,7 +12425,7 @@ to{opacity:1;transform:translateY(0)}
 			+ '<div style="padding:12px 20px 16px;border-top:1px solid #eef2f7;display:flex;justify-content:space-between;align-items:center">'
 			+   '<button type="button" class="zk-hist-clear" style="padding:7px 14px;border:1px solid #fecaca;background:#fff;color:#ef4444;font-size:12px;font-weight:600;border-radius:8px;cursor:pointer">清空历史</button>'
 			+   '<span style="font-size:11.5px;color:#94a3b8">回滚后配置立即生效</span>'
-			+ '</div>';
+			+ '</div>');
 		box.appendChild(card);
 		(document.body || document.documentElement).appendChild(box);
 
@@ -13113,7 +13120,7 @@ function initCaptcha() {
 			try { if (uiTheme() === 'dark') host.classList.add('nc-dark'); } catch (e) {}
 			host.style.cssText = 'position:fixed;inset:0;z-index:' + NC_Z_TOP + ';display:flex;align-items:center;justify-content:center;background:rgba(15,23,42,.45);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;';
 			const sr = host.attachShadow({ mode: 'open' });
-			sr.innerHTML = `
+			ncSetHTML(sr, `
 				<style>
 					*{box-sizing:border-box}
             
@@ -13151,7 +13158,7 @@ function initCaptcha() {
 					<div class="nc-modal-head"><span>${escapeHtml(title)}</span><button class="nc-modal-close" title="关闭" aria-label="关闭">&times;</button></div>
 					<div class="nc-modal-body">${bodyHtml}</div>
 				</div>
-			`;
+			`);
 			document.body.appendChild(host);
 			function close() { document.removeEventListener('keydown', onKey); host.remove(); }
 			sr.querySelector('.nc-modal-close').onclick = close;
@@ -13165,10 +13172,10 @@ function initCaptcha() {
 				let resolved = false;
 				const { sr, host, close } = createThemedModal('添加黑名单', '', '420px');
 				const body = sr.querySelector('.nc-modal-body');
-				body.innerHTML = `<p style="margin:0 0 12px;font-size:13px;color:#475569;line-height:1.6">${escapeHtml(message)}</p>
-					<input type="text" class="nc-prompt-inp" value="${escapeHtml(defaultValue || '')}" style="width:100%;padding:10px 12px;border:1px solid rgba(255,255,255,.62);background:rgba(255,255,255,.34);border-radius:8px;font-size:13px;outline:none;color:#1e293b;transition:all .2s" placeholder="输入网址片段">`;
+				ncSetHTML(body, `<p style="margin:0 0 12px;font-size:13px;color:#475569;line-height:1.6">${escapeHtml(message)}</p>
+					<input type="text" class="nc-prompt-inp" value="${escapeHtml(defaultValue || '')}" style="width:100%;padding:10px 12px;border:1px solid rgba(255,255,255,.62);background:rgba(255,255,255,.34);border-radius:8px;font-size:13px;outline:none;color:#1e293b;transition:all .2s" placeholder="输入网址片段">`);
 				const foot = document.createElement('div'); foot.className = 'nc-modal-foot';
-				foot.innerHTML = '<button class="nc-btn primary" data-act="ok">添加规则</button><button class="nc-btn secondary" data-act="cancel">放弃</button>';
+				ncSetHTML(foot, '<button class="nc-btn primary" data-act="ok">添加规则</button><button class="nc-btn secondary" data-act="cancel">放弃</button>');
 				sr.querySelector('.nc-modal-wrap').appendChild(foot);
 				const inp = sr.querySelector('.nc-prompt-inp');
 				inp.focus(); inp.select();
@@ -13186,7 +13193,7 @@ function initCaptcha() {
 			const { sr, host, close } = createThemedModal('验证码识别黑名单', '', '620px');
 			const wrap = sr.querySelector('.nc-modal-body');
 			const foot = document.createElement('div'); foot.className = 'nc-modal-foot';
-			foot.innerHTML = '<button class="nc-btn primary" id="nc-bl-add" title="添加新的跳过规则">➕ 添加</button>';
+			ncSetHTML(foot, '<button class="nc-btn primary" id="nc-bl-add" title="添加新的跳过规则">➕ 添加</button>');
 			sr.querySelector('.nc-modal-wrap').appendChild(foot);
 			const CSS = `<style>
 				.nc-bl-table{width:100%;border-collapse:separate;border-spacing:0;font-size:13px}
@@ -13200,7 +13207,7 @@ function initCaptcha() {
 			</style>`;
 			function render() {
 				const has = list.length;
-				wrap.innerHTML = CSS + (has ? `<table class="nc-bl-table"><thead><tr><th>URL 包含字符串</th><th>操作</th></tr></thead><tbody>${list.map((s, i) => `<tr><td>${escapeHtml(s)}</td><td style="text-align:center"><button class="nc-bl-remove" data-i="${i}" title="移除此项">移除</button></td></tr>`).join('')}</tbody></table>` : '<div class="nc-empty">暂无黑名单，点击「添加」可跳过指定网址的验证码识别</div>');
+				ncSetHTML(wrap, CSS + (has ? `<table class="nc-bl-table"><thead><tr><th>URL 包含字符串</th><th>操作</th></tr></thead><tbody>${list.map((s, i) => `<tr><td>${escapeHtml(s)}</td><td style="text-align:center"><button class="nc-bl-remove" data-i="${i}" title="移除此项">移除</button></td></tr>`).join('')}</tbody></table>` : '<div class="nc-empty">暂无黑名单，点击「添加」可跳过指定网址的验证码识别</div>'));
 				wrap.querySelectorAll('.nc-bl-remove').forEach(b => b.onclick = () => {
 					const idx = Number(b.dataset.i);
 					list.splice(idx, 1);
@@ -13249,12 +13256,12 @@ function initCaptcha() {
 				menu = document.createElement('div');
 				menu.id = 'cat_menu';
 				menu.style.cssText = 'position:fixed;right:' + Math.max(8, window.innerWidth - rect.left - 8) + 'px;bottom:' + Math.max(8, window.innerHeight - rect.top - 8) + 'px;width:168px;background:#fff;border:1px solid rgba(15,23,42,.06);border-radius:14px;z-index:' + NC_Z_TOP + ';box-shadow:0 12px 36px rgba(15,23,42,.16),0 2px 8px rgba(15,23,42,.08);font-family:"Microsoft YaHei";font-size:13px;overflow:hidden;';
-				menu.innerHTML = '<div style="padding:8px 12px;font-weight:700;border-bottom:1px solid #eee;">验证码识别</div>'
+				ncSetHTML(menu, '<div style="padding:8px 12px;font-weight:700;border-bottom:1px solid #eee;">验证码识别</div>'
 					+ '<div data-act="fill" style="padding:9px 12px;cursor:pointer;border-bottom:1px solid #eee;font-weight:700;color:#1677ff;">🤖 识别并填入</div>'
 					+ '<div data-act="add" style="padding:9px 12px;cursor:pointer;border-bottom:1px solid #eee;">➕ 手动加规则</div>'
 					+ '<div data-act="del" style="padding:9px 12px;cursor:pointer;border-bottom:1px solid #eee;">🗑 删当前页规则</div>'
 					+ '<div data-act="bl" style="padding:9px 12px;cursor:pointer;border-bottom:1px solid #eee;">🚫 管理黑名单</div>'
-					+ '<div data-act="hide" style="padding:9px 12px;cursor:pointer;color:#c33;">🙈 隐藏按钮（刷新恢复）</div>';
+					+ '<div data-act="hide" style="padding:9px 12px;cursor:pointer;color:#c33;">🙈 隐藏按钮（刷新恢复）</div>');
 				if (!document.getElementById('nc-cat-menu-css')) {
 					const st = document.createElement('style');
 					st.id = 'nc-cat-menu-css';
@@ -13661,7 +13668,7 @@ function initSelectionSearch() {
 			b.setAttribute('tabindex', '0');
 			b.setAttribute('role', 'button');
 			b.setAttribute('aria-label', e.name);
-			b.innerHTML = renderIcon(e.icon);
+			ncSetHTML(b, renderIcon(e.icon));
 			b.onclick = ev => { ev.stopPropagation(); exec(e, text); removeBar(); };
 			b.addEventListener('keydown', ev => {
 				if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); ev.stopPropagation(); exec(e, text); removeBar(); }
@@ -13674,7 +13681,7 @@ function initSelectionSearch() {
 			tb.setAttribute('tabindex', '0');
 			tb.setAttribute('role', 'button');
 			tb.setAttribute('aria-label', '翻译');
-			tb.innerHTML = ICONS.translate;
+			ncSetHTML(tb, ICONS.translate);
 
 			let _transPending = false;
 			const _transRun = () => {
@@ -14374,8 +14381,8 @@ function initSelectionSearch() {
 .sh-tr-err{padding:16px 14px;color:#ff6b6b;font-size:13px}`;
 
 	function shMount(host, html) {
-		try { const sr = host.attachShadow({ mode: 'open' }); sr.innerHTML = '<style>' + SH_INNER_CSS + '</style>' + html; return sr; }
-		catch (e) { host.innerHTML = html; return host; }
+		try { const sr = host.attachShadow({ mode: 'open' }); ncSetHTML(sr, '<style>' + SH_INNER_CSS + '</style>' + html); return sr; }
+		catch (e) { ncSetHTML(host, html); return host; }
 	}
 
 	applyTheme();
@@ -14577,7 +14584,7 @@ function maybeShowOnboarding() {
 		{ icon: '🔑', t: '验证码识别', badge: '可选', d: '独立可选模块，默认关闭；可在「验证码识别」页开启并按站点触发。' },
 		{ icon: '⚡', t: '性能与高级', badge: '按需开启', d: '默认开启搜索美化、划词搜索与已知站点去广告；其余功能默认关闭，可在「性能与高级」页按域名精细控制。' }
 	];
-	card.innerHTML = `
+	ncSetHTML(card, `
 		<div class="adc-onboard-card" role="dialog" aria-modal="true">
 			<div class="adc-onboard-header">
 				<div class="adc-onboard-brand">
@@ -14693,7 +14700,7 @@ function maybeShowOnboarding() {
 			html.nc-ui-dark .adc-onboard-btn-text{color:#8298b0}
 			html.nc-ui-dark .adc-onboard-btn-text:hover{color:#c2d4e8}
 		</style>
-	`;
+	`);
 
 	try { ncSyncUiDarkClass(); } catch (e) {}
 	(document.body || document.documentElement).appendChild(card);
@@ -14782,7 +14789,7 @@ function mountMobileFloatEntry() {
 		var menu = document.createElement('div');
 		menu.id = 'zk-float-entry-menu';
 		menu.style.cssText = 'position:fixed;right:' + Math.max(8, window.innerWidth - rect.left - 8) + 'px;bottom:' + Math.max(8, window.innerHeight - rect.top - 8) + 'px;width:168px;background:#fff;border:1px solid rgba(15,23,42,.06);border-radius:14px;z-index:2147483647;box-shadow:0 12px 36px rgba(15,23,42,.16);font-family:"Microsoft YaHei";font-size:13px;overflow:hidden;';
-		menu.innerHTML = '<div style="padding:9px 12px;cursor:pointer;color:#c33;" data-act="hide">🙈 隐藏浮钮（刷新恢复）</div>';
+		ncSetHTML(menu, '<div style="padding:9px 12px;cursor:pointer;color:#c33;" data-act="hide">🙈 隐藏浮钮（刷新恢复）</div>');
 		(document.body || document.documentElement).appendChild(menu);
 		var closeMenu = function () {
 			try { document.removeEventListener('click', onDocClick, true); } catch (e) {}
