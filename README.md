@@ -4,9 +4,9 @@
 > 配置只存本地浏览器，不上传。
 
 ![license](https://img.shields.io/badge/license-MIT-blue.svg)
-![version](https://img.shields.io/badge/version-3.0.4-brightgreen.svg)
+![version](https://img.shields.io/badge/version-3.0.5-brightgreen.svg)
 ![tampermonkey](https://img.shields.io/badge/Tampermonkey-4.19%2B-orange.svg)
-![size](https://img.shields.io/badge/size-~908KB-lightgrey.svg)
+![size](https://img.shields.io/badge/size-~910KB-lightgrey.svg)
 
 ---
 
@@ -386,16 +386,16 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 
 完整版本史（含实现细节）见 [CHANGELOG.md](CHANGELOG.md)。
 
-### v3.0.4（当前版本 · 2026-12-14）
+### v3.0.5（当前版本 · 2026-12-18）
+
+- 修复云同步几个隐患：新设备首次开启自动同步先拉云端，不再用空白配置覆盖；导入/下载不再改同步目标；本地与云端一致时不再反复上传。
+- 网址屏蔽名单在各搜索引擎恢复生效；百度链接解析只在相关开关开启时发请求。
+- 自定义图标消毒改走解析重建，堵住绕过写法；划词设置页空值不再崩面板，下拉浮层关闭更可靠。
+- 验证码失败不再缓存、B站评论排序切换即时生效、YouTube 广告加速后恢复原倍速。
+
+### v3.0.4（2026-12-14）
 
 - 控制面板的按钮、开关标签和类目文字改为不可选中，快速点击时不会再把文字选上；输入框仍可正常复制粘贴。
-
-### v3.0.3（2026-12-14）
-
-- 补漏与回归修复：google.com.hk 搜索处理真正生效、下拉浮层滚动不再误关、报错提示不再被撤销提示吞掉、干净复制覆盖日韩文与句末标点。
-- 验证码识别缓存改为按引擎/题型区分并设上限，算术题 Token 不再被误编码；手动添加规则可按 Esc 取消。
-- B站评论加载更稳（切排序不串话、离开视频页不再拉旧评论），直播画质取最高档；YouTube 切视频自动重置旋转/翻转。
-- 一批小修：翻译缓存按目标语言区分、发音不重叠、设置输入格式校验、看板标注统计时间窗、Bing/微信/豆瓣判定收窄。
 
 更早版本见 [CHANGELOG.md](CHANGELOG.md)。
 
@@ -439,6 +439,6 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 
 ---
 
-**最后更新**：2026-12-14
-**当前版本**：v3.0.4
+**最后更新**：2026-12-18
+**当前版本**：v3.0.5
 **作者**：bigoceans
