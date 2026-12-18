@@ -9186,12 +9186,10 @@
 								{ name: '月光蓝',   rgb: '214,228,240' },
 								{ name: '秋日米棕', rgb: '238,220,190' }
 							] },
-						{ k: 'baidueyestrength', p:'eyecare', t: '护眼强度', d: '护眼蒙版的深浅：柔和 / 标准 / 增强，档位越高画面越柔和', type: 'select', opts: [['soft','柔和'],['standard','标准'],['strong','增强']] },
 						{ k: 'baidueyerest', p:'eyecare', t: '护眼休息提醒', d: '开启护眼模式后，每 20 分钟提醒你远眺 20 秒（20-20-20 法则）' },
 
 						{ k: 'baidueyeSunAuto', p:'eyecare', t: '日出日落自动开关', d: '按日出日落自动开关护眼模式：日落后自动开、日出后自动关；经纬度留空时按本机时区估算' },
-						{ k: 'baidueyeLat', p:'eyecare', t: '纬度（日出日落）', d: '纬度（-90 ~ 90，如 31.23）；留空则按本机时区估算', type: 'text', tip: '如 31.23，留空按时区估算' },
-						{ k: 'baidueyeLon', p:'eyecare', t: '经度（日出日落）', d: '经度（-180 ~ 180，如 121.47）；留空则按本机时区估算', type: 'text', tip: '如 121.47，留空按时区估算' },
+						{ k: 'baidueyeLat', p:'eyecare', t: '经纬度（日出日落）', d: '留空按本机时区估算；填了按真实日出日落', type: 'latlon' },
 						{ k: 'baidueyeFade', p:'eyecare', t: '渐变过渡', d: '护眼开关时色温/透明度 0.6 秒平滑过渡，不刺眼' },
 
 						{ k: 'darkMode', al:'dark mode', t: '暗黑模式', d: '全站深色主题（与护眼模式二选一即可，可同时开但建议只用一种）' },
@@ -9205,8 +9203,7 @@
 						{ k: 'kg360ed', p:'360', t: '360 广告过滤', d: '过滤 360 搜索及子站广告' },
 						{ k: 'kgbinged', p:'bing', t: 'Bing 广告过滤', d: '过滤 Bing 搜索广告' },
 						{ k: 'kgyandexed', p:'yandex', t: 'Yandex 广告过滤', d: '过滤 Yandex 搜索广告' },            { k: 'serpCard', p:'serp', al:'card 美化 卡片 baidu google bing 360 yandex', t: '搜索卡片美化', d: '百度 / Google / Bing / 360 / Yandex 搜索结果统一卡片式布局' },
-						{ k: 'serpColumns', p:'serp', al:'layout 双列 排版 columns', t: '搜索结果列数', d: '五大搜索引擎结果页列数（双列仅桌面宽屏，窄屏自动回单列）', type: 'select', opts: [['single','单列'],['double','双列']] },
-						{ k: 'serpAlign', p:'serp', al:'align 居中 居左 居右 对齐', t: '搜索结果对齐', d: '结果区在页面中的位置：居左（原生）/ 居中 / 居右，仅桌面宽屏', type: 'select', opts: [['left','居左'],['center','居中'],['right','居右']] },
+						{ k: 'serpColumns', p:'serp', al:'layout 双列 排版 columns align 居中', t: '搜索排版', d: '列数与对齐（双列/对齐仅桌面宽屏，窄屏自动回单列居左）', type: 'serplayout' },
 						{ k: 'baidulogo', p:'baidu', t: '搜索结果网站图标', d: '在搜索结果中显示网站 favicon' },
 						{ k: 'baidulianjie', p:'baidu', t: '链接直达优化', d: '跳过百度跳转链接，直达原始网页' },
 						{ k: 'baiduhot', p:'baidu', t: '隐藏热搜 / AI 栏', d: '隐藏百度热搜推荐和 AI 辅助侧边栏' },
@@ -9220,8 +9217,7 @@
 						{ k: 'kgbiliQuality', p:'bili', t: 'B站画质解锁', d: '未登录状态解锁 1080P 画质选项' },
 						{ k: 'kgbiliLogin', p:'bili', t: 'B站绕过登录', d: '关闭登录弹窗和"请登录后观看"提示' },
 
-						{ k: 'biliDanmaku', p:'bili', t: 'B站弹幕过滤', d: '按关键词/正则过滤 B站弹幕（仅 DOM 渲染的弹幕行；Canvas 弹幕请配合 B站自带屏蔽词）' },
-						{ k: 'biliDanmakuKeywords', p:'bili', t: '弹幕过滤词', d: '弹幕过滤词：换行/分号/逗号分隔；/正则/ 或 /正则/i 为正则匹配', type: 'text', tip: '关键词或 /正则/，换行或分号分隔' },
+						{ k: 'biliDanmaku', p:'bili', t: 'B站弹幕过滤', d: '按右侧关键词/正则过滤 DOM 弹幕行', type: 'danmaku' },
 
 						{ k: 'biliComments', p:'bili', t: 'B站未登录评论', d: '没登录也能看视频评论：最热/最新、无限加载，只读不发言' },
 						{ k: 'biliNoPause', p:'bili', t: 'B站防自动暂停', d: '拦住未登录自动暂停和登录弹窗；自己点的暂停照常生效' },
@@ -9493,7 +9489,7 @@
 		}
 
 		function buildSwitch(item, val) {
-			const help = '';
+			const help = getHELP()[item.k] ? '<span class="zk-set-help" data-help="' + escAttr(item.k) + '" title="' + t('panel.helpTip') + '">?</span>' : '';
 			let ctrl = '';
 			if (item.type === 'schedule') {
 				const _cfgAll = getConfig().baidu;
@@ -9501,6 +9497,15 @@
 					+ '<input type="time" class="zk-sched-time" data-key="baidueyeScheduleOn" value="' + escAttr(_cfgAll.baidueyeScheduleOn || '07:00') + '">'
 					+ '<span class="zk-sched-sep">→</span>'
 					+ '<input type="time" class="zk-sched-time" data-key="baidueyeScheduleOff" value="' + escAttr(_cfgAll.baidueyeScheduleOff || '22:00') + '"></div>';
+			} else if (item.type === 'latlon') {
+				const _c = getConfig().baidu;
+				ctrl = '<div class="zk-sched"><input type="text" class="zk-set-text zk-pair" data-key="baidueyeLat" inputmode="decimal" placeholder="纬度 31.23" value="' + escAttr(_c.baidueyeLat || '') + '"><input type="text" class="zk-set-text zk-pair" data-key="baidueyeLon" inputmode="decimal" placeholder="经度 121.47" value="' + escAttr(_c.baidueyeLon || '') + '"></div>';
+			} else if (item.type === 'serplayout') {
+				const _c = getConfig().baidu;
+				ctrl = '<div class="zk-sched"><select class="zk-set-select zk-pair" data-key="serpColumns"><option value="single"' + (_c.serpColumns !== 'double' ? ' selected' : '') + '>单列</option><option value="double"' + (_c.serpColumns === 'double' ? ' selected' : '') + '>双列</option></select><select class="zk-set-select zk-pair" data-key="serpAlign"><option value="left"' + (_c.serpAlign === 'left' || !_c.serpAlign ? ' selected' : '') + '>居左</option><option value="center"' + (_c.serpAlign === 'center' ? ' selected' : '') + '>居中</option><option value="right"' + (_c.serpAlign === 'right' ? ' selected' : '') + '>居右</option></select></div>';
+			} else if (item.type === 'danmaku') {
+				const _c = getConfig().baidu;
+				ctrl = '<div class="zk-sched"><label class="zk-set-switch"><input type="checkbox" ' + (val ? 'checked' : '') + '><span class="zk-set-slider"></span></label><input type="text" class="zk-set-text zk-pair" data-key="biliDanmakuKeywords" placeholder="过滤词 /正则/" value="' + escAttr(_c.biliDanmakuKeywords || '') + '"></div>';
 			} else if (item.type === 'select') {
 				ctrl = `<select class="zk-set-select" data-key="${item.k}">` +
 					(item.opts || []).map(o => `<option value="${escAttr(o[0])}" ${(val === o[0]) ? 'selected' : ''}>${escHtml(o[1])}</option>`).join('') +
@@ -9535,7 +9540,8 @@
 							'" style="background:rgb(' + escAttr(p.rgb) + ')"></button>';
 					}).join('') + '</div>';
 				}
-				ctrl = '<div class="zk-set-color-wrap">' + _presets +
+				const _st = getConfig().baidu.baidueyestrength || 'standard';
+				ctrl = '<div class="zk-set-color-wrap"><select class="zk-set-select zk-pair" data-key="baidueyestrength"><option value="soft"' + (_st === 'soft' ? ' selected' : '') + '>柔和</option><option value="standard"' + (_st === 'standard' ? ' selected' : '') + '>标准</option><option value="strong"' + (_st === 'strong' ? ' selected' : '') + '>增强</option></select>' + _presets +
 					'<div class="zk-set-color"><input type="color" value="' + escAttr(ncRgbToHex(rgba)) + '"><span>' + escHtml(rgba) + '</span></div></div>';
 			} else if (item.type === 'range') {
 
@@ -9598,7 +9604,7 @@
 				}
 
 				if (sec.note) {
-					const helps = '';
+					const helps = (sec.noteHelp || []).filter(k => getHELP()[k]).map(k => '<span class="zk-set-help" data-help="' + escAttr(k) + '" title="' + t('panel.helpTip') + '">?</span>').join('');
 					h += `<div class="zk-set-note">${tp('panel.kbdHint', sec.note)}${helps}</div>`;
 				}
 				h += '</div>';
@@ -9620,7 +9626,7 @@
 			}
 			let h = '';
 			for (const ls of listSections) {
-				const help = '';
+				const help = getHELP()[ls.key] ? '<span class="zk-set-help" data-help="' + escAttr(ls.key) + '" title="' + t('panel.helpTip') + '">?</span>' : '';
 				const actions = ls.actions ? `<div class="zk-set-list-actions">` + ls.actions.map(a => `<button type="button" class="zk-set-list-action-btn" data-action="${a.id}">${a.label}</button>`).join('') + `</div>` : '';
 				const swRow = ls.switch ? buildSwitch(ls.switch, PROXY_SWITCH[ls.switch.k] ? readProxy(PROXY_SWITCH[ls.switch.k]) : baidu[ls.switch.k]) : '';
 
@@ -9811,7 +9817,7 @@
 			.zk-set-section{display:none;animation:zkSetSectionIn .25s ease}
 			.zk-set-section.active{display:block}
 			@keyframes zkSetSectionIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
-			.zk-sched{display:flex;align-items:center;gap:8px;flex:none}.zk-set-row:has(.zk-sched){flex-wrap:wrap}.zk-set-row:has(.zk-sched) .zk-set-row-info{min-width:220px;flex:1}.zk-sched-time{padding:7px 10px;border:1px solid var(--nc-field-bd);border-radius:10px;background:var(--nc-field);color:var(--nc-field-ink);font-size:13px}.zk-sched-sep{color:var(--nc-ink3)}.zk-fb-help{float:right;font-size:12px}.zk-fb-step{font-weight:700;margin:14px 0 6px;color:var(--nc-ink)}.zk-set-help{display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:linear-gradient(135deg,#1677ff,#38bdf8);color:#fff;font-size:10px;font-weight:700;font-family:Georgia,serif;cursor:pointer;margin-left:6px;flex-shrink:0;vertical-align:middle;transition:all .2s;box-shadow:0 2px 5px rgba(22,119,255,.2)}
+			.zk-pair{width:120px!important;max-width:120px!important}.zk-sched{display:flex;align-items:center;gap:8px;flex:none}.zk-set-row:has(.zk-sched){flex-wrap:wrap}.zk-set-row:has(.zk-sched) .zk-set-row-info{min-width:220px;flex:1}.zk-sched-time{padding:7px 10px;border:1px solid var(--nc-field-bd);border-radius:10px;background:var(--nc-field);color:var(--nc-field-ink);font-size:13px}.zk-sched-sep{color:var(--nc-ink3)}.zk-fb-help{float:right;font-size:12px}.zk-fb-step{font-weight:700;margin:14px 0 6px;color:var(--nc-ink)}.zk-set-help{display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:linear-gradient(135deg,#1677ff,#38bdf8);color:#fff;font-size:10px;font-weight:700;font-family:Georgia,serif;cursor:pointer;margin-left:6px;flex-shrink:0;vertical-align:middle;transition:all .2s;box-shadow:0 2px 5px rgba(22,119,255,.2)}
 			.zk-set-help:hover{transform:scale(1.1);box-shadow:0 3px 8px rgba(22,119,255,.3)}
       
 			#zk-set-help-backdrop{position:fixed;inset:0;background:rgba(15,23,42,.45);z-index:${NC_Z_TOP};display:none;align-items:center;justify-content:center;padding:20px;backdrop-filter:blur(14px) saturate(1.3);pointer-events:auto;border-radius:20px;overflow:hidden}
