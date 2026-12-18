@@ -4,9 +4,9 @@
 > 配置只存本地浏览器，不上传。
 
 ![license](https://img.shields.io/badge/license-MIT-blue.svg)
-![version](https://img.shields.io/badge/version-3.1.1-brightgreen.svg)
+![version](https://img.shields.io/badge/version-3.1.2-brightgreen.svg)
 ![tampermonkey](https://img.shields.io/badge/Tampermonkey-4.19%2B-orange.svg)
-![size](https://img.shields.io/badge/size-~921KB-lightgrey.svg)
+![size](https://img.shields.io/badge/size-~923KB-lightgrey.svg)
 
 ---
 
@@ -351,16 +351,13 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 
 完整版本史（含实现细节）见 [CHANGELOG.md](https://github.com/bigoceans/NetClean/blob/main/CHANGELOG.md)。
 
-### v3.1.1（当前版本 · 2026-12-18）
+### v3.1.2（当前版本 · 2026-12-18）
+
+- 修复一批稳定性问题：搜索页样式泄漏、云同步覆盖、微博/知乎误处理、条款拒绝误记等。
+
+### v3.1.1（2026-12-18）
 
 - 本站推荐按权重排序：去广告与功能类在前，美化排版在后。
-
-### v3.1.0（2026-12-18）
-
-- 搜索结果排版：新增列数（单列 / 双列）与对齐（居左 / 居中 / 居右）选项，五大搜索引擎统一卡片美化开关。感谢反馈。
-- 翻页、无刷新换页与自动翻页追加后，美化与排版自动跟上，不再丢失。
-- 本站推荐栏支持下拉项、独立滚动，滚动条与面板统一；点面板左上角版本号可检查更新。
-
 
 ## 🗓️ Roadmap
 
@@ -397,5 +394,5 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 ---
 
 **最后更新**：2026-12-18
-**当前版本**：v3.1.1
+**当前版本**：v3.1.2
 **作者**：bigoceans

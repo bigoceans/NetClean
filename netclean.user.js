@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         全网净化大师 NetClean — 广告过滤 + 划词搜索 + 搜索美化
 // @namespace    https://github.com/bigoceans
-// @version      3.1.1
+// @version      3.1.2
 // @author       bigoceans
 // @description  全站广告/弹窗屏蔽（百度/Google/Bing/360/知乎/微博/B站/优酷/腾讯视频/微信公号/YouTube 等 21 个站点）+ 搜索结果卡片式美化、关键词网址过滤、干净复制、暗黑护眼模式 + 视频倍速、B站画质解锁、YouTube 旋转/翻转/填充、linux.do 社区增强（楼层号 / 新标签 / 分享）+ 划词搜索（多引擎 + 划词翻译，默认开启）。支持配置导入/导出/WebDAV 同步、零数据外传；详细隐私声明与功能说明见主页 README。
 // @icon64       data:image/png;base64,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
@@ -51,6 +51,11 @@
 // @connect      jianguoyun.com
 // @connect      github.com
 // @connect      greasyfork.org
+// @connect      yandex.ru
+// @connect      1drv.com
+// @connect      sharepoint.com
+// @connect      microsoftpersonalcontent.com
+// @connect      api.deepl.com
 // 说明：本脚本不预授权任何第三方识别/解析服务。你在面板里自行填写的接口域名，
 //   首次调用时管理器会弹窗询问是否允许访问，选「允许」即可（不填则永不发起请求）。
 // @connect      dropboxapi.com
@@ -70,7 +75,7 @@
 
   const HREF = () => location.href;
   const IS_MOBILE = /(phone|pad|pod|iPhone|iPod|ios|iPad|Android|Mobile|BlackBerry|IEMobile|MQQBrowser|JUC|Fennec|wOSBrowser|BrowserNG|WebOS|Symbian|Windows Phone)/i.test(navigator.userAgent);
-  const VERSION = '3.1.1';
+  const VERSION = '3.1.2';
 
   const NC_DOC = {
     readme: 'https://github.com/bigoceans/NetClean/blob/main/README.md',
@@ -797,15 +802,16 @@
     const out = {};
     const keys = new Set([].concat(Object.keys(base || {}), Object.keys(over || {})));
     keys.forEach(function(k) {
+      if (k === '__proto__' || k === 'constructor' || k === 'prototype') return;
       if (base && typeof base[k] === 'object' && base[k] !== null && !Array.isArray(base[k]) &&
           over && typeof over[k] === 'object' && over[k] !== null && !Array.isArray(over[k])) {
         out[k] = deepMerge(base[k], over[k]);
       } else if (over && Object.prototype.hasOwnProperty.call(over, k)) {
         out[k] = (over[k] !== null && typeof over[k] === 'object' && !Array.isArray(over[k]))
-          ? JSON.parse(JSON.stringify(over[k])) : over[k];
+          ? JSON.parse(JSON.stringify(over[k])) : (Array.isArray(over[k]) ? JSON.parse(JSON.stringify(over[k])) : over[k]);
       } else {
         out[k] = (base && typeof base[k] === 'object' && !Array.isArray(base[k]))
-          ? JSON.parse(JSON.stringify(base[k])) : base[k];
+          ? JSON.parse(JSON.stringify(base[k])) : (Array.isArray(base[k]) ? JSON.parse(JSON.stringify(base[k])) : base[k]);
       }
     });
     return out;
@@ -1198,8 +1204,8 @@
   let _s2tData = null;
   function getS2TData() {
     if (_s2tData) return _s2tData;
-  const S2T_FROM = '万与专业东丝丢两严个临为举么义乐习书乱于云产亲仅从仓们价众优会传伤体余侧俩储关内册写冲决况冻净准减几凭凶击划则刚创删别剧务动劲劳势匀区协单占卫却历压厌参双发变叠台叶号后吗听启员响哔唤团围国图圆场坏块坚坛墙声壳处备复够头夸夹夺学宁实审宽对导将尔尝尽层属师带帧帮幂干并广库应废开异弃张弹强归当录彻征径忆怀态总恒恶悬惯懒战户扑执扩扫扰抛抢护报担拟拢拦拨择挂挡挤捞损换据携摊撑攒敛数断无旧时昼显晓晖暂术机杀杂权杠条来极构标栈栏树样档桥检楼榄槛横欢残毕汇污没泄浅测浏浓渐温游溃滚滞满滤灯点炼烁烂热爱状独环现电画癣盐监盖盘着码础确碍离种积称稳竖竞笔签简类紧红约级纬纯纳纵纸纹线组细终绍经绑结绕绘给络绝统继续维绿缀缓编缘缝缩网职联肿胀胜胶脉脏脑脚脱腾节范荐获营蓝虚虽补装见观规视览觉触计认讨让训议讯记许论设访证评识诊词译试诚话询该详语误说请诺读课谁调谓谨负责败账质购贴贵费资赋赖赞赶趋踪车轨转轮软轴轻载较辅辑输辖辞边达迁过运还这进远违连迟迹适选递逻遗邮邻采释里鉴针钉钟钥钩钮钳银铺链销锁错锚键镜长门闪闭问闲间闸阅阈队阳阴阶际陈险随隐隶难静韩页顶项顺须顾顿预领频题颜额风飘飞饼馈马驱驻验黄齐齿汉丑';
-  const S2T_TO   = '萬與專業東絲丟兩嚴個臨為舉麼義樂習書亂於雲產親僅從倉們價眾優會傳傷體餘側倆儲關內冊寫衝決況凍淨準減幾憑兇擊劃則剛創刪別劇務動勁勞勢勻區協單佔衛卻歷壓厭參雙發變疊臺葉號後嗎聽啟員響嗶喚團圍國圖圓場壞塊堅壇牆聲殼處備復夠頭誇夾奪學寧實審寬對導將爾嘗盡層屬師帶幀幫冪幹並廣庫應廢開異棄張彈強歸當錄徹徵徑憶懷態總恆惡懸慣懶戰戶撲執擴掃擾拋搶護報擔擬攏攔撥擇掛擋擠撈損換據攜攤撐攢斂數斷無舊時晝顯曉暉暫術機殺雜權槓條來極構標棧欄樹樣檔橋檢樓欖檻橫歡殘畢匯汙沒洩淺測瀏濃漸溫遊潰滾滯滿濾燈點煉爍爛熱愛狀獨環現電畫癬鹽監蓋盤著碼礎確礙離種積稱穩豎競筆籤簡類緊紅約級緯純納縱紙紋線組細終紹經綁結繞繪給絡絕統繼續維綠綴緩編緣縫縮網職聯腫脹勝膠脈髒腦腳脫騰節範薦獲營藍虛雖補裝見觀規視覽覺觸計認討讓訓議訊記許論設訪證評識診詞譯試誠話詢該詳語誤說請諾讀課誰調謂謹負責敗賬質購貼貴費資賦賴贊趕趨蹤車軌轉輪軟軸輕載較輔輯輸轄辭邊達遷過運還這進遠違連遲跡適選遞邏遺郵鄰採釋裡鑑針釘鍾鑰鉤鈕鉗銀鋪鏈銷鎖錯錨鍵鏡長門閃閉問閒間閘閱閾隊陽陰階際陳險隨隱隸難靜韓頁頂項順須顧頓預領頻題顏額風飄飛餅饋馬驅駐驗黃齊齒漢醜';
+  const S2T_FROM = '万与专业东丝丢两严个临为举么义乐习书乱于云产亲仅从仓们价众优会传伤体余侧俩储关内册写冲决况冻净准减几凭凶击划则刚创删别剧务动劲劳势匀区协单占卫却历压厌参双发变叠台叶号后吗听启员响哔唤团围国图圆场坏块坚坛墙声壳处备复够头夸夹夺学宁实审宽对导将尔尝尽层属师带帧帮幂干并广库应废开异弃张弹强归当录彻征径忆怀态总恒恶悬惯懒战户扑执扩扫扰抛抢护报担拟拢拦拨择挂挡挤捞损换据携摊撑攒敛数断无旧时昼显晓晖暂术机杀杂权杠条来极构标栈栏树样档桥检楼榄槛横欢残毕汇污没泄浅测浏浓渐温游溃滚滞满滤灯点炼烁烂热爱状独环现电画癣盐监盖盘着码础确碍离种积称稳竖竞笔签简类紧红约级纬纯纳纵纸纹线组细终绍经绑结绕绘给络绝统继续维绿缀缓编缘缝缩网职联肿胀胜胶脉脏脑脚脱腾节范荐获营蓝虚虽补装见观规视览觉触计认讨让训议讯记许论设访证评识诊词译试诚话询该详语误说请诺读课谁调谓谨负责败账质购贴贵费资赋赖赞赶趋踪车轨转轮软轴轻载较辅辑输辖辞边达迁过运还这进远违连迟迹适选递逻遗邮邻采释里鉴针钉钟钥钩钮钳银铺链销锁错锚键镜长门闪闭问闲间闸阅阈队阳阴阶际陈险随隐隶难静韩页顶项顺须顾顿预领频题颜额风飘飞饼馈马驱驻验黄齐齿汉丑饰铁';
+  const S2T_TO   = '萬與專業東絲丟兩嚴個臨為舉麼義樂習書亂於雲產親僅從倉們價眾優會傳傷體餘側倆儲關內冊寫衝決況凍淨準減幾憑兇擊劃則剛創刪別劇務動勁勞勢勻區協單佔衛卻歷壓厭參雙發變疊臺葉號後嗎聽啟員響嗶喚團圍國圖圓場壞塊堅壇牆聲殼處備復夠頭誇夾奪學寧實審寬對導將爾嘗盡層屬師帶幀幫冪幹並廣庫應廢開異棄張彈強歸當錄徹徵徑憶懷態總恆惡懸慣懶戰戶撲執擴掃擾拋搶護報擔擬攏攔撥擇掛擋擠撈損換據攜攤撐攢斂數斷無舊時晝顯曉暉暫術機殺雜權槓條來極構標棧欄樹樣檔橋檢樓欖檻橫歡殘畢匯汙沒洩淺測瀏濃漸溫遊潰滾滯滿濾燈點煉爍爛熱愛狀獨環現電畫癬鹽監蓋盤著碼礎確礙離種積稱穩豎競筆籤簡類緊紅約級緯純納縱紙紋線組細終紹經綁結繞繪給絡絕統繼續維綠綴緩編緣縫縮網職聯腫脹勝膠脈髒腦腳脫騰節範薦獲營藍虛雖補裝見觀規視覽覺觸計認討讓訓議訊記許論設訪證評識診詞譯試誠話詢該詳語誤說請諾讀課誰調謂謹負責敗賬質購貼貴費資賦賴贊趕趨蹤車軌轉輪軟軸輕載較輔輯輸轄辭邊達遷過運還這進遠違連遲跡適選遞邏遺郵鄰採釋裡鑑針釘鍾鑰鉤鈕鉗銀鋪鏈銷鎖錯錨鍵鏡長門閃閉問閒間閘閱閾隊陽陰階際陳險隨隱隸難靜韓頁頂項順須顧頓預領頻題顏額風飄飛餅饋馬驅駐驗黃齊齒漢醜飾鐵';
 
   const S2T_WORDS = [['复制', '複製'], ['重复', '重複'], ['复选', '複選'], ['回复', '回覆'], ['复杂', '複雜'], ['干净', '乾淨'], ['签名', '簽名'], ['软件', '軟體'], ['硬件', '硬體'], ['鼠标', '滑鼠'], ['内存', '記憶體'], ['视频', '視頻']];
     _s2tData = { FROM: S2T_FROM, TO: S2T_TO, WORDS: S2T_WORDS };
@@ -1535,7 +1541,7 @@
       if (exportCfg.cloudSync) exportCfg.cloudSync.password = '';
       const _willEncrypt = (cs.type === 'webdav' && cs.protect && cs.password);
       if (!_willEncrypt) ncStripSecrets(exportCfg);
-      let body = JSON.stringify(exportCfg, null, 2);
+      let body = JSON.stringify(ncBuildExportPayload(exportCfg), null, 2);
       if (_willEncrypt) body = await ncEncryptConfig(body, cs.password);
       const mainName = (cs.path || NC_CFG_PATH).split('/').pop() || 'netclean-config-v6.json';
       const r = await p.create(cfg, body, mainName, { overwrite: true });
@@ -1648,7 +1654,10 @@
 
   function webdavResolveUrl(url, server) {
     if (!url) return url;
-    if (/^https?:\/\//i.test(url)) return url;
+    if (/^https?:\/\//i.test(url)) {
+      try { if (new URL(url).origin !== new URL(server).origin) return server.replace(/\/+$/, '') + '/'; } catch (e) {}
+      return url;
+    }
     let base = (server || '').trim().replace(/[\\]+/g, '/');
     if (!/^https?:\/\//i.test(base)) base = 'https://' + base;
     let origin;
@@ -1775,7 +1784,7 @@
         return;
       }
       if (!res.ok) { setStatus(res.msg, 'err'); return; }
-      if (!res.files.length) { setStatus('该目录下暂无文件。可点下方「➕ 立即备份当前配置」创建第一个云备份。', ''); return; }
+      if (!res.files.length) { setStatus('该目录下暂无文件。可点下方「➕ 立即备份当前配置」创建第一个云备份。', ''); renderList([], res.mainName); return; }
       renderList(res.files, res.mainName);
     }
     function renderList(files, mainName) {
@@ -2126,7 +2135,7 @@
           const r = await this._request(cs.oauthToken, {
             url: 'https://content.dropboxapi.com/2/files/upload',
             method: 'POST',
-            headers: { 'Dropbox-API-Arg': _arg },
+            headers: { 'Dropbox-API-Arg': _arg, 'Content-Type': 'application/octet-stream' },
             data: body
           });
           if (r.status === 409) {
@@ -2135,7 +2144,7 @@
             const r2 = await this._request(cs.oauthToken, {
               url: 'https://content.dropboxapi.com/2/files/upload',
               method: 'POST',
-              headers: { 'Dropbox-API-Arg': _arg },
+              headers: { 'Dropbox-API-Arg': _arg, 'Content-Type': 'application/octet-stream' },
               data: body
             });
             if (r2.status < 200 || r2.status >= 300) return { ok: false, msg: '备份失败 HTTP ' + r2.status };
@@ -2444,7 +2453,7 @@
     const exportCfg = JSON.parse(JSON.stringify(cfg));
     if (exportCfg.cloudSync) exportCfg.cloudSync.password = '';
     if (!((cs.type === 'webdav') && cs.protect && cs.password)) ncStripSecrets(exportCfg);
-    let body = JSON.stringify(exportCfg, null, 2);
+    let body = JSON.stringify(ncBuildExportPayload(exportCfg), null, 2);
     if ((cs.type === 'webdav') && cs.protect && cs.password) {
       try { body = await ncEncryptConfig(body, cs.password); }
       catch (e) { return { ok: false, msg: '加密失败：' + ((e && e.message) || e) }; }
@@ -4056,14 +4065,13 @@
     const scopes = [];
     if (cfg.serpCard !== false && inHost('baidu.com') && /(\/s\?|&wd=|\?wd=|&word=)/.test(HREF()) && !inHref('&rtt=')) {
       scopes.push(IS_MOBILE ? '#results' : '#content_left');
-      if (!IS_MOBILE) GM_addStyle('#container,#wrapper{background:#fff!important}');
     }
     if (cfg.serpCard !== false && (inHost('google.com') || inHost('google.com.hk')) && inHref('/search?')) scopes.push('#rso');
     if (cfg.serpCard !== false && inHost('bing.com') && inHref('/search?') && inHref('q=')) scopes.push('#b_results');
     if (cfg.serpCard !== false && inHost('so.com') && inHref('so.com/s')) scopes.push(IS_MOBILE ? '[class^="g-card res-list"].' + NC_CARD_CLS : '#container');
     if (cfg.serpCard !== false && inHost('yandex.com') && inHref('/search/') && inHref('text=')) scopes.push('#search-result');
 
-    if (!window.__ncSerpWatch && /baidu\.com|google\.com|bing\.com|so\.com|yandex\.com/.test(HOST)) {
+    if (!window.__ncSerpWatch && /(^|\.)(baidu\.com|google\.com|bing\.com|so\.com|yandex\.com)$/.test(HOST)) {
       window.__ncSerpWatch = setInterval(() => {
         try {
           window.__ncSerpHref = HREF(); injectSearchBeautifyCSS();
@@ -4071,7 +4079,7 @@
 
           try {
             const _c = getScriptCfg();
-            if (!IS_MOBILE && (_c.serpColumns === 'double' || _c.serpAlign === 'center' || _c.serpAlign === 'right')) {
+            if (!IS_MOBILE && _c.serpCard !== false && !isPaused() && (_c.serpColumns === 'double' || _c.serpAlign === 'center' || _c.serpAlign === 'right')) {
               const _root = document.querySelector('#content_left,#rso,#b_results,#search-result,#container');
               if (_root) {
                 const _w = _c.serpColumns === 'double' ? '1180px' : '860px';
@@ -4098,6 +4106,7 @@
 
     const cardSel = scopes.map(s => s.indexOf(NC_CARD_CLS) >= 0 ? s : s + ' .' + NC_CARD_CLS).join(', ');
     let css = ncCardCss(cardSel);
+    if (!IS_MOBILE && inHost('baidu.com')) css += '#container,#wrapper{background:#fff!important}';
     if (IS_MOBILE) css += ncMobileCardCss(cardSel);
     else if (cfg.serpColumns === 'double' || cfg.serpAlign === 'center' || cfg.serpAlign === 'right') {
       const roots = scopes.filter(s => s.indexOf(NC_CARD_CLS) < 0).join(',');
@@ -4451,6 +4460,7 @@
       for (let j = 0; j < added.length; j++) {
         const n = added[j];
         if (!n || n.nodeType !== 1) continue;
+        if (n.getAttribute && n.getAttribute('data-nc-ignore')) continue;
         if (_NC_OBS_SKIP_TAGS[n.tagName]) continue;
         if (n.closest && n.closest('svg')) continue;
         return true;
@@ -4800,7 +4810,7 @@
             const m = resp.responseText.match(/URL='([^']*)'/);
             if (!m) return;
             const realUrl = m[1];
-            if (cfg.baidulianjie) h3link.href = realUrl;
+            if (cfg.baidulianjie && /^https?:\/\//i.test(realUrl)) h3link.href = realUrl;
 
             if (ncContentBlock(cfg)) {
               if (_urlHit(realUrl)) { item.remove(); return; }
@@ -4874,7 +4884,8 @@
 
       const text = item.textContent || '';
       if (ncContentBlock(cfg) && _urlHit(url)) { item.remove(); return; }
-      if (_kwHit(text)) { item.remove(); return; }
+      if (ncContentBlock(cfg) && _kwHit(text)) { item.style.display = 'none'; item.setAttribute('data-nc-wb-hidden','1'); return; }
+      if (cfg.kgweiboed && /(^|\s)(广告|推广|推荐)(\s|$)/.test(text.slice(0,80))) { item.style.display = 'none'; item.setAttribute('data-nc-wb-hidden','1'); return; }
     });
   }
 
@@ -4924,7 +4935,7 @@
   }
 
   function process360() {
-    if (!inHost('so.com')) return;
+    if (!inHost('so.com') && !inHost('360kan.com')) return;
     const cfg = getScriptCfg();
 
     ncTagResultUnits();
@@ -4969,7 +4980,7 @@
         if (_kwHit(text)) { item.remove(); return; }
         const link = $('a', item);
         if (link) {
-          let url = decodeURIComponent(link.href.replace(/https:\/\/m\.so\.com\/jump\?u=/g, ''));
+          let url = link.href; try { const _u = new URL(link.href); const _j = _u.searchParams.get('u'); if (_j && /^https?:\/\//i.test(_j)) url = _j; } catch (e) {}
           link.href = url;
           if (_urlHit(url)) { item.remove(); return; }
         }
@@ -5300,9 +5311,10 @@
     if (!inHost('zhihu.com')) return;
     const cfg = getScriptCfg();
 
-    if (inHref('link.zhihu.com/?target=')) {
+    if (cfg.linkBypass && inHref('link.zhihu.com/?target=')) {
       const linkP = $('p.link');
-      if (linkP) { location.replace(linkP.textContent.trim()); return; }
+      const _t = linkP ? linkP.textContent.trim() : '';
+      if (/^https?:\/\//i.test(_t)) { location.replace(_t); return; }
     }
 
     if (cfg.zhihuLowQuality) ncApplyZhihuLowQuality();
@@ -5311,7 +5323,7 @@
 
     zhihuHookUserCollapse();
 
-    $$('.signFlowModal-container,.Modal-wrapper').forEach(el => {
+    $$('.signFlowModal-container').forEach(el => {
       const closeBtn = $('.Button.Modal-closeButton.Button--plain', el) || $('.Modal-closeButton', el);
       if (closeBtn) closeBtn.click();
       else el.remove();
@@ -6058,7 +6070,7 @@
     }
 
     if (cfg.weiboTimeline) ncApplyWeiboTimeline();
-    if (!ncContentBlock(cfg) && !cfg.kgweibomv) return;
+    if (!ncContentBlock(cfg) && !cfg.kgweibomv && !cfg.kgweiboed) return;
 
     $$('.vue-recycle-scroller__item-view').forEach(item => {
       const content = $('.wbpro-feed-content', item);
@@ -7443,7 +7455,7 @@
     try {
       const htmlEl = document.documentElement;
       if (!htmlEl) return false;
-      const cls = (htmlEl.className || '').replace(DARK_CLASS, '').replace('adc-hide-baiduhot', '');
+      const cls = (htmlEl.className || '').replace(DARK_CLASS, '').replace('adc-hide-baiduhot', '').replace('nc-ui-dark', '');
       if (/darkmode|dark-mode|theme-dark|night|\bdark\b/i.test(cls)) return true;
       const dt = htmlEl.getAttribute && (htmlEl.getAttribute('data-theme') || '');
       if (/dark/i.test(dt)) return true;
@@ -7465,7 +7477,7 @@
   }
   function ncParseSelectorRules(raw) {
     var out = [];
-    try { String(raw || '').split(/[;\n]+/).forEach(function (seg) {
+    try { String(raw || '').split(/\n+/).flatMap(function (line) { var parts=[],cur='',depth=0; for (var i=0;i<line.length;i++){var ch=line[i]; if(ch==='{')depth++; if(ch==='}')depth--; if(ch===';'&&depth<=0){parts.push(cur);cur='';}else cur+=ch;} parts.push(cur); return parts; }).forEach(function (seg) {
       var t = String(seg || '').trim(); if (!t) return;
       out.push(t.indexOf('{') >= 0 ? t : (t + '{display:none!important}'));
     }); } catch (e) {}
@@ -7553,7 +7565,7 @@
   function ncHostMatch(list, host) {
     if (!Array.isArray(list) || !host) return false;
     var h = String(host).toLowerCase();
-    return list.indexOf('*') >= 0 || list.indexOf(h) >= 0;
+    return list.some(function (x) { x = String(x).toLowerCase(); return x === '*' || x === h; });
   }
   function ncSiteOverride(cfg, key, host) {
     try { var ov = cfg && cfg.siteOverrides && cfg.siteOverrides[key]; if (!ov) return undefined;
@@ -9094,8 +9106,8 @@
       } catch (e) {}
     }
     function autoSave(key, val, immediate) {
-      baidu[key] = val;
-      setConfig(cfg);
+      const _c = getConfig(); _c.baidu[key] = val; baidu[key] = val;
+      setConfig(_c);
       if (immediate) { try { flushConfig(); } catch (e) {} }
       pulseSaved();
     }
@@ -10759,7 +10771,7 @@
         };
       });
       root.querySelector('.zkcs-type').onchange = function() {
-        cs.type = this.value;
+        cs.type = this.value; cs.oauthToken = ''; cs.gistToken = '';
         persist();
         buildCloudSyncUI(root);
       };
@@ -12593,6 +12605,7 @@
         reader.onload = () => {
           try {
             const res = ncParseImported(JSON.parse(reader.result));
+            try { res.cfg.cloudSync = getConfig().cloudSync; ncPreserveLocalSecrets(res.cfg, getConfig()); } catch (e) {}
             setConfig(res.cfg);
             flushConfig();
 
@@ -12702,7 +12715,7 @@
     box._updatePauseUI = updatePauseUI;
     sr.querySelector('#zk-set-settings-close').addEventListener('click', close);
 
-    const ZK_KEEP_OPEN_IDS = ['zk-bk-mgr', 'zk-dlg', 'nc-modal'];
+    const ZK_KEEP_OPEN_IDS = ['zk-bk-mgr', 'zk-dlg', 'nc-modal', 'zk-cfg-hist', 'zk-toast'];
     function onDocClick(e) {
 
       if (e.isTrusted === false) return;
@@ -12792,7 +12805,7 @@
         _tnDrain();
       }
       function attrHit(el) {
-        const list = ['id', 'title', 'alt', 'name', 'className', 'src', 'placeholder'];
+        const list = ['id', 'title', 'alt', 'name', 'class', 'src', 'placeholder'];
         for (const a of list) {
           const v = el.getAttribute ? el.getAttribute(a) : (el[a] || '');
           if (!v) continue;
@@ -12877,7 +12890,7 @@
             if (src && (src.indexOf('http') === 0 || src.indexOf('//') === 0) && src.indexOf(window.location.host) === -1) {
               const abs = src.indexOf('//') === 0 ? window.location.protocol + src : src;
               try { ncNetLog(abs, 'captcha'); } catch (e) {}
-              GM_xmlhttpRequest({ url: abs, method: 'GET', responseType: 'blob', timeout: 10000,
+              GM_xmlhttpRequest({ url: abs, method: 'GET', responseType: 'blob', timeout: 10000, anonymous: true,
                 onload: (r) => { if (r.status !== 200) { reject('跨域拉取失败'); return; } const fr = new FileReader(); fr.onloadend = (e) => resolve(e.target.result.split(',')[1]); fr.readAsDataURL(r.response); },
                 onerror: () => reject('跨域拉取异常'), ontimeout: () => reject('跨域拉取超时') });
               return;
@@ -12968,7 +12981,7 @@
 
           try { ncNetLog(base + '/hello', 'captcha'); } catch (e) {}
           GM_xmlhttpRequest({ method: 'POST', url: base + '/hello', data: JSON.stringify(postData),
-            headers: { 'Content-Type': 'application/json; charset=UTF-8', 'path': window.location.href }, responseType: 'json', timeout: 20000,
+            headers: { 'Content-Type': 'application/json; charset=UTF-8', 'path': location.origin + location.pathname }, responseType: 'json', timeout: 20000,
             onload: (r) => {
               const d = r.response || {};
 
@@ -13201,7 +13214,7 @@
       }
       let lastRun = 0;
       function tick() {
-        if (!cap().captchaEnabled) return;
+        if (!ncEffOn(cap(), 'captchaEnabled', HOST)) return;
         const now = Date.now(); if (now - lastRun < 400) return; lastRun = now;
         try {
           const rules = getRules(); const key = urlKey();
@@ -13220,7 +13233,7 @@
       }
 
       async function forceRecognize() {
-        if (!cap().captchaEnabled) { topNotice('验证码识别未开启（请先在设置开启）', 4000); return; }
+        if (!ncEffOn(cap(), 'captchaEnabled', HOST)) { topNotice('验证码识别未开启（请先在设置开启）', 4000); return; }
         topNotice('正在识别当前页验证码…', 4000);
         let target = null;
         const rules = getRules(); const key = urlKey();
@@ -13890,7 +13903,7 @@
         if (e.onlyURL && e.id === 'open' && alwaysOpen) return true;
         return !(e.onlyURL && !looksLikeURL(text));
       });
-      if (!nodes.length) return;
+      if (!nodes.length && !getScriptCfg().selSearchShowTranslate && !alwaysOpen) return;
       bar = document.createElement('div');
       bar.id = 'sh-bar';
       const _bsr = shMount(bar, '');
@@ -14219,7 +14232,7 @@
       const salt = Date.now().toString();
       const sign = md5hex(appId + text + salt + key);
       const url = 'https://fanyi-api.baidu.com/api/trans/vip/translate?q=' + encodeURIComponent(text)
-        + '&from=auto&to=' + target + '&appid=' + appId + '&salt=' + salt + '&sign=' + sign;
+        + '&from=auto&to=' + ({ja:'jp',ko:'kor',fr:'fra',zh:'zh',en:'en'}[target] || target) + '&appid=' + appId + '&salt=' + salt + '&sign=' + sign;
       const data = await gmFetch(url);
       if (data.error_code) throw new Error('百度翻译错误 ' + data.error_code);
       return { text: (data.trans_result || []).map(r => r.dst).join('\n'), from: '' };
@@ -14732,7 +14745,7 @@
       }, 120);
     }, true);
     document.addEventListener('keyup', e => {
-      if (!(e.shiftKey || e.key === 'Control' || e.key === 'Meta' || e.key === 'A' || e.key.startsWith('Arrow'))) return;
+      if (!(e.shiftKey || e.key === 'Control' || e.key === 'Meta' || e.key === 'A' || (e.key || '').startsWith('Arrow'))) return;
       const info = readSelection(e);
       if (!info) return removeBar();
       const ae = document.activeElement;
@@ -14963,9 +14976,6 @@
     const dismissForSession = (notifyUser) => {
       card.remove();
       try { sessionStorage.setItem('adc_legal_skipped', VERSION); } catch (e) {}
-      if (LEGAL_ACCEPTED) {
-        try { GM_setValue('legalAcceptedHash', LEGAL_HASH); } catch (e) { dbg('[NetClean] 记录使用条款同意状态失败（下次进入会重复征询）', e); }
-      }
       if (notifyUser) zkToast(t('toast.notAccepted'), { type: 'warn', dur: 4200 });
     };
     skipBtn.onclick = () => dismissForSession(true);
