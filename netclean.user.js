@@ -50,6 +50,7 @@
 // @connect      api.mymemory.translated.net
 // @connect      jianguoyun.com
 // @connect      github.com
+// @connect      greasyfork.org
 // 说明：本脚本不预授权任何第三方识别/解析服务。你在面板里自行填写的接口域名，
 //   首次调用时管理器会弹窗询问是否允许访问，选「允许」即可（不填则永不发起请求）。
 // @connect      dropboxapi.com
