@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         全网净化大师 NetClean — 广告过滤 + 划词搜索 + 搜索美化
 // @namespace    https://github.com/bigoceans
-// @version      3.1.3
+// @version      3.1.4
 // @author       bigoceans
 // @description  全站广告/弹窗屏蔽（百度/Google/Bing/360/知乎/微博/B站/优酷/腾讯视频/微信公号/YouTube 等 21 个站点）+ 搜索结果卡片式美化、关键词网址过滤、干净复制、暗黑护眼模式 + 视频倍速、B站画质解锁、YouTube 旋转/翻转/填充、linux.do 社区增强（楼层号 / 新标签 / 分享）+ 划词搜索（多引擎 + 划词翻译，默认开启）。支持配置导入/导出/WebDAV 同步、零数据外传；详细隐私声明与功能说明见主页 README。
 // @icon64       data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAMAAAD04JH5AAAB/lBMVEUQaO8Xdfsuhv5KmP7+/v5mqf5aov4ifPsAAAA9kf9xsv4MXuSIuPzX5/6myvwDff4AAP/h7f6ZwvxVqv+31f4CVfx/f/8bgf87f/8ZdfoYePxNmf9pqv9////F3P0AP78MYegWdvwAqv9CivVPm/8PYucMYegMYOYYdfsYd/xjnPRpq/9lqf8AVaoTaO4PYugMYekXdv1Qmf9OmP5Zof9jrP9nqv9pq/5ysv+qqv8MXuQMXuQAf78A//86i/wuhf1OmP9Ckf9Omv9Zof9mqv9/v/9ws/9ys/8AP/8QXugOXuENX+MQYd4kSNokbdokbf8hfv8gff88jPs5iv0/n/9VVf9Bj/9aov9bov9usf9wsf+q//8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHgPevAAAAgHRSTlP+/v7+//7+/gD//f3///8FAf//BP8EAv4HLKotLgL/BK+FA/8VK4jQT27/g60DFkx0zlSEsBhUdLADb6MEAbPSe6XOkNIEkdEELlaALwcHB4G1TIEIA2Vm1ExmAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKLsTaAAAAYnSURBVHjaxZsHV+M4EIBHkmPLiZ1GCbB02IWFYxtsr7fteu93//9/3NiJE5eRLclxPI+XBbLP3zejkWSHJ5C52HuOL4//uXz2VTcTHZtwk/j75sOjU7zw2l6eB9kfN/E/PP73WXeZ8Gngzzd/ocPeZonAELPf/dytjXepENHLh1tYhaFKALPffVY/d5fmR4H/3KDCJi2wKbc+103edUvwM4frLblFCXySu4u+6ywLLtLwmcL7WymDRGD4n3xSp/CVmacNxKNFI8wEhpvyqWXurip3QeNjhXdya5gR+CQv7equXficwXUyCjDrv6c2fJO6EzVYCKxF47+k2abHx8A+SAT25K4R31XONl14HLfi9QAFXq+dfuzWnehm7Dje/x5NBYgG4LJbky6s4joaBJCbr7UGwHWXjI8GAWc/oMUX3RUWPh1fyj8krGEH2qZekx/14Ro8LytAg+xZCdZwCGwyXw5fiFPsgaddY/oy0L7wORd/okBxBBpP3Ed2HOKNhMcrLnzCjsPnp/BkVR0/TT3DR4NfYb4KNp17nj0V+A2SFmgS7pPwWOANfKzMvUE+52/BbTp3NTwOaC5336/Glwk0WHcdgWbrXiFQv+76fELAiMfjr9niLkzhRQHDdLkIwjAQ3F8kbojPCAjXFD8eORijcazAfWN4SkAYDzxm78wDq8Ct8DMB817jfhA6qQgDWwMQrs2W2sngY4WOZQUsphoXfYeI/qoEiPQti+CZC0TdPnaUERjh4wCzVQ67b90piXUTtoFAstLg8IdOaYTCjK8n4CfBXacyhDZbS8BPBxeORghPm14hkIVzTb66Bp6RgJ/DRxHqCYQ64FKBqN3ycIx1RzPWvRS8nE8KUMljBI52BEwjd1qAZsfPcSRqNKLbgGnycwK+ms/3SVK/Tw8C06JnBMrgGB262B3F74WmAQMST2ztig7kXNGHTIlk82+igCKcvLVSLAEhY4q5yZmKnw2orP00ujSmy5jinQ5LWAVmVkCHXjICeH36nX4FmBAo3UToQgeAbRyoBsdEoHIHpRcBDweaeSPFewYC3E5AsOlMVo1OJTwKzZtp1QBEFaAHwatmx8GtBWZ8pjDw9Pi6AsVx7kBqNbnQb0LIhaZAWHgIWPABGHh9TQGwE2CZrWg0PgGW4k8vFGSqtA56fF2BRYLrXZGs5/lLnnT6c4l+QQAovLZAQAgUUkoLBFCVupmAWxyC/HTKPi8L0OPrCnCiCdPXLTQhBz2+7iwo7ro4DRfXvSifhbAEgYBYiOYXJt/U42sLEAt+JzEgbsvSLQD1BaKeDylKHKJ8M4b6AoinxsAZTS9ObMdd0OWD7tM0o/cjgB65E4EuH7T5bEyCgLolG+vzQfPTBEaXoEN24KIAUF9gfjPtUV2wD7DvqOcg1BdI38tTN3+eVzIFoL5A9lmCqPbFhXoNgPoC+WeZ4pPouNiafSM+mPBZcTUKi79hYMIHEz5jGp8SnZjxwYhPtkFhgzDigxmfsYoPagJTPhjyGYzL+GNjPlQsP0T01fzpBACoLVDGLzGw4YM5n7FxWf2hvkAVn9FPo4EVHyz4tIElH2z4yHHpDQDqC2jxkZR9XA25LR/s+MjyUjcC+541Hyz5mckwZvZ8sOez5G6sY778KQTM+LNGmA2/LR80lv8SA9bvs3p8qMOfYuvxoRafGd1+lgu0xYe2+dA2H7zoj+gt8uFtu/mfwY7x8rPM9OEQfuZt8uEOnPMW+T24D4Poj7tt5Q+9eyB/4aw1PhxKkHd5e/nDCxTYapHf25BwLHd4S/wevJQbsCG3Jy3xe/ANCsgNuTNpif9SXmEPDIbb7fB7cHs4iA65HMujSSv877D6kcBwY/Bw0gL/7Ker6TEfOZDbq+fjACB4dtTrWJ5PVs7/NhqA5LDbQN6drJj/Qh6kj/sNdBtxWfw78uvsgUeswSr5D+TBMHfm9JU8X1n/w/1Z/TOHXl/J7YrZuKz0z75f8NPHfgfyh6OGt/84/Qc/Tvu/ePAZp+X2TrPbH96C3I5BiqPfx6hw1AQ/Zkf3oIg/GJYcfh+g3ODuTiP1h8MH96S8GpSevkf8cfRyfrTzcIn5w9nhnftIlxuDPO9/3ETb0iy0uEIAAAAASUVORK5CYII=
@@ -75,7 +75,7 @@
 
   const HREF = () => location.href;
   const IS_MOBILE = /(phone|pad|pod|iPhone|iPod|ios|iPad|Android|Mobile|BlackBerry|IEMobile|MQQBrowser|JUC|Fennec|wOSBrowser|BrowserNG|WebOS|Symbian|Windows Phone)/i.test(navigator.userAgent);
-  const VERSION = '3.1.3';
+  const VERSION = '3.1.4';
 
   const NC_DOC = {
     readme: 'https://github.com/bigoceans/NetClean/blob/main/README.md',
@@ -984,7 +984,7 @@
     const sr = _panelSr;
     if (!sr) return;
     let cfg = null;
-    try { cfg = getScriptCfg(); } catch (e) { return; }
+    try { cfg = getConfig().baidu; } catch (e) { return; }
     const only = (keys && keys.length) ? keys : null;
     let ae = null;
     try { ae = sr.activeElement; } catch (e) {}
@@ -1671,7 +1671,8 @@
   function webdavResolveUrl(url, server) {
     if (!url) return url;
     if (/^https?:\/\//i.test(url)) {
-      try { if (new URL(url).origin !== new URL(server).origin) return server.replace(/\/+$/, '') + '/'; } catch (e) {}
+      var _srv = /^https?:\/\//i.test(server || '') ? server : 'https://' + (server || '');
+      if (new URL(url).origin !== new URL(_srv).origin) throw new Error('WebDAV 跨源地址已拒绝');
       return url;
     }
     let base = (server || '').trim().replace(/[\\]+/g, '/');
@@ -4392,22 +4393,23 @@
       window.addEventListener('message', function (ev) {
         if (ev.source !== window || ev.origin !== location.origin) return;
         var d = ev.data;
-        if (!d || d.__nc !== 1) return;
+        if (!d || d.__nc !== window.__ncNonce) return;
         if (d.t === 'blocked') incBlocked(1);
         else if (d.t === 'spa') { try { scheduleProcess(); } catch (e) {} }
       });
     }
-    var code = '(function(){if(window.__ncNetHook)return;window.__ncNetHook=1;'
+    window.__ncNonce = Math.random().toString(36).slice(2) + Date.now().toString(36);
+    var code = '(function(){if(window.__ncNetHook)return;window.__ncNetHook=1;var N=' + JSON.stringify(window.__ncNonce) + ';'
       + 'var D=' + JSON.stringify(adDomains) + ';'
       + 'function isAd(u){if(!u)return false;u=String(u);for(var i=0;i<D.length;i++)if(u.indexOf(D[i])>=0)return true;return false;}'
-      + 'function note(){try{window.postMessage({__nc:1,t:"blocked"},location.origin);}catch(e){}}'
+      + 'function note(){try{window.postMessage({__nc:N,t:"blocked"},location.origin);}catch(e){}}'
       + 'var of=window.fetch;if(of){window.fetch=function(input){var u=typeof input==="string"?input:(input&&input.url?input.url:"");'
       + 'if(isAd(u)){note();return Promise.reject(new Error("Ad request blocked"));}return of.apply(this,arguments);};}'
       + 'var oo=XMLHttpRequest.prototype.open,os=XMLHttpRequest.prototype.send;'
       + 'XMLHttpRequest.prototype.open=function(m,u){this.__ncBlocked=isAd(u);if(this.__ncBlocked)note();return oo.apply(this,arguments);};'
       + 'XMLHttpRequest.prototype.send=function(){if(this.__ncBlocked){try{this.abort();}catch(e){}return;}return os.apply(this,arguments);};'
       + '["pushState","replaceState"].forEach(function(k){var o=history[k];if(!o||o.__nc)return;var w=function(){var r=o.apply(this,arguments);'
-      + 'try{window.postMessage({__nc:1,t:"spa"},location.origin);}catch(e){}return r;};w.__nc=1;history[k]=w;});'
+      + 'try{window.postMessage({__nc:N,t:"spa"},location.origin);}catch(e){}return r;};w.__nc=1;history[k]=w;});'
       + '})();';
     try {
       var sc = document.createElement('script');
@@ -4902,8 +4904,7 @@
 
       const text = item.textContent || '';
       if (ncContentBlock(cfg) && _urlHit(url)) { item.remove(); return; }
-      if (ncContentBlock(cfg) && _kwHit(text)) { item.style.display = 'none'; item.setAttribute('data-nc-wb-hidden','1'); return; }
-      if (cfg.kgweiboed && /(^|\s)(广告|推广|推荐)(\s|$)/.test(text.slice(0,80))) { item.style.display = 'none'; item.setAttribute('data-nc-wb-hidden','1'); return; }
+      if (ncContentBlock(cfg) && _kwHit(text)) { item.remove(); return; }
     });
   }
 
@@ -4947,7 +4948,7 @@
         const url = link.href;
         const text = item.textContent || '';
         if (ncContentBlock(cfg) && _urlHit(url)) { item.remove(); return; }
-        if (_kwHit(text)) { item.remove(); return; }
+        if (ncContentBlock(cfg) && _kwHit(text)) { item.remove(); return; }
       });
     }
   }
@@ -6094,7 +6095,8 @@
       const content = $('.wbpro-feed-content', item);
       const text = content?.textContent || '';
 
-      if (_kwHit(text)) { item.remove(); return; }
+      if (ncContentBlock(cfg) && _kwHit(text)) { item.style.display = 'none'; item.setAttribute('data-nc-wb-hidden','1'); return; }
+      if (cfg.kgweiboed && /(^|\s)(广告|推广|推荐)(\s|$)/.test(text.slice(0,80))) { item.style.display = 'none'; item.setAttribute('data-nc-wb-hidden','1'); return; }
 
       if (cfg.kgweibomv) {
         const video = $('.wbpv-tech', item);
@@ -12622,8 +12624,9 @@
         const reader = new FileReader();
         reader.onload = () => {
           try {
+            const _localCfg = JSON.parse(JSON.stringify(getConfig()));
             const res = ncParseImported(JSON.parse(reader.result));
-            try { res.cfg.cloudSync = getConfig().cloudSync; ncPreserveLocalSecrets(res.cfg, getConfig()); } catch (e) {}
+            try { res.cfg.cloudSync = _localCfg.cloudSync; ncPreserveLocalSecrets(res.cfg, _localCfg); } catch (e) {}
             setConfig(res.cfg);
             flushConfig();
 
@@ -12914,7 +12917,7 @@
               return;
             }
             if (!img.width || !img.height) {
-              if (src) { const abs2 = new URL(src, location.href).href; GM_xmlhttpRequest({ url: abs2, method: 'GET', responseType: 'blob', timeout: 10000, onload: (r) => { const fr = new FileReader(); fr.onloadend = (e) => resolve(e.target.result.split(',')[1]); fr.readAsDataURL(r.response); }, onerror: () => reject('背景图拉取失败') }); return; }
+              if (src) { const abs2 = new URL(src, location.href).href; GM_xmlhttpRequest({ url: abs2, method: 'GET', responseType: 'blob', timeout: 10000, anonymous: true, onload: (r) => { const fr = new FileReader(); fr.onloadend = (e) => resolve(e.target.result.split(',')[1]); fr.readAsDataURL(r.response); }, onerror: () => reject('背景图拉取失败') }); return; }
               reject('图片尺寸为 0'); return;
             }
             const c = document.createElement('canvas'); c.width = img.width; c.height = img.height;
