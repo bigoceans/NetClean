@@ -3096,12 +3096,90 @@ function ncOpenReport() {
 		+ '<textarea class="nc-rp-input" rows="3" placeholder="例如：知乎登录框关不掉 / 哪个页面、点了什么、期望 vs 实际" style="width:100%;box-sizing:border-box;border-radius:12px;border:1px solid rgba(147,197,253,.6);background:rgba(255,255,255,.55);color:inherit;padding:11px 13px;font:13px/1.6 inherit;font-family:inherit;resize:vertical;outline:none"></textarea>'
 		+ '<div class="nc-rp-nav"><button class="nc-rp-btn" data-rp="cancel" type="button">取消</button><span class="nc-rp-nav-r"><button class="nc-rp-btn" data-rp="direct" type="button">不截图，直接发送</button><button class="nc-rp-btn pri" data-rp="ball" type="button">去复现截图 →</button></span></div>');
 	const input = ov.querySelector('.nc-rp-input');
+	ncRpVoice(input);
 	ov.querySelector('[data-rp="cancel"]').onclick = function () { ncRpCleanup(); };
 	ov.querySelector('[data-rp="ball"]').onclick = function () { ncReportStart(input.value); };
 	ov.querySelector('[data-rp="direct"]').onclick = function () { _ncRp.desc = String(input.value || ''); ncRpSetShot(null); ncRpChannels(); };
 	ov.addEventListener('click', function (e) { if (e.target === ov) ncRpCleanup(); });
 	try { input.focus(); } catch (e) {}
 	return ov;
+}
+
+function ncRpVoice(input) {
+	const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+	if (!SR || !input || input._ncVoice) return null;
+	input._ncVoice = true;
+	const rootNode = input.getRootNode ? input.getRootNode() : document;
+	const styleHost = (rootNode && rootNode !== document && rootNode.appendChild) ? rootNode : (document.head || document.documentElement);
+	if (!styleHost.querySelector || !styleHost.querySelector('#nc-voice-style')) {
+		const s = document.createElement('style'); s.id = 'nc-voice-style';
+		s.textContent = [
+			'.nc-voice-row{display:flex;align-items:center;gap:8px;margin-top:8px;flex-wrap:wrap}',
+			'.nc-voice-btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:999px;border:1px solid rgba(147,197,253,.65);background:rgba(255,255,255,.55);backdrop-filter:blur(14px) saturate(1.5);-webkit-backdrop-filter:blur(14px) saturate(1.5);color:inherit;cursor:pointer;font:600 12.5px inherit;font-family:inherit;box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 4px 14px rgba(56,150,255,.16)}',
+			'html.nc-ui-dark .nc-voice-btn,.zk-nc-dark .nc-voice-btn{background:rgba(255,255,255,.08);border-color:rgba(120,170,225,.35)}',
+			'.nc-voice-btn.rec,html.nc-ui-dark .nc-voice-btn.rec,.zk-nc-dark .nc-voice-btn.rec{background:linear-gradient(135deg,#ff3b30,#ff6b5e);color:#fff;border-color:transparent;animation:nc-voice-pulse 1.2s ease-in-out infinite}',
+			'@keyframes nc-voice-pulse{0%,100%{box-shadow:0 0 0 0 rgba(255,59,48,.45)}50%{box-shadow:0 0 0 8px rgba(255,59,48,0)}}',
+			'.nc-voice-note{font-size:11px;opacity:.62}'
+		].join('\n');
+		styleHost.appendChild(s);
+	}
+	const row = document.createElement('div'); row.className = 'nc-voice-row';
+	ncSetHTML(row, '<button class="nc-voice-btn" type="button" aria-label="语音输入">🎤 语音输入</button><span class="nc-voice-note">点麦克风或长按输入框说话 · 语音由浏览器服务转文字</span>');
+	input.insertAdjacentElement('afterend', row);
+	const btn = row.querySelector('.nc-voice-btn');
+	let rec = null, base = '', holdMode = false;
+	function stopUi() { btn.classList.remove('rec'); ncSetHTML(btn, '🎤 语音输入'); }
+	function startRec(hold) {
+		if (rec) return;
+		try {
+			rec = new SR(); holdMode = !!hold;
+			rec.lang = (typeof uiLang === 'function' && uiLang() === 'zh-TW') ? 'zh-TW' : 'zh-CN';
+			rec.interimResults = true; rec.continuous = true;
+			base = input.value ? input.value.replace(/\s+$/, '') + ' ' : '';
+			rec.onresult = function (e) {
+				let txt = '';
+				for (let i = 0; i < e.results.length; i++) txt += e.results[i][0].transcript;
+				input.value = base + txt;
+				try { input.dispatchEvent(new Event('input', { bubbles: true })); } catch (x) {}
+			};
+			rec.onerror = function (e) {
+				if (e && (e.error === 'not-allowed' || e.error === 'service-not-allowed')) ncRpToast('麦克风权限被拒绝，请在地址栏允许麦克风，或直接打字');
+				else if (e && e.error !== 'aborted' && e.error !== 'no-speech') ncRpToast('语音识别出错，请重试或直接打字');
+			};
+			rec.onend = function () { rec = null; holdMode = false; stopUi(); };
+			rec.start();
+			btn.classList.add('rec'); ncSetHTML(btn, hold ? '⏺ 正在听…松开停止' : '⏺ 正在听…点我停止');
+		} catch (e) { rec = null; holdMode = false; stopUi(); ncRpToast('语音识别启动失败，请直接打字'); }
+	}
+	function stopRec() { if (rec) { try { rec.stop(); } catch (e) {} } }
+	btn.onclick = function () { if (rec) stopRec(); else startRec(false); };
+
+	let pressTimer = 0, pressX = 0, pressY = 0, longPressed = false;
+	input.addEventListener('pointerdown', function (e) {
+		if (rec || (e.pointerType === 'mouse' && e.button !== 0)) return;
+		pressX = e.clientX; pressY = e.clientY; longPressed = false;
+		clearTimeout(pressTimer);
+		pressTimer = setTimeout(function () {
+			longPressed = true;
+			try { const sel = window.getSelection && window.getSelection(); if (sel) sel.removeAllRanges(); } catch (x) {}
+			try { input.setSelectionRange(input.value.length, input.value.length); } catch (x) {}
+			startRec(true);
+		}, 500);
+	});
+	input.addEventListener('pointermove', function (e) {
+		if (pressTimer && Math.abs(e.clientX - pressX) + Math.abs(e.clientY - pressY) > 12) { clearTimeout(pressTimer); pressTimer = 0; }
+	});
+	const endPress = function () {
+		clearTimeout(pressTimer); pressTimer = 0;
+		if (longPressed && holdMode) stopRec();
+	};
+	input.addEventListener('pointerup', endPress);
+	input.addEventListener('pointercancel', endPress);
+	input.addEventListener('contextmenu', function (e) { if (longPressed || pressTimer) e.preventDefault(); });
+	input.addEventListener('click', function (e) {
+		if (longPressed) { e.preventDefault(); e.stopPropagation(); longPressed = false; }
+	}, true);
+	return btn;
 }
 function ncMenuReport() {
 	try {
@@ -3118,6 +3196,7 @@ function ncWireFeedback(root) {
 	const q = (s) => root.querySelector(s);
 	const input = q('#zk-fb-input'), out = q('#zk-fb-out');
 	if (!input || !out) return;
+	ncRpVoice(input);
 	const optUrl = q('#zk-fb-opt-url'), optCfg = q('#zk-fb-opt-cfg'), optErr = q('#zk-fb-opt-err');
 	function gen(focus) {
 		out.value = ncBuildDiagnostics({
