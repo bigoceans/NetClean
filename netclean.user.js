@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         全网净化大师 NetClean — 广告过滤 + 划词搜索 + 搜索美化
 // @namespace    https://github.com/bigoceans
-// @version      3.2.5
+// @version      3.2.6
 // @author       bigoceans
 // @description  全站广告/弹窗屏蔽（百度/Google/Bing/360/知乎/微博/B站/优酷/腾讯视频/微信公号/YouTube 等 21 个站点）+ 搜索结果卡片式美化、关键词网址过滤、干净复制、暗黑护眼模式 + 视频倍速、B站画质解锁、YouTube 旋转/翻转/填充、linux.do 社区增强（楼层号 / 新标签 / 分享）+ 划词搜索（多引擎 + 划词翻译，默认开启）。支持配置导入/导出/WebDAV 同步、零数据外传；详细隐私声明与功能说明见主页 README。
 // @icon64       data:image/png;base64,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
@@ -75,7 +75,7 @@ const HOST = location.hostname;
 
 const HREF = () => location.href;
 const IS_MOBILE = /(phone|pad|pod|iPhone|iPod|ios|iPad|Android|Mobile|BlackBerry|IEMobile|MQQBrowser|JUC|Fennec|wOSBrowser|BrowserNG|WebOS|Symbian|Windows Phone)/i.test(navigator.userAgent);
-const VERSION = '3.2.5';
+const VERSION = '3.2.6';
 
 const NC_DOC = {
 	readme: 'https://github.com/bigoceans/NetClean/blob/main/README.md',
@@ -2867,16 +2867,29 @@ function ncWireFeedback(root) {
 	const input = q('#zk-fb-input'), out = q('#zk-fb-out');
 	if (!input || !out) return;
 	const optUrl = q('#zk-fb-opt-url'), optCfg = q('#zk-fb-opt-cfg'), optErr = q('#zk-fb-opt-err');
-	function gen() {
+	function gen(focus) {
 		out.value = ncBuildDiagnostics({
 			desc: input.value,
 			fullUrl: !!(optUrl && optUrl.checked),
 			includeCfg: !(optCfg && !optCfg.checked),
 			includeErr: !(optErr && !optErr.checked)
 		});
-		try { out.focus(); out.select(); } catch (e) {}
+		if (focus) { try { out.focus(); out.select(); } catch (e) {} }
+		return out.value;
 	}
-	const bGen = q('#zk-fb-gen'); if (bGen) bGen.onclick = gen;
+	const bGen = q('#zk-fb-gen'); if (bGen) bGen.onclick = function () { gen(true); };
+
+	const screens = root.querySelectorAll('[data-fb-screen]');
+	const prog = root.querySelectorAll('.zk-fb-prog i');
+	function goFb(n) {
+		screens.forEach(function (el) { el.classList.toggle('active', el.getAttribute('data-fb-screen') === String(n)); });
+		prog.forEach(function (el, i) { el.classList.toggle('on', i <= n); });
+		if (n === 2) gen(false);
+		if (n === 0) { try { input.focus(); } catch (e) {} }
+	}
+	const bindGo = function (sel, n) { const b = q(sel); if (b) b.onclick = function () { goFb(n); }; };
+	bindGo('#zk-fb-next1', 1); bindGo('#zk-fb-back2', 0);
+	bindGo('#zk-fb-next2', 2); bindGo('#zk-fb-skip', 2); bindGo('#zk-fb-back3', 1);
 	const bCopy = q('#zk-fb-copy');
 	if (bCopy) bCopy.onclick = function () {
 		if (!out.value) gen();
@@ -2913,7 +2926,18 @@ function ncWireFeedback(root) {
 		ncOpenFeedback('form', input.value);
 		try { if (typeof zkToast === 'function') zkToast('精简报告已复制；问卷里粘贴到「诊断报告」，截图上传到「截图」题', { type: 'ok', dur: 3200 }); } catch (e) {}
 	};
-	const bGh = q('#zk-fb-github'); if (bGh) bGh.onclick = function () { openExt(NC_FEEDBACK.github, 'GitHub Issues'); };
+	const bGh = q('#zk-fb-github');
+	if (bGh) bGh.onclick = function () {
+		ncCopyText(gen(false));
+		openExt(NC_FEEDBACK.github, 'GitHub Issues');
+		try { if (typeof zkToast === 'function') zkToast('报告已复制；到 GitHub 新建 Issue 里 Ctrl+V 粘贴（截图也可直接粘贴）', { type: 'ok', dur: 3200 }); } catch (e) {}
+	};
+	const bGf = q('#zk-fb-greasyfork');
+	if (bGf) bGf.onclick = function () {
+		ncCopyText(gen(false));
+		openExt(NC_FEEDBACK.greasyfork, 'GreasyFork');
+		try { if (typeof zkToast === 'function') zkToast('报告已复制；到 GreasyFork 反馈区 Ctrl+V 粘贴', { type: 'ok', dur: 3200 }); } catch (e) {}
+	};
 
 	const shot = q('#zk-fb-shot'), img = q('#zk-fb-shot-img');
 	let shotUrl = '';
@@ -2937,6 +2961,40 @@ function ncWireFeedback(root) {
 		fi.addEventListener('change', function () { if (fi.files && fi.files[0]) showShot(fi.files[0]); });
 		shot.appendChild(fi);
 		shot.addEventListener('dblclick', function () { try { fi.click(); } catch (e) {} });
+		const bCap = q('#zk-fb-capture'), hint = q('#zk-fb-shot-hint');
+		if (bCap) bCap.onclick = function (e) {
+			e.stopPropagation();
+			const fail = function () {
+				if (hint) hint.textContent = '没截成：请按 Win+Shift+S（Windows）/ Cmd+Shift+4（Mac）截图，然后点这里按 Ctrl+V 粘贴。';
+				try { shot.focus(); } catch (x) {}
+			};
+			if (!navigator.mediaDevices || !navigator.mediaDevices.getDisplayMedia) { fail(); return; }
+			const grab = function (stream) {
+				const v = document.createElement('video');
+				v.muted = true; v.srcObject = stream;
+				const done = function () { try { stream.getTracks().forEach(function (t) { t.stop(); }); } catch (x) {} };
+				v.onloadedmetadata = function () {
+					v.play().then(function () {
+						requestAnimationFrame(function () {
+							try {
+								const c = document.createElement('canvas');
+								c.width = v.videoWidth; c.height = v.videoHeight;
+								c.getContext('2d').drawImage(v, 0, 0);
+								c.toBlob(function (b) { done(); if (b) showShot(b); else fail(); }, 'image/png');
+							} catch (x) { done(); fail(); }
+						});
+					}).catch(function () { done(); fail(); });
+				};
+				v.onerror = function () { done(); fail(); };
+			};
+
+			navigator.mediaDevices.getDisplayMedia({ video: { displaySurface: 'browser' }, audio: false, preferCurrentTab: true })
+				.then(grab)
+				.catch(function (err) {
+					if (err && err.name === 'NotAllowedError') { fail(); return; }
+					navigator.mediaDevices.getDisplayMedia({ video: true, audio: false }).then(grab).catch(fail);
+				});
+		};
 	}
 }
 
@@ -8477,8 +8535,8 @@ input[type="checkbox"]:focus-visible{box-shadow:0 0 0 3px var(--nc-glow)}
 .zk-set-site-ov{background:var(--nc-btn)!important;border:1px solid var(--nc-btn-bd)!important;color:var(--nc-btn-ink)!important}
 .zk-set-site-ov:hover{background:rgba(22,119,255,.12)!important;border-color:var(--nc-accent)!important;color:var(--nc-accent)!important}
 .zkss-btn{box-shadow:0 6px 16px var(--nc-glow)!important;font-weight:600;border-radius:10px}
-#zk-fb-gen,#zk-fb-gitee,#zk-fb-form{background:linear-gradient(135deg,var(--nc-accent),var(--nc-accent2))!important;color:#fff!important;border:none!important}
-#zk-fb-copy,#zk-fb-dl,#zk-fb-github{background:var(--nc-btn)!important;border:1px solid var(--nc-btn-bd)!important;color:var(--nc-btn-ink)!important}
+#zk-fb-gen,#zk-fb-next1,#zk-fb-next2,#zk-fb-capture{background:linear-gradient(135deg,var(--nc-accent),var(--nc-accent2))!important;color:#fff!important;border:none!important}
+#zk-fb-dl,#zk-fb-back2,#zk-fb-back3,#zk-fb-skip{background:var(--nc-btn)!important;border:1px solid var(--nc-btn-bd)!important;color:var(--nc-btn-ink)!important}
 .zk-set-list{background:var(--nc-field)!important;border:1px solid var(--nc-field-bd)!important}
 .zk-set-list-item{background:var(--nc-btn)!important;border:1px solid var(--nc-card-bd)!important;color:var(--nc-ink)!important}
 .zk-set-list-item span.zk-set-list-val{color:var(--nc-ink2)!important}
@@ -8527,6 +8585,22 @@ input[type="checkbox"]:focus-visible{box-shadow:0 0 0 3px var(--nc-glow)}
 .zk-fb-opts label{color:var(--nc-ink2)!important}
 .zk-fb-shot{border-color:var(--nc-card-bd)!important;background:var(--nc-btn)!important}
 .zk-fb-shot-hint{color:var(--nc-ink2)!important}
+.zk-fb{border-radius:18px!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 12px 32px var(--nc-shadow)!important;backdrop-filter:blur(18px) saturate(1.5);-webkit-backdrop-filter:blur(18px) saturate(1.5)}
+.zk-fb-prog{display:flex;gap:6px;margin:2px 0 18px}.zk-fb-prog i{flex:1;height:4px;border-radius:99px;background:var(--nc-line);transition:background .25s}.zk-fb-prog i.on{background:linear-gradient(90deg,var(--nc-accent),var(--nc-accent2))}
+.zk-fb-screen{display:none;animation:zk-aw-in .28s ease both}.zk-fb-screen.active{display:block}
+.zk-fb-h{font-size:17px;font-weight:700;color:var(--nc-ink);margin:0 0 6px}.zk-fb-sub{font-size:12.5px;line-height:1.7;color:var(--nc-ink2);margin:0 0 14px}
+.zk-fb-nav{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:16px}.zk-fb-nav .zk-fb-nav-r{display:flex;gap:8px;margin-left:auto}
+.zk-fb .zkss-btn{padding:9px 16px;cursor:pointer;font-family:inherit}
+.zk-fb-shot{border:1.5px dashed var(--nc-field-bd)!important;border-radius:14px!important;padding:22px 16px!important;text-align:center;background:var(--nc-field)!important;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.zk-fb-shot:hover{border-color:var(--nc-accent)!important}
+.zk-fb-shot-hint{font-size:12.5px!important;line-height:1.8}
+.zk-fb-chan{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.zk-fb-chan button{text-align:left;padding:15px 16px;border-radius:14px;border:1px solid var(--nc-card-bd);background:var(--nc-btn);color:var(--nc-ink);cursor:pointer;font-family:inherit;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 6px 18px var(--nc-glow);transition:border-color .18s,transform .18s}
+.zk-fb-chan button:hover{border-color:var(--nc-accent);transform:translateY(-1px)}
+.zk-fb-chan b{display:block;font-size:13.5px;margin-bottom:4px;color:var(--nc-ink)}.zk-fb-chan span{font-size:11.5px;line-height:1.55;color:var(--nc-ink2)}
+.zk-fb-more{margin-top:14px}.zk-fb-more summary{cursor:pointer;font-size:12px;color:var(--nc-ink3)}
+.zk-fb-help{color:var(--nc-accent);text-decoration:none;font-weight:600}
+@media (max-width:640px){.zk-fb-chan{grid-template-columns:1fr}}
 .zk-dash-panel,.zk-dash-card,.zk-about-dash{background:var(--nc-card)!important;border-color:var(--nc-card-bd)!important}
 .zk-ui-dock{margin:12px 12px 14px;margin-top:auto;display:flex;gap:8px;position:relative;z-index:1}
 .zk-ui-dock{display:inline-flex;align-self:flex-start;gap:4px;padding:4px;border-radius:999px;background:rgba(255,255,255,.30);box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 8px 20px -12px rgba(24,28,50,.4),0 0 0 1px rgba(34,197,94,.10),0 0 14px -4px rgba(34,197,94,.22);transition:box-shadow .45s ease}
@@ -11087,7 +11161,7 @@ to{opacity:1;transform:translateY(0)}
 
 		const sectors = [
 			{ key: 'data', a0: -148.5, a1: -31.5, fill: 'url(#zk-aw-g1)', icon: '📊', title: '数据看板', sub: '拦截统计 · 趋势', accent: '#1677ff', desc: '累计拦截、来源占比、近 7 / 30 / 90 天趋势，只统计本机。' },
-			{ key: 'feedback', a0: -28.5, a1: 88.5, fill: 'url(#zk-aw-g2)', icon: '💬', title: '问题反馈', sub: '一键报告 · 脱敏', accent: '#06b6d4', desc: '填一句现象生成脱敏报告，可直达 Gitee / 问卷，截图可粘贴。' },
+			{ key: 'feedback', a0: -28.5, a1: 88.5, fill: 'url(#zk-aw-g2)', icon: '💬', title: '问题反馈', sub: '一键报告 · 脱敏', accent: '#06b6d4', desc: '三步引导反馈：说现象、截图、选渠道，报告自动备好。' },
 			{ key: 'diag', a0: 91.5, a1: 208.5, fill: 'url(#zk-aw-g3)', icon: '🩺', title: '本页体检', sub: '状态 · 排障', accent: '#8b5cf6', desc: '看本站是否生效、启用了哪些功能、最近有没有报错，一键复制诊断报告。' }
 		];
 
@@ -11250,32 +11324,49 @@ to{opacity:1;transform:translateY(0)}
 					</div>
 					<div class="zk-aw-pane" data-aw-pane="feedback">
 						<div class="zk-fb" id="zk-fb">
-							<p class="zk-fb-desc">遇到问题？先看看<a class="zk-fb-help" href="https://github.com/bigoceans/NetClean/blob/main/HELP.md" target="_blank" rel="noopener">📖 功能说明</a>，还解决不了再反馈。报告只在本机生成、不会自动上传，敏感内容自动脱敏。</p><div class="zk-fb-step">① 描述现象</div>
-							<textarea class="zk-fb-input" id="zk-fb-input" placeholder="简单描述发生了什么：哪个页面、点了什么、期望 vs 实际"></textarea>
-							<div class="zk-fb-step">② 生成报告</div><div class="zk-fb-opts">
-								<label><input type="checkbox" id="zk-fb-opt-url"> 包含完整 URL（默认去掉 ? 参数与 # 片段）</label>
-								<label><input type="checkbox" id="zk-fb-opt-cfg" checked> 包含开关快照（敏感项脱敏）</label>
-								<label><input type="checkbox" id="zk-fb-opt-err" checked> 包含最近错误日志</label>
-							</div>
-							<div class="zk-fb-actions">
-								<button class="zkss-btn" id="zk-fb-gen">生成报告</button>
-								<button class="zkss-btn" id="zk-fb-copy">复制</button>
-								<button class="zkss-btn" id="zk-fb-dl">下载 .txt</button>
-								<button class="zkss-btn" id="zk-fb-gitee">🔗 完整报告 → Gitee</button>
-								<button class="zkss-btn" id="zk-fb-form">📝 精简报告 → 问卷</button>
-								<button class="zkss-btn" id="zk-fb-github">GitHub（海外）</button>
-							</div>
-							<div class="zk-fb-step">③ 发送到任一渠道</div><p class="zk-fb-tip">Gitee：完整报告 + 截图都能直接 Ctrl+V；问卷：短字段自动带上，精简报告粘贴到「诊断报告」，截图上传到「截图」题。</p>
-							<textarea class="zk-fb-out" id="zk-fb-out" readonly placeholder="生成的报告会出现在这里"></textarea>
-							<div class="zk-fb-shot" id="zk-fb-shot" tabindex="0">
-								<div class="zk-fb-shot-hint">📷 <b>截图</b>：按 <b>Win+Shift+S</b>（Windows）或 <b>Cmd+Shift+4</b>（Mac）截图，然后点这里按 <b>Ctrl+V</b> 粘贴预览。脚本无法读取你的屏幕，截图需你手动附到反馈里。</div>
-								<img class="zk-fb-shot-img" id="zk-fb-shot-img" alt="截图预览" style="display:none">
-								<div class="zk-fb-shot-acts">
-									<button class="zkss-btn" id="zk-fb-shot-save" style="display:none">下载截图</button>
-									<button class="zkss-btn" id="zk-fb-shot-clear" style="display:none">移除</button>
+							<div class="zk-fb-prog" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+							<section class="zk-fb-screen active" data-fb-screen="0">
+								<h3 class="zk-fb-h">出了什么问题？</h3>
+								<p class="zk-fb-sub">一句话说清现象就行，版本、页面、开关等环境信息会自动备好（敏感内容脱敏，只在本机生成）。先看看<a class="zk-fb-help" href="https://github.com/bigoceans/NetClean/blob/main/HELP.md" target="_blank" rel="noopener">📖 功能说明</a></p>
+								<textarea class="zk-fb-input" id="zk-fb-input" placeholder="例如：知乎登录框关不掉 / 哪个页面、点了什么、期望 vs 实际"></textarea>
+								<div class="zk-fb-nav"><span></span><span class="zk-fb-nav-r"><button class="zkss-btn" id="zk-fb-next1" type="button">下一步</button></span></div>
+							</section>
+							<section class="zk-fb-screen" data-fb-screen="1">
+								<h3 class="zk-fb-h">截一张图给我们看</h3>
+								<p class="zk-fb-sub">点「点击截图」后选当前标签页，就能截下问题画面；不想截也可以跳过。</p>
+								<div class="zk-fb-shot" id="zk-fb-shot" tabindex="0">
+									<div class="zk-fb-shot-hint" id="zk-fb-shot-hint">📷 点击下方按钮截图<br>或按 <b>Win+Shift+S</b>（Windows）/ <b>Cmd+Shift+4</b>（Mac）截图后，点这里按 <b>Ctrl+V</b> 粘贴</div>
+									<img class="zk-fb-shot-img" id="zk-fb-shot-img" alt="截图预览" style="display:none">
+									<div class="zk-fb-shot-acts" style="justify-content:center">
+										<button class="zkss-btn" id="zk-fb-capture" type="button">📷 点击截图</button>
+										<button class="zkss-btn" id="zk-fb-shot-save" type="button" style="display:none">下载截图</button>
+										<button class="zkss-btn" id="zk-fb-shot-clear" type="button" style="display:none">移除</button>
+									</div>
 								</div>
-							</div>
-							<p class="zk-fb-privacy">隐私：报告只在本机生成，不含密码 / Token / 验证码 API / 云同步地址 / 名单内容；是否发送、发到哪里由你决定。</p>
+								<div class="zk-fb-nav"><button class="zkss-btn" id="zk-fb-back2" type="button">上一步</button><span class="zk-fb-nav-r"><button class="zkss-btn" id="zk-fb-skip" type="button">跳过</button><button class="zkss-btn" id="zk-fb-next2" type="button">下一步</button></span></div>
+							</section>
+							<section class="zk-fb-screen" data-fb-screen="2">
+								<h3 class="zk-fb-h">选个渠道发送</h3>
+								<p class="zk-fb-sub">报告已备好，点渠道会自动复制并打开页面，粘贴即可；截图请在页面里再粘贴或上传。</p>
+								<div class="zk-fb-chan">
+									<button id="zk-fb-gitee" type="button"><b>Gitee</b><span>完整报告 + 截图都能直接 Ctrl+V</span></button>
+									<button id="zk-fb-github" type="button"><b>GitHub</b><span>完整报告 + 截图直接粘贴</span></button>
+									<button id="zk-fb-form" type="button"><b>问卷</b><span>不用账号，短字段自动带上</span></button>
+									<button id="zk-fb-greasyfork" type="button"><b>GreasyFork</b><span>在脚本页留言反馈</span></button>
+									<button id="zk-fb-copy" type="button"><b>只复制报告</b><span>自己发到任何地方</span></button>
+								</div>
+								<details class="zk-fb-more"><summary>查看 / 下载报告</summary>
+									<div class="zk-fb-opts">
+										<label><input type="checkbox" id="zk-fb-opt-url"> 包含完整 URL（默认去掉 ? 参数与 # 片段）</label>
+										<label><input type="checkbox" id="zk-fb-opt-cfg" checked> 包含开关快照（敏感项脱敏）</label>
+										<label><input type="checkbox" id="zk-fb-opt-err" checked> 包含最近错误日志</label>
+									</div>
+									<div class="zk-fb-actions"><button class="zkss-btn" id="zk-fb-gen" type="button">重新生成</button><button class="zkss-btn" id="zk-fb-dl" type="button">下载 .txt</button></div>
+									<textarea class="zk-fb-out" id="zk-fb-out" readonly placeholder="报告会出现在这里"></textarea>
+								</details>
+								<p class="zk-fb-privacy">隐私：报告只在本机生成，不含密码 / Token / 验证码 API / 云同步地址 / 名单内容；是否发送、发到哪里由你决定。</p>
+								<div class="zk-fb-nav"><button class="zkss-btn" id="zk-fb-back3" type="button">上一步</button><span></span></div>
+							</section>
 						</div>
 					</div>
 					<div class="zk-aw-pane" data-aw-pane="about">
