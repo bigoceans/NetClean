@@ -1066,7 +1066,7 @@ _I18N = {
 
 	'menu.panel':          '⚙️ 打开控制面板',
 	'menu.rescue':         '🔍 本页为什么没净化？',
-	'menu.feedbackCopy':   '🐞 复制诊断报告',
+	'menu.report':         '🐞 问题上报',
 
 	'menu.pauseOn':        '⏸️ 暂停全部网站净化',
 	'menu.pauseOff':       '▶️ 恢复全部网站净化',
@@ -2849,15 +2849,15 @@ function ncOpenFeedback(channel, desc) {
 	return r;
 }
 
-function ncCopyDiagnostics() {
+function ncCopyDiagnostics(msg) {
 	const r = ncBuildDiagnostics({ desc: '（通过油猴菜单复制，未填写描述）', fullUrl: false, includeCfg: true, includeErr: true });
 	try {
 		if (typeof GM_setClipboard === 'function') GM_setClipboard(r, 'text');
 		else if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(r);
 	} catch (e) {}
 	try {
-		if (typeof zkToast === 'function') zkToast('诊断报告已复制，请粘贴到反馈渠道', { type: 'ok', dur: 2600 });
-		else alert('诊断报告已复制到剪贴板，请粘贴到反馈渠道。');
+		if (typeof zkToast === 'function') zkToast(msg || '诊断报告已复制，请粘贴到反馈渠道', { type: 'ok', dur: 3200 });
+		else alert(msg || '诊断报告已复制到剪贴板，请粘贴到反馈渠道。');
 	} catch (e) {}
 }
 
@@ -3089,6 +3089,28 @@ function ncReportStart(desc) {
 	const host = document.getElementById('zk-set-cleaner-settings');
 	if (host) { if (host._close) host._close(); else host.remove(); }
 	ncRpBall(desc);
+}
+
+function ncOpenReport() {
+	const ov = ncRpOverlay('<h3>🐞 问题上报</h3><p>一句话说清现象就行，版本、页面、开关等环境信息会自动备好（敏感内容脱敏，只在本机生成）。点「去复现截图」后本窗收拢成悬浮球，你去复现问题，复现后点球截图（球不会入镜），还能画圈标注。</p>'
+		+ '<textarea class="nc-rp-input" rows="3" placeholder="例如：知乎登录框关不掉 / 哪个页面、点了什么、期望 vs 实际" style="width:100%;box-sizing:border-box;border-radius:12px;border:1px solid rgba(147,197,253,.6);background:rgba(255,255,255,.55);color:inherit;padding:11px 13px;font:13px/1.6 inherit;font-family:inherit;resize:vertical;outline:none"></textarea>'
+		+ '<div class="nc-rp-nav"><button class="nc-rp-btn" data-rp="cancel" type="button">取消</button><span class="nc-rp-nav-r"><button class="nc-rp-btn" data-rp="direct" type="button">不截图，直接发送</button><button class="nc-rp-btn pri" data-rp="ball" type="button">去复现截图 →</button></span></div>');
+	const input = ov.querySelector('.nc-rp-input');
+	ov.querySelector('[data-rp="cancel"]').onclick = function () { ncRpCleanup(); };
+	ov.querySelector('[data-rp="ball"]').onclick = function () { ncReportStart(input.value); };
+	ov.querySelector('[data-rp="direct"]').onclick = function () { _ncRp.desc = String(input.value || ''); ncRpSetShot(null); ncRpChannels(); };
+	ov.addEventListener('click', function (e) { if (e.target === ov) ncRpCleanup(); });
+	try { input.focus(); } catch (e) {}
+	return ov;
+}
+function ncMenuReport() {
+	try {
+		const ov = ncOpenReport();
+		if (!ov || !ov.isConnected) throw new Error('report overlay not mounted');
+	} catch (e) {
+		try { ncRpCleanup(); } catch (x) {}
+		ncCopyDiagnostics('上报窗打不开，已改为复制诊断报告，请粘贴到反馈渠道');
+	}
 }
 
 function ncWireFeedback(root) {
@@ -3677,7 +3699,7 @@ try { ncMenuUpsert('panel', t('menu.panel'), () => openSettings()); } catch (e) 
 try { ncMenuUpsert('pauseToggle', ncMenuLabelPauseGlobal(), ncTogglePauseGlobal); } catch (e) { console.error('[NetClean] 阶段 0 暂停菜单注册失败', e); }
 try { ncMenuUpsert('rescue', t('menu.rescue'), ncOpenRescue); } catch (e) { console.error('[NetClean] 阶段 0 急救菜单注册失败', e); }
 
-try { ncMenuUpsert('feedbackCopy', t('menu.feedbackCopy'), ncCopyDiagnostics); } catch (e) { console.error('[NetClean] 阶段 0 诊断菜单注册失败', e); }
+try { ncMenuUpsert('report', t('menu.report'), ncMenuReport); } catch (e) { console.error('[NetClean] 阶段 0 问题上报菜单注册失败', e); }
 
 let NC_EARLY_EXIT_HIT = false;
 
