@@ -2726,62 +2726,50 @@ function ncBuildDiagnostics(opts) {
 	const L = [];
 	L.push('# NetClean 问题反馈');
 	L.push('');
-	L.push('## 1. 现象描述');
+	L.push('## 现象描述');
 	L.push(opts.desc ? String(opts.desc).trim() : '（请补充：哪个页面、点了什么、期望 vs 实际）');
 	L.push('');
-	L.push('## 2. 环境');
+	L.push('## 环境');
 	L.push('- 版本: v' + VERSION);
 	L.push('- 页面: ' + pageUrl);
-	L.push('- UA: ' + navigator.userAgent);
-	L.push('- 平台/语言: ' + (navigator.platform || '-') + ' / ' + (navigator.language || '-'));
-	L.push('- 屏幕: ' + (screen.width || 0) + 'x' + (screen.height || 0) + ' @' + (window.devicePixelRatio || 1) + 'x');
-	L.push('- 视口: ' + (window.innerWidth || 0) + 'x' + (window.innerHeight || 0));
-	L.push('- iframe: ' + (window.top !== window.self));
-	L.push('- 站点: ' + location.hostname);
+	L.push('- 浏览器: ' + navigator.userAgent);
+	L.push('- 屏幕: ' + (screen.width || 0) + 'x' + (screen.height || 0) + ' @' + (window.devicePixelRatio || 1) + 'x，视口 ' + (window.innerWidth || 0) + 'x' + (window.innerHeight || 0));
 	L.push('');
 	if (opts.includeCfg !== false) {
-		L.push('## 3. 开关快照（敏感项已脱敏）');
-		L.push('```json');
-		try { L.push(JSON.stringify(ncSafeCfgSnapshot(cfg), null, 2)); } catch (e) { L.push('{}'); }
-		L.push('```');
+
+		const snap = ncSafeCfgSnapshot(cfg), def = (typeof DEFAULT_CONFIG !== 'undefined' && DEFAULT_CONFIG.baidu) || {};
+		const diff = {};
+		Object.keys(snap).forEach(function (k) {
+			if (k === 'selSearchTrans' || k === 'cloudSync') {
+				const sub = snap[k] || {}, keep = {};
+				const subDef = { engine: 'iciba', target: 'zh', type: 'webdav', path: NC_CFG_PATH };
+				Object.keys(sub).forEach(function (sk) { if (sub[sk] === '***') keep[sk] = '***（已配置）'; else if (sub[sk] && sub[sk] !== subDef[sk]) keep[sk] = sub[sk]; });
+				if (Object.keys(keep).length) diff[k] = keep;
+				return;
+			}
+			if (/Count$/.test(k) && !snap[k]) return;
+			if ((snap[k] === '' || snap[k] == null) && !def[k]) return;
+			if (JSON.stringify(snap[k]) !== JSON.stringify(def[k])) diff[k] = snap[k];
+		});
+		try {
+			const so = (cfg.baidu && cfg.baidu.siteOverrides) || {};
+			const mine = {};
+			Object.keys(so).forEach(function (h) { if (location.hostname === h || location.hostname.endsWith('.' + h)) mine[h] = so[h]; });
+			if (Object.keys(mine).length) diff['本站覆盖'] = mine;
+		} catch (e) {}
+		L.push('## 开关（仅非默认，敏感项已脱敏）');
+		L.push(Object.keys(diff).length ? '```json\n' + JSON.stringify(diff, null, 2) + '\n```' : '（全部默认）');
 		L.push('');
 	}
-	L.push('## 4. 页面体检');
-	L.push('- title: ' + (document.title || '-'));
-	L.push('- bodyText: ' + (document.body ? (document.body.innerText || '').length : -1));
-	L.push('- scrollHeight: ' + ((document.documentElement && document.documentElement.scrollHeight) || -1));
-	const app = document.querySelector('#app');
-	L.push('- #app: ' + (app ? ('children=' + app.children.length + ', text=' + ((app.innerText || '').length)) : '不存在'));
-
-	const _cv = document.querySelector('#content_views');
-	const _blog = document.querySelector('.blog-content-box');
-	L.push('- 正文容器: ' + (_cv ? ('#content_views display=' + getComputedStyle(_cv).display + ' text=' + ((_cv.innerText || '').length)) : '不存在')
-		+ ' / ' + (_blog ? ('.blog-content-box display=' + getComputedStyle(_blog).display + ' text=' + ((_blog.innerText || '').length)) : '不存在'));
-	L.push('- CSDN 诊断: ' + JSON.stringify(NC_CSDN_DIAG));
-	L.push('- 被动去广告: ' + JSON.stringify(NC_PASSIVE_DIAG));
-	L.push('- 关键选择器: ' + JSON.stringify({
-		templateBox: document.querySelectorAll('.template-box').length,
-		adFullWidth: document.querySelectorAll('.ad_fullWidth').length,
-		swiper: document.querySelectorAll('#kp_box_www_swiper').length,
-		kunpeng: document.querySelectorAll('iframe[src*="kunpeng-sc.csdn"]').length
-	}));
-	L.push('');
-	if (opts.includeErr !== false) {
-		L.push('## 5. 最近错误（最多 50 条）');
-		if (!NC_ERR_LOG.length) L.push('（无）');
-		NC_ERR_LOG.slice(-50).forEach(function (r, i) {
-			L.push('### ' + (i + 1) + '. ' + r.kind + ' @ ' + new Date(r.t).toISOString());
-			L.push('- msg: ' + r.msg);
-			if (r.src) L.push('- src: ' + r.src + ':' + r.line);
-			if (r.stack) L.push('```\n' + r.stack + '\n```');
+	if (opts.includeErr !== false && NC_ERR_LOG.length) {
+		L.push('## 最近错误');
+		NC_ERR_LOG.slice(-5).forEach(function (r) {
+			L.push('- [' + r.kind + '] ' + String(r.msg || '').slice(0, 200) + (r.src ? ' (' + String(r.src).split('/').pop() + ':' + r.line + ')' : ''));
 		});
 		L.push('');
 	}
-	L.push('## 6. 截图');
-	L.push('（脚本无法读取你的屏幕；请按 Win+Shift+S / Cmd+Shift+4 截图后作为附件上传）');
-	L.push('');
-	L.push('## 7. 隐私说明');
-	L.push('本报告由脚本在本机生成，未自动上传；密码 / Token / 密钥 / 验证码 API / 云同步地址 / 名单内容已脱敏。');
+	L.push('## 截图');
+	L.push(opts.shotCount ? '（共 ' + opts.shotCount + ' 张，见下方粘贴）' : '（截图见下方粘贴）');
 	return L.join('\n');
 }
 
@@ -2915,6 +2903,8 @@ function ncRpStyle() {
 		'.nc-rp-hide-row{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:12.5px;cursor:pointer;user-select:none}',
 		'.nc-rp-hide-row input{width:17px;height:17px;accent-color:#1677ff;cursor:pointer}',
 		'.nc-rp-hide-row span{opacity:.68;font-size:11.5px}',
+		'#nc-rp-pastebar{position:fixed;left:50%;transform:translateX(-50%);bottom:26px;z-index:2147483647;display:flex;gap:10px;align-items:center;max-width:94vw;padding:12px 16px;border-radius:16px;background:rgba(248,251,255,.94);backdrop-filter:blur(18px) saturate(1.6);-webkit-backdrop-filter:blur(18px) saturate(1.6);border:1px solid rgba(147,197,253,.65);box-shadow:0 18px 44px rgba(15,42,74,.32);color:#17365d;font:13px/1.6 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}',
+		'html.nc-ui-dark #nc-rp-pastebar{background:rgba(22,24,34,.92);color:#dbe7f5;border-color:rgba(120,170,225,.3)}',
 		'#nc-rp-preview{position:fixed;inset:0;z-index:2147483647;background:rgba(8,16,30,.86);display:flex;align-items:center;justify-content:center;cursor:zoom-out}',
 		'#nc-rp-preview img{max-width:96vw;max-height:94vh;border-radius:10px;box-shadow:0 18px 50px rgba(0,0,0,.55)}'
 	].join('\n');
@@ -2923,13 +2913,14 @@ function ncRpStyle() {
 function ncRpCleanup() {
 	if (_ncRp.ball) { _ncRp.ball.remove(); _ncRp.ball = null; }
 	const tip = document.getElementById('nc-rp-tip'); if (tip) tip.remove();
+	const pb = document.getElementById('nc-rp-pastebar'); if (pb) pb.remove();
 	if (_ncRp.overlay) { _ncRp.overlay.remove(); _ncRp.overlay = null; }
 	ncRpClearShots();
 	_ncRp.desc = ''; _ncRp.startedAt = 0; _ncRp.from = ''; _ncRp.hidePanel = true;
 	ncRpClearState();
 }
 function ncRpToast(m) { try { if (typeof zkToast === 'function') zkToast(m, { type: 'ok', dur: 3000 }); } catch (e) {} }
-function ncRpReport() { return ncBuildDiagnostics({ desc: _ncRp.desc || '（未填写描述）', fullUrl: false, includeCfg: true, includeErr: true }); }
+function ncRpReport() { return ncBuildDiagnostics({ desc: _ncRp.desc || '（未填写描述）', fullUrl: false, includeCfg: true, includeErr: true, shotCount: _ncRp.shots.length }); }
 function ncRpClearShots() {
 	_ncRp.shots.forEach(function (sh) { try { URL.revokeObjectURL(sh.url); } catch (e) {} });
 	_ncRp.shots = [];
@@ -3156,6 +3147,32 @@ function ncRpEditor(blob) {
 	img.onerror = function () { ncRpFallback(); };
 	img.src = url;
 }
+
+function ncRpPasteGuide() {
+	const old = document.getElementById('nc-rp-pastebar'); if (old) old.remove();
+	if (!_ncRp.shots.length) return;
+	ncRpStyle();
+	let idx = 0; const total = _ncRp.shots.length;
+	const bar = document.createElement('div'); bar.id = 'nc-rp-pastebar';
+	ncSetHTML(bar, '<span class="nc-rp-paste-msg"></span><button class="nc-rp-btn pri" data-paste="next" type="button"></button><button class="nc-rp-btn" data-paste="close" type="button">关闭</button>');
+	document.body.appendChild(bar);
+	const msg = bar.querySelector('.nc-rp-paste-msg'), btn = bar.querySelector('[data-paste="next"]');
+	const render = function () {
+		if (idx === 0) { msg.textContent = '① 已复制报告，去渠道页粘贴；'; btn.textContent = '② 点我复制截图（1/' + total + '）'; }
+		else if (idx < total) { msg.textContent = '已复制第 ' + idx + ' 张，粘贴后'; btn.textContent = '点我复制下一张（' + (idx + 1) + '/' + total + '）'; }
+		else { msg.textContent = '✅ 截图全部复制完，粘贴后即可提交'; btn.style.display = 'none'; }
+	};
+	render();
+	btn.onclick = function () {
+		const sh = _ncRp.shots[idx]; if (!sh) return;
+		const done = function () { idx++; render(); };
+		try {
+			if (navigator.clipboard && window.ClipboardItem) navigator.clipboard.write([new ClipboardItem({ 'image/png': sh.blob })]).then(done, function () { ncRpToast('复制截图失败，请回渠道屏下载'); });
+			else ncRpToast('此浏览器不支持复制图片，请用下载');
+		} catch (x) { ncRpToast('复制截图失败，请用下载'); }
+	};
+	bar.querySelector('[data-paste="close"]').onclick = function () { bar.remove(); ncRpCleanup(); };
+}
 function ncRpChannels() {
 	const n = _ncRp.shots.length;
 	const thumbs = n ? '<div class="nc-rp-thumbs">' + _ncRp.shots.map(function (sh, i) {
@@ -3219,7 +3236,8 @@ function ncRpChannels() {
 			if (ch === 'gitee') { ncOpenFeedback('gitee', _ncRp.desc); ncRpToast('完整报告已复制；到 Gitee 新建 Issue 里 Ctrl+V 粘贴，截图再逐张复制粘贴'); }
 			else if (ch === 'form') { ncOpenFeedback('form', _ncRp.desc); ncRpToast('精简报告已复制；问卷里粘贴到「诊断报告」，截图上传到「截图」题'); }
 			else if (ch === 'copy') { ncCopyText(ncRpReport()); ncRpToast('报告已复制'); }
-			else { ncCopyText(ncRpReport()); try { window.open(NC_FEEDBACK[ch], '_blank', 'noopener'); } catch (x) {} ncRpToast('报告已复制；到页面里 Ctrl+V 粘贴，截图再逐张复制粘贴'); }
+			else { ncCopyText(ncRpReport()); try { window.open(NC_FEEDBACK[ch], '_blank', 'noopener'); } catch (x) {} ncRpToast('报告已复制；到页面里 Ctrl+V 粘贴'); }
+			if (ch !== 'copy' && _ncRp.shots.length) { if (_ncRp.overlay) { _ncRp.overlay.remove(); _ncRp.overlay = null; } ncRpPasteGuide(); }
 		};
 	});
 	ov.querySelector('[data-rp="cancel"]').onclick = function () { ncRpCleanup(); ncRpToast('已取消上报'); };
