@@ -2861,11 +2861,12 @@ function ncCopyDiagnostics(msg) {
 	} catch (e) {}
 }
 
-const _ncRp = { desc: '', shotBlob: null, shotUrl: '', ball: null, overlay: null, startedAt: 0, from: '' };
+const _ncRp = { desc: '', shots: [], hidePanel: true, ball: null, overlay: null, startedAt: 0, from: '' };
+const NC_RP_MAX_SHOTS = 5;
 
 const NC_RP_STATE_KEY = 'nc_report_state_v1', NC_RP_TTL = 2 * 60 * 60 * 1000;
 function ncRpSaveState() {
-	try { GM_setValue(NC_RP_STATE_KEY, { desc: _ncRp.desc, startedAt: _ncRp.startedAt || Date.now(), from: _ncRp.from || location.href }); } catch (e) {}
+	try { GM_setValue(NC_RP_STATE_KEY, { desc: _ncRp.desc, startedAt: _ncRp.startedAt || Date.now(), from: _ncRp.from || location.href, hidePanel: _ncRp.hidePanel !== false, shotCount: _ncRp.shots.length }); } catch (e) {}
 }
 function ncRpClearState() {
 	try { if (typeof GM_deleteValue === 'function') GM_deleteValue(NC_RP_STATE_KEY); else GM_setValue(NC_RP_STATE_KEY, ''); } catch (e) {}
@@ -2902,7 +2903,20 @@ function ncRpStyle() {
 		'.nc-rp-bar .nc-rp-btn.on{background:linear-gradient(135deg,#1677ff,#06b6d4);color:#fff;border-color:transparent}',
 		'.nc-rp-dot{width:22px;height:22px;border-radius:50%;border:2px solid rgba(255,255,255,.75);cursor:pointer;padding:0}.nc-rp-dot.on{box-shadow:0 0 0 3px rgba(255,255,255,.45)}',
 		'.nc-rp-stage{flex:1;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:0 16px 16px}',
-		'#nc-rp-canvas{max-width:100%;max-height:100%;border-radius:10px;box-shadow:0 18px 50px rgba(0,0,0,.5);cursor:crosshair;touch-action:none;background:#fff}'
+		'#nc-rp-canvas{max-width:100%;max-height:100%;border-radius:10px;box-shadow:0 18px 50px rgba(0,0,0,.5);cursor:crosshair;touch-action:none;background:#fff}',
+		'.nc-rp-thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(172px,1fr));gap:10px;margin:0 0 14px}',
+		'.nc-rp-thumb{margin:0;border:1px solid rgba(147,197,253,.55);border-radius:12px;padding:7px;background:rgba(255,255,255,.45)}',
+		'html.nc-ui-dark .nc-rp-thumb{background:rgba(255,255,255,.06);border-color:rgba(120,170,225,.3)}',
+		'.nc-rp-thumb img{display:block;width:100%;height:104px;object-fit:cover;border-radius:8px;cursor:zoom-in;background:#fff}',
+		'.nc-rp-thumb figcaption{display:flex;gap:5px;align-items:center;margin-top:7px;font-size:11.5px}',
+		'.nc-rp-thumb figcaption b{margin-right:auto;white-space:nowrap}',
+		'.nc-rp-thumb button{padding:4px 7px;border-radius:8px;border:1px solid rgba(147,197,253,.6);background:rgba(255,255,255,.6);color:inherit;cursor:pointer;font:600 11.5px inherit;font-family:inherit;white-space:nowrap}',
+		'html.nc-ui-dark .nc-rp-thumb button{background:rgba(255,255,255,.08)}',
+		'.nc-rp-hide-row{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:12.5px;cursor:pointer;user-select:none}',
+		'.nc-rp-hide-row input{width:17px;height:17px;accent-color:#1677ff;cursor:pointer}',
+		'.nc-rp-hide-row span{opacity:.68;font-size:11.5px}',
+		'#nc-rp-preview{position:fixed;inset:0;z-index:2147483647;background:rgba(8,16,30,.86);display:flex;align-items:center;justify-content:center;cursor:zoom-out}',
+		'#nc-rp-preview img{max-width:96vw;max-height:94vh;border-radius:10px;box-shadow:0 18px 50px rgba(0,0,0,.55)}'
 	].join('\n');
 	(document.head || document.documentElement).appendChild(s);
 }
@@ -2910,28 +2924,54 @@ function ncRpCleanup() {
 	if (_ncRp.ball) { _ncRp.ball.remove(); _ncRp.ball = null; }
 	const tip = document.getElementById('nc-rp-tip'); if (tip) tip.remove();
 	if (_ncRp.overlay) { _ncRp.overlay.remove(); _ncRp.overlay = null; }
-	if (_ncRp.shotUrl) { try { URL.revokeObjectURL(_ncRp.shotUrl); } catch (e) {} _ncRp.shotUrl = ''; }
-	_ncRp.shotBlob = null; _ncRp.desc = ''; _ncRp.startedAt = 0; _ncRp.from = '';
+	ncRpClearShots();
+	_ncRp.desc = ''; _ncRp.startedAt = 0; _ncRp.from = ''; _ncRp.hidePanel = true;
 	ncRpClearState();
 }
 function ncRpToast(m) { try { if (typeof zkToast === 'function') zkToast(m, { type: 'ok', dur: 3000 }); } catch (e) {} }
 function ncRpReport() { return ncBuildDiagnostics({ desc: _ncRp.desc || '（未填写描述）', fullUrl: false, includeCfg: true, includeErr: true }); }
-function ncRpSetShot(blob) {
-	_ncRp.shotBlob = blob || null;
-	if (_ncRp.shotUrl) { try { URL.revokeObjectURL(_ncRp.shotUrl); } catch (e) {} _ncRp.shotUrl = ''; }
-	if (blob) { try { _ncRp.shotUrl = URL.createObjectURL(blob); } catch (e) {} }
+function ncRpClearShots() {
+	_ncRp.shots.forEach(function (sh) { try { URL.revokeObjectURL(sh.url); } catch (e) {} });
+	_ncRp.shots = [];
 }
-function ncRpBall(desc, restored) {
-	ncRpStyle(); ncRpCleanup(); _ncRp.desc = String(desc || '');
-	_ncRp.startedAt = (restored && restored.startedAt) || Date.now();
-	_ncRp.from = (restored && restored.from) || location.href;
+function ncRpAddShot(blob) {
+	if (!blob) return false;
+	if (_ncRp.shots.length >= NC_RP_MAX_SHOTS) { ncRpToast('最多截 ' + NC_RP_MAX_SHOTS + ' 张，已满'); return false; }
+	let url = ''; try { url = URL.createObjectURL(blob); } catch (e) {}
+	_ncRp.shots.push({ blob: blob, url: url });
+	return true;
+}
+function ncRpSetShot(blob) { ncRpClearShots(); if (blob) ncRpAddShot(blob); }
+
+function ncRpHideUi() {
+	const sels = ['#nc-rp-ball', '#nc-rp-tip'];
+	if (_ncRp.hidePanel !== false) sels.push('#zk-set-cleaner-settings', '.nc-rp-ov', '#nc-rp-ed', '#zk-float-entry', '#zk-float-entry-menu', '#zk-toast', '#zk-toast-top', '#nc-ad-badge', '#nc-paused-badge', '#zk-pause-indicator');
+	const hidden = [];
+	sels.forEach(function (sel) {
+		document.querySelectorAll(sel).forEach(function (el) {
+			if (el.style.display !== 'none') { hidden.push([el, el.style.display]); el.style.display = 'none'; }
+		});
+	});
+	return function () { hidden.forEach(function (h) { h[0].style.display = h[1]; }); };
+}
+function ncRpBall(desc, restored, keep) {
+	ncRpStyle();
+	const keepShots = keep ? _ncRp.shots : null, keepHide = _ncRp.hidePanel, keepStart = _ncRp.startedAt, keepFrom = _ncRp.from;
+	if (keepShots) _ncRp.shots = [];
+	ncRpCleanup();
+	if (keepShots) _ncRp.shots = keepShots;
+	_ncRp.hidePanel = restored && typeof restored.hidePanel === 'boolean' ? restored.hidePanel : keepHide !== false;
+	_ncRp.desc = String(desc || '');
+	_ncRp.startedAt = (restored && restored.startedAt) || (keep && keepStart) || Date.now();
+	_ncRp.from = (restored && restored.from) || (keep && keepFrom) || location.href;
 	ncRpSaveState();
 	const ball = document.createElement('button'); ball.id = 'nc-rp-ball'; ball.type = 'button';
 	ball.setAttribute('aria-label', '问题上报：复现后点我截图');
 	ncSetHTML(ball, '📷<span class="nc-rp-x" role="button" aria-label="取消上报">×</span>');
 	document.body.appendChild(ball); _ncRp.ball = ball;
 	const tip = document.createElement('div'); tip.id = 'nc-rp-tip';
-	ncSetHTML(tip, '<button type="button" aria-label="关闭提示">×</button>' + (restored ? '上报进行中，复现后点球截图（球不会入镜）。' : '去复现问题吧，复现后点悬浮球截图（球不会入镜），刷新页面也不会丢。') + '长按球或点 × 取消上报。');
+	const shotNote = _ncRp.shots.length ? '已截 ' + _ncRp.shots.length + '/' + NC_RP_MAX_SHOTS + ' 张，再点球可继续截（刷新页面后已截图片会丢，现象文字不会）。' : (restored && restored.shotCount ? '刷新前已截的 ' + restored.shotCount + ' 张图片已丢失（图片不存本地），请重新截图。' : '');
+	ncSetHTML(tip, '<button type="button" aria-label="关闭提示">×</button>' + (restored ? '上报进行中，复现后点球截图（球不会入镜）。' : '去复现问题吧，复现后点悬浮球截图（球不会入镜），刷新页面也不会丢。') + shotNote + '长按球或点 × 取消上报。');
 	document.body.appendChild(tip);
 	function placeTip() { const r = ball.getBoundingClientRect(); tip.style.right = Math.max(10, window.innerWidth - r.right) + 'px'; tip.style.bottom = (window.innerHeight - r.top + 12) + 'px'; }
 	placeTip();
@@ -2957,8 +2997,7 @@ function ncRpBall(desc, restored) {
 }
 function ncRpCapture() {
 	const ball = _ncRp.ball, tip = document.getElementById('nc-rp-tip');
-	if (ball) ball.style.display = 'none'; if (tip) tip.style.display = 'none';
-	const restore = function () { if (ball) ball.style.display = ''; if (tip) tip.style.display = ''; };
+	const restore = ncRpHideUi();
 	const fail = function () { restore(); ncRpFallback(); };
 	if (!navigator.mediaDevices || !navigator.mediaDevices.getDisplayMedia) { fail(); return; }
 	const grab = function (stream) {
@@ -2970,7 +3009,7 @@ function ncRpCapture() {
 					try {
 						const c = document.createElement('canvas'); c.width = v.videoWidth; c.height = v.videoHeight;
 						c.getContext('2d').drawImage(v, 0, 0);
-						c.toBlob(function (b) { done(); if (b) { if (ball) ball.remove(); _ncRp.ball = null; if (tip) tip.remove(); ncRpEditor(b); } else fail(); }, 'image/png');
+						c.toBlob(function (b) { done(); restore(); if (b) { if (ball) ball.remove(); _ncRp.ball = null; if (tip) tip.remove(); ncRpEditor(b); } else fail(); }, 'image/png');
 					} catch (x) { done(); fail(); }
 				});
 			}).catch(function () { done(); fail(); });
@@ -3001,14 +3040,14 @@ function ncRpFallback() {
 	});
 	ov.querySelector('[data-rp="back"]').onclick = function () { ov.remove(); _ncRp.overlay = null; };
 	ov.querySelector('[data-rp="cancel"]').onclick = function () { ncRpCleanup(); ncRpToast('已取消上报'); };
-	ov.querySelector('[data-rp="skip"]').onclick = function () { ncRpSetShot(null); ncRpChannels(); };
+	ov.querySelector('[data-rp="skip"]').onclick = function () { ncRpChannels(); };
 	try { paste.focus(); } catch (e) {}
 }
 function ncRpEditor(blob) {
 	ncRpStyle();
 	if (_ncRp.overlay) { _ncRp.overlay.remove(); _ncRp.overlay = null; }
 	const url = URL.createObjectURL(blob);
-	const img = new Image();
+	let img = new Image();
 	img.onload = function () {
 		const ed = document.createElement('div'); ed.id = 'nc-rp-ed';
 		ncSetHTML(ed, '<div class="nc-rp-bar"><b style="margin-right:4px">标注截图</b>'
@@ -3016,18 +3055,23 @@ function ncRpEditor(blob) {
 			+ '<button class="nc-rp-btn" data-tool="arrow" type="button">➜ 箭头</button>'
 			+ '<button class="nc-rp-btn" data-tool="pen" type="button">✏️ 画笔</button>'
 			+ '<button class="nc-rp-btn" data-tool="mosaic" type="button">▦ 马赛克遮隐私</button>'
+			+ '<button class="nc-rp-btn" data-tool="crop" type="button">✂️ 裁剪</button>'
+			+ '<button class="nc-rp-btn" data-act="crop-ok" type="button" style="display:none">确认裁剪</button>'
+			+ '<button class="nc-rp-btn" data-act="crop-cancel" type="button" style="display:none">取消裁剪</button>'
+			+ '<button class="nc-rp-btn" data-act="crop-undo" type="button" style="display:none">恢复全图</button>'
 			+ '<button class="nc-rp-dot on" data-color="#ff3b30" style="background:#ff3b30" type="button" aria-label="红色"></button>'
 			+ '<button class="nc-rp-dot" data-color="#ffcc00" style="background:#ffcc00" type="button" aria-label="黄色"></button>'
 			+ '<button class="nc-rp-btn" data-act="undo" type="button">↩ 撤销</button>'
 			+ '<span style="flex:1"></span>'
 			+ '<button class="nc-rp-btn" data-act="retake" type="button">重截</button>'
 			+ '<button class="nc-rp-btn" data-act="cancel" type="button">取消上报</button>'
+			+ '<button class="nc-rp-btn" data-act="more" type="button">📷 再截一张（' + _ncRp.shots.length + '/' + NC_RP_MAX_SHOTS + '）</button>'
 			+ '<button class="nc-rp-btn pri" data-act="done" type="button">完成，去发送</button></div>'
 			+ '<div class="nc-rp-stage"><canvas id="nc-rp-canvas"></canvas></div>');
 		document.body.appendChild(ed); _ncRp.overlay = ed;
 		const cv = ed.querySelector('#nc-rp-canvas'), ctx = cv.getContext('2d');
 		cv.width = img.naturalWidth; cv.height = img.naturalHeight;
-		const ops = []; let tool = 'ellipse', color = '#ff3b30', cur = null;
+		let ops = []; let tool = 'ellipse', color = '#ff3b30', cur = null, cropSel = null, preCrop = null;
 		const lw = Math.max(3, Math.round(cv.width / 420));
 		function drawOp(o) {
 			ctx.save(); ctx.strokeStyle = o.color; ctx.fillStyle = o.color; ctx.lineWidth = lw; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
@@ -3043,28 +3087,88 @@ function ncRpEditor(blob) {
 			}
 			ctx.restore();
 		}
-		function redraw() { ctx.drawImage(img, 0, 0); ops.forEach(drawOp); if (cur) drawOp(cur); }
+		function redraw() {
+			ctx.drawImage(img, 0, 0); ops.forEach(drawOp); if (cur && cur.tool !== 'crop') drawOp(cur);
+			const sel = (cur && cur.tool === 'crop') ? cur : cropSel;
+			if (sel) {
+				const x = Math.min(sel.x0, sel.x1), y = Math.min(sel.y0, sel.y1), w = Math.abs(sel.x1 - sel.x0), h = Math.abs(sel.y1 - sel.y0);
+				ctx.save(); ctx.fillStyle = 'rgba(8,16,30,.55)';
+				ctx.fillRect(0, 0, cv.width, y); ctx.fillRect(0, y + h, cv.width, cv.height - y - h);
+				ctx.fillRect(0, y, x, h); ctx.fillRect(x + w, y, cv.width - x - w, h);
+				ctx.strokeStyle = '#fff'; ctx.lineWidth = lw; ctx.setLineDash([lw * 3, lw * 2]); ctx.strokeRect(x, y, w, h);
+				ctx.restore();
+			}
+		}
+		function cropBtns() {
+			const has = !!cropSel;
+			ed.querySelector('[data-act="crop-ok"]').style.display = has ? '' : 'none';
+			ed.querySelector('[data-act="crop-cancel"]').style.display = has ? '' : 'none';
+			ed.querySelector('[data-act="crop-undo"]').style.display = preCrop ? '' : 'none';
+		}
 		redraw();
 		function pos(e) { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) * cv.width / r.width, (e.clientY - r.top) * cv.height / r.height]; }
 		cv.addEventListener('pointerdown', function (e) { const p = pos(e); cur = { tool: tool, color: color, x0: p[0], y0: p[1], x1: p[0], y1: p[1], pts: [p] }; try { cv.setPointerCapture(e.pointerId); } catch (x) {} });
 		cv.addEventListener('pointermove', function (e) { if (!cur) return; const p = pos(e); cur.x1 = p[0]; cur.y1 = p[1]; if (cur.tool === 'pen') cur.pts.push(p); redraw(); });
-		cv.addEventListener('pointerup', function () { if (cur) { ops.push(cur); cur = null; redraw(); } });
+		cv.addEventListener('pointerup', function () {
+			if (!cur) return;
+			if (cur.tool === 'crop') {
+				cropSel = (Math.abs(cur.x1 - cur.x0) > 12 && Math.abs(cur.y1 - cur.y0) > 12) ? cur : null;
+				cur = null; cropBtns(); redraw();
+			} else { ops.push(cur); cur = null; redraw(); }
+		});
 		ed.querySelectorAll('[data-tool]').forEach(function (b) { b.onclick = function () { tool = b.getAttribute('data-tool'); ed.querySelectorAll('[data-tool]').forEach(function (x) { x.classList.toggle('on', x === b); }); }; });
 		ed.querySelectorAll('[data-color]').forEach(function (b) { b.onclick = function () { color = b.getAttribute('data-color'); ed.querySelectorAll('[data-color]').forEach(function (x) { x.classList.toggle('on', x === b); }); }; });
 		ed.querySelector('[data-act="undo"]').onclick = function () { ops.pop(); redraw(); };
 		ed.querySelector('[data-act="cancel"]').onclick = function () { try { URL.revokeObjectURL(url); } catch (x) {} ncRpCleanup(); ncRpToast('已取消上报'); };
-		ed.querySelector('[data-act="retake"]').onclick = function () { const d = _ncRp.desc; try { URL.revokeObjectURL(url); } catch (x) {} ed.remove(); _ncRp.overlay = null; ncRpBall(d); };
-		ed.querySelector('[data-act="done"]').onclick = function () {
-			cv.toBlob(function (b) { try { URL.revokeObjectURL(url); } catch (x) {} ncRpSetShot(b); ncRpChannels(); }, 'image/png');
+		ed.querySelector('[data-act="retake"]').onclick = function () { const d = _ncRp.desc; try { URL.revokeObjectURL(url); } catch (x) {} ed.remove(); _ncRp.overlay = null; ncRpBall(d, null, true); };
+		ed.querySelector('[data-act="crop-cancel"]').onclick = function () { cropSel = null; cropBtns(); redraw(); };
+		ed.querySelector('[data-act="crop-ok"]').onclick = function () {
+			if (!cropSel) return;
+			const x = Math.round(Math.min(cropSel.x0, cropSel.x1)), y = Math.round(Math.min(cropSel.y0, cropSel.y1));
+			const w = Math.round(Math.abs(cropSel.x1 - cropSel.x0)), h = Math.round(Math.abs(cropSel.y1 - cropSel.y0));
+			cropSel = null; cropBtns(); redraw();
+			preCrop = { dataUrl: cv.toDataURL('image/png'), ops: ops.slice() };
+			const t = document.createElement('canvas'); t.width = w; t.height = h;
+			t.getContext('2d').drawImage(cv, x, y, w, h, 0, 0, w, h);
+			const ni = new Image();
+			ni.onload = function () { img = ni; ops = []; cv.width = w; cv.height = h; cropBtns(); redraw(); };
+			ni.src = t.toDataURL('image/png');
 		};
+		ed.querySelector('[data-act="crop-undo"]').onclick = function () {
+			if (!preCrop) return;
+			const snap = preCrop; preCrop = null;
+			const ni = new Image();
+			ni.onload = function () { img = ni; ops = snap.ops; cv.width = ni.naturalWidth; cv.height = ni.naturalHeight; cropSel = null; cropBtns(); redraw(); };
+			ni.src = snap.dataUrl;
+		};
+		const finish = function (more) {
+			cropSel = null; redraw();
+			cv.toBlob(function (b) {
+				try { URL.revokeObjectURL(url); } catch (x) {}
+				if (!ncRpAddShot(b)) { ncRpChannels(); return; }
+				if (more && _ncRp.shots.length < NC_RP_MAX_SHOTS) { const d = _ncRp.desc; ed.remove(); _ncRp.overlay = null; ncRpBall(d, null, true); }
+				else { if (more) ncRpToast('已截满 ' + NC_RP_MAX_SHOTS + ' 张，去发送吧'); ncRpChannels(); }
+			}, 'image/png');
+		};
+		ed.querySelector('[data-act="more"]').onclick = function () { finish(true); };
+		ed.querySelector('[data-act="done"]').onclick = function () { finish(false); };
 	};
 	img.onerror = function () { ncRpFallback(); };
 	img.src = url;
 }
 function ncRpChannels() {
-	const hasShot = !!_ncRp.shotBlob;
-	const ov = ncRpOverlay('<h3>选个渠道发送</h3><p>报告已备好，点渠道会自动复制并打开页面，粘贴即可。' + (hasShot ? '截图在下方，可先「复制截图」再到页面里 Ctrl+V，或下载后上传（报告和截图不能同时进剪贴板）。' : '这次没有截图，只发报告也可以。') + '</p>'
-		+ (hasShot ? '<img class="nc-rp-shotimg" alt="标注后的截图">' : '')
+	const n = _ncRp.shots.length;
+	const thumbs = n ? '<div class="nc-rp-thumbs">' + _ncRp.shots.map(function (sh, i) {
+		return '<figure class="nc-rp-thumb"><img data-thumb="' + i + '" alt="截图 ' + (i + 1) + '"><figcaption><b>图 ' + (i + 1) + '</b>'
+			+ '<button data-shot-copy="' + i + '" type="button">复制</button>'
+			+ '<button data-shot-dl="' + i + '" type="button">下载</button>'
+			+ '<button data-shot-del="' + i + '" type="button">删除</button></figcaption></figure>';
+	}).join('') + '</div>' : '';
+	const ov = ncRpOverlay('<h3>选个渠道发送</h3><p>报告已备好，点渠道会自动复制并打开页面，粘贴即可。'
+		+ (n > 1 ? '共 ' + n + ' 张截图：点缩略图预览，逐张「复制」到页面里 Ctrl+V 粘贴（多图需一张张粘），或逐张下载后上传。'
+			: n === 1 ? '截图在下方，可先「复制」再到页面里 Ctrl+V，或下载后上传（报告和截图不能同时进剪贴板）。'
+			: '这次没有截图，只发报告也可以。') + '</p>'
+		+ thumbs
 		+ '<div class="nc-rp-chan">'
 		+ '<button data-ch="gitee" type="button"><b>Gitee</b><span>完整报告 + 截图都能直接 Ctrl+V</span></button>'
 		+ '<button data-ch="github" type="button"><b>GitHub</b><span>完整报告 + 截图直接粘贴</span></button>'
@@ -3072,30 +3176,56 @@ function ncRpChannels() {
 		+ '<button data-ch="greasyfork" type="button"><b>GreasyFork</b><span>在脚本页留言反馈</span></button>'
 		+ '<button data-ch="copy" type="button"><b>只复制报告</b><span>自己发到任何地方</span></button></div>'
 		+ '<div class="nc-rp-nav"><button class="nc-rp-btn" data-rp="cancel" type="button">取消上报</button><span class="nc-rp-nav-r">'
-		+ (hasShot ? '<button class="nc-rp-btn" data-rp="copyshot" type="button">复制截图</button><button class="nc-rp-btn" data-rp="dlshot" type="button">下载截图</button>' : '')
+		+ (n && n < NC_RP_MAX_SHOTS ? '<button class="nc-rp-btn" data-rp="moreshot" type="button">📷 再截一张（' + n + '/' + NC_RP_MAX_SHOTS + '）</button>' : '')
 		+ '<button class="nc-rp-btn" data-rp="close" type="button">完成，关闭</button></span></div>');
-	if (hasShot) ov.querySelector('.nc-rp-shotimg').src = _ncRp.shotUrl;
+	_ncRp.shots.forEach(function (sh, i) {
+		const im = ov.querySelector('[data-thumb="' + i + '"]'); if (im) im.src = sh.url;
+	});
+	ov.querySelectorAll('[data-thumb]').forEach(function (im) {
+		im.onclick = function () {
+			const pv = document.createElement('div'); pv.id = 'nc-rp-preview';
+			const big = document.createElement('img'); big.src = _ncRp.shots[Number(im.getAttribute('data-thumb'))].url; big.alt = '截图预览';
+			pv.appendChild(big); document.body.appendChild(pv);
+			pv.onclick = function () { pv.remove(); };
+		};
+	});
+	ov.querySelectorAll('[data-shot-copy]').forEach(function (b) {
+		b.onclick = function () {
+			const sh = _ncRp.shots[Number(b.getAttribute('data-shot-copy'))]; if (!sh) return;
+			try {
+				if (navigator.clipboard && window.ClipboardItem) navigator.clipboard.write([new ClipboardItem({ 'image/png': sh.blob })]).then(function () { ncRpToast('截图已复制，到页面里 Ctrl+V 粘贴'); }, function () { ncRpToast('复制截图失败，请用下载'); });
+				else ncRpToast('此浏览器不支持复制图片，请用下载');
+			} catch (x) { ncRpToast('复制截图失败，请用下载'); }
+		};
+	});
+	ov.querySelectorAll('[data-shot-dl]').forEach(function (b) {
+		b.onclick = function () {
+			const i = Number(b.getAttribute('data-shot-dl')), sh = _ncRp.shots[i]; if (!sh) return;
+			const a = document.createElement('a'); a.href = sh.url; a.download = 'netclean-screenshot-' + (i + 1) + '-' + Date.now() + '.png';
+			document.body.appendChild(a); a.click(); a.remove();
+		};
+	});
+	ov.querySelectorAll('[data-shot-del]').forEach(function (b) {
+		b.onclick = function () {
+			const i = Number(b.getAttribute('data-shot-del')), sh = _ncRp.shots[i]; if (!sh) return;
+			try { URL.revokeObjectURL(sh.url); } catch (x) {}
+			_ncRp.shots.splice(i, 1); ncRpSaveState(); ncRpChannels();
+		};
+	});
 	ov.querySelectorAll('[data-ch]').forEach(function (b) {
 		b.onclick = function () {
 			const ch = b.getAttribute('data-ch');
 			ncRpClearState();
-			if (ch === 'gitee') { ncOpenFeedback('gitee', _ncRp.desc); ncRpToast('完整报告已复制；到 Gitee 新建 Issue 里 Ctrl+V 粘贴，截图再复制粘贴一次'); }
+			if (ch === 'gitee') { ncOpenFeedback('gitee', _ncRp.desc); ncRpToast('完整报告已复制；到 Gitee 新建 Issue 里 Ctrl+V 粘贴，截图再逐张复制粘贴'); }
 			else if (ch === 'form') { ncOpenFeedback('form', _ncRp.desc); ncRpToast('精简报告已复制；问卷里粘贴到「诊断报告」，截图上传到「截图」题'); }
 			else if (ch === 'copy') { ncCopyText(ncRpReport()); ncRpToast('报告已复制'); }
-			else { ncCopyText(ncRpReport()); try { window.open(NC_FEEDBACK[ch], '_blank', 'noopener'); } catch (x) {} ncRpToast('报告已复制；到页面里 Ctrl+V 粘贴，截图再复制粘贴一次'); }
+			else { ncCopyText(ncRpReport()); try { window.open(NC_FEEDBACK[ch], '_blank', 'noopener'); } catch (x) {} ncRpToast('报告已复制；到页面里 Ctrl+V 粘贴，截图再逐张复制粘贴'); }
 		};
 	});
 	ov.querySelector('[data-rp="cancel"]').onclick = function () { ncRpCleanup(); ncRpToast('已取消上报'); };
 	ov.querySelector('[data-rp="close"]').onclick = function () { ncRpCleanup(); };
-	const cs = ov.querySelector('[data-rp="copyshot"]');
-	if (cs) cs.onclick = function () {
-		try {
-			if (navigator.clipboard && window.ClipboardItem) navigator.clipboard.write([new ClipboardItem({ 'image/png': _ncRp.shotBlob })]).then(function () { ncRpToast('截图已复制，到页面里 Ctrl+V 粘贴'); }, function () { ncRpToast('复制截图失败，请用下载截图'); });
-			else ncRpToast('此浏览器不支持复制图片，请用下载截图');
-		} catch (x) { ncRpToast('复制截图失败，请用下载截图'); }
-	};
-	const dl = ov.querySelector('[data-rp="dlshot"]');
-	if (dl) dl.onclick = function () { const a = document.createElement('a'); a.href = _ncRp.shotUrl; a.download = 'netclean-screenshot-' + Date.now() + '.png'; document.body.appendChild(a); a.click(); a.remove(); };
+	const more = ov.querySelector('[data-rp="moreshot"]');
+	if (more) more.onclick = function () { const d = _ncRp.desc; ncRpBall(d, null, true); };
 }
 function ncRpRestore() {
 	let st = null;
@@ -3108,20 +3238,23 @@ function ncRpRestore() {
 	else document.addEventListener('DOMContentLoaded', show, { once: true });
 }
 
-function ncReportStart(desc) {
+function ncReportStart(desc, hidePanel) {
+	_ncRp.hidePanel = hidePanel !== false;
 	const host = document.getElementById('zk-set-cleaner-settings');
-	if (host) { if (host._close) host._close(); else host.remove(); }
+
+	if (host && _ncRp.hidePanel) { if (host._close) host._close(); else host.remove(); }
 	ncRpBall(desc);
 }
 
 function ncOpenReport() {
 	const ov = ncRpOverlay('<h3>🐞 问题上报</h3><p>一句话说清现象就行，版本、页面、开关等环境信息会自动备好（敏感内容脱敏，只在本机生成）。点「去复现截图」后本窗收拢成悬浮球，你去复现问题，复现后点球截图（球不会入镜），还能画圈标注。</p>'
 		+ '<textarea class="nc-rp-input" rows="3" placeholder="例如：知乎登录框关不掉 / 哪个页面、点了什么、期望 vs 实际" style="width:100%;box-sizing:border-box;border-radius:12px;border:1px solid rgba(147,197,253,.6);background:rgba(255,255,255,.55);color:inherit;padding:11px 13px;font:13px/1.6 inherit;font-family:inherit;resize:vertical;outline:none"></textarea>'
+		+ '<label class="nc-rp-hide-row"><input type="checkbox" class="nc-rp-hide" checked>截图时隐藏控制面板<span>报面板自身问题时关掉，面板就会入镜</span></label>'
 		+ '<div class="nc-rp-nav"><button class="nc-rp-btn" data-rp="cancel" type="button">取消</button><span class="nc-rp-nav-r"><button class="nc-rp-btn" data-rp="direct" type="button">不截图，直接发送</button><button class="nc-rp-btn pri" data-rp="ball" type="button">去复现截图 →</button></span></div>');
 	const input = ov.querySelector('.nc-rp-input');
 	ncRpVoice(input);
 	ov.querySelector('[data-rp="cancel"]').onclick = function () { ncRpCleanup(); };
-	ov.querySelector('[data-rp="ball"]').onclick = function () { ncReportStart(input.value); };
+	ov.querySelector('[data-rp="ball"]').onclick = function () { ncReportStart(input.value, ov.querySelector('.nc-rp-hide').checked); };
 	ov.querySelector('[data-rp="direct"]').onclick = function () { _ncRp.desc = String(input.value || ''); ncRpSetShot(null); ncRpChannels(); };
 	ov.addEventListener('click', function (e) { if (e.target === ov) ncRpCleanup(); });
 	try { input.focus(); } catch (e) {}
@@ -3303,7 +3436,7 @@ function ncWireFeedback(root) {
 		if (n === 0) { try { input.focus(); } catch (e) {} }
 	}
 	const bindGo = function (sel, n) { const b = q(sel); if (b) b.onclick = function () { goFb(n); }; };
-	const bBall=q('#zk-fb-next1'); if(bBall) bBall.onclick=function(){ ncReportStart(input.value); }; bindGo('#zk-fb-direct',2); bindGo('#zk-fb-back2', 0);
+	const bBall=q('#zk-fb-next1'); if(bBall) bBall.onclick=function(){ const h=q('#zk-fb-hide'); ncReportStart(input.value, !h || h.checked); }; bindGo('#zk-fb-direct',2); bindGo('#zk-fb-back2', 0);
 	bindGo('#zk-fb-next2', 2); bindGo('#zk-fb-skip', 2); bindGo('#zk-fb-back3', 1);
 	const bCopy = q('#zk-fb-copy');
 	if (bCopy) bCopy.onclick = function () {
@@ -3384,6 +3517,8 @@ function ncWireFeedback(root) {
 				try { shot.focus(); } catch (x) {}
 			};
 			if (!navigator.mediaDevices || !navigator.mediaDevices.getDisplayMedia) { fail(); return; }
+			const hideCb = q('#zk-fb-hide'); _ncRp.hidePanel = !hideCb || hideCb.checked;
+			const restoreUi = ncRpHideUi();
 			const grab = function (stream) {
 				const v = document.createElement('video');
 				v.muted = true; v.srcObject = stream;
@@ -3395,19 +3530,19 @@ function ncWireFeedback(root) {
 								const c = document.createElement('canvas');
 								c.width = v.videoWidth; c.height = v.videoHeight;
 								c.getContext('2d').drawImage(v, 0, 0);
-								c.toBlob(function (b) { done(); if (b) showShot(b); else fail(); }, 'image/png');
-							} catch (x) { done(); fail(); }
+								c.toBlob(function (b) { done(); restoreUi(); if (b) showShot(b); else fail(); }, 'image/png');
+							} catch (x) { done(); restoreUi(); fail(); }
 						});
-					}).catch(function () { done(); fail(); });
+					}).catch(function () { done(); restoreUi(); fail(); });
 				};
-				v.onerror = function () { done(); fail(); };
+				v.onerror = function () { done(); restoreUi(); fail(); };
 			};
 
 			navigator.mediaDevices.getDisplayMedia({ video: { displaySurface: 'browser' }, audio: false, preferCurrentTab: true })
 				.then(grab)
 				.catch(function (err) {
-					if (err && err.name === 'NotAllowedError') { fail(); return; }
-					navigator.mediaDevices.getDisplayMedia({ video: true, audio: false }).then(grab).catch(fail);
+					if (err && err.name === 'NotAllowedError') { restoreUi(); fail(); return; }
+					navigator.mediaDevices.getDisplayMedia({ video: true, audio: false }).then(grab).catch(function () { restoreUi(); fail(); });
 				});
 		};
 	}
@@ -9015,6 +9150,7 @@ input[type="checkbox"]:focus-visible{box-shadow:0 0 0 3px var(--nc-glow)}
 .zk-fb-chan button{text-align:left;padding:15px 16px;border-radius:14px;border:1px solid var(--nc-card-bd);background:var(--nc-btn);color:var(--nc-ink);cursor:pointer;font-family:inherit;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 6px 18px var(--nc-glow);transition:border-color .18s,transform .18s}
 .zk-fb-chan button:hover{border-color:var(--nc-accent);transform:translateY(-1px)}
 .zk-fb-chan b{display:block;font-size:13.5px;margin-bottom:4px;color:var(--nc-ink)}.zk-fb-chan span{font-size:11.5px;line-height:1.55;color:var(--nc-ink2)}
+.zk-fb-hide-row{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:12.5px;color:var(--nc-ink);cursor:pointer;user-select:none}.zk-fb-hide-row input{width:17px;height:17px;accent-color:var(--nc-accent);cursor:pointer}.zk-fb-hide-row span{color:var(--nc-ink3);font-size:11.5px}
 .zk-fb-more{margin-top:14px}.zk-fb-more summary{cursor:pointer;font-size:12px;color:var(--nc-ink3)}
 .zk-fb-help{color:var(--nc-accent);text-decoration:none;font-weight:600}
 @media (max-width:640px){.zk-fb-chan{grid-template-columns:1fr}}
@@ -11746,6 +11882,7 @@ to{opacity:1;transform:translateY(0)}
 								<h3 class="zk-fb-h">出了什么问题？</h3>
 								<p class="zk-fb-sub">一句话说清现象就行，版本、页面、开关等环境信息会自动备好（敏感内容脱敏，只在本机生成）。点「去复现截图」后本窗收拢成悬浮球，你去复现问题，复现后点球截图（球不会入镜），还能画圈标注。先看看<a class="zk-fb-help" href="https://github.com/bigoceans/NetClean/blob/main/HELP.md" target="_blank" rel="noopener">📖 功能说明</a></p>
 								<textarea class="zk-fb-input" id="zk-fb-input" placeholder="例如：知乎登录框关不掉 / 哪个页面、点了什么、期望 vs 实际"></textarea>
+								<label class="zk-fb-hide-row"><input type="checkbox" id="zk-fb-hide" checked>截图时隐藏控制面板<span>报面板自身问题时关掉，面板就会入镜</span></label>
 								<div class="zk-fb-nav"><button class="zkss-btn" id="zk-fb-direct" type="button">不截图，直接发送</button><span class="zk-fb-nav-r"><button class="zkss-btn" id="zk-fb-next1" type="button">去复现截图 →</button></span></div>
 							</section>
 							<section class="zk-fb-screen" data-fb-screen="1">
