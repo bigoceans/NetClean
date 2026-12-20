@@ -3142,16 +3142,75 @@ function ncRpVoice(input) {
 			'html.nc-ui-dark .nc-voice-btn,.zk-nc-dark .nc-voice-btn{background:rgba(255,255,255,.08);border-color:rgba(120,170,225,.35)}',
 			'.nc-voice-btn.rec,html.nc-ui-dark .nc-voice-btn.rec,.zk-nc-dark .nc-voice-btn.rec{background:linear-gradient(135deg,#ff3b30,#ff6b5e);color:#fff;border-color:transparent;animation:nc-voice-pulse 1.2s ease-in-out infinite}',
 			'@keyframes nc-voice-pulse{0%,100%{box-shadow:0 0 0 0 rgba(255,59,48,.45)}50%{box-shadow:0 0 0 8px rgba(255,59,48,0)}}',
+			'.nc-voice-wave{display:none;align-items:center;gap:2.5px;height:22px;padding:0 2px}',
+			'.nc-voice-wave.on{display:inline-flex}',
+			'.nc-voice-wave i{display:block;width:3.5px;height:18px;border-radius:99px;background:linear-gradient(180deg,#ff8a7a,#ff3b30);transform:scaleY(.16);transform-origin:center;transition:transform .06s linear}',
+			'.nc-voice-wave.fallback i{animation:nc-voice-wave .9s ease-in-out infinite}',
+			'.nc-voice-wave.fallback i:nth-child(2){animation-delay:.12s}.nc-voice-wave.fallback i:nth-child(3){animation-delay:.24s}.nc-voice-wave.fallback i:nth-child(4){animation-delay:.36s}.nc-voice-wave.fallback i:nth-child(5){animation-delay:.24s}.nc-voice-wave.fallback i:nth-child(6){animation-delay:.12s}',
+			'@keyframes nc-voice-wave{0%,100%{transform:scaleY(.18)}50%{transform:scaleY(.85)}}',
 			'.nc-voice-note{font-size:11px;opacity:.62}'
 		].join('\n');
 		styleHost.appendChild(s);
 	}
 	const row = document.createElement('div'); row.className = 'nc-voice-row';
-	ncSetHTML(row, '<button class="nc-voice-btn" type="button" aria-label="语音输入">🎤 语音输入</button><span class="nc-voice-note">点麦克风或长按输入框说话 · 语音由浏览器服务转文字</span>');
+	ncSetHTML(row, '<button class="nc-voice-btn" type="button" aria-label="语音输入">🎤 语音输入</button><span class="nc-voice-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="nc-voice-note">点麦克风或长按输入框说话 · 语音由浏览器服务转文字</span>');
 	input.insertAdjacentElement('afterend', row);
 	const btn = row.querySelector('.nc-voice-btn');
+	const wave = row.querySelector('.nc-voice-wave');
+	const bars = wave ? Array.prototype.slice.call(wave.querySelectorAll('i')) : [];
 	let rec = null, base = '', holdMode = false;
-	function stopUi() { btn.classList.remove('rec'); ncSetHTML(btn, '🎤 语音输入'); }
+
+	let meter = null, meterToken = 0;
+	function stopMeter() {
+		meterToken++;
+		if (meter) {
+			try { cancelAnimationFrame(meter.raf); } catch (e) {}
+			try { meter.stream.getTracks().forEach(function (t) { t.stop(); }); } catch (e) {}
+			try { if (meter.ctx && meter.ctx.close) meter.ctx.close(); } catch (e) {}
+			meter = null;
+		}
+		if (wave) wave.classList.remove('on', 'fallback');
+		bars.forEach(function (b) { b.style.transform = ''; });
+	}
+	function startMeter() {
+		if (!wave) return;
+		stopMeter();
+		const token = ++meterToken;
+		wave.classList.add('on', 'fallback');
+		if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) return;
+		navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } }).then(function (stream) {
+			if (token !== meterToken || !rec) { try { stream.getTracks().forEach(function (t) { t.stop(); }); } catch (e) {} return; }
+			try {
+				const AC = window.AudioContext || window.webkitAudioContext;
+				if (!AC) throw new Error('no AudioContext');
+				const ctx = new AC();
+				if (ctx.state === 'suspended' && ctx.resume) ctx.resume();
+				const analyser = ctx.createAnalyser();
+				analyser.fftSize = 256; analyser.smoothingTimeConstant = 0.55;
+				ctx.createMediaStreamSource(stream).connect(analyser);
+				meter = { stream: stream, ctx: ctx, raf: 0 };
+				wave.classList.remove('fallback');
+				const data = new Uint8Array(analyser.frequencyBinCount);
+				const tick = function () {
+					if (!meter || token !== meterToken) return;
+					if (!input.isConnected) { stopRec(); stopMeter(); return; }
+					analyser.getByteFrequencyData(data);
+					bars.forEach(function (bar, i) {
+						let sum = 0; const start = 2 + i * 5;
+						for (let k = 0; k < 5; k++) sum += data[start + k] || 0;
+						const level = Math.min(1, Math.pow(sum / 5 / 255, 0.65) * 1.7);
+						bar.style.transform = 'scaleY(' + (0.16 + level * 0.84).toFixed(3) + ')';
+					});
+					meter.raf = requestAnimationFrame(tick);
+				};
+				tick();
+			} catch (e) {
+				try { stream.getTracks().forEach(function (t) { t.stop(); }); } catch (x) {}
+
+			}
+		}).catch(function () {  });
+	}
+	function stopUi() { stopMeter(); btn.classList.remove('rec'); ncSetHTML(btn, '🎤 语音输入'); }
 	function startRec(hold) {
 		if (rec) return;
 		try {
@@ -3163,6 +3222,7 @@ function ncRpVoice(input) {
 				let txt = '';
 				for (let i = 0; i < e.results.length; i++) txt += e.results[i][0].transcript;
 				input.value = base + txt;
+				try { input.scrollTop = input.scrollHeight; } catch (x) {}
 				try { input.dispatchEvent(new Event('input', { bubbles: true })); } catch (x) {}
 			};
 			rec.onerror = function (e) {
@@ -3172,9 +3232,10 @@ function ncRpVoice(input) {
 			rec.onend = function () { rec = null; holdMode = false; stopUi(); };
 			rec.start();
 			btn.classList.add('rec'); ncSetHTML(btn, hold ? '⏺ 正在听…松开停止' : '⏺ 正在听…点我停止');
+			startMeter();
 		} catch (e) { rec = null; holdMode = false; stopUi(); ncRpToast('语音识别启动失败，请直接打字'); }
 	}
-	function stopRec() { if (rec) { try { rec.stop(); } catch (e) {} } }
+	function stopRec() { stopMeter(); if (rec) { try { rec.stop(); } catch (e) {} } }
 	btn.onclick = function () { if (rec) stopRec(); else startRec(false); };
 
 	let pressTimer = 0, pressX = 0, pressY = 0, longPressed = false;
