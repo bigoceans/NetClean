@@ -2722,7 +2722,7 @@ function ncBuildDiagnostics(opts) {
 		C.push('错误: ' + (errs.length ? errs.join(' | ') : '无'));
 		return C.join('\n').slice(0, 1200);
 	}
-	const pageUrl = opts.fullUrl ? location.href : (location.origin + location.pathname);
+	let pageUrl = opts.fullUrl ? location.href : (location.origin + location.pathname); if (opts.fullUrl) { try { const u = new URL(pageUrl); ['token','password','passwd','key','secret','auth','session','cookie'].forEach(function (k) { if (u.searchParams.has(k)) u.searchParams.set(k, '***'); }); pageUrl = u.href; } catch (e) {} }
 	const L = [];
 	L.push('# NetClean 问题反馈');
 	L.push('');
@@ -2924,7 +2924,7 @@ function ncRpCleanup() {
 	ncRpClearState();
 }
 function ncRpToast(m) { try { if (typeof zkToast === 'function') zkToast(m, { type: 'ok', dur: 3000 }); } catch (e) {} }
-function ncRpReport() { return ncBuildDiagnostics({ desc: _ncRp.desc || '（未填写描述）', fullUrl: false, includeCfg: true, includeErr: true, shotCount: _ncRp.shots.length }); }
+function ncRpReport() { return ncBuildDiagnostics({ desc: _ncRp.desc || '（未填写描述）', fullUrl: true, includeCfg: true, includeErr: true, shotCount: _ncRp.shots.length }); }
 function ncRpClearShots() {
 	_ncRp.shots.forEach(function (sh) { try { URL.revokeObjectURL(sh.url); } catch (e) {} });
 	_ncRp.shots = [];
