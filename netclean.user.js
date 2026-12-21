@@ -3187,7 +3187,7 @@ function ncRpPasteGuide(startIdx, restored) {
 	ncRpStyle();
 	let idx = Math.min(startIdx || 0, _ncRp.shots.length); const total = _ncRp.shots.length; if (!restored) ncRpSavePaste(idx);
 	const bar = document.createElement('div'); bar.id = 'nc-rp-pastebar'; bar.style.cssText = 'position:fixed;left:50%;transform:translateX(-50%);bottom:26px;z-index:2147483647;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;max-width:94vw;padding:12px 16px;border-radius:16px;background:rgba(248,251,255,.96);border:1px solid rgba(147,197,253,.65);box-shadow:0 18px 44px rgba(15,42,74,.32);color:#17365d;font:13px/1.6 sans-serif';
-	ncSetHTML(bar, '<span class="nc-rp-paste-thumbs"></span><span class="nc-rp-paste-msg"></span><button class="nc-rp-btn pri" data-paste="next" type="button"></button><button class="nc-rp-btn" data-paste="close" type="button">关闭</button>');
+	ncSetHTML(bar, '<span class="nc-rp-paste-thumbs"></span><span class="nc-rp-paste-msg"></span><button class="nc-rp-btn pri" data-paste="next" type="button"></button><button class="nc-rp-btn" data-paste="dl" type="button">下载截图</button><button class="nc-rp-btn" data-paste="close" type="button">关闭</button>');
 	document.body.appendChild(bar);
 	const msg = bar.querySelector('.nc-rp-paste-msg'), btn = bar.querySelector('[data-paste="next"]');
 	const render = function () {
@@ -3215,6 +3215,7 @@ function ncRpPasteGuide(startIdx, restored) {
 			else ncRpToast('此浏览器不支持复制图片，请用下载');
 		} catch (x) { ncRpToast('复制截图失败，请用下载'); }
 	};
+	bar.querySelector('[data-paste="dl"]').onclick = function () { _ncRp.shots.forEach(function (sh, i) { const a = document.createElement('a'); a.href = sh.url; a.download = 'netclean-screenshot-' + (i + 1) + '.png'; document.body.appendChild(a); a.click(); a.remove(); }); ncRpToast('截图已下载，上传到问卷「截图」题即可'); };
 	bar.querySelector('[data-paste="close"]').onclick = function () { bar.remove(); ncRpClearPaste(); ncRpCleanup(); };
 }
 function ncRpChannels() {
