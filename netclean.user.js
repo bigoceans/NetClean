@@ -3171,7 +3171,7 @@ function ncRpPasteRestore() {
 	if (!(Date.now() - (Number(st.at) || 0) < NC_RP_TTL)) { ncRpClearPaste(); return false; }
 	const show = function () {
 		if (document.getElementById('nc-rp-pastebar')) return;
-		Promise.all(st.urls.map(function (u) { return fetch(u).then(function (r) { return r.blob(); }).catch(function () { return null; }); })).then(function (blobs) {
+		Promise.resolve(st.urls.map(function (u) { try { const parts = String(u).split(','); const bin = atob(parts[1] || ''); const arr = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) arr[i] = bin.charCodeAt(i); return new Blob([arr], { type: 'image/png' }); } catch (e) { return null; } })).then(function (blobs) {
 			const ok = blobs.filter(Boolean); if (!ok.length) { ncRpClearPaste(); return; }
 			_ncRp.shots = ok.map(function (b) { return { blob: b, url: URL.createObjectURL(b) }; });
 			ncRpPasteGuide(Number(st.idx) || 0, true);
@@ -3186,7 +3186,7 @@ function ncRpPasteGuide(startIdx, restored) {
 	if (!_ncRp.shots.length) return;
 	ncRpStyle();
 	let idx = Math.min(startIdx || 0, _ncRp.shots.length); const total = _ncRp.shots.length; if (!restored) ncRpSavePaste(idx);
-	const bar = document.createElement('div'); bar.id = 'nc-rp-pastebar';
+	const bar = document.createElement('div'); bar.id = 'nc-rp-pastebar'; bar.style.cssText = 'position:fixed;left:50%;transform:translateX(-50%);bottom:26px;z-index:2147483647;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;max-width:94vw;padding:12px 16px;border-radius:16px;background:rgba(248,251,255,.96);border:1px solid rgba(147,197,253,.65);box-shadow:0 18px 44px rgba(15,42,74,.32);color:#17365d;font:13px/1.6 sans-serif';
 	ncSetHTML(bar, '<span class="nc-rp-paste-thumbs"></span><span class="nc-rp-paste-msg"></span><button class="nc-rp-btn pri" data-paste="next" type="button"></button><button class="nc-rp-btn" data-paste="close" type="button">关闭</button>');
 	document.body.appendChild(bar);
 	const msg = bar.querySelector('.nc-rp-paste-msg'), btn = bar.querySelector('[data-paste="next"]');
