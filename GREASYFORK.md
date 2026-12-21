@@ -4,7 +4,7 @@
 > 配置只存本地浏览器，不上传。
 
 ![license](https://img.shields.io/badge/license-MIT-blue.svg)
-![version](https://img.shields.io/badge/version-3.3.3-brightgreen.svg)
+![version](https://img.shields.io/badge/version-3.3.4-brightgreen.svg)
 ![tampermonkey](https://img.shields.io/badge/Tampermonkey-4.19%2B-orange.svg)
 ![size](https://img.shields.io/badge/size-~821KB-lightgrey.svg)
 
@@ -351,7 +351,7 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 
 完整版本史（含实现细节）见 [CHANGELOG.md](https://github.com/bigoceans/NetClean/blob/main/CHANGELOG.md)。
 
-### v3.3.3（当前版本 · 2026-12-20）
+### v3.3.4（当前版本 · 2026-12-20）
 
 - 问题上报报告带完整页面地址（含搜索参数，敏感参数自动打码），各渠道一致
 - 问题上报悬浮球跨刷新恢复：填好现象去复现时刷新或跳转页面，悬浮球会自动回来，现象文字不丢；上报完成或取消后自动清除。
@@ -395,5 +395,5 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 ---
 
 **最后更新**：2026-12-20
-**当前版本**：v3.3.3
+**当前版本**：v3.3.4
 **作者**：bigoceans

@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         全网净化大师 NetClean — 广告过滤 + 划词搜索 + 搜索美化
 // @namespace    https://github.com/bigoceans
-// @version      3.3.3
+// @version      3.3.4
 // @author       bigoceans
 // @description  全站广告/弹窗屏蔽（百度/Google/Bing/360/知乎/微博/B站/优酷/腾讯视频/微信公号/YouTube 等 21 个站点）+ 搜索结果卡片式美化、关键词网址过滤、干净复制、暗黑护眼模式 + 视频倍速、B站画质解锁、YouTube 旋转/翻转/填充、linux.do 社区增强（楼层号 / 新标签 / 分享）+ 划词搜索（多引擎 + 划词翻译，默认开启）。支持配置导入/导出/WebDAV 同步、零数据外传；详细隐私声明与功能说明见主页 README。
 // @icon64       data:image/png;base64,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
@@ -75,7 +75,7 @@ const HOST = location.hostname;
 
 const HREF = () => location.href;
 const IS_MOBILE = /(phone|pad|pod|iPhone|iPod|ios|iPad|Android|Mobile|BlackBerry|IEMobile|MQQBrowser|JUC|Fennec|wOSBrowser|BrowserNG|WebOS|Symbian|Windows Phone)/i.test(navigator.userAgent);
-const VERSION = '3.3.3';
+const VERSION = '3.3.4';
 
 const NC_DOC = {
 	readme: 'https://github.com/bigoceans/NetClean/blob/main/README.md',
@@ -95,19 +95,55 @@ const NC_CFG_PATH = '/netclean/netclean-config-v6.json';
 function ncThemeByTime() { const h = new Date().getHours(); return (h < 6 || h >= 18) ? 'dark' : 'light'; }
 
 window.__NC_DEBUG = /[?&]ncdebug/.test(location.search) || (typeof GM_getValue === 'function' && GM_getValue('nc_debug') === 1);
-let _ncTTPolicy = null;
-try { if (window.trustedTypes && trustedTypes.createPolicy) _ncTTPolicy = trustedTypes.createPolicy('netclean', { createHTML: function (s) { return s; }, createScript: function (s) { return s; } }); } catch (e) {}
+let _ncTTPolicy = null, _ncTTBlocked = false, _ncTTWarned = false;
+try { if (window.trustedTypes && trustedTypes.createPolicy) _ncTTPolicy = trustedTypes.createPolicy('netclean', { createHTML: function (s) { return s; }, createScript: function (s) { return s; } }); } catch (e) { _ncTTBlocked = true; }
+if (window.trustedTypes && !_ncTTPolicy) _ncTTBlocked = true;
+function ncTTWarn() {
+	if (_ncTTWarned) return; _ncTTWarned = true;
+	try { console.warn('[NetClean] 本站安全策略限制了界面注入，控制面板可能受限；可换个页面打开面板，或用油猴菜单「问题上报」。'); } catch (e) {}
+	const show = function () {
+		try {
+			if (!document.body || document.getElementById('nc-tt-warn')) return;
+			const d = document.createElement('div'); d.id = 'nc-tt-warn';
+			d.textContent = 'NetClean：本站安全策略限制界面注入，控制面板在此站可能受限，可换个页面打开。';
+			d.style.cssText = 'position:fixed;left:50%;transform:translateX(-50%);bottom:26px;z-index:2147483647;max-width:92vw;padding:11px 16px;border-radius:14px;background:rgba(248,251,255,.96);border:1px solid rgba(147,197,253,.7);box-shadow:0 16px 40px rgba(15,42,74,.3);color:#17365d;font:13px/1.6 sans-serif;cursor:pointer';
+			d.onclick = function () { d.remove(); };
+			document.body.appendChild(d);
+			setTimeout(function () { try { d.remove(); } catch (e) {} }, 8000);
+		} catch (e) {}
+	};
+	if (document.body && document.readyState !== 'loading') show();
+	else document.addEventListener('DOMContentLoaded', show, { once: true });
+}
+function ncParseHTML(html) {
+	try {
+		const doc = new DOMParser().parseFromString(String(html), 'text/html');
+		return doc && doc.body ? Array.prototype.slice.call(doc.body.childNodes) : null;
+	} catch (e) { return null; }
+}
 function ncSetHTML(el, html) {
 	try { el.innerHTML = _ncTTPolicy ? _ncTTPolicy.createHTML(String(html)) : html; return; } catch (e) {}
-	try {
-		const tpl = document.createElement('template');
-		tpl.innerHTML = _ncTTPolicy ? _ncTTPolicy.createHTML(String(html)) : html;
-		el.replaceChildren.apply(el, Array.prototype.slice.call(tpl.content.childNodes));
-	} catch (e) {}
+	const nodes = ncParseHTML(html);
+	if (nodes) { try { el.replaceChildren.apply(el, nodes.map(function (n) { return document.importNode(n, true); })); return; } catch (e) {} }
+	try { el.textContent = String(html).replace(/<[^>]*>/g, ''); } catch (e) {}
+	if (_ncTTBlocked) ncTTWarn();
 }
 function ncScriptText(sc, code) { try { sc.textContent = _ncTTPolicy && _ncTTPolicy.createScript ? _ncTTPolicy.createScript(String(code)) : code; } catch (e) { try { sc.textContent = code; } catch (x) {} } }
 function ncInsertHTML(el, position, html) {
-	try { el.insertAdjacentHTML(position, _ncTTPolicy ? _ncTTPolicy.createHTML(String(html)) : html); } catch (e) {}
+	try { el.insertAdjacentHTML(position, _ncTTPolicy ? _ncTTPolicy.createHTML(String(html)) : html); return; } catch (e) {}
+	const nodes = ncParseHTML(html);
+	if (nodes) {
+		try {
+			const frag = document.createDocumentFragment();
+			nodes.forEach(function (n) { frag.appendChild(document.importNode(n, true)); });
+			if (position === 'beforebegin' && el.parentNode) el.parentNode.insertBefore(frag, el);
+			else if (position === 'afterbegin') el.insertBefore(frag, el.firstChild);
+			else if (position === 'beforeend') el.appendChild(frag);
+			else if (position === 'afterend' && el.parentNode) el.parentNode.insertBefore(frag, el.nextSibling);
+			return;
+		} catch (e) {}
+	}
+	if (_ncTTBlocked) ncTTWarn();
 }
 function dbg() { if (!window.__NC_DEBUG) return; try { console.log.apply(console, arguments); } catch (e) {} }
 
@@ -2703,6 +2739,13 @@ function ncSafePageUrl(full) {
 	} catch (e) { return location.origin + location.pathname; }
 }
 
+const NC_FB_PRIVACY_KEY = 'nc_fb_privacy_v1';
+function ncFbPrivacy() {
+	let v = null; try { v = GM_getValue(NC_FB_PRIVACY_KEY, null); } catch (e) {}
+	v = (v && typeof v === 'object') ? v : {};
+	return { fullUrl: !!v.fullUrl, includeCfg: v.includeCfg !== false, includeErr: v.includeErr !== false };
+}
+function ncFbPrivacySave(v) { try { GM_setValue(NC_FB_PRIVACY_KEY, v); } catch (e) {} }
 function ncBuildDiagnostics(opts) {
 	opts = opts || {};
 	let cfg = {};
@@ -2726,7 +2769,7 @@ function ncBuildDiagnostics(opts) {
 		const _page = ncSafePageUrl(opts.fullUrl);
 		C.push('页面: ' + (_page.length > 320 ? _page.slice(0, 320) + '…' : _page));
 		C.push('UA: ' + browser + ' / ' + os);
-		C.push('开关: ' + sw);
+		if (opts.includeCfg !== false) C.push('开关: ' + sw);
 		C.push('CSDN: ' + JSON.stringify(NC_CSDN_DIAG));
 		C.push('被动: ' + JSON.stringify(NC_PASSIVE_DIAG));
 		C.push('页面: bodyText=' + (document.body ? (document.body.innerText || '').length : -1)
@@ -2734,7 +2777,7 @@ function ncBuildDiagnostics(opts) {
 			+ ' app=' + (app ? app.children.length + '/' + ((app.innerText || '').length) : '无'));
 		const _cv = document.querySelector('#content_views');
 		C.push('正文: ' + (_cv ? ('#content_views display=' + getComputedStyle(_cv).display + ' text=' + ((_cv.innerText || '').length)) : '无 #content_views'));
-		C.push('错误: ' + (errs.length ? errs.join(' | ') : '无'));
+		if (opts.includeErr !== false) C.push('错误: ' + (errs.length ? errs.join(' | ') : '无'));
 		return C.join('\n').slice(0, 1200);
 	}
 	const pageUrl = ncSafePageUrl(opts.fullUrl);
@@ -2839,14 +2882,15 @@ function ncCopyText(text) {
 	} catch (e) { return false; }
 }
 
-function ncOpenFeedback(channel, desc, fullUrl, preWin, shotCount) {
+function ncOpenFeedback(channel, desc, fullUrl, preWin, shotCount, privacy) {
+	const pv = privacy || ncFbPrivacy(); if (fullUrl === undefined || fullUrl === null) fullUrl = pv.fullUrl;
 	if (channel === 'gitee') {
-		const r = ncBuildDiagnostics({ desc: desc || '（未填写描述）', fullUrl: !!fullUrl, includeCfg: true, includeErr: true, shotCount: shotCount || 0 });
+		const r = ncBuildDiagnostics({ desc: desc || '（未填写描述）', fullUrl: !!fullUrl, includeCfg: pv.includeCfg, includeErr: pv.includeErr, shotCount: shotCount || 0 });
 		ncCopyText(r);
 		if (NC_FEEDBACK.gitee) { if (preWin && !preWin.closed) { try { preWin.location.href = NC_FEEDBACK.gitee; } catch (e) {} } else { try { window.open(NC_FEEDBACK.gitee, '_blank', 'noopener'); } catch (e) {} } }
 		return r;
 	}
-	const r = ncBuildDiagnostics({ compact: true, fullUrl: !!fullUrl });
+	const r = ncBuildDiagnostics({ compact: true, fullUrl: !!fullUrl, includeCfg: pv.includeCfg, includeErr: pv.includeErr });
 	ncCopyText(r);
 	const u = ncBuildFormUrl(fullUrl);
 	if (u) { if (preWin && !preWin.closed) { try { preWin.location.href = u; } catch (e) {} } else { try { window.open(u, '_blank', 'noopener'); } catch (e) {} } }
@@ -2854,7 +2898,7 @@ function ncOpenFeedback(channel, desc, fullUrl, preWin, shotCount) {
 }
 
 function ncCopyDiagnostics(msg) {
-	const r = ncBuildDiagnostics({ desc: '（通过油猴菜单复制，未填写描述）', fullUrl: true, includeCfg: true, includeErr: true });
+	const pv = ncFbPrivacy(); const r = ncBuildDiagnostics({ desc: '（通过油猴菜单复制，未填写描述）', fullUrl: pv.fullUrl, includeCfg: pv.includeCfg, includeErr: pv.includeErr });
 	try {
 		if (typeof GM_setClipboard === 'function') GM_setClipboard(r, 'text');
 		else if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(r);
@@ -2940,7 +2984,7 @@ function ncRpCleanup() {
 	ncRpClearState();
 }
 function ncRpToast(m) { try { if (typeof zkToast === 'function') zkToast(m, { type: 'ok', dur: 3000 }); } catch (e) {} }
-function ncRpReport() { return ncBuildDiagnostics({ desc: _ncRp.desc || '（未填写描述）', fullUrl: true, includeCfg: true, includeErr: true, shotCount: _ncRp.shots.length }); }
+function ncRpReport() { const pv = ncFbPrivacy(); return ncBuildDiagnostics({ desc: _ncRp.desc || '（未填写描述）', fullUrl: pv.fullUrl, includeCfg: pv.includeCfg, includeErr: pv.includeErr, shotCount: _ncRp.shots.length }); }
 function ncRpClearShots() {
 	_ncRp.shots.forEach(function (sh) { try { URL.revokeObjectURL(sh.url); } catch (e) {} });
 	_ncRp.shots = [];
@@ -3306,8 +3350,8 @@ function ncRpChannels() {
 			if (ch !== 'copy' && _ncRp.shots.length) { try { preWin = window.open('about:blank', '_blank'); } catch (e) {} try { await ncRpSavePaste(0); } catch (e) {} }
 			const openCh = function (u) { if (preWin && !preWin.closed) { try { preWin.location.href = u; return; } catch (e) {} } try { window.open(u, '_blank', 'noopener'); } catch (e) {} };
 			ncRpClearState();
-			if (ch === 'gitee') { ncOpenFeedback('gitee', _ncRp.desc, true, preWin, _ncRp.shots.length); ncRpToast('完整报告已复制；到 Gitee 新建 Issue 里 Ctrl+V 粘贴，截图再逐张复制粘贴'); }
-			else if (ch === 'form') { ncOpenFeedback('form', _ncRp.desc, true, preWin, _ncRp.shots.length); ncRpToast('精简报告已复制；问卷里粘贴到「诊断报告」，截图上传到「截图」题'); }
+			if (ch === 'gitee') { ncOpenFeedback('gitee', _ncRp.desc, null, preWin, _ncRp.shots.length); ncRpToast('完整报告已复制；到 Gitee 新建 Issue 里 Ctrl+V 粘贴，截图再逐张复制粘贴'); }
+			else if (ch === 'form') { ncOpenFeedback('form', _ncRp.desc, null, preWin, _ncRp.shots.length); ncRpToast('精简报告已复制；问卷里粘贴到「诊断报告」，截图上传到「截图」题'); }
 			else if (ch === 'copy') { ncCopyText(ncRpReport()); ncRpToast('报告已复制'); }
 			else { ncCopyText(ncRpReport()); openCh(NC_FEEDBACK[ch]); ncRpToast('报告已复制；到页面里 Ctrl+V 粘贴'); }
 			if (ch !== 'copy' && _ncRp.shots.length) { if (_ncRp.overlay) { _ncRp.overlay.remove(); _ncRp.overlay = null; } ncRpPasteGuide(0, true); }
@@ -3508,6 +3552,11 @@ function ncWireFeedback(root) {
 	if (!input || !out) return;
 	ncRpVoice(input);
 	const optUrl = q('#zk-fb-opt-url'), optCfg = q('#zk-fb-opt-cfg'), optErr = q('#zk-fb-opt-err');
+	const _pv = ncFbPrivacy();
+	if (optUrl) optUrl.checked = _pv.fullUrl;
+	if (optCfg) optCfg.checked = _pv.includeCfg;
+	if (optErr) optErr.checked = _pv.includeErr;
+	[optUrl, optCfg, optErr].forEach(function (el) { if (el) el.addEventListener('change', function () { ncFbPrivacySave({ fullUrl: !!(optUrl && optUrl.checked), includeCfg: !(optCfg && !optCfg.checked), includeErr: !(optErr && !optErr.checked) }); gen(false); }); });
 	function gen(focus) {
 		out.value = ncBuildDiagnostics({
 			desc: input.value,
