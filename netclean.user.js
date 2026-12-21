@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         全网净化大师 NetClean — 广告过滤 + 划词搜索 + 搜索美化
 // @namespace    https://github.com/bigoceans
-// @version      3.3.2
+// @version      3.3.3
 // @author       bigoceans
 // @description  全站广告/弹窗屏蔽（百度/Google/Bing/360/知乎/微博/B站/优酷/腾讯视频/微信公号/YouTube 等 21 个站点）+ 搜索结果卡片式美化、关键词网址过滤、干净复制、暗黑护眼模式 + 视频倍速、B站画质解锁、YouTube 旋转/翻转/填充、linux.do 社区增强（楼层号 / 新标签 / 分享）+ 划词搜索（多引擎 + 划词翻译，默认开启）。支持配置导入/导出/WebDAV 同步、零数据外传；详细隐私声明与功能说明见主页 README。
 // @icon64       data:image/png;base64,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
@@ -75,7 +75,7 @@ const HOST = location.hostname;
 
 const HREF = () => location.href;
 const IS_MOBILE = /(phone|pad|pod|iPhone|iPod|ios|iPad|Android|Mobile|BlackBerry|IEMobile|MQQBrowser|JUC|Fennec|wOSBrowser|BrowserNG|WebOS|Symbian|Windows Phone)/i.test(navigator.userAgent);
-const VERSION = '3.3.2';
+const VERSION = '3.3.3';
 
 const NC_DOC = {
 	readme: 'https://github.com/bigoceans/NetClean/blob/main/README.md',
@@ -96,7 +96,7 @@ function ncThemeByTime() { const h = new Date().getHours(); return (h < 6 || h >
 
 window.__NC_DEBUG = /[?&]ncdebug/.test(location.search) || (typeof GM_getValue === 'function' && GM_getValue('nc_debug') === 1);
 let _ncTTPolicy = null;
-try { if (window.trustedTypes && trustedTypes.createPolicy) _ncTTPolicy = trustedTypes.createPolicy('netclean', { createHTML: function (s) { return s; } }); } catch (e) {}
+try { if (window.trustedTypes && trustedTypes.createPolicy) _ncTTPolicy = trustedTypes.createPolicy('netclean', { createHTML: function (s) { return s; }, createScript: function (s) { return s; } }); } catch (e) {}
 function ncSetHTML(el, html) {
 	try { el.innerHTML = _ncTTPolicy ? _ncTTPolicy.createHTML(String(html)) : html; return; } catch (e) {}
 	try {
@@ -105,6 +105,7 @@ function ncSetHTML(el, html) {
 		el.replaceChildren.apply(el, Array.prototype.slice.call(tpl.content.childNodes));
 	} catch (e) {}
 }
+function ncScriptText(sc, code) { try { sc.textContent = _ncTTPolicy && _ncTTPolicy.createScript ? _ncTTPolicy.createScript(String(code)) : code; } catch (e) { try { sc.textContent = code; } catch (x) {} } }
 function ncInsertHTML(el, position, html) {
 	try { el.insertAdjacentHTML(position, _ncTTPolicy ? _ncTTPolicy.createHTML(String(html)) : html); } catch (e) {}
 }
@@ -2768,7 +2769,7 @@ function ncBuildDiagnostics(opts) {
 		try {
 			const so = (cfg.baidu && cfg.baidu.siteOverrides) || {};
 			const mine = {};
-			Object.keys(so).forEach(function (h) { if (location.hostname === h || location.hostname.endsWith('.' + h)) mine[h] = so[h]; });
+			Object.keys(so).forEach(function (k) { const ov = so[k] || {}; const hit = function (list) { return Array.isArray(list) && list.some(function (h) { h = String(h).toLowerCase(); return h === '*' || location.hostname === h; }); }; if (hit(ov.force)) mine[k] = 'force'; else if (hit(ov.skip)) mine[k] = 'skip'; });
 			if (Object.keys(mine).length) diff['本站覆盖'] = mine;
 		} catch (e) {}
 		L.push('## 开关（仅非默认，敏感项已脱敏）');
@@ -2838,17 +2839,17 @@ function ncCopyText(text) {
 	} catch (e) { return false; }
 }
 
-function ncOpenFeedback(channel, desc, fullUrl) {
+function ncOpenFeedback(channel, desc, fullUrl, preWin, shotCount) {
 	if (channel === 'gitee') {
-		const r = ncBuildDiagnostics({ desc: desc || '（未填写描述）', fullUrl: !!fullUrl, includeCfg: true, includeErr: true });
+		const r = ncBuildDiagnostics({ desc: desc || '（未填写描述）', fullUrl: !!fullUrl, includeCfg: true, includeErr: true, shotCount: shotCount || 0 });
 		ncCopyText(r);
-		if (NC_FEEDBACK.gitee) { try { window.open(NC_FEEDBACK.gitee, '_blank', 'noopener'); } catch (e) {} }
+		if (NC_FEEDBACK.gitee) { if (preWin && !preWin.closed) { try { preWin.location.href = NC_FEEDBACK.gitee; } catch (e) {} } else { try { window.open(NC_FEEDBACK.gitee, '_blank', 'noopener'); } catch (e) {} } }
 		return r;
 	}
 	const r = ncBuildDiagnostics({ compact: true, fullUrl: !!fullUrl });
 	ncCopyText(r);
 	const u = ncBuildFormUrl(fullUrl);
-	if (u) { try { window.open(u, '_blank', 'noopener'); } catch (e) {} }
+	if (u) { if (preWin && !preWin.closed) { try { preWin.location.href = u; } catch (e) {} } else { try { window.open(u, '_blank', 'noopener'); } catch (e) {} } }
 	return r;
 }
 
@@ -2990,6 +2991,7 @@ function ncRpBall(desc, restored, keep) {
 	ball.querySelector('.nc-rp-x').addEventListener('click', function (e) { e.stopPropagation(); ncRpCleanup(); ncRpToast('已取消上报'); });
 	let sx = 0, sy = 0, ox = 0, oy = 0, moved = false, downAt = 0, longTimer = 0;
 	ball.addEventListener('pointerdown', function (e) {
+		if (e.pointerType === 'mouse' && e.button !== 0) return;
 		sx = e.clientX; sy = e.clientY; const r = ball.getBoundingClientRect(); ox = r.left; oy = r.top; moved = false; downAt = Date.now();
 		try { ball.setPointerCapture(e.pointerId); } catch (x) {}
 		longTimer = setTimeout(function () { if (!moved) { ncRpCleanup(); ncRpToast('已取消上报'); } }, 900);
@@ -3000,7 +3002,9 @@ function ncRpBall(desc, restored, keep) {
 		if (Math.abs(dx) + Math.abs(dy) > 7) { moved = true; clearTimeout(longTimer); }
 		if (moved) { ball.style.left = Math.max(4, Math.min(window.innerWidth - 62, ox + dx)) + 'px'; ball.style.top = Math.max(4, Math.min(window.innerHeight - 62, oy + dy)) + 'px'; ball.style.right = 'auto'; ball.style.bottom = 'auto'; placeTip(); }
 	});
-	ball.addEventListener('pointerup', function () {
+	ball.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+	ball.addEventListener('pointerup', function (e) {
+		if (!downAt) return;
 		clearTimeout(longTimer); const wasMoved = moved; downAt = 0; moved = false;
 		if (!wasMoved && _ncRp.ball === ball) ncRpCapture();
 	});
@@ -3116,9 +3120,10 @@ function ncRpEditor(blob) {
 			ed.querySelector('[data-act="crop-undo"]').style.display = preCrop ? '' : 'none';
 		}
 		redraw();
-		function pos(e) { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) * cv.width / r.width, (e.clientY - r.top) * cv.height / r.height]; }
+		function pos(e) { const r = cv.getBoundingClientRect(); return [Math.max(0, Math.min(cv.width, (e.clientX - r.left) * cv.width / r.width)), Math.max(0, Math.min(cv.height, (e.clientY - r.top) * cv.height / r.height))]; }
 		cv.addEventListener('pointerdown', function (e) { const p = pos(e); cur = { tool: tool, color: color, x0: p[0], y0: p[1], x1: p[0], y1: p[1], pts: [p] }; try { cv.setPointerCapture(e.pointerId); } catch (x) {} });
 		cv.addEventListener('pointermove', function (e) { if (!cur) return; const p = pos(e); cur.x1 = p[0]; cur.y1 = p[1]; if (cur.tool === 'pen') cur.pts.push(p); redraw(); });
+		cv.addEventListener('pointercancel', function () { cur = null; redraw(); });
 		cv.addEventListener('pointerup', function () {
 			if (!cur) return;
 			if (cur.tool === 'crop') {
@@ -3137,7 +3142,7 @@ function ncRpEditor(blob) {
 			const x = Math.round(Math.min(cropSel.x0, cropSel.x1)), y = Math.round(Math.min(cropSel.y0, cropSel.y1));
 			const w = Math.round(Math.abs(cropSel.x1 - cropSel.x0)), h = Math.round(Math.abs(cropSel.y1 - cropSel.y0));
 			cropSel = null; cropBtns(); redraw();
-			preCrop = { dataUrl: cv.toDataURL('image/png'), ops: ops.slice() };
+			preCrop = { src: img.src, ops: ops.slice() };
 			const t = document.createElement('canvas'); t.width = w; t.height = h;
 			t.getContext('2d').drawImage(cv, x, y, w, h, 0, 0, w, h);
 			const ni = new Image();
@@ -3149,9 +3154,11 @@ function ncRpEditor(blob) {
 			const snap = preCrop; preCrop = null;
 			const ni = new Image();
 			ni.onload = function () { img = ni; ops = snap.ops; cv.width = ni.naturalWidth; cv.height = ni.naturalHeight; cropSel = null; cropBtns(); redraw(); };
-			ni.src = snap.dataUrl;
+			ni.src = snap.src;
 		};
+		let finishing = false;
 		const finish = function (more) {
+			if (finishing) return; finishing = true;
 			cropSel = null; redraw();
 			cv.toBlob(function (b) {
 				try { URL.revokeObjectURL(url); } catch (x) {}
@@ -3172,13 +3179,16 @@ function ncRpSavePaste(idx) {
 	if (!shots.length) return;
 	return Promise.all(shots.map(function (sh) { return new Promise(function (res) { const r = new FileReader(); r.onload = function () { res(String(r.result || '')); }; r.onerror = function () { res(''); }; r.readAsDataURL(sh.blob); }); })).then(function (urls) {
 		const total = urls.join('').length;
-		if (total > 8 * 1024 * 1024) { ncRpToast('截图太大，悬浮条无法跟随到渠道页，请在本页逐张复制或下载截图'); return; }
-		try { GM_setValue(NC_RP_PASTE_KEY, { urls: urls, idx: idx || 0, at: Date.now() }); } catch (e) {}
+		if (total > 8 * 1024 * 1024) { ncRpClearPaste(); ncRpToast('截图太大，悬浮条无法跟随到渠道页，请在本页逐张复制或下载截图'); return; }
+		try { GM_setValue(NC_RP_PASTE_KEY, { urls: urls, idx: idx || 0, at: Date.now(), from: location.hostname }); } catch (e) {}
 	}).catch(function () {});
 }
 function ncRpClearPaste() { try { if (typeof GM_deleteValue === 'function') GM_deleteValue(NC_RP_PASTE_KEY); else GM_setValue(NC_RP_PASTE_KEY, ''); } catch (e) {} }
+function ncRpChannelHost() { return /(^|\.)(github\.com|gitee\.com|greasyfork\.org)$/.test(location.hostname) || location.hostname === 'wj.qq.com'; }
 function ncRpPasteRestore() {
 	let st = null; try { st = GM_getValue(NC_RP_PASTE_KEY, null); } catch (e) {}
+	if (st && !ncRpChannelHost() && st.from && st.from !== location.hostname) return false;
+	if (!st && !ncRpChannelHost()) return false;
 	if (!st || !Array.isArray(st.urls) || !st.urls.length) {
 		if (!window.__ncPastePoll) { window.__ncPastePoll = 1; let n = 0; const iv = setInterval(function () { n++; let s2 = null; try { s2 = GM_getValue(NC_RP_PASTE_KEY, null); } catch (e) {} if (s2 && Array.isArray(s2.urls) && s2.urls.length) { clearInterval(iv); ncRpPasteRestore(); } else if (n > 20) clearInterval(iv); }, 500); }
 		return false;
@@ -3201,7 +3211,7 @@ function ncRpPasteGuide(startIdx, restored) {
 	if (!_ncRp.shots.length) return;
 	ncRpStyle();
 	let idx = Math.min(startIdx || 0, _ncRp.shots.length); const total = _ncRp.shots.length; if (!restored) ncRpSavePaste(idx);
-	const bar = document.createElement('div'); bar.id = 'nc-rp-pastebar'; bar.style.cssText = 'position:fixed;left:50%;transform:translateX(-50%);bottom:26px;z-index:2147483647;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;max-width:94vw;padding:12px 16px;border-radius:16px;background:rgba(248,251,255,.96);border:1px solid rgba(147,197,253,.65);box-shadow:0 18px 44px rgba(15,42,74,.32);color:#17365d;font:13px/1.6 sans-serif';
+	const bar = document.createElement('div'); bar.id = 'nc-rp-pastebar'; bar.style.cssText = (document.documentElement.classList.contains('nc-ui-dark') ? 'background:rgba(22,24,34,.96);color:#dbe7f5;' : '') + 'position:fixed;left:50%;transform:translateX(-50%);bottom:26px;z-index:2147483647;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;max-width:94vw;padding:12px 16px;border-radius:16px;background:rgba(248,251,255,.96);border:1px solid rgba(147,197,253,.65);box-shadow:0 18px 44px rgba(15,42,74,.32);color:#17365d;font:13px/1.6 sans-serif';
 	ncSetHTML(bar, '<span class="nc-rp-paste-thumbs"></span><span class="nc-rp-paste-msg"></span><button class="nc-rp-btn pri" data-paste="next" type="button"></button><button class="nc-rp-btn" data-paste="dl" type="button">下载截图</button><button class="nc-rp-btn" data-paste="close" type="button">关闭</button>');
 	document.body.appendChild(bar);
 	const msg = bar.querySelector('.nc-rp-paste-msg'), btn = bar.querySelector('[data-paste="next"]');
@@ -3292,13 +3302,15 @@ function ncRpChannels() {
 	ov.querySelectorAll('[data-ch]').forEach(function (b) {
 		b.onclick = async function () {
 			const ch = b.getAttribute('data-ch');
-			if (ch !== 'copy' && _ncRp.shots.length) { try { await ncRpSavePaste(0); } catch (e) {} }
+			let preWin = null;
+			if (ch !== 'copy' && _ncRp.shots.length) { try { preWin = window.open('about:blank', '_blank'); } catch (e) {} try { await ncRpSavePaste(0); } catch (e) {} }
+			const openCh = function (u) { if (preWin && !preWin.closed) { try { preWin.location.href = u; return; } catch (e) {} } try { window.open(u, '_blank', 'noopener'); } catch (e) {} };
 			ncRpClearState();
-			if (ch === 'gitee') { ncOpenFeedback('gitee', _ncRp.desc, true); ncRpToast('完整报告已复制；到 Gitee 新建 Issue 里 Ctrl+V 粘贴，截图再逐张复制粘贴'); }
-			else if (ch === 'form') { ncOpenFeedback('form', _ncRp.desc, true); ncRpToast('精简报告已复制；问卷里粘贴到「诊断报告」，截图上传到「截图」题'); }
+			if (ch === 'gitee') { ncOpenFeedback('gitee', _ncRp.desc, true, preWin, _ncRp.shots.length); ncRpToast('完整报告已复制；到 Gitee 新建 Issue 里 Ctrl+V 粘贴，截图再逐张复制粘贴'); }
+			else if (ch === 'form') { ncOpenFeedback('form', _ncRp.desc, true, preWin, _ncRp.shots.length); ncRpToast('精简报告已复制；问卷里粘贴到「诊断报告」，截图上传到「截图」题'); }
 			else if (ch === 'copy') { ncCopyText(ncRpReport()); ncRpToast('报告已复制'); }
-			else { ncCopyText(ncRpReport()); try { window.open(NC_FEEDBACK[ch], '_blank', 'noopener'); } catch (x) {} ncRpToast('报告已复制；到页面里 Ctrl+V 粘贴'); }
-			if (ch !== 'copy' && _ncRp.shots.length) { if (_ncRp.overlay) { _ncRp.overlay.remove(); _ncRp.overlay = null; } ncRpPasteGuide(); }
+			else { ncCopyText(ncRpReport()); openCh(NC_FEEDBACK[ch]); ncRpToast('报告已复制；到页面里 Ctrl+V 粘贴'); }
+			if (ch !== 'copy' && _ncRp.shots.length) { if (_ncRp.overlay) { _ncRp.overlay.remove(); _ncRp.overlay = null; } ncRpPasteGuide(0, true); }
 		};
 	});
 	ov.querySelector('[data-rp="cancel"]').onclick = function () { ncRpCleanup(); ncRpToast('已取消上报'); };
@@ -3311,6 +3323,7 @@ function ncRpRestore() {
 	let st = null;
 	try { st = GM_getValue(NC_RP_STATE_KEY, null); } catch (e) {}
 	if (!st || typeof st !== 'object') return;
+	try { if (st.from && new URL(st.from).hostname !== location.hostname) return; } catch (e) {}
 	const age = Date.now() - (Number(st.startedAt) || 0);
 	if (!(age >= 0 && age < NC_RP_TTL)) { ncRpClearState(); return; }
 	const show = function () { if (!_ncRp.ball && !document.getElementById('nc-rp-ball')) ncRpBall(String(st.desc || ''), st); };
@@ -3470,7 +3483,7 @@ function ncRpVoice(input) {
 		clearTimeout(pressTimer); pressTimer = 0;
 		if (longPressed && holdMode) stopRec();
 	};
-	input.addEventListener('pointerup', endPress);
+	input.addEventListener('pointerup', endPress); window.addEventListener('pointerup', endPress); window.addEventListener('pointercancel', endPress);
 	input.addEventListener('pointercancel', endPress);
 	input.addEventListener('contextmenu', function (e) { if (longPressed || pressTimer) e.preventDefault(); });
 	input.addEventListener('click', function (e) {
@@ -4773,7 +4786,7 @@ function ncSerpLayoutCss(roots, columns, align) {
 			#content_right{display:none!important}
 			#rso>*{display:contents!important}
 			${roots}{column-count:2!important;column-gap:16px!important;width:min(1180px,100%)!important;max-width:1180px!important;margin-left:${ml}!important;margin-right:${mr}!important;float:none!important;flex:none!important;position:relative!important;left:auto!important;right:auto!important}
-			${kids}{column-span:all!important;min-width:0!important}
+			${kids.split(',').map(r=>r+':not(:has(.nc-result-card))').join(',')}{column-span:all!important;min-width:0!important}
 			${cards}{column-span:none!important;break-inside:avoid!important;margin:0 0 16px 0!important;width:auto!important}
 		}`;
 }
@@ -4789,7 +4802,7 @@ function injectSearchBeautifyCSS() {
 	if (cfg.serpCard !== false && inHost('so.com') && inHref('so.com/s')) scopes.push(IS_MOBILE ? '[class^="g-card res-list"].' + NC_CARD_CLS : '#container');
 	if (cfg.serpCard !== false && inHost('yandex.com') && inHref('/search/') && inHref('text=')) scopes.push('#search-result');
 
-	if (!window.__ncSerpWatch && /(^|\.)(baidu\.com|google\.com|bing\.com|so\.com|yandex\.com)$/.test(HOST)) {
+	if (!window.__ncSerpWatch && /(^|\.)(baidu\.com|google\.com|google\.com\.hk|bing\.com|so\.com|yandex\.com)$/.test(HOST)) {
 		window.__ncSerpWatch = setInterval(() => {
 			try {
 				window.__ncSerpHref = HREF(); injectSearchBeautifyCSS();
@@ -4797,7 +4810,8 @@ function injectSearchBeautifyCSS() {
 
 				try {
 					const _c = getScriptCfg();
-					if (!IS_MOBILE && _c.serpCard !== false && !isPaused() && (_c.serpColumns === 'double' || _c.serpAlign === 'center' || _c.serpAlign === 'right')) {
+					const _isSearch = /(\/s\?|&wd=|\?wd=|\/search\?|so\.com\/s|\/search\/)/.test(HREF());
+					if (!IS_MOBILE && _isSearch && window.innerWidth >= 1100 && _c.serpCard !== false && !isPaused() && (_c.serpColumns === 'double' || _c.serpAlign === 'center' || _c.serpAlign === 'right')) {
 						const _root = document.querySelector('#content_left,#rso,#b_results,#search-result,#container');
 						if (_root) {
 							const _w = _c.serpColumns === 'double' ? '1180px' : '860px';
@@ -4808,6 +4822,9 @@ function injectSearchBeautifyCSS() {
 							_root.style.setProperty('flex', 'none', 'important');
 							if (_root.parentElement) _root.parentElement.style.setProperty('display', 'block', 'important');
 						}
+					} else {
+						const _root2 = document.querySelector('#content_left,#rso,#b_results,#search-result,#container');
+						if (_root2) ['width','margin-left','margin-right','float','flex'].forEach(k => _root2.style.removeProperty(k));
 					}
 				} catch (e) {}
 			} catch (e) {}
@@ -5114,7 +5131,7 @@ function initRequestInterceptor() {
 		+ '})();';
 	try {
 		var sc = document.createElement('script');
-		sc.textContent = code;
+		ncScriptText(sc, code);
 		(document.head || document.documentElement).appendChild(sc);
 		sc.remove();
 	} catch (e) {}
@@ -6048,9 +6065,11 @@ function processZhihu() {
 		el.dataset.ncZhihuModalHidden = '1';
 		const wrap = el.closest('.Modal-wrapper') || el;
 		wrap.style.display = 'none';
-		$$('.Modal-backdrop').forEach(b => { b.style.display = 'none'; });
+		wrap.querySelectorAll('.Modal-backdrop').forEach(b => { b.style.display = 'none'; });
+		[wrap.previousElementSibling, wrap.nextElementSibling].forEach(b => { if (b && b.classList && b.classList.contains('Modal-backdrop')) b.style.display = 'none'; });
+		if (document.body && document.body.style.overflow === 'hidden') document.body.style.overflow = '';
+		if (document.documentElement && document.documentElement.style.overflow === 'hidden') document.documentElement.style.overflow = '';
 	});
-	if (document.body && document.body.style.overflow === 'hidden') document.body.style.overflow = '';
 
 	$$('.MobileAppHeader-link,.OpenInAppButton,.app-download-btn').forEach(el => el.remove());
 
@@ -6531,7 +6550,7 @@ if (NC_FLAGS.quality && !NC_LOGGED_IN) {
 			configurable: true
 		});
 		var _ssr = document.createElement('script');
-		_ssr.textContent = 'window.playurlSSRData = {};';
+		ncScriptText(_ssr, 'window.playurlSSRData = {};');
 		document.documentElement.appendChild(_ssr);
 		document.documentElement.removeChild(_ssr);
 	} catch (e) {}
@@ -6727,7 +6746,7 @@ if (NC_FLAGS.live && NC_LOGGED_IN) {
 })();`;
 	try {
 		var s = document.createElement('script');
-		s.textContent = PAYLOAD;
+		ncScriptText(s, PAYLOAD);
 		var root = document.documentElement || document.head || document.body;
 		if (!root) return;
 		root.appendChild(s);
@@ -9953,7 +9972,7 @@ function openSettings(forceRebuild) {
 	}
 	const NC_PROFILE = ncSiteProfile();
 
-	const ITEM_BY_KEY = { serpAlign: { k: 'serpAlign', t: '搜索结果对齐', d: '居左 / 居中 / 居右', type: 'select', opts: [['left','居左'],['center','居中'],['right','居右']] } };
+	const ITEM_BY_KEY = { serpColumns: { k: 'serpColumns', t: '搜索结果列数', d: '单列 / 双列', type: 'select', opts: [['single','单列'],['double','双列']] }, serpAlign: { k: 'serpAlign', t: '搜索结果对齐', d: '居左 / 居中 / 居右', type: 'select', opts: [['left','居左'],['center','居中'],['right','居右']] } };
 	groups.forEach(g => {
 		(g.sections || []).forEach(sec => (sec.items || []).forEach(it => { ITEM_BY_KEY[it.k] = it; }));
 		(g.listSections || []).forEach(ls => { if (ls.switch) ITEM_BY_KEY[ls.switch.k] = ls.switch; });
@@ -10867,7 +10886,7 @@ to{opacity:1;transform:translateY(0)}
 		if (baidu.autoCheckUpdate !== false && Date.now() - _last > 86400000) {
 			GM_setValue('nc_update_check_at', Date.now());
 			GM_xmlhttpRequest({ method: 'GET', url: 'https://greasyfork.org/scripts/594888-netclean/code/netclean.meta.js', timeout: 10000,
-				onload: function (r) { const m = String(r.responseText || '').match(/@version\s+([0-9.]+)/); if (m && _verEl && m[1].split('.').map(Number).some(function(n,i){return n>(VERSION.split('.').map(Number)[i]||0);}) && m[1]!==VERSION) { _verEl.textContent = 'v' + VERSION + ' · 有新版 v' + m[1]; _verEl.style.color = '#ff5252'; } } });
+				onload: function (r) { const m = String(r.responseText || '').match(/@version\s+([0-9.]+)/); if (m && _verEl && (function(){var a=m[1].split('.').map(Number),b=VERSION.split('.').map(Number);for(var i=0;i<Math.max(a.length,b.length);i++){if((a[i]||0)!==(b[i]||0))return (a[i]||0)>(b[i]||0);}return false;})() && m[1]!==VERSION) { _verEl.textContent = 'v' + VERSION + ' · 有新版 v' + m[1]; _verEl.style.color = '#ff5252'; } } });
 		}
 	} catch (e) {}
 
