@@ -2903,8 +2903,12 @@ function ncRpStyle() {
 		'.nc-rp-hide-row{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:12.5px;cursor:pointer;user-select:none}',
 		'.nc-rp-hide-row input{width:17px;height:17px;accent-color:#1677ff;cursor:pointer}',
 		'.nc-rp-hide-row span{opacity:.68;font-size:11.5px}',
-		'#nc-rp-pastebar{position:fixed;left:50%;transform:translateX(-50%);bottom:26px;z-index:2147483647;display:flex;gap:10px;align-items:center;max-width:94vw;padding:12px 16px;border-radius:16px;background:rgba(248,251,255,.94);backdrop-filter:blur(18px) saturate(1.6);-webkit-backdrop-filter:blur(18px) saturate(1.6);border:1px solid rgba(147,197,253,.65);box-shadow:0 18px 44px rgba(15,42,74,.32);color:#17365d;font:13px/1.6 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}',
+		'#nc-rp-pastebar{position:fixed;left:50%;transform:translateX(-50%);bottom:26px;z-index:2147483647;display:flex;flex-wrap:wrap;justify-content:center;gap:10px;align-items:center;box-sizing:border-box;width:max-content;max-width:94vw;padding:12px 16px;border-radius:16px;background:rgba(248,251,255,.94);backdrop-filter:blur(18px) saturate(1.6);-webkit-backdrop-filter:blur(18px) saturate(1.6);border:1px solid rgba(147,197,253,.65);box-shadow:0 18px 44px rgba(15,42,74,.32);color:#17365d;font:13px/1.6 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}',
 		'html.nc-ui-dark #nc-rp-pastebar{background:rgba(22,24,34,.92);color:#dbe7f5;border-color:rgba(120,170,225,.3)}',
+		'#nc-rp-pastebar .nc-rp-paste-thumbs{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}',
+		'#nc-rp-pastebar .nc-rp-paste-msg{white-space:nowrap}',
+		'#nc-rp-pastebar .nc-rp-btn{white-space:nowrap;flex:none}',
+		'@media (max-width:640px){#nc-rp-pastebar{bottom:12px;padding:10px 12px;gap:8px}#nc-rp-pastebar .nc-rp-paste-msg{flex:1 1 100%;text-align:center;white-space:normal}}',
 		'#nc-rp-preview{position:fixed;inset:0;z-index:2147483647;background:rgba(8,16,30,.86);display:flex;align-items:center;justify-content:center;cursor:zoom-out}',
 		'#nc-rp-preview img{max-width:96vw;max-height:94vh;border-radius:10px;box-shadow:0 18px 50px rgba(0,0,0,.55)}'
 	].join('\n');
@@ -3151,7 +3155,7 @@ const NC_RP_PASTE_KEY = 'nc_paste_state_v1';
 function ncRpSavePaste(idx) {
 	const shots = _ncRp.shots.slice();
 	if (!shots.length) return;
-	Promise.all(shots.map(function (sh) { return new Promise(function (res) { const r = new FileReader(); r.onload = function () { res(String(r.result || '')); }; r.onerror = function () { res(''); }; r.readAsDataURL(sh.blob); }); })).then(function (urls) {
+	return Promise.all(shots.map(function (sh) { return new Promise(function (res) { const r = new FileReader(); r.onload = function () { res(String(r.result || '')); }; r.onerror = function () { res(''); }; r.readAsDataURL(sh.blob); }); })).then(function (urls) {
 		const total = urls.join('').length;
 		if (total > 8 * 1024 * 1024) { ncRpToast('截图太大，悬浮条无法跟随到渠道页，请在本页逐张复制或下载截图'); return; }
 		try { GM_setValue(NC_RP_PASTE_KEY, { urls: urls, idx: idx || 0, at: Date.now() }); } catch (e) {}
@@ -3160,7 +3164,10 @@ function ncRpSavePaste(idx) {
 function ncRpClearPaste() { try { if (typeof GM_deleteValue === 'function') GM_deleteValue(NC_RP_PASTE_KEY); else GM_setValue(NC_RP_PASTE_KEY, ''); } catch (e) {} }
 function ncRpPasteRestore() {
 	let st = null; try { st = GM_getValue(NC_RP_PASTE_KEY, null); } catch (e) {}
-	if (!st || !Array.isArray(st.urls) || !st.urls.length) return false;
+	if (!st || !Array.isArray(st.urls) || !st.urls.length) {
+		if (!window.__ncPastePoll) { window.__ncPastePoll = 1; let n = 0; const iv = setInterval(function () { n++; let s2 = null; try { s2 = GM_getValue(NC_RP_PASTE_KEY, null); } catch (e) {} if (s2 && Array.isArray(s2.urls) && s2.urls.length) { clearInterval(iv); ncRpPasteRestore(); } else if (n > 20) clearInterval(iv); }, 500); }
+		return false;
+	}
 	if (!(Date.now() - (Number(st.at) || 0) < NC_RP_TTL)) { ncRpClearPaste(); return false; }
 	const show = function () {
 		if (document.getElementById('nc-rp-pastebar')) return;
@@ -3180,13 +3187,17 @@ function ncRpPasteGuide(startIdx, restored) {
 	ncRpStyle();
 	let idx = Math.min(startIdx || 0, _ncRp.shots.length); const total = _ncRp.shots.length; if (!restored) ncRpSavePaste(idx);
 	const bar = document.createElement('div'); bar.id = 'nc-rp-pastebar';
-	ncSetHTML(bar, '<span class="nc-rp-paste-thumbs" style="display:flex;gap:6px"></span><span class="nc-rp-paste-msg"></span><button class="nc-rp-btn pri" data-paste="next" type="button"></button><button class="nc-rp-btn" data-paste="close" type="button">关闭</button>');
+	ncSetHTML(bar, '<span class="nc-rp-paste-thumbs"></span><span class="nc-rp-paste-msg"></span><button class="nc-rp-btn pri" data-paste="next" type="button"></button><button class="nc-rp-btn" data-paste="close" type="button">关闭</button>');
 	document.body.appendChild(bar);
 	const msg = bar.querySelector('.nc-rp-paste-msg'), btn = bar.querySelector('[data-paste="next"]');
 	const render = function () {
-		if (idx === 0) { msg.textContent = '① 已复制报告，去渠道页粘贴；'; btn.textContent = '② 点我复制截图（1/' + total + '）'; }
-		else if (idx < total) { msg.textContent = '已复制第 ' + idx + ' 张，粘贴后'; btn.textContent = '点我复制下一张（' + (idx + 1) + '/' + total + '）'; }
+		if (idx === 0) { msg.textContent = '① 已复制报告，去渠道页粘贴；'; btn.style.display = ''; btn.textContent = '② 点我复制截图（1/' + total + '）'; }
+		else if (idx < total) { msg.textContent = '已复制第 ' + idx + ' 张，粘贴后'; btn.style.display = ''; btn.textContent = '点我复制下一张（' + (idx + 1) + '/' + total + '）'; }
 		else { msg.textContent = '✅ 截图全部复制完，粘贴后即可提交'; btn.style.display = 'none'; }
+		bar.querySelectorAll('.nc-rp-paste-thumbs img').forEach(function (im, i) {
+			im.style.borderColor = i === idx ? '#f59e0b' : 'rgba(147,197,253,.7)';
+			im.style.opacity = i < idx ? '.45' : '1';
+		});
 	};
 	const thumbsEl = bar.querySelector('.nc-rp-paste-thumbs');
 	_ncRp.shots.forEach(function (sh, i) {
@@ -3263,8 +3274,9 @@ function ncRpChannels() {
 		};
 	});
 	ov.querySelectorAll('[data-ch]').forEach(function (b) {
-		b.onclick = function () {
+		b.onclick = async function () {
 			const ch = b.getAttribute('data-ch');
+			if (ch !== 'copy' && _ncRp.shots.length) { try { await ncRpSavePaste(0); } catch (e) {} }
 			ncRpClearState();
 			if (ch === 'gitee') { ncOpenFeedback('gitee', _ncRp.desc); ncRpToast('完整报告已复制；到 Gitee 新建 Issue 里 Ctrl+V 粘贴，截图再逐张复制粘贴'); }
 			else if (ch === 'form') { ncOpenFeedback('form', _ncRp.desc); ncRpToast('精简报告已复制；问卷里粘贴到「诊断报告」，截图上传到「截图」题'); }
