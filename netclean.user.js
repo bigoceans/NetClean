@@ -3180,15 +3180,21 @@ function ncRpPasteGuide(startIdx, restored) {
 	ncRpStyle();
 	let idx = Math.min(startIdx || 0, _ncRp.shots.length); const total = _ncRp.shots.length; if (!restored) ncRpSavePaste(idx);
 	const bar = document.createElement('div'); bar.id = 'nc-rp-pastebar';
-	ncSetHTML(bar, '<span class="nc-rp-paste-msg"></span><button class="nc-rp-btn pri" data-paste="next" type="button"></button><button class="nc-rp-btn" data-paste="prev" type="button" style="display:none">重复制上一张</button><button class="nc-rp-btn" data-paste="close" type="button">关闭</button>');
+	ncSetHTML(bar, '<span class="nc-rp-paste-thumbs" style="display:flex;gap:6px"></span><span class="nc-rp-paste-msg"></span><button class="nc-rp-btn pri" data-paste="next" type="button"></button><button class="nc-rp-btn" data-paste="close" type="button">关闭</button>');
 	document.body.appendChild(bar);
-	const msg = bar.querySelector('.nc-rp-paste-msg'), btn = bar.querySelector('[data-paste="next"]'), prev = bar.querySelector('[data-paste="prev"]');
+	const msg = bar.querySelector('.nc-rp-paste-msg'), btn = bar.querySelector('[data-paste="next"]');
 	const render = function () {
 		if (idx === 0) { msg.textContent = '① 已复制报告，去渠道页粘贴；'; btn.textContent = '② 点我复制截图（1/' + total + '）'; }
 		else if (idx < total) { msg.textContent = '已复制第 ' + idx + ' 张，粘贴后'; btn.textContent = '点我复制下一张（' + (idx + 1) + '/' + total + '）'; }
 		else { msg.textContent = '✅ 截图全部复制完，粘贴后即可提交'; btn.style.display = 'none'; }
-		if (prev) prev.style.display = idx > 0 ? '' : 'none';
 	};
+	const thumbsEl = bar.querySelector('.nc-rp-paste-thumbs');
+	_ncRp.shots.forEach(function (sh, i) {
+		const im = document.createElement('img'); im.src = sh.url; im.alt = '截图 ' + (i + 1); im.title = '点我复制第 ' + (i + 1) + ' 张';
+		im.style.cssText = 'width:52px;height:36px;object-fit:cover;border-radius:7px;cursor:pointer;border:2px solid rgba(147,197,253,.7)';
+		im.onclick = function () { idx = i; render(); btn.onclick(); };
+		thumbsEl.appendChild(im);
+	});
 	render();
 	btn.onclick = function () {
 		const sh = _ncRp.shots[idx]; if (!sh) return;
@@ -3198,7 +3204,6 @@ function ncRpPasteGuide(startIdx, restored) {
 			else ncRpToast('此浏览器不支持复制图片，请用下载');
 		} catch (x) { ncRpToast('复制截图失败，请用下载'); }
 	};
-	if (prev) prev.onclick = function () { if (idx > 0) { idx--; ncRpSavePaste(idx); render(); btn.onclick(); } };
 	bar.querySelector('[data-paste="close"]').onclick = function () { bar.remove(); ncRpClearPaste(); ncRpCleanup(); };
 }
 function ncRpChannels() {
