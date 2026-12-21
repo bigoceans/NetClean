@@ -2689,6 +2689,19 @@ function ncSafeCfgSnapshot(cfg) {
 	return out;
 }
 
+function ncSafePageUrl(full) {
+	if (!full) return location.origin + location.pathname;
+	try {
+		const u = new URL(location.href);
+		u.username = ''; u.password = '';
+		Array.from(u.searchParams.keys()).forEach(function (k) {
+			if (/token|pass|pwd|secret|auth|session|cookie|credential|signature|api[-_]?key|access[-_]?key|private[-_]?key|(^|[-_])key($|[-_])|(^|[-_])sign($|[-_])|(^|[-_])code($|[-_])/i.test(k)) u.searchParams.set(k, '***');
+		});
+		if (u.hash && /token|pass|secret|auth|session|code=/i.test(u.hash)) u.hash = '#***';
+		return u.href.replace(/%2A%2A%2A/g, '***');
+	} catch (e) { return location.origin + location.pathname; }
+}
+
 function ncBuildDiagnostics(opts) {
 	opts = opts || {};
 	let cfg = {};
@@ -2709,7 +2722,8 @@ function ncBuildDiagnostics(opts) {
 		const C = [];
 		C.push('NetClean 诊断（精简）');
 		C.push('版本: v' + VERSION);
-		C.push('页面: ' + location.hostname + location.pathname);
+		const _page = ncSafePageUrl(opts.fullUrl);
+		C.push('页面: ' + (_page.length > 320 ? _page.slice(0, 320) + '…' : _page));
 		C.push('UA: ' + browser + ' / ' + os);
 		C.push('开关: ' + sw);
 		C.push('CSDN: ' + JSON.stringify(NC_CSDN_DIAG));
@@ -2722,7 +2736,7 @@ function ncBuildDiagnostics(opts) {
 		C.push('错误: ' + (errs.length ? errs.join(' | ') : '无'));
 		return C.join('\n').slice(0, 1200);
 	}
-	let pageUrl = opts.fullUrl ? location.href : (location.origin + location.pathname); if (opts.fullUrl) { try { const u = new URL(pageUrl); ['token','password','passwd','key','secret','auth','session','cookie'].forEach(function (k) { if (u.searchParams.has(k)) u.searchParams.set(k, '***'); }); pageUrl = u.href; } catch (e) {} }
+	const pageUrl = ncSafePageUrl(opts.fullUrl);
 	const L = [];
 	L.push('# NetClean 问题反馈');
 	L.push('');
@@ -2773,7 +2787,7 @@ function ncBuildDiagnostics(opts) {
 	return L.join('\n');
 }
 
-function ncBuildFormUrl() {
+function ncBuildFormUrl(fullUrl) {
 	const base = NC_FEEDBACK.form;
 	if (!base) return '';
 	const ua = navigator.userAgent;
@@ -2798,11 +2812,12 @@ function ncBuildFormUrl() {
 	if (b.videoSpeed && Number(b.videoSpeed) !== 1) sw.push('A7');
 	const params = [];
 	if (sw.length) params.push('Q8=' + sw.join(','));
-	params.push('Q4=' + encodeURIComponent(location.hostname + location.pathname));
+	const _q4 = ncSafePageUrl(fullUrl);
+	params.push('Q4=' + encodeURIComponent(_q4.length > 320 ? _q4.slice(0, 320) + '…' : _q4));
 	params.push('Q5=' + browser);
 	params.push('Q6=' + mgr);
 	params.push('Q7=' + encodeURIComponent('v' + VERSION));
-	const compact = ncBuildDiagnostics({ compact: true });
+	const compact = ncBuildDiagnostics({ compact: true, fullUrl: !!fullUrl });
 	if (compact.length <= 1200) {
 		const enc = encodeURIComponent(compact);
 		if (enc.length <= 1600) params.push('Q9=' + enc);
@@ -2823,22 +2838,22 @@ function ncCopyText(text) {
 	} catch (e) { return false; }
 }
 
-function ncOpenFeedback(channel, desc) {
+function ncOpenFeedback(channel, desc, fullUrl) {
 	if (channel === 'gitee') {
-		const r = ncBuildDiagnostics({ desc: desc || '（未填写描述）', fullUrl: false, includeCfg: true, includeErr: true });
+		const r = ncBuildDiagnostics({ desc: desc || '（未填写描述）', fullUrl: !!fullUrl, includeCfg: true, includeErr: true });
 		ncCopyText(r);
 		if (NC_FEEDBACK.gitee) { try { window.open(NC_FEEDBACK.gitee, '_blank', 'noopener'); } catch (e) {} }
 		return r;
 	}
-	const r = ncBuildDiagnostics({ compact: true });
+	const r = ncBuildDiagnostics({ compact: true, fullUrl: !!fullUrl });
 	ncCopyText(r);
-	const u = ncBuildFormUrl();
+	const u = ncBuildFormUrl(fullUrl);
 	if (u) { try { window.open(u, '_blank', 'noopener'); } catch (e) {} }
 	return r;
 }
 
 function ncCopyDiagnostics(msg) {
-	const r = ncBuildDiagnostics({ desc: '（通过油猴菜单复制，未填写描述）', fullUrl: false, includeCfg: true, includeErr: true });
+	const r = ncBuildDiagnostics({ desc: '（通过油猴菜单复制，未填写描述）', fullUrl: true, includeCfg: true, includeErr: true });
 	try {
 		if (typeof GM_setClipboard === 'function') GM_setClipboard(r, 'text');
 		else if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(r);
@@ -3279,8 +3294,8 @@ function ncRpChannels() {
 			const ch = b.getAttribute('data-ch');
 			if (ch !== 'copy' && _ncRp.shots.length) { try { await ncRpSavePaste(0); } catch (e) {} }
 			ncRpClearState();
-			if (ch === 'gitee') { ncOpenFeedback('gitee', _ncRp.desc); ncRpToast('完整报告已复制；到 Gitee 新建 Issue 里 Ctrl+V 粘贴，截图再逐张复制粘贴'); }
-			else if (ch === 'form') { ncOpenFeedback('form', _ncRp.desc); ncRpToast('精简报告已复制；问卷里粘贴到「诊断报告」，截图上传到「截图」题'); }
+			if (ch === 'gitee') { ncOpenFeedback('gitee', _ncRp.desc, true); ncRpToast('完整报告已复制；到 Gitee 新建 Issue 里 Ctrl+V 粘贴，截图再逐张复制粘贴'); }
+			else if (ch === 'form') { ncOpenFeedback('form', _ncRp.desc, true); ncRpToast('精简报告已复制；问卷里粘贴到「诊断报告」，截图上传到「截图」题'); }
 			else if (ch === 'copy') { ncCopyText(ncRpReport()); ncRpToast('报告已复制'); }
 			else { ncCopyText(ncRpReport()); try { window.open(NC_FEEDBACK[ch], '_blank', 'noopener'); } catch (x) {} ncRpToast('报告已复制；到页面里 Ctrl+V 粘贴'); }
 			if (ch !== 'copy' && _ncRp.shots.length) { if (_ncRp.overlay) { _ncRp.overlay.remove(); _ncRp.overlay = null; } ncRpPasteGuide(); }
@@ -3531,12 +3546,12 @@ function ncWireFeedback(root) {
 	}
 	const bG = q('#zk-fb-gitee');
 	if (bG) bG.onclick = function () {
-		ncOpenFeedback('gitee', input.value);
+		ncOpenFeedback('gitee', input.value, !!(optUrl && optUrl.checked));
 		try { if (typeof zkToast === 'function') zkToast('完整报告已复制；到 Gitee 新建 Issue 里 Ctrl+V 粘贴（截图也可直接粘贴）', { type: 'ok', dur: 3200 }); } catch (e) {}
 	};
 	const bF = q('#zk-fb-form');
 	if (bF) bF.onclick = function () {
-		ncOpenFeedback('form', input.value);
+		ncOpenFeedback('form', input.value, !!(optUrl && optUrl.checked));
 		try { if (typeof zkToast === 'function') zkToast('精简报告已复制；问卷里粘贴到「诊断报告」，截图上传到「截图」题', { type: 'ok', dur: 3200 }); } catch (e) {}
 	};
 	const bGh = q('#zk-fb-github');
