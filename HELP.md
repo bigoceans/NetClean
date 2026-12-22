@@ -139,7 +139,7 @@
 
 ## 百度广告过滤（kgbaidued）
 
-- 🎯 **功能作用**：屏蔽百度搜索、知道、百科、文库、贴吧、视频等全站的联盟广告与推广内容。
+- 🎯 **功能作用**：屏蔽百度搜索等页面的部分联盟广告与推广内容。
 - ⚙️ **实现原理**：文档启动前 GM_addStyle 注入隐藏规则（如 .ec_wise_ad、.ec-ad-result），再由 MutationObserver 在 DOM 变化时二次清理残留广告。3C 新增原生 :has() 关系规则（W3C Selectors Level 4；Chrome 105+/Safari 15.4+/Firefox 121+）：旧做法只能藏广告节点本身、残留外层卡片留空白洞，:has() 让浏览器在样式层按子节点特征直接隐藏父容器（如 div:has(> .ec_wise_ad)），零 JS 遍历；不支持 :has() 的浏览器自动跳过该段、老规则照常生效。
 - 🔧 **失效维护**：失效时检查 injectCSS() 中「百度搜索」分支的选择器；对照百度前端源码中广告容器的 class 命名（多为 ec_/new-pmd 前缀）逐一补齐。
 - ⚠️ **开关风险**：关闭后百度全站广告恢复；该规则命中较保守，一般不会误伤正常搜索结果。
@@ -454,7 +454,7 @@
 
 ## 画质解锁（kgbiliQuality）
 
-- 🎯 **功能作用**：未登录状态解锁 B站 1080P 等高画质选项。
+- 🎯 **功能作用**：未登录状态尝试请求 B站 1080P 等高画质（服务端可能限制）。
 - ⚙️ **实现原理**：installBilibiliPageHooks() 在 document-start 向页面世界注入脚本，同时 hook fetch/XHR：playurl 按 qn=80+try_look=1 重新 WBI 签名请求并归一化响应，player/wbi/v2 改写画质字段。
 - 🔧 **失效维护**：B站改播放器接口/WBI 签名时，在 installBilibiliPageHooks() 内调整接口匹配与签名字段映射。
 - ⚠️ **开关风险**：依赖拦截 player API 与 WBI 签名，B站升级加密可能失效；属于灰色功能，不影响其他屏蔽。
