@@ -6,7 +6,7 @@
 ![license](https://img.shields.io/badge/license-MIT-blue.svg)
 ![version](https://img.shields.io/badge/version-3.3.5-brightgreen.svg)
 ![tampermonkey](https://img.shields.io/badge/Tampermonkey-4.19%2B-orange.svg)
-![size](https://img.shields.io/badge/size-~821KB-lightgrey.svg)
+![size](https://img.shields.io/badge/size-~868KB-lightgrey.svg)
 
 ---
 
@@ -63,7 +63,7 @@
 |---|---|---|
 | **搜索美化** | 百度 / Google / Bing / Yandex / 360 搜索结果卡片式布局 | ✅ 开 |
 | **划词搜索** | 选中文字弹工具条，9 个搜索/翻译引擎 + 打开网站 / 复制 | ✅ 开 |
-| **站点广告过滤** | 搜索结果页广告位；知乎 / B站 / 微博 / CSDN / 微信公号 横幅、弹窗、视频前贴片 | ⚪ 关 |
+| **站点广告过滤** | 搜索结果页广告位；知乎 / B站 / 微博 / CSDN / 微信公号 横幅、弹窗 | ⚪ 关 |
 | **被动去广告** | 通用算法扫描悬浮 / 弹窗广告 | ✅ 仅已知站点 |
 | **禁用第三方 iframe** | 屏蔽跨域嵌入框架 | ⚪ 关 |
 | **关键词 / 网址过滤** | 命中黑名单的搜索结果整条移除 | ✅ 开（名单默认空） |
@@ -386,14 +386,14 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 
 完整版本史（含实现细节）见 [CHANGELOG.md](CHANGELOG.md)。
 
-### v3.3.5（当前版本 · 2026-12-20）
+### v3.3.5（当前版本 · 2026-12-21）
 
 - 问题上报报告带完整页面地址（含搜索参数，敏感参数自动打码），各渠道一致
 - 问题上报悬浮球跨刷新恢复：填好现象去复现时刷新或跳转页面，悬浮球会自动回来，现象文字不丢；上报完成或取消后自动清除。
 
-### v3.2.7（2026-12-20）
+### v3.3.4（2026-12-21）
 
-- 问题上报悬浮球：填现象后收拢成球，去复现后点球截图，可画圈标注再发送；油猴菜单直达上报，支持语音输入。
+- 上报隐私勾选各渠道统一生效；严格站点面板受限时降级提示
 
 ## 🗓️ Roadmap
 
@@ -433,6 +433,6 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 
 ---
 
-**最后更新**：2026-12-20
+**最后更新**：2026-12-21
 **当前版本**：v3.3.5
 **作者**：bigoceans
