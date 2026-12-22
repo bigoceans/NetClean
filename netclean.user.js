@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         全网净化大师 NetClean — 广告过滤 + 划词搜索 + 搜索美化
 // @namespace    https://github.com/bigoceans
-// @version      3.3.8
+// @version      3.3.9
 // @author       bigoceans
 // @description  搜索结果卡片式美化 + 划词搜索/翻译（默认开启）；可选：已知站点横幅/弹窗广告过滤（默认关，视频前贴片无法屏蔽）、关键词网址过滤、干净复制、暗黑护眼、视频倍速、B站画质尝试、YouTube 旋转/翻转、linux.do 增强。配置默认存本地，同步/翻译等联网功能均需自行开启或填写。
 // @icon64       data:image/png;base64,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
@@ -75,7 +75,7 @@ const HOST = location.hostname;
 
 const HREF = () => location.href;
 const IS_MOBILE = /(phone|pad|pod|iPhone|iPod|ios|iPad|Android|Mobile|BlackBerry|IEMobile|MQQBrowser|JUC|Fennec|wOSBrowser|BrowserNG|WebOS|Symbian|Windows Phone)/i.test(navigator.userAgent);
-const VERSION = '3.3.8';
+const VERSION = '3.3.9';
 
 const NC_DOC = {
 	readme: 'https://github.com/bigoceans/NetClean/blob/main/README.md',
@@ -280,7 +280,7 @@ const STATS = { skippedAds: 0, byKind: {} };
 const NC_STAT_KINDS = [
 	{ k: 'net',    label: '网络请求' },
 	{ k: 'css',    label: '样式规则' },
-	{ k: 'video',  label: '视频贴片' },
+	{ k: 'video',  label: '视频广告处理' },
 	{ k: 'script', label: '脚本注入' }
 ];
 const NC_STAT_KIND_LABEL = {};
@@ -10179,13 +10179,13 @@ function openSettings(forceRebuild) {
 					{ k: 'baidueyeLat', p:'eyecare', t: '经纬度（日出日落）', d: '留空按本机时区估算；填了按真实日出日落', type: 'latlon' },
 					{ k: 'baidueyeFade', p:'eyecare', t: '渐变过渡', d: '护眼开关时色温/透明度 0.6 秒平滑过渡，不刺眼' },
 
-					{ k: 'darkMode', al:'dark mode', t: '暗黑模式', d: '全站深色主题（与护眼模式二选一即可，可同时开但建议只用一种）' },
+					{ k: 'darkMode', al:'dark mode', t: '暗黑模式', d: '深色主题：搜索引擎精修配色，其余站点通用反色（效果因站而异；与护眼模式二选一即可）' },
 					{ k: 'cleanCopy', al:'clean copy', t: '干净复制', d: '复制正文时去掉末尾声明与 utm / spm 等追踪参数' },
 					{ k: 'autoUnfold', al:'auto unfold', t: '通用自动展开', d: '自动展开简书 / 知乎 / B站专栏等站点的折叠内容（CSDN 由上方「CSDN 自动展开」负责）' },
 					{ k: 'linkBypass', al:'link', t: '外链直达', d: '跳过 link.zhihu.com / link.juejin.cn / link.weibo.com 等中转页，直接打开目标网址' },
 					{ k: 'customSelectors', al:'selector', t: '自定义选择器规则', d: '补充要隐藏的元素选择器（分号或换行分隔，也可写完整 CSS 规则）；站点改版导致内置规则失效时用它兜底', type: 'text', tip: '.ad-banner; #promo' }
 				]},
-				{ title: '② 搜索引擎 · 净化与美化', items: [            { k: 'kgbaidued', p:'baidu', t: '百度广告过滤', d: '过滤百度搜索系全站广告（含知道 / 百科 / 文库 / 贴吧）' },
+				{ title: '② 搜索引擎 · 净化与美化', items: [            { k: 'kgbaidued', p:'baidu', t: '百度广告过滤', d: '过滤百度搜索等页面的部分联盟广告与推广内容' },
 					{ k: 'kggoogleed', p:'google', t: 'Google 广告过滤', d: '过滤 Google 搜索广告' },
 					{ k: 'kg360ed', p:'360', t: '360 广告过滤', d: '过滤 360 搜索及子站广告' },
 					{ k: 'kgbinged', p:'bing', t: 'Bing 广告过滤', d: '过滤 Bing 搜索广告' },
@@ -10215,11 +10215,11 @@ function openSettings(forceRebuild) {
 					{ k: 'biliMobile', p:'bili', t: 'B站移动端优化', d: '手机网页端：去掉登录催促和下载横幅，恢复倍速按钮' },
 					{ k: 'kgyoumv', p:'yt', t: 'YouTube 视频下载按钮', d: '在播放器工具栏加下载按钮，跳转到「视频下载」页里选中的解析站并预填链接' },
 					{ k: 'kgtwimv', p:'twitter', t: 'Twitter / X 视频下载按钮', d: '在推文视频旁添加下载按钮' },
-					{ k: 'videoSpeed', al:'video speed', t: '视频倍速', d: '全站视频统一播放倍速，1x 位于滑块正中；右侧「1x」一键复位', type: 'range' },
+					{ k: 'videoSpeed', al:'video speed', t: '视频倍速', d: '页面视频统一播放倍速（跨域 iframe 内除外），1x 位于滑块正中；右侧「1x」一键复位', type: 'range' },
 					{ k: 'videoSpeedFloat', al:'speed', t: '倍速悬浮球', d: '页面有视频时在角落显示可拖动小球，点开即可切倍速 / 静默播放 / 恢复 1x；无视频页面自动隐藏' },
 
 					{ k: 'videoPip', al:'pip', t: '视频画中画', d: '页面有视频时在角落显示「画中画」按钮，点按切入/退出画中画' },
-					{ k: 'videoLoop', al:'loop', t: '视频循环播放', d: '全站视频循环播放（新加载的视频也自动循环）' },
+					{ k: 'videoLoop', al:'loop', t: '视频循环播放', d: '页面视频循环播放（跨域 iframe 内除外，新加载的视频也自动循环）' },
 					{ k: 'videoShot', al:'screenshot', t: '视频截图', d: '页面有视频时在角落显示「截图」按钮，点按把当前帧存为 PNG' },
 					{ k: 'videoVolMemory', al:'volume', t: '音量记忆', d: '跨页记住上次音量：打开新页面视频时自动恢复上次音量' }]},
 				{ title: '④ 社区内容 · 广告与登录墙', items: [            { k: 'kgzhihued', p:'zhihu', t: '知乎广告 + 登录弹窗', d: '过滤知乎广告、关闭登录弹窗并重定向登录页' },
