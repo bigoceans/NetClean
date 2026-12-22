@@ -52,7 +52,7 @@
 - [B站弹幕过滤](#b站弹幕过滤)
 - [弹幕过滤词](#弹幕过滤词)
 - [绕过登录限制](#绕过登录限制)
-- [画质解锁](#画质解锁)
+- [B站画质尝试](#b站画质尝试kgbiliquality)
 - [B站未登录评论](#b站未登录评论)
 - [B站防自动暂停](#b站防自动暂停)
 - [B站首页刷新免登录](#b站首页刷新免登录)
@@ -452,7 +452,7 @@
 - 🔧 **失效维护**：B站调整登录策略时，在 processBilibili 登录绕过段更新处理。
 - ⚠️ **开关风险**：部分番剧/会员内容仍受服务端限制无法绕过；属于灰色功能，平台严打时可能失效。
 
-## 画质解锁（kgbiliQuality）
+## B站画质尝试（kgbiliQuality）
 
 - 🎯 **功能作用**：未登录状态尝试请求 B站 1080P 等高画质（服务端可能限制）。
 - ⚙️ **实现原理**：installBilibiliPageHooks() 在 document-start 向页面世界注入脚本，同时 hook fetch/XHR：playurl 按 qn=80+try_look=1 重新 WBI 签名请求并归一化响应，player/wbi/v2 改写画质字段。
@@ -545,8 +545,8 @@
 
 ## 视频平台广告过滤（YouTube / 优酷 / 腾讯）（kgyoued）
 
-- 🎯 **功能作用**：自动跳过 / 加速 YouTube、优酷、腾讯视频三家平台的贴片广告，并移除广告元素（同一开关同时覆盖三家）。
-- ⚙️ **实现原理**：processYoutube / processYouku / processTencentVideo 各自智能轮询检测广告按钮并点击跳过；检测到广告时加速 playbackRate；同时移除广告 DOM。
+- 🎯 **功能作用**：YouTube / 优酷 / 腾讯视频页面出现跳过按钮时自动点击，并隐藏部分广告浮层（同一开关同时覆盖三家）；无跳过入口的播放前贴片与正片同播放器下发，脚本无法屏蔽。
+- ⚙️ **实现原理**：processYoutube / processYouku / processTencentVideo 检测页面给出的跳过按钮并点击；没有按钮时无可点击对象，前贴片只能等它播完或开通会员。
 - 🔧 **失效维护**：三家平台频繁改广告结构，失效时需分别在 processYoutube / processYouku / processTencentVideo 更新按钮与 skip 选择器及轮询逻辑。
 - ⚠️ **开关风险**：关闭后三家广告一起恢复；加速播放可能短暂影响观看体验；依赖页面脚本，偶有漏跳。
 

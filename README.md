@@ -4,7 +4,7 @@
 > 配置默认只存本地浏览器；开启同步/翻译等可选功能时才会按你的设置联网。
 
 ![license](https://img.shields.io/badge/license-MIT-blue.svg)
-![version](https://img.shields.io/badge/version-3.3.6-brightgreen.svg)
+![version](https://img.shields.io/badge/version-3.3.7-brightgreen.svg)
 ![tampermonkey](https://img.shields.io/badge/Tampermonkey-4.19%2B-orange.svg)
 ![size](https://img.shields.io/badge/size-~868KB-lightgrey.svg)
 
@@ -116,7 +116,7 @@
 
 1. 打开 [baidu.com](https://www.baidu.com) 搜索任意词 → 结果卡片化。
 2. 支持站点选中文字 → 弹出搜索 / 翻译工具条。
-3. 到 zhihu.com / bilibili.com → 设置里开启广告过滤 / B站画质解锁后生效。
+3. 到 zhihu.com / bilibili.com → 设置里开启广告过滤 / B站画质尝试后生效。
 
 **打开设置**：油猴菜单 →「全网净化大师」→ 设置；或页面角落 ⚙ 入口；或 `Ctrl + Shift + A`（默认关，需在设置里开启）。
 
@@ -386,13 +386,11 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 
 完整版本史（含实现细节）见 [CHANGELOG.md](CHANGELOG.md)。
 
-### v3.3.6（当前版本 · 2026-12-22）
+### v3.3.7（当前版本 · 2026-12-22）
 
+- 面板说明修正：贴片为出现跳过按钮时自动点击
 - 修正功能说明与实际一致：视频前贴片无法屏蔽、画质为尝试请求、联网功能需自行开启
 
-### v3.3.5（2026-12-21）
-
-- 全面修复云同步、导入导出、B站画质、视频增强、暗黑模式、验证码、划词翻译等问题
 
 ## 🗓️ Roadmap
 
@@ -433,5 +431,5 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 ---
 
 **最后更新**：2026-12-22
-**当前版本**：v3.3.6
+**当前版本**：v3.3.7
 **作者**：bigoceans
