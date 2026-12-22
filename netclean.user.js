@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         全网净化大师 NetClean — 广告过滤 + 划词搜索 + 搜索美化
 // @namespace    https://github.com/bigoceans
-// @version      3.3.7
+// @version      3.3.8
 // @author       bigoceans
 // @description  搜索结果卡片式美化 + 划词搜索/翻译（默认开启）；可选：已知站点横幅/弹窗广告过滤（默认关，视频前贴片无法屏蔽）、关键词网址过滤、干净复制、暗黑护眼、视频倍速、B站画质尝试、YouTube 旋转/翻转、linux.do 增强。配置默认存本地，同步/翻译等联网功能均需自行开启或填写。
 // @icon64       data:image/png;base64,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
@@ -75,7 +75,7 @@ const HOST = location.hostname;
 
 const HREF = () => location.href;
 const IS_MOBILE = /(phone|pad|pod|iPhone|iPod|ios|iPad|Android|Mobile|BlackBerry|IEMobile|MQQBrowser|JUC|Fennec|wOSBrowser|BrowserNG|WebOS|Symbian|Windows Phone)/i.test(navigator.userAgent);
-const VERSION = '3.3.7';
+const VERSION = '3.3.8';
 
 const NC_DOC = {
 	readme: 'https://github.com/bigoceans/NetClean/blob/main/README.md',
@@ -596,7 +596,8 @@ const DEFAULT_CONFIG = {
 		kg360ed: false, kgyandexed: false,
 		kgbinged: false, bingAI: false,
 		kgtwied: false, kgtwimv: false,
-		kgyoued: false, kgyoumv: false,
+
+		youtubeAd: false, youkuAd: false, tencentAd: false, kgyoumv: false,
 		kgweixined: false,
 		kgdoubaned: false,
 		pojieSignIn: false,
@@ -691,7 +692,7 @@ const DEFAULT_CONFIG = {
 
 	modifiedAt: 0,
 
-	configVersion: 2
+	configVersion: 3
 };
 
 const FAVICON_API = 'https://favicon.yandex.net/favicon/v2/';
@@ -882,7 +883,33 @@ function sanitizeEngine(e) {
 	return o;
 }
 
-function ncNormalizeImportedConfig(cfg) {
+function ncApplyLegacyVideoAdKeys(cfg, srcBaidu) {
+	try {
+		var b = cfg && cfg.baidu;
+		if (!b || !('kgyoued' in b)) return false;
+		var on = !!b.kgyoued;
+		['youtubeAd', 'youkuAd', 'tencentAd'].forEach(function (k) {
+			if (!srcBaidu || !(k in srcBaidu)) b[k] = on;
+		});
+		delete b.kgyoued;
+		var so = b.siteOverrides;
+		if (so && so.kgyoued) {
+			['youtubeAd', 'youkuAd', 'tencentAd'].forEach(function (k) {
+				var cur = so[k] || (so[k] = { skip: [], force: [] });
+				['skip', 'force'].forEach(function (t) {
+					if (!Array.isArray(cur[t])) cur[t] = [];
+					(Array.isArray(so.kgyoued[t]) ? so.kgyoued[t] : []).forEach(function (h) {
+						if (cur[t].indexOf(h) < 0) cur[t].push(h);
+					});
+				});
+			});
+			delete so.kgyoued;
+		}
+		return true;
+	} catch (e) { return false; }
+}
+function ncNormalizeImportedConfig(cfg, srcBaidu) {
+	ncApplyLegacyVideoAdKeys(cfg, srcBaidu);
 	try {
 		if (cfg && Array.isArray(cfg.selSearchEngines)) {
 			const before = cfg.selSearchEngines.length;
@@ -906,7 +933,8 @@ function getConfig() {
 	try { raw = GM_getValue('allconfig'); } catch (e) { raw = null; }
 	if (typeof raw === 'string') { rawWasString = true; try { raw = JSON.parse(raw); } catch (e) { raw = null; } }
 	let cfg = null;
-	try { if (_ncCfgValid(raw)) cfg = deepMerge(DEFAULT_CONFIG, raw); } catch (e) { cfg = null; }
+	let srcBaidu = null;
+	try { if (_ncCfgValid(raw)) { cfg = deepMerge(DEFAULT_CONFIG, raw); srcBaidu = raw.baidu; } } catch (e) { cfg = null; }
 	if (!cfg) {
 		try {
 			const list = GM_getValue('configHistory', []);
@@ -914,13 +942,14 @@ function getConfig() {
 				for (let i = 0; i < list.length; i++) {
 					try {
 						const snap = list[i] && list[i].data ? JSON.parse(list[i].data) : null;
-						if (_ncCfgValid(snap)) { cfg = deepMerge(DEFAULT_CONFIG, snap); recovered = true; dbg('[NetClean] 配置损坏，已从历史快照恢复'); break; }
+						if (_ncCfgValid(snap)) { cfg = deepMerge(DEFAULT_CONFIG, snap); srcBaidu = snap.baidu; recovered = true; dbg('[NetClean] 配置损坏，已从历史快照恢复'); break; }
 					} catch (e) {}
 				}
 			}
 		} catch (e) {}
 	}
 	if (!cfg) cfg = JSON.parse(JSON.stringify(DEFAULT_CONFIG));
+	ncApplyLegacyVideoAdKeys(cfg, srcBaidu);
 	_configCache = cfg;
 
 	try { _configPersistedSnapshot = JSON.stringify(cfg); } catch (e) { _configPersistedSnapshot = ''; }
@@ -957,7 +986,7 @@ function rollbackConfigTo(at) {
 	if (!parsed || typeof parsed !== 'object' || !parsed.baidu) return { ok: false, msg: '历史快照格式不正确' };
 
 	try { if (_configPersistedSnapshot) _pushConfigHistory(_configPersistedSnapshot, '回滚前自动备份'); } catch (e) {}
-	const restored = deepMerge(DEFAULT_CONFIG, parsed); restored.modifiedAt = Date.now();
+	const restored = deepMerge(DEFAULT_CONFIG, parsed); ncApplyLegacyVideoAdKeys(restored, parsed.baidu); restored.modifiedAt = Date.now();
 	_configCache = restored;
 	_flushConfigNow();
 	try { scheduleCloudSyncUp(); } catch (e) {}
@@ -1015,6 +1044,7 @@ try {
 		GM_addValueChangeListener('allconfig', function (name, oldValue, newValue, remote) {
 			if (!remote || !newValue || typeof newValue !== 'object' || !newValue.baidu) return; if (_writeTimer) { clearTimeout(_writeTimer); _writeTimer = null; }
 			try {
+				ncApplyLegacyVideoAdKeys(newValue);
 				_configCache = newValue;
 				_configPersistedSnapshot = JSON.stringify(newValue);
 			} catch (e) {}
@@ -3766,7 +3796,7 @@ function ncClampBarX(centerX, barW, viewportW, margin) {
 	return Math.max(minCx, Math.min(maxCx, centerX));
 }
 
-const CONFIG_SCHEMA_VERSION = 2;
+const CONFIG_SCHEMA_VERSION = 3;
 
 const MIGRATIONS = [];
 
@@ -3781,6 +3811,11 @@ MIGRATIONS.push({
 		try { flip(cfg.selSearchTheme); flip(cfg.selSearchTransLook); } catch (e) {}
 		return cfg;
 	}
+});
+
+MIGRATIONS.push({
+	from: 2, to: 3,
+	fn: function (cfg) { ncApplyLegacyVideoAdKeys(cfg); return cfg; }
 });
 function ncRunMigrations(cfg, persist) {
 	if (!cfg || typeof cfg !== 'object') return cfg;
@@ -3854,7 +3889,7 @@ function ncParseImported(raw) {
 	} else if (fromSchema < CONFIG_SCHEMA_VERSION) {
 		warnings.push('配置来自旧版本（schema ' + fromSchema + '），已按迁移链升级到 ' + CONFIG_SCHEMA_VERSION);
 	}
-	const merged = ncNormalizeImportedConfig(deepMerge(JSON.parse(JSON.stringify(DEFAULT_CONFIG)), body));
+	const merged = ncNormalizeImportedConfig(deepMerge(JSON.parse(JSON.stringify(DEFAULT_CONFIG)), body), body.baidu);
 
 	merged.configVersion = fromSchema;
 	const _absentLook = ['selSearchTheme', 'selSearchTransLook'].filter(function (k) { return !(body && body[k]); });
@@ -3865,7 +3900,7 @@ function ncParseImported(raw) {
 
 	const unknownKeys = Object.keys(body).filter(function (k) { return !(k in DEFAULT_CONFIG); });
 	const unknownInBaidu = (body.baidu && typeof body.baidu === 'object')
-		? Object.keys(body.baidu).filter(function (k) { return !(k in (DEFAULT_CONFIG.baidu || {})); })
+		? Object.keys(body.baidu).filter(function (k) { return k !== 'kgyoued' && !(k in (DEFAULT_CONFIG.baidu || {})); })
 		: [];
 	if (unknownKeys.length || unknownInBaidu.length) {
 		warnings.push('保留了 ' + (unknownKeys.length + unknownInBaidu.length) + ' 个本版本不认识的字段（不会被删除，升级后会继续生效）');
@@ -7108,7 +7143,7 @@ function processYoutube() {
 	if (!inHost('youtube.com')) return;
 	const cfg = getScriptCfg();
 
-	if (cfg.kgyoued) {
+	if (cfg.youtubeAd) {
 
 		if (!processYoutube._skipStarted) {
 			processYoutube._skipStarted = true;
@@ -7353,7 +7388,7 @@ function processWeixin() {
 function processYouku() {
 	if (!inHost('youku.com')) return;
 	const cfg = getScriptCfg();
-	if (!cfg.kgyoued) return;
+	if (!cfg.youkuAd) return;
 
 	if (!processYouku._adObserverStarted) {
 		processYouku._adObserverStarted = true;
@@ -7373,7 +7408,7 @@ function processYouku() {
 function processTencentVideo() {
 	if (!inHost('v.qq.com')) return;
 	const cfg = getScriptCfg();
-	if (!cfg.kgyoued) return;
+	if (!cfg.tencentAd) return;
 
 	if (!processTencentVideo._adObserverStarted) {
 		processTencentVideo._adObserverStarted = true;
@@ -10162,7 +10197,9 @@ function openSettings(forceRebuild) {
 					{ k: 'googleAI', p:'google', t: '隐藏 AI 概述', d: '隐藏 Google AI Overview' },
 					{ k: 'bingAI', p:'bing', t: '隐藏 Bing Copilot', d: '隐藏 Bing 搜索页的 AI / Copilot 侧边栏与深度搜索区' },
 					{ k: 'baidumenu', p:'baidu', t: '页面快捷入口', d: '在百度页面显示控制面板入口' }]},
-				{ title: '③ 视频平台 · 净化与增强', items: [            { k: 'kgyoued', p:'yt', al:'youtube youku tencent 优酷 腾讯视频 油管', t: 'YouTube / 优酷 / 腾讯 广告过滤', d: '页面出现跳过按钮时自动点击；无跳过入口的前贴片无法屏蔽（同一开关覆盖三家）' },
+				{ title: '③ 视频平台 · 净化与增强', items: [            { k: 'youtubeAd', p:'yt', al:'youtube 油管 广告 贴片', t: 'YouTube 广告处理', d: '广告段出现时自动点跳过/关闭浮层，并把广告加速到 16 倍；同时移除推广位。无跳过入口或改版时可能漏跳' },
+					{ k: 'youkuAd', p:'youku', al:'youku 优酷 广告 贴片', t: '优酷广告处理', d: '出现跳过按钮时自动点击，隐藏 VIP/广告浮层与页面广告位；无跳过入口的前贴片无法屏蔽，只能等它播完' },
+					{ k: 'tencentAd', p:'tencent', al:'tencent 腾讯视频 v.qq 广告 贴片', t: '腾讯视频广告处理', d: '出现跳过按钮时自动点击，隐藏广告浮层与页面广告位；无跳过入口的前贴片无法屏蔽，只能等它播完' },
 					{ k: 'kgbilied', p:'bili', t: 'B站广告过滤', d: '过滤 B站推广卡片、直播广告、小火箭广告' },
 					{ k: 'haokanPauseAd', p:'haokan', t: '好看视频暂停广告', d: '自动关闭好看视频暂停时弹出的联盟暂停广告' },
 					{ k: 'kgtwied', p:'twitter', t: 'Twitter / X 推广过滤', d: '隐藏推广推文' },            { k: 'ytpRotate', p:'yt', t: 'YouTube 旋转 / 翻转', d: '嵌入旋转 / 翻转 / 填充工具栏（普通视频 + Shorts）' },
@@ -10345,7 +10382,8 @@ function openSettings(forceRebuild) {
 		csdn: 'csdn', xiaohongshu: 'xiaohongshu 小红书 xhs', juejin: 'juejin 掘金',
 		segmentfault: 'segmentfault 思否 sf', pojie: '52pojie 吾爱破解 pojie',
 		linuxdo: 'linux.do linuxdo', captcha: 'captcha 验证码',
-		selsearch: 'selection search 划词', eyecare: 'eye care 护眼', serp: 'search layout 搜索 排版 美化'
+		selsearch: 'selection search 划词', eyecare: 'eye care 护眼', serp: 'search layout 搜索 排版 美化',
+		youku: 'youku 优酷', tencent: 'tencent 腾讯视频 v.qq.com'
 	};
 
 	const NC_REC_MAP = [
@@ -10361,10 +10399,10 @@ function openSettings(forceRebuild) {
 		['bing', '必应', 'bing.com', ['kgbinged', 'serpCard', 'serpColumns', 'serpAlign', 'bingAI']],
 		['360', '360 搜索', 'so.com', ['kg360ed', 'serpCard', 'serpColumns', 'serpAlign']],
 		['yandex', 'Yandex', 'yandex', ['kgyandexed', 'serpCard', 'serpColumns', 'serpAlign']],
-		['yt', 'YouTube', 'youtube.com', ['kgyoued', 'ytpRotate', 'kgyoumv']],
-		['yt', 'YouTube', 'youtu.be', ['kgyoued', 'ytpRotate', 'kgyoumv']],
-		['youku', '优酷', 'youku.com', ['kgyoued']],
-		['tencent', '腾讯视频', 'v.qq.com', ['kgyoued']],
+		['yt', 'YouTube', 'youtube.com', ['youtubeAd', 'ytpRotate', 'kgyoumv']],
+		['yt', 'YouTube', 'youtu.be', ['youtubeAd', 'ytpRotate', 'kgyoumv']],
+		['youku', '优酷', 'youku.com', ['youkuAd']],
+		['tencent', '腾讯视频', 'v.qq.com', ['tencentAd']],
 		['twitter', 'Twitter / X', 'twitter.com', ['kgtwied', 'kgtwimv']],
 		['twitter', 'Twitter / X', 'x.com', ['kgtwied', 'kgtwimv']],
 		['csdn', 'CSDN', 'csdn.net', ['csdnAd', 'csdnExpand', 'csdnClean', 'csdnLink']],
@@ -10411,7 +10449,7 @@ function openSettings(forceRebuild) {
 	}
 
 	const NC_REC_WEIGHT = (k) => {
-		if (/^kg.*ed$/.test(k) || k === 'kgpingbis') return 100;
+		if (/^kg.*ed$/.test(k) || k === 'kgpingbis' || /^(youtube|youku|tencent)Ad$/.test(k)) return 100;
 		if (/Quality|Comments|Login|Danmaku|LowQuality|Timeline/.test(k)) return 90;
 		if (/lianjie|linkBypass|autoUnfold/.test(k)) return 80;
 		if (/darkMode|baidueye|cleanCopy/.test(k)) return 70;
@@ -16002,7 +16040,7 @@ function maybeShowOnboarding() {
 	(document.body || document.documentElement).appendChild(card);
 	const enableRecommended = () => {
 		const cfg = getConfig(); const b = cfg.baidu;
-		['kgbaidued','kggoogleed','kgbinged','kgyoued','kgbilied','kgzhihued','kgdoubaned','kgweiboed','kgweixined','csdnAd','csdnLink'].forEach(k => { if (k in b) b[k] = true; });
+		['kgbaidued','kggoogleed','kgbinged','youtubeAd','youkuAd','tencentAd','kgbilied','kgzhihued','kgdoubaned','kgweiboed','kgweixined','csdnAd','csdnLink'].forEach(k => { if (k in b) b[k] = true; });
 		setConfig(cfg);
 	};
 

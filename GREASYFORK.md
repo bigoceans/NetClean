@@ -4,9 +4,9 @@
 > 配置默认只存本地浏览器；开启同步/翻译等可选功能时才会按你的设置联网。
 
 ![license](https://img.shields.io/badge/license-MIT-blue.svg)
-![version](https://img.shields.io/badge/version-3.3.7-brightgreen.svg)
+![version](https://img.shields.io/badge/version-3.3.8-brightgreen.svg)
 ![tampermonkey](https://img.shields.io/badge/Tampermonkey-4.19%2B-orange.svg)
-![size](https://img.shields.io/badge/size-~868KB-lightgrey.svg)
+![size](https://img.shields.io/badge/size-~870KB-lightgrey.svg)
 
 ---
 
@@ -45,6 +45,9 @@
 | **B站弹幕过滤** | 拦掉不想看的弹幕 | ⚪ 关 |
 | **知乎低质量回答过滤** | 藏掉特别短、没人赞的回答 | ⚪ 关 |
 | **微博时间线清理** | 去掉推广和重复内容 | ⚪ 关 |
+| **YouTube 广告处理** | 广告段自动点跳过/关浮层 + 广告 16 倍速，移除推广位（无跳过入口/改版可能漏跳） | ⚪ 关 |
+| **优酷广告处理** | 出现跳过按钮时自动点击，隐藏浮层与页面广告位；无跳过入口前贴片无法屏蔽 | ⚪ 关 |
+| **腾讯视频广告处理** | 出现跳过按钮时自动点击，隐藏浮层与页面广告位；无跳过入口前贴片无法屏蔽 | ⚪ 关 |
 | **B站画质** | 未登录尝试请求 1080P（服务端可能限制，改版可能失效） | ⚪ 关 |
 | **YouTube 旋转 / 翻转 / 填充** | 90°/180°/270° 旋转、水平/垂直翻转、自定义宽高比 | ⚪ 关 |
 | **linux.do 社区增强** | 楼层号 / 标题新标签 / 快捷分享 | ⚪ 关 |
@@ -351,10 +354,9 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 
 完整版本史（含实现细节）见 [CHANGELOG.md](https://github.com/bigoceans/NetClean/blob/main/CHANGELOG.md)。
 
-### v3.3.7（当前版本 · 2026-12-22）
+### v3.3.8（当前版本 · 2026-12-22）
 
-- 面板说明修正：贴片为出现跳过按钮时自动点击
-- 修正功能说明与实际一致：视频前贴片无法屏蔽、画质为尝试请求、联网功能需自行开启
+- YouTube/优酷/腾讯广告过滤拆为各平台独立开关与说明，旧开关自动迁移
 
 
 ## 🗓️ Roadmap
@@ -392,5 +394,5 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 ---
 
 **最后更新**：2026-12-22
-**当前版本**：v3.3.7
+**当前版本**：v3.3.8
 **作者**：bigoceans
