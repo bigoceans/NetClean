@@ -4,7 +4,7 @@
 > 配置默认只存本地浏览器；开启同步/翻译等可选功能时才会按你的设置联网。
 
 ![license](https://img.shields.io/badge/license-MIT-blue.svg)
-![version](https://img.shields.io/badge/version-3.4.0-brightgreen.svg)
+![version](https://img.shields.io/badge/version-3.4.1-brightgreen.svg)
 ![tampermonkey](https://img.shields.io/badge/Tampermonkey-4.19%2B-orange.svg)
 ![size](https://img.shields.io/badge/size-~870KB-lightgrey.svg)
 
@@ -354,9 +354,9 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 
 完整版本史（含实现细节）见 [CHANGELOG.md](https://github.com/bigoceans/NetClean/blob/main/CHANGELOG.md)。
 
-### v3.4.0（当前版本 · 2026-12-23）
+### v3.4.1（当前版本 · 2026-12-23）
 
-- 修复划词搜索图标本地化失败
+- 更新检查防缓存
 
 
 ## 🗓️ Roadmap
@@ -394,5 +394,5 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 ---
 
 **最后更新**：2026-12-23
-**当前版本**：v3.4.0
+**当前版本**：v3.4.1
 **作者**：bigoceans
