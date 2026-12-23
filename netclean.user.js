@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         全网净化大师 NetClean — 广告过滤 + 划词搜索 + 搜索美化
 // @namespace    https://github.com/bigoceans
-// @version      3.4.1
+// @version      3.4.2
 // @author       bigoceans
 // @description  搜索结果卡片式美化 + 划词搜索/翻译（默认开启）；可选：已知站点横幅/弹窗广告过滤（默认关，视频前贴片无法屏蔽）、关键词网址过滤、干净复制、暗黑护眼、视频倍速、B站画质尝试、YouTube 旋转/翻转、linux.do 增强。配置默认存本地，同步/翻译等联网功能均需自行开启或填写。
 // @icon64       data:image/png;base64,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
@@ -84,7 +84,7 @@ const HOST = location.hostname;
 
 const HREF = () => location.href;
 const IS_MOBILE = /(phone|pad|pod|iPhone|iPod|ios|iPad|Android|Mobile|BlackBerry|IEMobile|MQQBrowser|JUC|Fennec|wOSBrowser|BrowserNG|WebOS|Symbian|Windows Phone)/i.test(navigator.userAgent);
-const VERSION = '3.4.1';
+const VERSION = '3.4.2';
 
 const NC_DOC = {
 	readme: 'https://github.com/bigoceans/NetClean/blob/main/README.md',
@@ -1185,7 +1185,6 @@ _I18N = {
 	'panel.clearAria':     '清除搜索',
 	'panel.autoSaveTip':   '所有开关和输入修改后自动保存，无需手动点击',
 	'panel.allOn':         '全部开启',
-	'panel.helpTip':       '功能说明',
 	'panel.langTip':       '切换面板与提示文字的语言（油猴菜单项需刷新页面后生效）',
 
 	'ui.lang':             '语言',
@@ -5267,7 +5266,7 @@ function injectDarkModeCSS() {
       
 		html.adc-dark-mode img[src*=".svg"]{filter:invert(1) hue-rotate(180deg)}
       
-		html.adc-dark-mode :is(#zk-set-cleaner-settings,#zk-set-help-backdrop,#zk-set-help-pop,#zk-bk-mgr,#zk-dlg,#nc-modal,#zk-toast,#zk-toast-top,#zk-pause-indicator,#nc-paused-badge,#nc-ad-badge,#nc-ad-badge-detail,#nc-rescue-box,#sh-bar,#sh-trans,.sh-toast,#adc-onboard){filter:invert(1) hue-rotate(180deg)}
+		html.adc-dark-mode :is(#zk-set-cleaner-settings,#zk-bk-mgr,#zk-dlg,#nc-modal,#zk-toast,#zk-toast-top,#zk-pause-indicator,#nc-paused-badge,#nc-ad-badge,#nc-ad-badge-detail,#nc-rescue-box,#sh-bar,#sh-trans,.sh-toast,#adc-onboard){filter:invert(1) hue-rotate(180deg)}
       
 		html.adc-dark-mode body{position:relative!important}
 		html.adc-dark-mode #nc-eye-overlay{position:absolute!important;height:100%!important}
@@ -9115,7 +9114,7 @@ function ncIsOwnUI(el) {
 		if (!el || el.nodeType !== 1) return false;
 		if (el.id === 'nc-video-float') return true;
 		if (el.hasAttribute && el.hasAttribute('data-nc-ignore')) return true;
-		if (el.closest && el.closest('#zk-set-cleaner-settings,#zk-set-help-backdrop,#zk-set-help-pop,#zk-toast,#zk-toast-top,#nc-ad-badge,#nc-modal,#zk-dlg,#nc-rescue-box')) return true;
+		if (el.closest && el.closest('#zk-set-cleaner-settings,#zk-toast,#zk-toast-top,#nc-ad-badge,#nc-modal,#zk-dlg,#nc-rescue-box')) return true;
 		if (el.closest && el.closest('[data-nc-ignore]')) return true;
 	} catch (e) {}
 	return false;
@@ -10371,7 +10370,7 @@ function openSettings(forceRebuild) {
 					{ k: 'shortcutYtp', p:'yt', t: '旋转快捷键', d: 'Alt+Shift+R/F/H/V 旋转/填充/翻转视频' }
 				]},
 
-				{ title: '面板内键盘操作', note: 'Tab 在面板内移动焦点 · Esc 关闭面板 · Ctrl+Shift+A 打开面板', noteHelp: ['shortcutEsc', 'shortcutTab'], items: [{ k: 'autoCheckUpdate', t: '打开面板时自动检查更新', d: '每天最多查一次，只提示不自动安装' }] }
+				{ title: '面板内键盘操作', note: 'Tab 在面板内移动焦点 · Esc 关闭面板 · Ctrl+Shift+A 打开面板', items: [{ k: 'autoCheckUpdate', t: '打开面板时自动检查更新', d: '每天最多查一次，只提示不自动安装' }] }
 			]
 		},
 		{
@@ -10634,8 +10633,7 @@ function openSettings(forceRebuild) {
 			}
 
 			if (sec.note) {
-				const helps = '';
-				h += `<div class="zk-set-note">${tp('panel.kbdHint', sec.note)}${helps}</div>`;
+				h += `<div class="zk-set-note">${tp('panel.kbdHint', sec.note)}</div>`;
 			}
 			h += '</div>';
 		}

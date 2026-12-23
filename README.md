@@ -4,7 +4,7 @@
 > 配置默认只存本地浏览器；开启同步/翻译等可选功能时才会按你的设置联网。
 
 ![license](https://img.shields.io/badge/license-MIT-blue.svg)
-![version](https://img.shields.io/badge/version-3.4.1-brightgreen.svg)
+![version](https://img.shields.io/badge/version-3.4.2-brightgreen.svg)
 ![tampermonkey](https://img.shields.io/badge/Tampermonkey-4.19%2B-orange.svg)
 ![size](https://img.shields.io/badge/size-~870KB-lightgrey.svg)
 
@@ -342,7 +342,7 @@ shadow-DOM 容器（`#zk-set-cleaner-settings`），不污染页面 DOM。左栏
 
 ## 🔒 隐私声明
 
-配置只存本地油猴沙箱（`GM_setValue`），不上传作者服务器、不上报统计、不与第三方分享浏览数据。源码开源无混淆，可用 DevTools 完整审查。
+配置默认存本地油猴沙箱（`GM_setValue`）；同步、翻译等联网功能均需你自行开启或填写，开启后才会按你的设置联网。不上传作者服务器、不上报统计、不与第三方分享浏览数据。源码开源无混淆，可用 DevTools 完整审查。
 
 | 情况 | 目的地 | 触发条件 |
 |---|---|---|
@@ -389,9 +389,9 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 
 完整版本史（含实现细节）见 [CHANGELOG.md](CHANGELOG.md)。
 
-### v3.4.1（当前版本 · 2026-12-23）
+### v3.4.2（当前版本 · 2026-12-23）
 
-- 更新检查防缓存
+- 清理旧帮助残留，修正帮助与说明文档，更新截图
 
 
 ## 🗓️ Roadmap
@@ -433,5 +433,5 @@ iOS Safari 用 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887
 ---
 
 **最后更新**：2026-12-23
-**当前版本**：v3.4.1
+**当前版本**：v3.4.2
 **作者**：bigoceans
